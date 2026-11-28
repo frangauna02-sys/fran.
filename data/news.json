@@ -1,26 +1,24 @@
 {
- "updated": "2026-11-28T13:36:43.851004+00:00",
- "sources_ok": 31,
+ "updated": "2026-11-28T14:45:10.988147+00:00",
+ "sources_ok": 32,
  "sources_total": 32,
- "sources_failed": [
-  "Marketing4eCommerce"
- ],
+ "sources_failed": [],
  "count": 900,
  "trends": [
   {
    "term": "black friday",
-   "count": 63,
-   "growth": 5.3
+   "count": 61,
+   "growth": 4.8
   },
   {
    "term": "navidad",
-   "count": 24,
-   "growth": 4.7
+   "count": 22,
+   "growth": 3.7
   },
   {
    "term": "está",
-   "count": 22,
-   "growth": 6.4
+   "count": 20,
+   "growth": 4.7
   },
   {
    "term": "precio",
@@ -36,11 +34,6 @@
    "term": "marcas",
    "count": 17,
    "growth": 4.1
-  },
-  {
-   "term": "amazon",
-   "count": 18,
-   "growth": 3.3
   },
   {
    "term": "méxico",
@@ -63,14 +56,14 @@
    "growth": 6.5
   },
   {
+   "term": "españa",
+   "count": 11,
+   "growth": 4.4
+  },
+  {
    "term": "campaña",
    "count": 11,
    "growth": 8.4
-  },
-  {
-   "term": "españa",
-   "count": 11,
-   "growth": 3.8
   },
   {
    "term": "inteligencia artificial",
@@ -83,22 +76,82 @@
    "growth": 5.9
   },
   {
-   "term": "móvil",
-   "count": 9,
-   "growth": 4.4
-  },
-  {
    "term": "casa",
    "count": 9,
    "growth": 4.4
   },
   {
-   "term": "gta",
-   "count": 10,
-   "growth": 3.5
+   "term": "amazon",
+   "count": 15,
+   "growth": 2.3
+  },
+  {
+   "term": "convierte",
+   "count": 8,
+   "growth": 3.9
+  },
+  {
+   "term": "whatsapp",
+   "count": 7,
+   "growth": 4.3
   }
  ],
  "items": [
+  {
+   "title": "Cosori Iconic Dual, análisis: el \"no sabía que necesitaba una hasta que la tuve\" de las freidoras de aire",
+   "link": "https://www.xataka.com/analisis/cosori-iconic-dual-analisis-caracteristicas-precio-especificaciones",
+   "date": "2026-11-28T14:30:21+00:00",
+   "summary": "No soy un hater de las freidoras de aire, pero conozco a muchos. Que si para eso, mejor un horno, que si las cosas no salen bien, que si reseca la comida, que si no ayudan... Entiendo los puntos, pero luego me compré la de Xiaomi. La más básica, la primera que sacaron y, aunque…",
+   "image": "https://i.blogs.es/9916d8/analisis-cosori-iconic-dual-2/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-28T14:45:10.988147+00:00",
+   "topics": []
+  },
+  {
+   "title": "El paso de los cuadernos tradicionales a los digitales. Un cuaderno perfecto para leer o tomar notas que tiene un preciazo en Back Market",
+   "link": "https://www.xataka.com/seleccion/paso-cuadernos-tradicionales-a-digitales-cuaderno-perfecto-para-leer-tomar-notas-que-tiene-preciazo-back-market",
+   "date": "2026-11-28T14:16:22+00:00",
+   "summary": "Los dispositivos de tinta electrónica son ideales para tomar notas, para leer o para dibujar o esquematizar. Hay muchos dispositivos con esta tecnología, y el ReMarkable 2, aunque no es el más actual de la marca, es ideal por el precio que tiene en Back Market, ya que se…",
+   "image": "https://i.blogs.es/ea4e21/remarkable-2/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-28T14:45:10.988147+00:00",
+   "topics": []
+  },
+  {
+   "title": "China, Japón y la India quieren convertir el agua de la Luna en gasolina para cohetes. Empieza la carrera para ver quién llega antes",
+   "link": "https://www.xataka.com/espacio/china-japon-india-quieren-convertir-agua-luna-gasolina-para-cohetes-empieza-carrera-para-ver-quien-llega-antes",
+   "date": "2026-11-28T14:00:27+00:00",
+   "summary": "La agencia espacial japonesa (JAXA) presentó este miércoles en Tokio un modelo del rover que viajará en 2028 a la Luna para analizar el agua de sus regiones sombreadas. Este prototipo forma parte de la misión LUPEX, en la que Japón ha colaborado con la ISRO, su homóloga de la…",
+   "image": "https://i.blogs.es/a64ef7/lupex-1-/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-28T14:45:10.988147+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+   "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+   "date": "2026-11-28T14:00:00+00:00",
+   "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/david-ha-Sakana-AI-.jpg?resize=1200,1200",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-11-28T14:45:10.988147+00:00",
+   "og_tried": true,
+   "topics": []
+  },
   {
    "title": "Muchos de los proyectos solares en España se quedan en un cajón y no llegan a ver la luz",
    "link": "https://www.xataka.com/energia/muchos-proyectos-solares-espana-se-quedan-cajon-no-llegan-a-ver-luz",
@@ -135,8 +188,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-11-28T13:36:43.851004+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-28T13:36:43.851004+00:00",
    "topics": [
     "seo"
    ]
@@ -12840,68 +12893,6 @@
    "type": "article",
    "first_seen": "2026-11-24T15:23:43.870119+00:00",
    "topics": []
-  },
-  {
-   "title": "5 Questions For…CNBC’s Eamon Javers on His Call With President Trump on Jensen Huang’s Nvidia Reinstatement",
-   "link": "https://www.adweek.com/tvnewser/5-questions-eamon-javers-call-with-trump-on-huangs-nvidia-reinstatement/",
-   "date": "2026-11-23T15:47:40+00:00",
-   "summary": "CNBC was one of the first networks to break the news and also the first to speak with the president.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/11/Eamon-Javers-CNBC-e1795465412168.jpg?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Jensen Huang reinstated as Nvidia CEO, board chair",
-   "link": "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/",
-   "date": "2026-11-23T15:46:18+00:00",
-   "summary": "Trump says he spoke to the board and that Huang \"did nothing wrong.\"",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2301328096-1024x648.jpg",
-   "source": "Ars Technica IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-11-24T16:04:26.392260+00:00",
-   "topics": []
-  },
-  {
-   "title": "Google activa por sorpresa sus perfiles de búsqueda en España: así puedes reclamar el tuyo",
-   "link": "https://marketing4ecommerce.net/google-activa-por-sorpresa-sus-perfiles-de-busqueda-en-espana-asi-puedes-reclamar-el-tuyo/",
-   "date": "2026-11-23T15:39:42+00:00",
-   "summary": "Las nuevas tarjetas de presentación de Google ya están en España, pero necesitarás tener 10.000 seguidores en alguna red social.[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/11/perfil-de-busqueda-google-1-1-1024x614.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-24T16:07:41.581881+00:00",
-   "topics": [
-    "redes",
-    "seo",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Alemania y Austria proponen que inversores de la UE compren TikTok Europa por 25.000M€ para garantizar la soberanía digital",
-   "link": "https://marketing4ecommerce.net/alemania-austria-proponen-compra-tiktok-europa/",
-   "date": "2026-11-23T15:31:17+00:00",
-   "summary": "Esta iniciativa alega preocupaciones por el control de TikTok sobre los datos, los algoritmos y sus efectos sobre la democracia europea.[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/11/Alemania-y-Austria-proponen-que-inversores-de-la-UE-compren-TikTok-Europa-1024x614.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-24T16:07:41.581881+00:00",
-   "topics": [
-    "redes",
-    "ecommerce"
-   ]
   }
  ]
 }
