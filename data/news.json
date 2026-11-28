@@ -1,14 +1,16 @@
 {
- "updated": "2026-11-28T22:39:55.997403+00:00",
- "sources_ok": 32,
+ "updated": "2026-11-28T23:38:18.645465+00:00",
+ "sources_ok": 31,
  "sources_total": 32,
- "sources_failed": [],
+ "sources_failed": [
+  "Marketing4eCommerce"
+ ],
  "count": 900,
  "trends": [
   {
    "term": "black friday",
-   "count": 51,
-   "growth": 3.0
+   "count": 50,
+   "growth": 2.9
   },
   {
    "term": "está",
@@ -56,19 +58,9 @@
    "growth": 3.1
   },
   {
-   "term": "marketing",
-   "count": 9,
-   "growth": 3.2
-  },
-  {
    "term": "méxico",
    "count": 14,
    "growth": 2.0
-  },
-  {
-   "term": "whatsapp",
-   "count": 7,
-   "growth": 4.3
   },
   {
    "term": "era",
@@ -94,9 +86,32 @@
    "term": "samsung",
    "count": 7,
    "growth": 3.5
+  },
+  {
+   "term": "amazon",
+   "count": 13,
+   "growth": 1.9
+  },
+  {
+   "term": "publicidad",
+   "count": 6,
+   "growth": 3.8
   }
  ],
  "items": [
+  {
+   "title": "Mientras Costco y Sam’s Club apuestan por la rosca de Reyes, La Esperanza presenta su bollo navideño parecido a la rosca tradicional",
+   "link": "https://www.merca20.com/mientras-costco-y-sams-club-apuestan-por-la-rosca-de-reyes-la-esperanza-presenta-su-bollo-navideno-parecido-a-la-rosca-tradicional/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-costco-y-sams-club-apuestan-por-la-rosca-de-reyes-la-esperanza-presenta-su-bollo-navideno-parecido-a-la-rosca-tradicional",
+   "date": "2026-11-28T22:56:40+00:00",
+   "summary": "La temporada de rosca de Reyes todavía no llega, pero los supermercados y panaderías ya comenzaron a mover sus productos de temporada.",
+   "image": "https://files.merca20.com/uploads/2026/11/rosca-reyes-pan-chagpt-esperanza.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-28T23:38:18.645465+00:00",
+   "topics": []
+  },
   {
    "title": "Profeco alerta por boletos de eventos falsos y Caló se deslinda de presentación en Garibaldi",
    "link": "https://www.merca20.com/profeco-alerta-por-boletos-de-eventos-falsos-y-calo-se-deslinda-de-presentacion-en-garibaldi/?utm_source=rss&utm_medium=rss&utm_campaign=profeco-alerta-por-boletos-de-eventos-falsos-y-calo-se-deslinda-de-presentacion-en-garibaldi",
@@ -802,6 +817,19 @@
    "topics": [
     "redes"
    ]
+  },
+  {
+   "title": "datasette-charts-pie 0.1a0",
+   "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+   "date": "2026-11-28T06:28:23+00:00",
+   "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie, Donut,…",
+   "image": "https://raw.githubusercontent.com/datasette/datasette-charts-pie/refs/heads/main/screenshots/pie.png",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-11-28T23:38:18.645465+00:00",
+   "topics": []
   },
   {
    "title": "Mientras Sears anuncia el Black to Cyber, Suburbia ofrecerá descuentos a adultos mayores con INAPAM durante Black Days 2026",
@@ -12842,32 +12870,6 @@
    "topics": [
     "seo"
    ]
-  },
-  {
-   "title": "Claude AI can review pull requests and ship fixes on its own now",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
-   "date": "2026-11-23T20:00:00+00:00",
-   "summary": "Anthropic is launching some new Claude AI features to help software engineers ship code. As part of a new Claude Ship product being announced today, Claude now can review, fix, and approve pull requests. Engineers have already been able to take advantage of Claude's code review…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/STKB364_CLAUDE_2_C_96d15c-1.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "source": "The Verge IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": []
-  },
-  {
-   "title": "How Jensen Huang ended up as Nvidia CEO again",
-   "link": "https://www.theverge.com/tech/1040428/nvidia-jensen-huang-ceo-return",
-   "date": "2026-11-23T19:57:18+00:00",
-   "summary": "The Jensen Huang era of Nvidia nearly came to an end this month. Huang, who three decades ago cofounded what's come to be considered one of the most important companies in AI, resigned from his role on November 12th over mounting scrutiny around his alleged affairs. Huang…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "source": "The Verge IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": []
   }
  ]
 }
