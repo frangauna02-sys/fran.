@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T14:45:10.988147+00:00",
+ "updated": "2026-11-28T15:43:21.707220+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,18 +7,13 @@
  "trends": [
   {
    "term": "black friday",
-   "count": 61,
-   "growth": 4.8
-  },
-  {
-   "term": "navidad",
-   "count": 22,
-   "growth": 3.7
+   "count": 59,
+   "growth": 4.3
   },
   {
    "term": "está",
-   "count": 20,
-   "growth": 4.7
+   "count": 19,
+   "growth": 4.1
   },
   {
    "term": "precio",
@@ -36,6 +31,11 @@
    "growth": 4.1
   },
   {
+   "term": "navidad",
+   "count": 20,
+   "growth": 3.0
+  },
+  {
    "term": "méxico",
    "count": 17,
    "growth": 3.1
@@ -46,24 +46,19 @@
    "growth": 6.1
   },
   {
+   "term": "españa",
+   "count": 12,
+   "growth": 4.8
+  },
+  {
    "term": "marketing",
    "count": 11,
-   "growth": 4.4
+   "growth": 5.2
   },
   {
    "term": "horas",
    "count": 11,
    "growth": 6.5
-  },
-  {
-   "term": "españa",
-   "count": 11,
-   "growth": 4.4
-  },
-  {
-   "term": "campaña",
-   "count": 11,
-   "growth": 8.4
   },
   {
    "term": "inteligencia artificial",
@@ -76,27 +71,73 @@
    "growth": 5.9
   },
   {
-   "term": "casa",
-   "count": 9,
-   "growth": 4.4
-  },
-  {
-   "term": "amazon",
-   "count": 15,
-   "growth": 2.3
-  },
-  {
    "term": "convierte",
    "count": 8,
    "growth": 3.9
   },
   {
+   "term": "amazon",
+   "count": 14,
+   "growth": 2.0
+  },
+  {
    "term": "whatsapp",
    "count": 7,
    "growth": 4.3
+  },
+  {
+   "term": "samsung",
+   "count": 7,
+   "growth": 4.3
+  },
+  {
+   "term": "publicidad",
+   "count": 7,
+   "growth": 5.6
   }
  ],
  "items": [
+  {
+   "title": "Una experta lo tiene claro: el \"ya empiezo en enero\" es el mayor enemigo de tus buenos hábitos",
+   "link": "https://www.xataka.com/medicina-y-salud/olvidate-21-dias-ciencia-dice-que-crear-habito-lleva-bastante-mejor-que-empieces",
+   "date": "2026-11-28T15:30:30+00:00",
+   "summary": "Se acerca diciembre y, como siempre, llega el momento de hacer balance sobre el año que se va y tomar decisiones para el que llega. Es habitual que elijamos algún nuevo hábito que queramos implantar para cuidar más de nuestra salud física o mental. Es frecuente que lo elijamos.…",
+   "image": "https://i.blogs.es/7870b8/nuevos-habitos/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-28T15:43:21.707220+00:00",
+   "topics": []
+  },
+  {
+   "title": "\"Porno inmobiliario\": Instagram se ha convertido en el competidor inesperado de Idealista en España",
+   "link": "https://www.xataka.com/magnet/porno-inmobiliario-instagram-se-ha-convertido-competidor-inesperado-idealista-espana",
+   "date": "2026-11-28T15:20:22+00:00",
+   "summary": "Te despiertas, te haces las tostadas y, mientras observas la taza de Nesquik dando vueltas en el microondas, te descubres preguntándote de manera inconsciente: ¿podría hacer en alguna esquina de la cocina mi desayunador? La culpa de esa nueva necesidad la tienen las cuentas…",
+   "image": "https://i.blogs.es/bd9359/diza-buena/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-28T15:43:21.707220+00:00",
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "Todos conocemos a alguien que predice las borrascas con un pinchazo en la rodilla. La ciencia ha tenido que puntualizarlo",
+   "link": "https://www.xataka.com/medicina-y-salud/todos-conocemos-a-alguien-que-predice-borrascas-pinchazo-rodilla-ciencia-ha-tenido-que-puntualizarlo",
+   "date": "2026-11-28T15:00:25+00:00",
+   "summary": "Casi todos conocemos a alguien que es capaz de anunciar la llegada de una borrasca con más convicción que la propia AEMET en sus partes diarios. Ya sea con un pinchazo en la rodilla operada, una rigidez en los dedos al despertar o una molestia sorda en las lumbares, parece que…",
+   "image": "https://i.blogs.es/004d8e/dolor-articulacion/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-28T15:43:21.707220+00:00",
+   "topics": []
+  },
   {
    "title": "Cosori Iconic Dual, análisis: el \"no sabía que necesitaba una hasta que la tuve\" de las freidoras de aire",
    "link": "https://www.xataka.com/analisis/cosori-iconic-dual-analisis-caracteristicas-precio-especificaciones",
@@ -148,8 +189,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-11-28T14:45:10.988147+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-28T14:45:10.988147+00:00",
    "topics": []
   },
   {
@@ -12845,48 +12886,6 @@
    "date": "2026-11-23T16:08:52+00:00",
    "summary": "Bending Spoons will obtain the email business for less than one-third of the $12 billion that Intuit acquired it for in 2021.",
    "image": "https://imgproxy.divecdn.com/470tnAxVfB7GT199qz-9OwwVak5x4Aq2XTw6thJ5RDQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xODE5MDgxMTIyLmpwZw==.webp",
-   "source": "Marketing Dive",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": []
-  },
-  {
-   "title": "Los AEVEA AWARDS abren su IV edición con nuevas categorías para reconocer los eventos más destacados de 2026",
-   "link": "https://www.marketingdirecto.com/marketing-general/eventos-y-formacion/aevea-awards-abren-iv-edicion-nuevas-categorias-reconocer-eventos-destacados-2026",
-   "date": "2026-11-23T16:05:25+00:00",
-   "summary": "Las agencias de eventos de toda España podrán presentar sus candidaturas del 19 de noviembre al 8 de enero de 2027.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/IV-EDICION-AEVEA-AWARDS.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "og_tried": true,
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "🎙️ How I AI: OpenClaw for executives: Automate every 1% annoyance",
-   "link": "https://www.lennysnewsletter.com/p/how-i-ai-openclaw-for-executives",
-   "date": "2026-11-23T16:01:48+00:00",
-   "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
-   "image": "https://substack-post-media.s3.amazonaws.com/public/images/66cd9f6b-857f-4ebd-b97e-c13ceb324984_1456x1048.png",
-   "source": "Lenny's Newsletter",
-   "category": "marketing",
-   "lang": "en",
-   "type": "newsletter",
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": []
-  },
-  {
-   "title": "Carl’s Jr. taps David&Goliath as marketing focus turns to boldness",
-   "link": "https://www.marketingdive.com/news/carls-jr-taps-davidgoliath-as-marketing-focus-turns-to-boldness/875471/",
-   "date": "2026-11-23T15:56:00+00:00",
-   "summary": "Along with shifting to cooked-to-order burgers system-wide, the brand wants to lean into its heritage and push boundaries through marketing.",
-   "image": "https://imgproxy.divecdn.com/8n0llFVhC3GrGGfX5_p7b8Lo14DxofcmysqBKqkYDyo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9LYXlfU29fUGFyaXNfeF9BbGl4XzIuanBn.webp",
    "source": "Marketing Dive",
    "category": "marketing",
    "lang": "en",
