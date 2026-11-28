@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:41:14.644290+00:00",
+ "updated": "2026-11-28T22:39:55.997403+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -46,11 +46,6 @@
    "growth": 2.6
   },
   {
-   "term": "google",
-   "count": 19,
-   "growth": 1.6
-  },
-  {
    "term": "navidad",
    "count": 16,
    "growth": 2.0
@@ -86,6 +81,11 @@
    "growth": 5.6
   },
   {
+   "term": "google",
+   "count": 18,
+   "growth": 1.5
+  },
+  {
    "term": "casa",
    "count": 8,
    "growth": 3.3
@@ -97,6 +97,19 @@
   }
  ],
  "items": [
+  {
+   "title": "Profeco alerta por boletos de eventos falsos y Caló se deslinda de presentación en Garibaldi",
+   "link": "https://www.merca20.com/profeco-alerta-por-boletos-de-eventos-falsos-y-calo-se-deslinda-de-presentacion-en-garibaldi/?utm_source=rss&utm_medium=rss&utm_campaign=profeco-alerta-por-boletos-de-eventos-falsos-y-calo-se-deslinda-de-presentacion-en-garibaldi",
+   "date": "2026-11-28T21:52:32+00:00",
+   "summary": "La Profeco alertó a los consumidores sobre el riesgo de comprar boletos para eventos que no estén confirmados por artistas, recintos u organizadores oficiales",
+   "image": "https://files.merca20.com/uploads/2026/11/bolets-profeco-calo-chatgpt.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-28T22:39:55.997403+00:00",
+   "topics": []
+  },
   {
    "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
    "link": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
@@ -133,8 +146,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-11-28T21:41:14.644290+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-28T21:41:14.644290+00:00",
    "topics": []
   },
   {
@@ -12855,22 +12868,6 @@
    "type": "article",
    "first_seen": "2026-11-24T15:23:43.870119+00:00",
    "topics": []
-  },
-  {
-   "title": "The next test for agentic media",
-   "link": "https://digiday.com/sponsored/the-next-test-for-agentic-media/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-11-23T19:56:14+00:00",
-   "summary": "Anudit Vikram, Chief Product Officer, Channel Factory Advertisers are building AI systems around the way their teams already work. These teams have their own agents, their own data and their own rules for what an agent may and may not do. At the same time, most of the…",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp",
-   "source": "Digiday",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T16:04:26.392260+00:00",
-   "topics": [
-    "publicidad"
-   ]
   }
  ]
 }
