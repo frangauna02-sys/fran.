@@ -1,8 +1,10 @@
 {
- "updated": "2026-11-28T19:49:18.540671+00:00",
- "sources_ok": 32,
+ "updated": "2026-11-28T20:44:02.583684+00:00",
+ "sources_ok": 31,
  "sources_total": 32,
- "sources_failed": [],
+ "sources_failed": [
+  "Marketing4eCommerce"
+ ],
  "count": 900,
  "trends": [
   {
@@ -26,11 +28,6 @@
    "growth": 3.5
   },
   {
-   "term": "navidad",
-   "count": 18,
-   "growth": 2.4
-  },
-  {
    "term": "españa",
    "count": 11,
    "growth": 3.8
@@ -44,6 +41,11 @@
    "term": "horas",
    "count": 10,
    "growth": 4.8
+  },
+  {
+   "term": "navidad",
+   "count": 17,
+   "growth": 2.2
   },
   {
    "term": "precio",
@@ -97,6 +99,19 @@
   }
  ],
  "items": [
+  {
+   "title": "No es tu imaginación, las turbulencias en los aviones son cada día más habituales",
+   "link": "https://www.xataka.com/movilidad/no-tu-imaginacion-turbulencias-aviones-cada-dia-habituales",
+   "date": "2026-11-28T20:00:23+00:00",
+   "summary": "Hace poco más de una semana, varias personas (incluida la tripulación) acabaron heridas en un vuelo entre Puerto Rico y Florida. En octubre, otro avión tuvo que aterrizar antes de tiempo en Miami con ocho heridos. En agosto, 20 vuelos tuvieron que ser suspendidos en Colorado. En…",
+   "image": "https://i.blogs.es/3142cc/claudio-schwarz-h9atja18vjw-unsplash/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-28T20:44:02.583684+00:00",
+   "topics": []
+  },
   {
    "title": "Cyber Monday en Cinemex: TODAS LAS PELÍCULAS a 45 pesos este 30 de noviembre; así puedes aprovechar la promoción",
    "link": "https://www.merca20.com/cyber-monday-en-cinemex-todas-las-peliculas-a-45-pesos-este-30-de-noviembre-asi-puedes-aprovechar-la-promocion/?utm_source=rss&utm_medium=rss&utm_campaign=cyber-monday-en-cinemex-todas-las-peliculas-a-45-pesos-este-30-de-noviembre-asi-puedes-aprovechar-la-promocion",
@@ -9392,7 +9407,7 @@
    "title": "Emplifi shares notes on social media marketing trends",
    "link": "https://www.socialmediatoday.com/news/emplifi-shares-notes-on-social-media-marketing-trends/875699/",
    "date": "2026-11-24T22:15:49+00:00",
-   "summary": "The company shared a range of insights from a recent survey of industry professionals.",
+   "summary": "A survey of industry professionals reveals trends observed around AI use and product and brand discovery.",
    "image": "https://imgproxy.divecdn.com/HJPp2SY_--u6jzofdlp_1Zs6yD43yphkYSHsBOR5kRw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9lbXBsaWZpX3NvY2lhbF9tZWRpYV9yZXBvcnQzLnBuZw==.webp",
    "source": "Social Media Today",
    "category": "marketing",
@@ -9491,10 +9506,10 @@
    "topics": []
   },
   {
-   "title": "Meta expands Muse to the U.K.",
+   "title": "Meta expands Muse to the UK",
    "link": "https://www.socialmediatoday.com/news/meta-expands-muse-to-the-uk/875697/",
    "date": "2026-11-24T21:47:38+00:00",
-   "summary": "The launch comes amid ongoing security concerns about what kind of user data the artificial intelligence agent may be accessing.",
+   "summary": "The launch comes amid ongoing security concerns about what kind of user data the AI agent may be accessing.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -12857,19 +12872,6 @@
    "date": "2026-11-23T19:04:52+00:00",
    "summary": "Nothing's new AI device is the Ear Note, a set of earbuds and their microphone-equipped charging case that can record and transcribe conversations, with a connected app to manage the recordings, transcriptions and AI-generated summaries, similar to Apple's new Watch feature and…",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/nothing.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "source": "The Verge IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": []
-  },
-  {
-   "title": "Oregon and Virginia sue SpaceX over Grok’s porn deepfakes",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit",
-   "date": "2026-11-23T18:26:47+00:00",
-   "summary": "In separate but similar lawsuits filed on Monday, Oregon Attorney General Dan Rayfield and Virginia Attorney General Jay Jones accused SpaceX of violating state consumer protection laws by ignoring industry-standard safeguards and falsely promoting the safety of its X social…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK419_DEEPFAKE_CVIRGINIA_F.jpg?quality=90&strip=all&crop=0,0,100,100",
    "source": "The Verge IA",
    "category": "ia",
    "lang": "en",
