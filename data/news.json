@@ -1,16 +1,14 @@
 {
- "updated": "2026-11-28T20:44:02.583684+00:00",
- "sources_ok": 31,
+ "updated": "2026-11-28T21:41:14.644290+00:00",
+ "sources_ok": 32,
  "sources_total": 32,
- "sources_failed": [
-  "Marketing4eCommerce"
- ],
+ "sources_failed": [],
  "count": 900,
  "trends": [
   {
    "term": "black friday",
-   "count": 52,
-   "growth": 3.1
+   "count": 51,
+   "growth": 3.0
   },
   {
    "term": "está",
@@ -19,8 +17,8 @@
   },
   {
    "term": "marcas",
-   "count": 17,
-   "growth": 4.1
+   "count": 16,
+   "growth": 3.5
   },
   {
    "term": "ofertas",
@@ -43,24 +41,24 @@
    "growth": 4.8
   },
   {
-   "term": "navidad",
-   "count": 17,
-   "growth": 2.2
-  },
-  {
    "term": "precio",
    "count": 13,
    "growth": 2.6
   },
   {
+   "term": "google",
+   "count": 19,
+   "growth": 1.6
+  },
+  {
+   "term": "navidad",
+   "count": 16,
+   "growth": 2.0
+  },
+  {
    "term": "descuento",
    "count": 10,
    "growth": 3.1
-  },
-  {
-   "term": "google",
-   "count": 19,
-   "growth": 1.5
   },
   {
    "term": "marketing",
@@ -99,6 +97,46 @@
   }
  ],
  "items": [
+  {
+   "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+   "link": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+   "date": "2026-11-28T21:00:32+00:00",
+   "summary": "Community Wisdom 307",
+   "image": "https://substackcdn.com/image/fetch/$s_!KxHU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1ca8352-9571-4b81-b041-52374176f4fc_2912x1456.png",
+   "source": "Lenny's Newsletter",
+   "category": "marketing",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-11-28T21:41:14.644290+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mientras los personajes de Bolo Fest toman las calles, Liverpool vende toda la colección de K-Pop Demon Hunters",
+   "link": "https://www.merca20.com/mientras-los-personajes-de-bolo-fest-toman-las-calles-liverpool-vende-toda-la-coleccion-de-k-pop-demon-hunters/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-personajes-de-bolo-fest-toman-las-calles-liverpool-vende-toda-la-coleccion-de-k-pop-demon-hunters",
+   "date": "2026-11-28T20:50:08+00:00",
+   "summary": "Liverpool ofrece una colección de productos inspirados en K-Pop Demon Hunters",
+   "image": "https://files.merca20.com/uploads/2026/11/bolo-kpop-foto-laura-islas.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-28T21:41:14.644290+00:00",
+   "topics": []
+  },
+  {
+   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "date": "2026-11-28T20:45:00+00:00",
+   "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-11-28T21:41:14.644290+00:00",
+   "og_tried": true,
+   "topics": []
+  },
   {
    "title": "No es tu imaginación, las turbulencias en los aviones son cada día más habituales",
    "link": "https://www.xataka.com/movilidad/no-tu-imaginacion-turbulencias-aviones-cada-dia-habituales",
@@ -9407,7 +9445,7 @@
    "title": "Emplifi shares notes on social media marketing trends",
    "link": "https://www.socialmediatoday.com/news/emplifi-shares-notes-on-social-media-marketing-trends/875699/",
    "date": "2026-11-24T22:15:49+00:00",
-   "summary": "A survey of industry professionals reveals trends observed around AI use and product and brand discovery.",
+   "summary": "The company shared a range of insights from a recent survey of industry professionals.",
    "image": "https://imgproxy.divecdn.com/HJPp2SY_--u6jzofdlp_1Zs6yD43yphkYSHsBOR5kRw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9lbXBsaWZpX3NvY2lhbF9tZWRpYV9yZXBvcnQzLnBuZw==.webp",
    "source": "Social Media Today",
    "category": "marketing",
@@ -9506,10 +9544,10 @@
    "topics": []
   },
   {
-   "title": "Meta expands Muse to the UK",
+   "title": "Meta expands Muse to the U.K.",
    "link": "https://www.socialmediatoday.com/news/meta-expands-muse-to-the-uk/875697/",
    "date": "2026-11-24T21:47:38+00:00",
-   "summary": "The launch comes amid ongoing security concerns about what kind of user data the AI agent may be accessing.",
+   "summary": "The launch comes amid ongoing security concerns about what kind of user data the artificial intelligence agent may be accessing.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -12833,51 +12871,6 @@
    "topics": [
     "publicidad"
    ]
-  },
-  {
-   "title": "Google Documents Previously Undocumented Crawlers & Fetchers",
-   "link": "https://www.seroundtable.com/googlebots-additions-42604.html",
-   "date": "2026-11-23T19:20:00+00:00",
-   "summary": "Google has updated a few of its help documents to add what it calls \"additional existing crawlers and user-triggered fetchers.\" The existing, previously undocumented, Google crawlers and fetchers include Google-analytics-postbacks, Google-Calendar-Importer, GoogleDocs,…",
-   "image": "https://images.seroundtable.com/googlebots-many-mLtBEAqJ.jpg",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T16:04:26.392260+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Google Search’s AI Mode can now tap into Drive and Wallet for more personalized responses",
-   "link": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
-   "date": "2026-11-23T19:14:46+00:00",
-   "summary": "By bringing Personal Intelligence in AI Mode to Drive, Wallet, and the Gemini app, Google is leveraging the wealth of user data that's already within its ecosystem",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/01/ai-mode-google.jpg?resize=1200,800",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Nothing’s upcoming Ear Note is a pair of earbuds with AI transcription",
-   "link": "https://www.theverge.com/gadgets/1040357/nothing-ear-note-earbuds-ai-recording",
-   "date": "2026-11-23T19:04:52+00:00",
-   "summary": "Nothing's new AI device is the Ear Note, a set of earbuds and their microphone-equipped charging case that can record and transcribe conversations, with a connected app to manage the recordings, transcriptions and AI-generated summaries, similar to Apple's new Watch feature and…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/nothing.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "source": "The Verge IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": []
   }
  ]
 }
