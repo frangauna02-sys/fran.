@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T10:27:01.168258+00:00",
+ "updated": "2026-11-29T11:25:01.469515+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -11,29 +11,14 @@
    "growth": 2.6
   },
   {
-   "term": "ofertas",
-   "count": 13,
-   "growth": 3.5
-  },
-  {
-   "term": "españa",
-   "count": 11,
-   "growth": 3.8
-  },
-  {
    "term": "inteligencia artificial",
    "count": 8,
    "growth": 9.0
   },
   {
-   "term": "marcas",
-   "count": 14,
-   "growth": 2.6
-  },
-  {
-   "term": "está",
-   "count": 15,
-   "growth": 2.3
+   "term": "ofertas",
+   "count": 12,
+   "growth": 2.9
   },
   {
    "term": "horas",
@@ -44,6 +29,16 @@
    "term": "samsung",
    "count": 8,
    "growth": 3.9
+  },
+  {
+   "term": "españa",
+   "count": 10,
+   "growth": 3.1
+  },
+  {
+   "term": "está",
+   "count": 14,
+   "growth": 2.0
   },
   {
    "term": "dónde",
@@ -61,14 +56,14 @@
    "growth": 1.8
   },
   {
-   "term": "mediamarkt",
-   "count": 7,
-   "growth": 3.5
-  },
-  {
    "term": "era",
    "count": 6,
    "growth": 4.9
+  },
+  {
+   "term": "marcas",
+   "count": 12,
+   "growth": 2.0
   },
   {
    "term": "comprar",
@@ -94,13 +89,44 @@
    "term": "plataforma",
    "count": 5,
    "growth": 6.0
+  },
+  {
+   "term": "kfc",
+   "count": 5,
+   "growth": 4.2
   }
  ],
  "items": [
   {
-   "title": "Sanitas confirma un ciberataque a su app y advierte de un \"riesgo alto\" de fraude y estafas",
+   "title": "Llevo años usando KeePassXC como gestor de contraseñas. El hackeo de 1Password me recuerda las ventajas (y los riesgos) de hacerlo",
+   "link": "https://www.xataka.com/aplicaciones/llevo-anos-usando-keepassxc-como-gestor-contrasenas-hackeo-1password-me-recuerda-ventajas-riesgos-hacerlo",
+   "date": "2026-11-29T11:02:22+00:00",
+   "summary": "Hace unas horas nos enterábamos de que 1Password, uno de los gestores de contraseñas más populares del mundo, había sido hackeado. El alcance del problema parece que no ha sido trágico, pero aun así nos recuerda una vez más que la seguridad perfecta no existe. Es una buena…",
+   "image": "https://i.blogs.es/01ab23/keepass/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-29T11:25:01.469515+00:00",
+   "topics": []
+  },
+  {
+   "title": "Disneyland París ha convertido 11.200 plazas de su aparcamiento en una de las mayores centrales solares sobre parkings de Europa",
+   "link": "https://www.xataka.com/energia/disneyland-paris-ha-convertido-11-200-plazas-su-aparcamiento-mayores-centrales-solares-parkings-europa",
+   "date": "2026-11-29T10:30:26+00:00",
+   "summary": "Encontrar aparcamiento en lugares tan multitudinarios como el Movistar Arena o Disneyland es una odisea. Y si lo consigues y vas a pasar el día entero, dejarlo en la solana en pleno verano no es lo más apetecible del mundo. Por eso una plaza con techo es un bien preciado. En…",
+   "image": "https://i.blogs.es/a8f884/thomas-evraert-_236d2_h50o-unsplash/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-29T11:25:01.469515+00:00",
+   "topics": []
+  },
+  {
+   "title": "Sanitas confirma un ciberataque y advierte de un \"riesgo alto\" de fraude: el DNI y datos médicos, al descubierto",
    "link": "https://www.xataka.com/seguridad/sanitas-confirma-ciberataque-a-su-app-advierte-riesgo-alto-fraude-estafas",
-   "date": "2026-11-29T10:06:12+00:00",
+   "date": "2026-11-29T10:06:00+00:00",
    "summary": "Si eres cliente de Sanitas, ándate con mil ojos porque la empresa de salud ha sufrido un incidente de seguridad bastante grave en el que información tan importante como el nombre y apellidos, DNI y datos de salud se han visto afectados. Sanitas ha comenzado a informar a sus…",
    "image": "https://i.blogs.es/c520b9/sanitasss/1024_2000.jpeg",
    "source": "Xataka",
@@ -161,8 +187,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-11-29T10:27:01.168258+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-29T10:27:01.168258+00:00",
    "topics": [
     "redes"
    ]
@@ -181,9 +207,9 @@
    "topics": []
   },
   {
-   "title": "Aragón montará un gimnasio para robots en 2027 donde aprenderán el oficio de los operarios de las fábricas",
+   "title": "Aragón montará un gimnasio para robots en 2027: allí aprenderán el oficio de los operarios de las fábricas",
    "link": "https://www.xataka.com/robotica-e-ia/aragon-montara-gimnasio-para-robots-2027-donde-aprenderan-oficio-operarios-fabricas",
-   "date": "2026-11-29T08:26:21+00:00",
+   "date": "2026-11-29T08:25:00+00:00",
    "summary": "Los prototipos e invenciones pueden dejarnos con la boca abierta, pero la auténtica hora de la verdad llega con el salto del laboratorio a la fábrica. Y en el caso de los robots, con todo el sentido del mundo: la carrera de los robots humanoides tiene como objetivo automatizar…",
    "image": "https://i.blogs.es/b268e3/gemini_generated_image_5fm2j85fm2j85fm2/1024_2000.jpeg",
    "source": "Xataka",
@@ -12823,33 +12849,6 @@
    "lang": "en",
    "type": "article",
    "og_tried": true,
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": []
-  },
-  {
-   "title": "Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal",
-   "link": "https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal/",
-   "date": "2026-11-23T21:47:41+00:00",
-   "summary": "\"The mistake has been corrected,\" Elon Musk chimed in.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/08/GettyImages-2227140868.jpg?w=1024",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": []
-  },
-  {
-   "title": "Ladybird's first alpha release",
-   "link": "https://simonwillison.net/2026/Nov/23/ladybird/",
-   "date": "2026-11-23T21:46:35+00:00",
-   "summary": "Ladybird is an astonishingly ambitious project: a new browser, in 2026, with its own implementation of most of the key components - HTML parsing, CSS engine, layout, JavaScript, even WebAssembly. It still uses a few external components - things like HarfBuzz for text shaping,…",
-   "image": "https://static.simonwillison.net/static/2026/ladybird-ffmpeg.webp",
-   "source": "Simon Willison",
-   "category": "ia",
-   "lang": "en",
-   "type": "newsletter",
    "first_seen": "2026-11-24T15:23:43.870119+00:00",
    "topics": []
   }
