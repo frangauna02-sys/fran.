@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T08:28:14.803368+00:00",
+ "updated": "2026-11-29T09:26:39.916542+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,8 +7,8 @@
  "trends": [
   {
    "term": "black friday",
-   "count": 49,
-   "growth": 2.8
+   "count": 48,
+   "growth": 2.6
   },
   {
    "term": "está",
@@ -41,14 +41,14 @@
    "growth": 2.6
   },
   {
+   "term": "samsung",
+   "count": 8,
+   "growth": 3.9
+  },
+  {
    "term": "navidad",
    "count": 16,
    "growth": 2.0
-  },
-  {
-   "term": "descuento",
-   "count": 10,
-   "growth": 3.1
   },
   {
    "term": "era",
@@ -66,7 +66,7 @@
    "growth": 2.3
   },
   {
-   "term": "samsung",
+   "term": "mediamarkt",
    "count": 7,
    "growth": 3.5
   },
@@ -81,14 +81,14 @@
    "growth": 3.8
   },
   {
+   "term": "descuento",
+   "count": 9,
+   "growth": 2.5
+  },
+  {
    "term": "últimas",
    "count": 5,
    "growth": 4.2
-  },
-  {
-   "term": "ultra",
-   "count": 5,
-   "growth": 6.0
   },
   {
    "term": "plataforma",
@@ -97,6 +97,60 @@
   }
  ],
  "items": [
+  {
+   "title": "Liquidación en el outlet online de MediaMarkt tras el Black Friday con iPhone, MacBook y más de oferta",
+   "link": "https://www.xataka.com/seleccion/liquidacion-outlet-online-mediamarkt-black-friday-iphone-macbook-oferta",
+   "date": "2026-11-29T09:16:20+00:00",
+   "summary": "El Black Friday ha finalizado, pero eso no significa que no podamos encontrar buenas ofertas en algunas tiendas. MediaMarkt, por ejemplo, tiene un enorme surtido de dispositivos rebajados en el outlet online de eBay, con ofertas en móviles, ordenadores y mucho más. En este…",
+   "image": "https://i.blogs.es/e2c720/mediamarkt-y-iphone/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-29T09:26:39.916542+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "En Europa se muere más gente de la que nace, en un mapa",
+   "link": "https://www.xataka.com/magnet/europa-se-muere-gente-que-nace-mapa",
+   "date": "2026-11-29T09:00:30+00:00",
+   "summary": "En 1990, en la UE nacían 5,1 millones de bebés al año. Hoy nacen 3,6 millones, un 30,2% menos. La fecundidad de hijos por mujer es de 1,34 hijos y está en su mínimo histórico de la serie de Eurostat y se nota en gráficos como este, que tiene un título catastrófico pero tiene…",
+   "image": "https://i.blogs.es/c4d10b/mapa/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-29T09:26:39.916542+00:00",
+   "topics": []
+  },
+  {
+   "title": "\"El Micro RGB va a venir en el futuro a pasos agigantados\". Pablo Requejo, director de marketing de ventas en Samsung",
+   "link": "https://www.xataka.com/televisores/micro-rgb-va-a-venir-futuro-a-pasos-agigantados-pablo-requejo-director-marketing-ventas-samsung",
+   "date": "2026-11-29T08:30:27+00:00",
+   "summary": "El mercado de los televisores está viviendo un proceso de transformación empujado por la meteórica evolución de la tecnología MiniLED, que ha dado un golpe en la mesa ofreciendo una excelente calidad de imagen a unos precios más bajos y en un formato más grande. El MiniLED se ha…",
+   "image": "https://i.blogs.es/3aed2b/televisores-miniled2/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-29T09:26:39.916542+00:00",
+   "topics": []
+  },
+  {
+   "title": "Aragón montará un gimnasio para robots en 2027 donde aprenderán el oficio de los operarios de las fábricas",
+   "link": "https://www.xataka.com/robotica-e-ia/aragon-montara-gimnasio-para-robots-2027-donde-aprenderan-oficio-operarios-fabricas",
+   "date": "2026-11-29T08:26:21+00:00",
+   "summary": "Los prototipos e invenciones pueden dejarnos con la boca abierta, pero la auténtica hora de la verdad llega con el salto del laboratorio a la fábrica. Y en el caso de los robots, con todo el sentido del mundo: la carrera de los robots humanoides tiene como objetivo automatizar…",
+   "image": "https://i.blogs.es/b268e3/gemini_generated_image_5fm2j85fm2j85fm2/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-29T09:26:39.916542+00:00",
+   "topics": []
+  },
   {
    "title": "Una orca apareció en Escocia y sus dientes decían que tenía 50 años. Las bombas nucleares de la Guerra Fría demostraron que nos faltaban 15",
    "link": "https://www.xataka.com/ecologia-y-naturaleza/orca-aparecio-escocia-sus-dientes-decian-que-tenia-50-anos-bombas-nucleares-guerra-fria-demostraron-que-nos-faltaban-15",
@@ -133,8 +187,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-11-29T08:28:14.803368+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-29T08:28:14.803368+00:00",
    "topics": []
   },
   {
@@ -12798,66 +12852,6 @@
    "type": "article",
    "og_tried": true,
    "first_seen": "2026-11-24T16:04:26.392260+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Megaspeed, the company at the center of the Jensen Huang scandal, appears headed for a US blacklist",
-   "link": "https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist/",
-   "date": "2026-11-23T21:25:42+00:00",
-   "summary": "Megaspeed, which was previously led by Alice Huang, would be barred from doing business with U.S. companies unless those companies attained a special license from the federal government.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2303986898.jpg?resize=1200,800",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": []
-  },
-  {
-   "title": "TikTok highlights 2026 holiday trends",
-   "link": "https://www.socialmediatoday.com/news/tiktok-highlights-2026-holiday-trends/875560/",
-   "date": "2026-11-23T21:24:48+00:00",
-   "summary": "Popular hashtags including #diychristmas and #pinkchristmas speak to a shift away from last year’s “Ralph Lauren Christmas” toward a more whimsical season.",
-   "image": "",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "OpenAI and Cisco introduce Shirudo",
-   "link": "https://openai.com/index/introducing-shirudo",
-   "date": "2026-11-23T21:20:00+00:00",
-   "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5K7gFDr3r8vgjdIcsW6RVY/aba5325ce7902e5d1499b907f8e78f0b/shirudo-partner-logos-landscape-2x.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": []
-  },
-  {
-   "title": "Pinterest simplifies parental controls",
-   "link": "https://www.socialmediatoday.com/news/pinterest-simplifies-parental-controls/875554/",
-   "date": "2026-11-23T21:18:03+00:00",
-   "summary": "An updated parental control dashboard offers a more streamlined way to manage devices and access options.",
-   "image": "",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
    "topics": [
     "redes"
    ]
