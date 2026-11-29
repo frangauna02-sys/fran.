@@ -1,14 +1,16 @@
 {
- "updated": "2026-11-29T17:42:25.869467+00:00",
- "sources_ok": 32,
+ "updated": "2026-11-29T18:45:32.391293+00:00",
+ "sources_ok": 31,
  "sources_total": 32,
- "sources_failed": [],
+ "sources_failed": [
+  "Marketing4eCommerce"
+ ],
  "count": 900,
  "trends": [
   {
    "term": "black friday",
-   "count": 37,
-   "growth": 1.6
+   "count": 36,
+   "growth": 1.5
   },
   {
    "term": "inteligencia",
@@ -31,24 +33,19 @@
    "growth": 5.6
   },
   {
+   "term": "marcas",
+   "count": 12,
+   "growth": 2.0
+  },
+  {
    "term": "menos",
    "count": 10,
    "growth": 2.3
   },
   {
-   "term": "comprar",
-   "count": 6,
-   "growth": 3.8
-  },
-  {
    "term": "artificial",
    "count": 6,
    "growth": 3.8
-  },
-  {
-   "term": "navidad",
-   "count": 14,
-   "growth": 1.5
   },
   {
    "term": "google",
@@ -59,11 +56,6 @@
    "term": "alerta",
    "count": 5,
    "growth": 6.0
-  },
-  {
-   "term": "marcas",
-   "count": 11,
-   "growth": 1.7
   },
   {
    "term": "está",
@@ -86,17 +78,68 @@
    "growth": 2.5
   },
   {
-   "term": "precio",
-   "count": 10,
-   "growth": 1.7
-  },
-  {
    "term": "consumidor",
    "count": 4,
    "growth": 5.0
+  },
+  {
+   "term": "navidad",
+   "count": 12,
+   "growth": 1.2
+  },
+  {
+   "term": "españa",
+   "count": 8,
+   "growth": 1.9
+  },
+  {
+   "term": "ofertas",
+   "count": 9,
+   "growth": 1.6
   }
  ],
  "items": [
+  {
+   "title": "Rey Mysterio se retira y deja un reto para WWE: mantener vigente una de sus marcas más reconocidas",
+   "link": "https://www.merca20.com/rey-mysterio-se-retira-y-deja-un-reto-para-wwe-mantener-vigente-una-de-sus-marcas-mas-reconocidas/?utm_source=rss&utm_medium=rss&utm_campaign=rey-mysterio-se-retira-y-deja-un-reto-para-wwe-mantener-vigente-una-de-sus-marcas-mas-reconocidas",
+   "date": "2026-11-29T18:44:59+00:00",
+   "summary": "Rey Mysterio anunció que se retirará del ring el 12 de junio de 2027 en el Estadio Banorte de la CDMX, en un evento Premium Live Event",
+   "image": "https://files.merca20.com/uploads/2026/11/RETIRO-REY-MYSTERIO-NEWSROOM-WWE.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-29T18:45:32.391293+00:00",
+   "topics": []
+  },
+  {
+   "title": "'GTA VI' a veces parece más 'Los Sims' que un 'GTA'. Y por eso me encanta",
+   "link": "https://www.xataka.com/videojuegos/gta-vi-a-veces-parece-sims-que-gta-eso-me-encanta",
+   "date": "2026-11-29T18:30:24+00:00",
+   "summary": "\"Llevo 40 horas de 'GTA VI' y aún no me he pasado el primer capítulo\". Eso lo comentaba un compañero de 3DJuegos hace unos días y lo entiendo perfectamente. ' GTA VI ' no sólo es un juego enorme en extensión, sino que tiene una profundidad a la que no estamos nada acostumbrados.…",
+   "image": "https://i.blogs.es/cee794/grand-theft-auto-vi_20261125230720/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-29T18:45:32.391293+00:00",
+   "topics": []
+  },
+  {
+   "title": "Comer viendo YouTube o Netflix tiene un efecto secundario inesperado. No hace que comas más en el acto, pero sabotea tu cena",
+   "link": "https://www.xataka.com/medicina-y-salud/comer-viendo-youtube-netflix-tiene-efecto-secundario-inesperado-no-hace-que-comas-acto-sabotea-tu-cena",
+   "date": "2026-11-29T18:00:26+00:00",
+   "summary": "Algo que es bastante común a día de hoy es comer mientras se tiene una pantalla delante, ya sea el móvil con un vídeo de YouTube o la tablet con la última serie de Netflix. Sabemos casi por instinto que no es el hábito más saludable, y la verdad es que hay diferentes problemas…",
+   "image": "https://i.blogs.es/9a091c/comer-movil-/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-29T18:45:32.391293+00:00",
+   "topics": [
+    "redes"
+   ]
+  },
   {
    "title": "Después del Mundial, Ollamani continúa invirtiendo en el Estadio Banorte; amplía crédito con Banorte",
    "link": "https://www.merca20.com/despues-del-mundial-ollamani-continua-invirtiendo-en-el-estadio-banorte-amplia-credito-con-banorte/?utm_source=rss&utm_medium=rss&utm_campaign=despues-del-mundial-ollamani-continua-invirtiendo-en-el-estadio-banorte-amplia-credito-con-banorte",
@@ -502,6 +545,19 @@
    "topics": [
     "redes"
    ]
+  },
+  {
+   "title": "María Montessori, pedagoga italiana: “Los adultos necesitamos policía, prisiones, soldados. Los niños resuelven sus problemas en paz; nos han demostrado que la libertad y la disciplina son dos caras de la misma medalla”",
+   "link": "https://www.merca20.com/maria-montessori-pedagoga-italiana-los-adultos-necesitamos-policia-prisiones-soldados-los-ninos-resuelven-sus-problemas-en-paz-nos-han-demostrado-que-la-libertad-y-la-disciplina-son-dos-caras/?utm_source=rss&utm_medium=rss&utm_campaign=maria-montessori-pedagoga-italiana-los-adultos-necesitamos-policia-prisiones-soldados-los-ninos-resuelven-sus-problemas-en-paz-nos-han-demostrado-que-la-libertad-y-la-disciplina-son-dos-caras",
+   "date": "2026-11-29T08:57:15+00:00",
+   "summary": "Para María Montessori, la verdadera disciplina no consiste únicamente en obedecer las instrucciones de los adultos, sino en desarrollar la capacidad de controlar los impulsos, asumir responsabilidades y respetar a otras personas",
+   "image": "https://files.merca20.com/uploads/2026/11/maria-montessori-Gemini-1.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-27T11:26:41.552066+00:00",
+   "topics": []
   },
   {
    "title": "\"El Micro RGB va a venir en el futuro a pasos agigantados\". Pablo Requejo, director de marketing de ventas en Samsung",
@@ -3166,19 +3222,6 @@
    "type": "article",
    "og_tried": true,
    "first_seen": "2026-11-27T12:30:59.176785+00:00",
-   "topics": []
-  },
-  {
-   "title": "María Montessori, pedagoga italiana: “Los adultos necesitamos policía, prisiones, soldados. Los niños resuelven sus problemas en paz; nos han demostrado que la libertad y la disciplina son dos caras de la misma medalla”",
-   "link": "https://www.merca20.com/maria-montessori-pedagoga-italiana-los-adultos-necesitamos-policia-prisiones-soldados-los-ninos-resuelven-sus-problemas-en-paz-nos-han-demostrado-que-la-libertad-y-la-disciplina-son-dos-caras/?utm_source=rss&utm_medium=rss&utm_campaign=maria-montessori-pedagoga-italiana-los-adultos-necesitamos-policia-prisiones-soldados-los-ninos-resuelven-sus-problemas-en-paz-nos-han-demostrado-que-la-libertad-y-la-disciplina-son-dos-caras",
-   "date": "2026-11-27T10:31:15+00:00",
-   "summary": "Para María Montessori, la verdadera disciplina no consiste únicamente en obedecer las instrucciones de los adultos, sino en desarrollar la capacidad de controlar los impulsos, asumir responsabilidades y respetar a otras personas",
-   "image": "https://files.merca20.com/uploads/2026/11/maria-montessori-Gemini-1.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-27T11:26:41.552066+00:00",
    "topics": []
   },
   {
@@ -9995,7 +10038,7 @@
    "title": "Emplifi shares notes on social media marketing trends",
    "link": "https://www.socialmediatoday.com/news/emplifi-shares-notes-on-social-media-marketing-trends/875699/",
    "date": "2026-11-24T22:15:49+00:00",
-   "summary": "The company shared a range of insights from a recent survey of industry professionals.",
+   "summary": "A survey of industry professionals reveals trends observed around AI use and product and brand discovery.",
    "image": "https://imgproxy.divecdn.com/HJPp2SY_--u6jzofdlp_1Zs6yD43yphkYSHsBOR5kRw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9lbXBsaWZpX3NvY2lhbF9tZWRpYV9yZXBvcnQzLnBuZw==.webp",
    "source": "Social Media Today",
    "category": "marketing",
@@ -10094,10 +10137,10 @@
    "topics": []
   },
   {
-   "title": "Meta expands Muse to the U.K.",
+   "title": "Meta expands Muse to the UK",
    "link": "https://www.socialmediatoday.com/news/meta-expands-muse-to-the-uk/875697/",
    "date": "2026-11-24T21:47:38+00:00",
-   "summary": "The launch comes amid ongoing security concerns about what kind of user data the artificial intelligence agent may be accessing.",
+   "summary": "The launch comes amid ongoing security concerns about what kind of user data the AI agent may be accessing.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -12774,48 +12817,6 @@
    "date": "2026-11-24T08:35:59+00:00",
    "summary": "Con el carnet y la formación en alérgenos al día, quien busca trabajo en hostelería o alimentación llega a la entrevista con dos de los requisitos más habituales ya resueltos",
    "image": "https://www.marketingdirecto.com/wp-content/uploads/2021/12/alimentos-comida-samsung-tetris.png",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": []
-  },
-  {
-   "title": "Las tendencias de diseño para 2027, según Canva: memoria, artesanía o rebeldía visual",
-   "link": "https://www.reasonwhy.es/actualidad/canva-tendencias-diseno-comunicacion-visual-2027",
-   "date": "2026-11-24T08:00:00+00:00",
-   "summary": "La plataforma ha identificado cinco grandes tendencias que reivindican la singularidad frente a la homogeneidad visual.",
-   "image": "https://www.reasonwhy.es/media/library/canva-tendencias-diseno-2027.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-24T16:04:26.392260+00:00",
-   "topics": []
-  },
-  {
-   "title": "El anuncio de Navidad de PETA promueve el veganismo retratando la soledad de los animales",
-   "link": "https://www.reasonwhy.es/actualidad/soledad-animales-peta-anuncio-navidad-2026",
-   "date": "2026-11-24T07:53:00+00:00",
-   "summary": "Refleja la sensación de pérdida y soledad entre animales cuando otros son sacrificados para las comidas festivas.",
-   "image": "https://www.reasonwhy.es/media/library/anuncio-navidad-peta-2026.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-24T16:04:26.392260+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "¿Qué nos recomienda la IA? Making Science revela las marcas y medios con más visibilidad en los LLMs",
-   "link": "https://www.marketingdirecto.com/especiales/reportajes-a-fondo/marcas-medios-recomienda-ia-making-science-revela-ranking",
-   "date": "2026-11-24T07:30:00+00:00",
-   "summary": "Making Science publica el \"LLM Footprint Radar\", un informe que revela los datos de presencia de las marcas y medios en los principales modelos de inteligencia artificial.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/Marcas-inteligencia-artificial-making-science.webp",
    "source": "MarketingDirecto",
    "category": "marketing",
    "lang": "es",
