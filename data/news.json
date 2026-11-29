@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:55:27.819876+00:00",
+ "updated": "2026-11-29T07:01:54.544625+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,13 +7,13 @@
  "trends": [
   {
    "term": "black friday",
-   "count": 50,
-   "growth": 2.9
+   "count": 49,
+   "growth": 2.8
   },
   {
    "term": "está",
-   "count": 19,
-   "growth": 3.8
+   "count": 18,
+   "growth": 3.3
   },
   {
    "term": "marcas",
@@ -41,11 +41,6 @@
    "growth": 4.8
   },
   {
-   "term": "precio",
-   "count": 13,
-   "growth": 2.6
-  },
-  {
    "term": "navidad",
    "count": 16,
    "growth": 2.0
@@ -66,9 +61,9 @@
    "growth": 5.6
   },
   {
-   "term": "casa",
-   "count": 8,
-   "growth": 3.3
+   "term": "precio",
+   "count": 12,
+   "growth": 2.3
   },
   {
    "term": "samsung",
@@ -94,9 +89,27 @@
    "term": "publicidad",
    "count": 6,
    "growth": 3.8
+  },
+  {
+   "term": "comprar",
+   "count": 6,
+   "growth": 3.8
   }
  ],
  "items": [
+  {
+   "title": "El MP3 estuvo a punto de morir dos veces antes de cambiar para siempre la música: lo salvaron la NHL y las descargas",
+   "link": "https://www.xataka.com/historia-tecnologica/mp3-estuvo-a-punto-morir-dos-veces-antes-cambiar-para-siempre-musica-salvaron-nhl-descargas",
+   "date": "2026-11-29T06:00:29+00:00",
+   "summary": "Cada cierto tiempo aparece una tecnología que cambia el mundo para siempre, aunque a veces no nos damos cuenta de ello. Una de ellas fue el formato MP3, que nos llevó a una nueva era de la música en la que dejamos de necesitar soportes físicos para poder llevar nuestra música…",
+   "image": "https://i.blogs.es/7a9271/mp3/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-29T07:01:54.544625+00:00",
+   "topics": []
+  },
   {
    "title": "Mientras Liverpool alista su Venta Nocturna, Suburbia anuncia sus últimas Noches Moradas de 2026",
    "link": "https://www.merca20.com/mientras-liverpool-alista-su-venta-nocturna-suburbia-anuncia-sus-ultimas-noches-moradas-de-2026/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-liverpool-alista-su-venta-nocturna-suburbia-anuncia-sus-ultimas-noches-moradas-de-2026",
@@ -9510,7 +9523,7 @@
    "title": "Emplifi shares notes on social media marketing trends",
    "link": "https://www.socialmediatoday.com/news/emplifi-shares-notes-on-social-media-marketing-trends/875699/",
    "date": "2026-11-24T22:15:49+00:00",
-   "summary": "A survey of industry professionals reveals trends observed around AI use and product and brand discovery.",
+   "summary": "The company shared a range of insights from a recent survey of industry professionals.",
    "image": "https://imgproxy.divecdn.com/HJPp2SY_--u6jzofdlp_1Zs6yD43yphkYSHsBOR5kRw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9lbXBsaWZpX3NvY2lhbF9tZWRpYV9yZXBvcnQzLnBuZw==.webp",
    "source": "Social Media Today",
    "category": "marketing",
@@ -9609,10 +9622,10 @@
    "topics": []
   },
   {
-   "title": "Meta expands Muse to the UK",
+   "title": "Meta expands Muse to the U.K.",
    "link": "https://www.socialmediatoday.com/news/meta-expands-muse-to-the-uk/875697/",
    "date": "2026-11-24T21:47:38+00:00",
-   "summary": "The launch comes amid ongoing security concerns about what kind of user data the AI agent may be accessing.",
+   "summary": "The launch comes amid ongoing security concerns about what kind of user data the artificial intelligence agent may be accessing.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -12849,20 +12862,6 @@
    "category": "ia",
    "lang": "en",
    "type": "video",
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": []
-  },
-  {
-   "title": "Nvidia employees greet Jensen Huang like a hero as he returns to company’s HQ",
-   "link": "https://techcrunch.com/2026/11/23/nvidia-employees-greet-jensen-huang-like-a-hero-as-he-returns-to-companys-hq/",
-   "date": "2026-11-23T20:38:53+00:00",
-   "summary": "\"I'm going to be a better CEO the second time around,\" Huang told employees.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2219673294.jpg?resize=1200,750",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
    "first_seen": "2026-11-24T15:23:43.870119+00:00",
    "topics": []
   }
