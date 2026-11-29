@@ -1,31 +1,24 @@
 {
- "updated": "2026-11-29T14:45:07.642059+00:00",
- "sources_ok": 31,
+ "updated": "2026-11-29T15:41:47.454642+00:00",
+ "sources_ok": 32,
  "sources_total": 32,
- "sources_failed": [
-  "Marketing4eCommerce"
- ],
+ "sources_failed": [],
  "count": 900,
  "trends": [
   {
    "term": "black friday",
-   "count": 41,
-   "growth": 1.9
+   "count": 40,
+   "growth": 1.8
+  },
+  {
+   "term": "inteligencia",
+   "count": 8,
+   "growth": 4.8
   },
   {
    "term": "samsung",
    "count": 8,
    "growth": 3.9
-  },
-  {
-   "term": "navidad",
-   "count": 16,
-   "growth": 1.9
-  },
-  {
-   "term": "inteligencia artificial",
-   "count": 6,
-   "growth": 3.8
   },
   {
    "term": "era",
@@ -38,9 +31,9 @@
    "growth": 5.6
   },
   {
-   "term": "españa",
-   "count": 10,
-   "growth": 2.8
+   "term": "navidad",
+   "count": 15,
+   "growth": 1.7
   },
   {
    "term": "ofertas",
@@ -58,14 +51,34 @@
    "growth": 3.8
   },
   {
+   "term": "artificial",
+   "count": 6,
+   "growth": 3.8
+  },
+  {
    "term": "precio",
    "count": 11,
    "growth": 2.0
   },
   {
+   "term": "españa",
+   "count": 9,
+   "growth": 2.3
+  },
+  {
+   "term": "google",
+   "count": 16,
+   "growth": 1.3
+  },
+  {
    "term": "cuatro",
    "count": 5,
    "growth": 4.2
+  },
+  {
+   "term": "alerta",
+   "count": 5,
+   "growth": 6.0
   },
   {
    "term": "está",
@@ -78,27 +91,65 @@
    "growth": 2.1
   },
   {
-   "term": "cuesta",
+   "term": "search",
    "count": 7,
    "growth": 2.5
-  },
-  {
-   "term": "google",
-   "count": 15,
-   "growth": 1.2
-  },
-  {
-   "term": "consumidor",
-   "count": 4,
-   "growth": 5.0
-  },
-  {
-   "term": "claro",
-   "count": 4,
-   "growth": 5.0
   }
  ],
  "items": [
+  {
+   "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+   "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+   "date": "2026-11-29T15:36:00+00:00",
+   "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/09/rocket-new-startup.jpg?resize=1200,800",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-11-29T15:41:47.454642+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "He apuntado la canción con la que me desperté cada día durante un mes y esto es lo que he aprendido sobre los gusanos de oído",
+   "link": "https://www.xataka.com/magnet/he-apuntado-cancion-que-me-desperte-cada-dia-durante-mes-esto-que-he-aprendido-gusanos-oido",
+   "date": "2026-11-29T15:30:22+00:00",
+   "summary": "Hace un mes, hablando con mi pareja y una amiga, les comenté que prácticamente todos los días de mi vida me despierto con una canción nueva metida en la cabeza. Bueno, mi pareja ya lo sabía. El pobre lo sufre cada vez que me escucha cantando en bucle durante el desayuno. Dejando…",
+   "image": "https://i.blogs.es/582f09/gusanos-de-oido-por-la-manana/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-29T15:41:47.454642+00:00",
+   "topics": []
+  },
+  {
+   "title": "Volkswagen y Audi llaman a revisión más de mil 800 autos por fallas en frenos y bolsas de aire; Profeco emite alerta",
+   "link": "https://www.merca20.com/volkswagen-y-audi-llaman-a-revision-mas-de-mil-800-autos-por-fallas-en-frenos-y-bolsas-de-aire-profeco-emite-alerta/?utm_source=rss&utm_medium=rss&utm_campaign=volkswagen-y-audi-llaman-a-revision-mas-de-mil-800-autos-por-fallas-en-frenos-y-bolsas-de-aire-profeco-emite-alerta",
+   "date": "2026-11-29T15:29:26+00:00",
+   "summary": "El aviso contempla 198 unidades Audi e-tron y Q8, así como 1,679 Volkswagen Crossfox y Saveiro de los años 2014 a 2016",
+   "image": "https://files.merca20.com/uploads/2026/11/profeco-volksawagen-alerta-foto-profeco.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-29T15:41:47.454642+00:00",
+   "topics": []
+  },
+  {
+   "title": "Los videojuegos llevan dos generaciones llevándonos de la mano. 'GTA VI' ha vuelto a confiar en la inteligencia de los jugadores",
+   "link": "https://www.xataka.com/videojuegos/videojuegos-llevan-dos-generaciones-llevandonos-mano-gta-vi-ha-vuelto-a-confiar-inteligencia-jugadores",
+   "date": "2026-11-29T15:00:26+00:00",
+   "summary": "Si mantienes pulsado R1 en el mando mientras conduces, le enseñarás el dedo medio a quien te cruces, sin bajar del coche. También lo puedes hacer a pie, usando L2 para fijar tu mirada en alguien, y luego R1 para hacerles el fuck you, que decía Karpov. 'GTA VI' no enseña este…",
+   "image": "https://i.blogs.es/3414b9/captura-de-pantalla-2026-11-26-a-las-10.49.15/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-29T15:41:47.454642+00:00",
+   "topics": []
+  },
   {
    "title": "JBL Pulse 6, análisis: pensaba que era un simple altavoz y ahora es un fijo en la mesita de noche",
    "link": "https://www.xataka.com/analisis/jbl-pulse-6-analisis-caracteristicas-precio-especificaciones",
@@ -139,6 +190,22 @@
    "type": "article",
    "first_seen": "2026-11-29T14:45:07.642059+00:00",
    "topics": []
+  },
+  {
+   "title": "Google Search Ranking Volatility - The Calm Before The Storm",
+   "link": "https://www.seroundtable.com/google-search-ranking-volatility-calm-before-the-storm-42638.html",
+   "date": "2026-11-29T13:59:00+00:00",
+   "summary": "Google just completed the rollout of the Google November 2026 core update and then preannounced the December 2026 core update. Additionally, Google released new search ranking documentation, including new information on AI ranking and linking, and more. The big question every…",
+   "image": "https://images.seroundtable.com/volatility/semrush-2026-11-29-lg.png?v=1795950033",
+   "source": "Search Engine Roundtable",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-11-29T15:41:47.454642+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
   },
   {
    "title": "Coding is solved—now what do we do? | Simon Willison",
@@ -9824,7 +9891,7 @@
    "title": "Emplifi shares notes on social media marketing trends",
    "link": "https://www.socialmediatoday.com/news/emplifi-shares-notes-on-social-media-marketing-trends/875699/",
    "date": "2026-11-24T22:15:49+00:00",
-   "summary": "The company shared a range of insights from a recent survey of industry professionals.",
+   "summary": "A survey of industry professionals reveals trends observed around AI use and product and brand discovery.",
    "image": "https://imgproxy.divecdn.com/HJPp2SY_--u6jzofdlp_1Zs6yD43yphkYSHsBOR5kRw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9lbXBsaWZpX3NvY2lhbF9tZWRpYV9yZXBvcnQzLnBuZw==.webp",
    "source": "Social Media Today",
    "category": "marketing",
@@ -9923,10 +9990,10 @@
    "topics": []
   },
   {
-   "title": "Meta expands Muse to the U.K.",
+   "title": "Meta expands Muse to the UK",
    "link": "https://www.socialmediatoday.com/news/meta-expands-muse-to-the-uk/875697/",
    "date": "2026-11-24T21:47:38+00:00",
-   "summary": "The launch comes amid ongoing security concerns about what kind of user data the artificial intelligence agent may be accessing.",
+   "summary": "The launch comes amid ongoing security concerns about what kind of user data the AI agent may be accessing.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -12774,81 +12841,6 @@
    "topics": [
     "publicidad"
    ]
-  },
-  {
-   "title": "Amazon is buying ChatGPT ads while blocking OpenAI crawlers",
-   "link": "https://digiday.com/marketing/amazon-is-buying-chatgpt-ads-while-blocking-openai-crawlers/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-11-24T05:01:00+00:00",
-   "summary": "Amazon is paying to reach ChatGPT shoppers while the chatbot is finding other ways to surface its products and deals.",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/09/amazon-count-digiday.jpg",
-   "source": "Digiday",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T16:04:26.392260+00:00",
-   "topics": [
-    "publicidad",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "datasette-charts 0.2a0",
-   "link": "https://simonwillison.net/2026/Nov/24/datasette-charts/",
-   "date": "2026-11-24T04:24:29+00:00",
-   "summary": "Release: datasette-charts 0.2a0 I introduced this new charting plugin for Datasette yesterday. Today it's gained integration with Datasette Agent, so now you can ask chat for a chart and it will create one for you using the same underlying chart suggestion and generation tools.…",
-   "image": "",
-   "source": "Simon Willison",
-   "category": "ia",
-   "lang": "en",
-   "type": "newsletter",
-   "og_tried": true,
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": []
-  },
-  {
-   "title": "datasette-agent 0.7a1",
-   "link": "https://simonwillison.net/2026/Nov/24/datasette-agent/",
-   "date": "2026-11-24T03:45:57+00:00",
-   "summary": "Release: datasette-agent 0.7a1 A small improvement to Datasette Agent: chat sessions could already open an iframe side panel that could then navigate to different pages. This version improves navigation by fragment hashes, for deeper integration with other Datasette plugins that…",
-   "image": "",
-   "source": "Simon Willison",
-   "category": "ia",
-   "lang": "en",
-   "type": "newsletter",
-   "og_tried": true,
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": []
-  },
-  {
-   "title": "New Google Business Profiles Controls For Appointments & Dinner Reservations",
-   "link": "https://www.seroundtable.com/google-business-profiles-appt-book-dinner-reserve-42605.html",
-   "date": "2026-11-24T00:29:00+00:00",
-   "summary": "Google has added self-serve control to appointment bookings and dining reservations on your Google Business Profile. This is the same as what Google added for restaurant ordering services a month ago, and it now also works for appointment bookings and dining reservations.",
-   "image": "https://images.seroundtable.com/google-business-profiles-appt-book-dinner-reserve-apBgxnEA.jpg",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T16:04:26.392260+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "How iFood scales coding agents across 15,000 repositories",
-   "link": "https://openai.com/index/ifood",
-   "date": "2026-11-24T00:00:00+00:00",
-   "summary": "",
-   "image": "",
-   "source": "OpenAI",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-11-24T18:54:44.619754+00:00",
-   "og_tried": true,
-   "topics": []
   }
  ]
 }
