@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T22:43:38.727279+00:00",
+ "updated": "2026-11-29T23:41:57.757551+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,8 +7,8 @@
  "trends": [
   {
    "term": "black friday",
-   "count": 35,
-   "growth": 1.5
+   "count": 34,
+   "growth": 1.4
   },
   {
    "term": "samsung",
@@ -41,16 +41,6 @@
    "growth": 3.8
   },
   {
-   "term": "dónde",
-   "count": 6,
-   "growth": 3.8
-  },
-  {
-   "term": "marcas",
-   "count": 11,
-   "growth": 1.7
-  },
-  {
    "term": "está",
    "count": 12,
    "growth": 1.6
@@ -59,6 +49,11 @@
    "term": "colección",
    "count": 7,
    "growth": 2.5
+  },
+  {
+   "term": "marcas",
+   "count": 10,
+   "growth": 1.5
   },
   {
    "term": "google",
@@ -74,6 +69,11 @@
    "term": "aire",
    "count": 4,
    "growth": 3.5
+  },
+  {
+   "term": "dónde",
+   "count": 5,
+   "growth": 2.6
   },
   {
    "term": "artificial",
@@ -98,6 +98,35 @@
  ],
  "items": [
   {
+   "title": "Regalo de Navidad: Amazon remata Nintendo Switch 2 con Sports Resort Bundle; tiene 12 deportes y tres modos de juego",
+   "link": "https://www.merca20.com/regalo-de-navidad-amazon-remata-nintendo-switch-2-con-sports-resort-bundle-tiene-12-deportes-y-tres-modos-de-juego/?utm_source=rss&utm_medium=rss&utm_campaign=regalo-de-navidad-amazon-remata-nintendo-switch-2-con-sports-resort-bundle-tiene-12-deportes-y-tres-modos-de-juego",
+   "date": "2026-11-29T23:21:16+00:00",
+   "summary": "Una de las ofertas que Amazon tiene antes de que termine el Black Friday 2026 es el Nintendo Switch 2 con Sports Resort Bundle",
+   "image": "https://files.merca20.com/uploads/2026/11/amazon-nintendo-2-foto-amazon.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-29T23:41:57.757551+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "sqlite-utils 4.2.2",
+   "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+   "date": "2026-11-29T22:28:22+00:00",
+   "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags:…",
+   "image": "",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-11-29T23:41:57.757551+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
    "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
    "date": "2026-11-29T21:54:57+00:00",
@@ -107,8 +136,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-11-29T22:43:38.727279+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-29T22:43:38.727279+00:00",
    "topics": []
   },
   {
@@ -1650,6 +1679,19 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-11-28T03:52:05.328163+00:00",
+   "topics": []
+  },
+  {
+   "title": "datasette-charts 0.5a0",
+   "link": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+   "date": "2026-11-28T02:50:55+00:00",
+   "summary": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps, where density of dates over a year is represented as a heatmap calendar. Box plots, capturing the variance of a numeric value by representing…",
+   "image": "https://static.simonwillison.net/static/cors-allow/2026/calendar-heatmap-demo.webp",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-11-29T23:41:57.757551+00:00",
    "topics": []
   },
   {
@@ -10199,7 +10241,7 @@
    "title": "Emplifi shares notes on social media marketing trends",
    "link": "https://www.socialmediatoday.com/news/emplifi-shares-notes-on-social-media-marketing-trends/875699/",
    "date": "2026-11-24T22:15:49+00:00",
-   "summary": "The company shared a range of insights from a recent survey of industry professionals.",
+   "summary": "A survey of industry professionals reveals trends observed around AI use and product and brand discovery.",
    "image": "https://imgproxy.divecdn.com/HJPp2SY_--u6jzofdlp_1Zs6yD43yphkYSHsBOR5kRw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9lbXBsaWZpX3NvY2lhbF9tZWRpYV9yZXBvcnQzLnBuZw==.webp",
    "source": "Social Media Today",
    "category": "marketing",
@@ -10298,10 +10340,10 @@
    "topics": []
   },
   {
-   "title": "Meta expands Muse to the U.K.",
+   "title": "Meta expands Muse to the UK",
    "link": "https://www.socialmediatoday.com/news/meta-expands-muse-to-the-uk/875697/",
    "date": "2026-11-24T21:47:38+00:00",
-   "summary": "The launch comes amid ongoing security concerns about what kind of user data the artificial intelligence agent may be accessing.",
+   "summary": "The launch comes amid ongoing security concerns about what kind of user data the AI agent may be accessing.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -12755,50 +12797,6 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-11-24T16:04:26.392260+00:00",
-   "topics": []
-  },
-  {
-   "title": "Meta Ads Cost Optimization, Short-Form Video Production, and Industry News",
-   "link": "https://www.socialmediaexaminer.com/meta-ads-cost-optimization-short-form-video-production-and-industry-news/",
-   "date": "2026-11-24T10:30:00+00:00",
-   "summary": "New Social Media Marketing World speaker: Elizabeth Marberry joins Shannon McKinstrie, Brock Johnson, and Michelle Gifford to help marketers and creators grow on Instagram. See the Instagram speakers. Here’s a recap of the most important insights, trends, and updates you need to…",
-   "image": "",
-   "source": "Social Media Examiner",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": [
-    "redes",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Spark Foundry incorpora a Andreína Gómez como nueva Client Services Director",
-   "link": "https://www.marketingdirecto.com/marketing-general/gente/spark-foundry-incorpora-andreina-gomez-nueva-client-services-director",
-   "date": "2026-11-24T10:29:47+00:00",
-   "summary": "Gómez aporta una sólida trayectoria internacional en marketing digital, performance y desarrollo de negocio, tras haber desarrollado gran parte de su carrera profesional en Estados Unidos",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/Diseno-sin-titulo-2026-11-24T112839.810.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": []
-  },
-  {
-   "title": "AI Solved Math’s Most Famous Problem. Now Humans Are Struggling to Understand It",
-   "link": "https://www.wired.com/story/ai-solved-maths-most-famous-problem/",
-   "date": "2026-11-24T10:15:00+00:00",
-   "summary": "It will take mathematicians months to understand the “alien” 17-million-line solution an Anthropic researcher produced for the Riemann hypothesis.",
-   "image": "https://media.wired.com/photos/6b04a99395eb5d98cc1eb23a/master/pass/112326-Riemann-hypothesis-ai.jpg",
-   "source": "Wired IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
    "topics": []
   }
  ]
