@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:44:09.922208+00:00",
+ "updated": "2026-11-29T22:43:38.727279+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -16,24 +16,9 @@
    "growth": 3.9
   },
   {
-   "term": "era",
-   "count": 7,
-   "growth": 5.6
-  },
-  {
-   "term": "dónde",
-   "count": 7,
-   "growth": 5.6
-  },
-  {
    "term": "inteligencia",
    "count": 7,
    "growth": 3.5
-  },
-  {
-   "term": "marcas",
-   "count": 12,
-   "growth": 2.0
   },
   {
    "term": "search",
@@ -51,6 +36,21 @@
    "growth": 2.3
   },
   {
+   "term": "era",
+   "count": 6,
+   "growth": 3.8
+  },
+  {
+   "term": "dónde",
+   "count": 6,
+   "growth": 3.8
+  },
+  {
+   "term": "marcas",
+   "count": 11,
+   "growth": 1.7
+  },
+  {
    "term": "está",
    "count": 12,
    "growth": 1.6
@@ -59,11 +59,6 @@
    "term": "colección",
    "count": 7,
    "growth": 2.5
-  },
-  {
-   "term": "consumidor",
-   "count": 4,
-   "growth": 5.0
   },
   {
    "term": "google",
@@ -94,9 +89,28 @@
    "term": "objetivo",
    "count": 3,
    "growth": 4.0
+  },
+  {
+   "term": "idea",
+   "count": 3,
+   "growth": 4.0
   }
  ],
  "items": [
+  {
+   "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+   "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+   "date": "2026-11-29T21:54:57+00:00",
+   "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/2.-Dubai-future-week-2026-.jpg?resize=1200,675",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-11-29T22:43:38.727279+00:00",
+   "og_tried": true,
+   "topics": []
+  },
   {
    "title": "Jensen Huang scheduled to testify before Congress this week",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
@@ -120,8 +134,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-11-29T21:44:09.922208+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-29T21:44:09.922208+00:00",
    "topics": []
   },
   {
@@ -12786,22 +12800,6 @@
    "type": "article",
    "first_seen": "2026-11-24T15:23:43.870119+00:00",
    "topics": []
-  },
-  {
-   "title": "De consultar el stock a preparar pedidos: así utiliza Go2B la IA para transformar las ventas B2B",
-   "link": "https://marketing4ecommerce.net/go2b-digitalizacion-ventas-b2b-fabricantes-mayoristas/",
-   "date": "2026-11-24T10:03:39+00:00",
-   "summary": "Consulta ventas, stock y pedidos desde WhatsApp, ChatGPT o Claude y prepara propuestas comerciales con IA.[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/11/go2b-1024x614.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-24T16:07:41.581881+00:00",
-   "topics": [
-    "redes",
-    "ecommerce"
-   ]
   }
  ]
 }
