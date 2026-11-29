@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T09:26:39.916542+00:00",
+ "updated": "2026-11-29T10:27:01.168258+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -9,11 +9,6 @@
    "term": "black friday",
    "count": 48,
    "growth": 2.6
-  },
-  {
-   "term": "está",
-   "count": 17,
-   "growth": 2.9
   },
   {
    "term": "ofertas",
@@ -31,29 +26,24 @@
    "growth": 9.0
   },
   {
-   "term": "horas",
-   "count": 10,
-   "growth": 4.8
-  },
-  {
    "term": "marcas",
    "count": 14,
    "growth": 2.6
   },
   {
+   "term": "está",
+   "count": 15,
+   "growth": 2.3
+  },
+  {
+   "term": "horas",
+   "count": 9,
+   "growth": 3.7
+  },
+  {
    "term": "samsung",
    "count": 8,
    "growth": 3.9
-  },
-  {
-   "term": "navidad",
-   "count": 16,
-   "growth": 2.0
-  },
-  {
-   "term": "era",
-   "count": 7,
-   "growth": 8.0
   },
   {
    "term": "dónde",
@@ -66,14 +56,19 @@
    "growth": 2.3
   },
   {
+   "term": "navidad",
+   "count": 15,
+   "growth": 1.8
+  },
+  {
    "term": "mediamarkt",
    "count": 7,
    "growth": 3.5
   },
   {
-   "term": "google",
-   "count": 17,
-   "growth": 1.4
+   "term": "era",
+   "count": 6,
+   "growth": 4.9
   },
   {
    "term": "comprar",
@@ -86,7 +81,12 @@
    "growth": 2.5
   },
   {
-   "term": "últimas",
+   "term": "google",
+   "count": 16,
+   "growth": 1.3
+  },
+  {
+   "term": "spacex",
    "count": 5,
    "growth": 4.2
   },
@@ -97,6 +97,32 @@
   }
  ],
  "items": [
+  {
+   "title": "Sanitas confirma un ciberataque a su app y advierte de un \"riesgo alto\" de fraude y estafas",
+   "link": "https://www.xataka.com/seguridad/sanitas-confirma-ciberataque-a-su-app-advierte-riesgo-alto-fraude-estafas",
+   "date": "2026-11-29T10:06:12+00:00",
+   "summary": "Si eres cliente de Sanitas, ándate con mil ojos porque la empresa de salud ha sufrido un incidente de seguridad bastante grave en el que información tan importante como el nombre y apellidos, DNI y datos de salud se han visto afectados. Sanitas ha comenzado a informar a sus…",
+   "image": "https://i.blogs.es/c520b9/sanitasss/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-29T10:27:01.168258+00:00",
+   "topics": []
+  },
+  {
+   "title": "En Francia han ideado una segunda vida para los aviones de pasajeros: convertirlos en hidroaviones contra incendios",
+   "link": "https://www.xataka.com/transporte/francia-han-ideado-segunda-vida-para-aviones-pasajeros-convertirlos-hidroaviones-incendios",
+   "date": "2026-11-29T09:30:23+00:00",
+   "summary": "Cada verano, los incendios forestales nos recuerdan hasta qué punto Europa necesita estar preparada para combatir el fuego también desde el aire. En España conocemos bien el papel que desempeñan los aviones y helicópteros que trabajan junto a los equipos terrestres,…",
+   "image": "https://i.blogs.es/ebd252/positive-aviation_ff72positiveaviation/1024_2000.png",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-29T10:27:01.168258+00:00",
+   "topics": []
+  },
   {
    "title": "Liquidación en el outlet online de MediaMarkt tras el Black Friday con iPhone, MacBook y más de oferta",
    "link": "https://www.xataka.com/seleccion/liquidacion-outlet-online-mediamarkt-black-friday-iphone-macbook-oferta",
@@ -124,6 +150,22 @@
    "type": "article",
    "first_seen": "2026-11-29T09:26:39.916542+00:00",
    "topics": []
+  },
+  {
+   "title": "Cheetos lanza un micrófono que remeda la característica silueta retorcida de sus «snacks»",
+   "link": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/cheetos-lanza-microfono-remeda-caracteristica-silueta-retorcida-snacks",
+   "date": "2026-11-29T09:00:00+00:00",
+   "summary": "Cheetos ha lanzado en México un micrófono para creadores de contenido que replica la silueta retorcida de sus \"snacks\".",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/mic-cheetos.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-29T10:27:01.168258+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
   },
   {
    "title": "\"El Micro RGB va a venir en el futuro a pasos agigantados\". Pablo Requejo, director de marketing de ventas en Samsung",
@@ -12810,51 +12852,6 @@
    "type": "newsletter",
    "first_seen": "2026-11-24T15:23:43.870119+00:00",
    "topics": []
-  },
-  {
-   "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-   "link": "https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/",
-   "date": "2026-11-23T21:30:44+00:00",
-   "summary": "X says every Grok output is screened, but state AGs say Grok is still making CSAM.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2284791219-1024x648.jpg",
-   "source": "Ars Technica IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-11-24T16:04:26.392260+00:00",
-   "topics": []
-  },
-  {
-   "title": "Threads teases coming iPad app",
-   "link": "https://www.socialmediatoday.com/news/threads-teases-coming-ipad-app/875561/",
-   "date": "2026-11-23T21:27:49+00:00",
-   "summary": "Head of Design Christopher Clare posted multiple screenshots showing the feed on a larger tablet screen, but didn't reveal a release date.",
-   "image": "",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Threads teases iPad version of its app",
-   "link": "https://www.socialmediatoday.com/news/threads-teases-ipad-version-of-its-app/875561/",
-   "date": "2026-11-23T21:27:49+00:00",
-   "summary": "Head of Design Christopher Clare posted multiple screenshots showing a Threads feed on a larger tablet screen, but didn't reveal a release date.",
-   "image": "",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T16:04:26.392260+00:00",
-   "topics": [
-    "redes"
-   ]
   }
  ]
 }
