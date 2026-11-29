@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T11:25:01.469515+00:00",
+ "updated": "2026-11-29T12:21:49.827355+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,23 +7,18 @@
  "trends": [
   {
    "term": "black friday",
-   "count": 48,
-   "growth": 2.6
+   "count": 45,
+   "growth": 2.3
+  },
+  {
+   "term": "españa",
+   "count": 11,
+   "growth": 3.4
   },
   {
    "term": "inteligencia artificial",
-   "count": 8,
-   "growth": 9.0
-  },
-  {
-   "term": "ofertas",
-   "count": 12,
-   "growth": 2.9
-  },
-  {
-   "term": "horas",
-   "count": 9,
-   "growth": 3.7
+   "count": 7,
+   "growth": 5.6
   },
   {
    "term": "samsung",
@@ -31,14 +26,9 @@
    "growth": 3.9
   },
   {
-   "term": "españa",
-   "count": 10,
-   "growth": 3.1
-  },
-  {
-   "term": "está",
-   "count": 14,
-   "growth": 2.0
+   "term": "navidad",
+   "count": 16,
+   "growth": 1.9
   },
   {
    "term": "dónde",
@@ -51,9 +41,9 @@
    "growth": 2.3
   },
   {
-   "term": "navidad",
-   "count": 15,
-   "growth": 1.8
+   "term": "ofertas",
+   "count": 11,
+   "growth": 2.5
   },
   {
    "term": "era",
@@ -66,6 +56,11 @@
    "growth": 2.0
   },
   {
+   "term": "horas",
+   "count": 8,
+   "growth": 2.9
+  },
+  {
    "term": "comprar",
    "count": 6,
    "growth": 3.8
@@ -76,27 +71,58 @@
    "growth": 2.5
   },
   {
-   "term": "google",
-   "count": 16,
-   "growth": 1.3
-  },
-  {
-   "term": "spacex",
-   "count": 5,
-   "growth": 4.2
-  },
-  {
    "term": "plataforma",
    "count": 5,
    "growth": 6.0
   },
   {
-   "term": "kfc",
+   "term": "cuatro",
    "count": 5,
    "growth": 4.2
+  },
+  {
+   "term": "está",
+   "count": 12,
+   "growth": 1.6
+  },
+  {
+   "term": "cuesta",
+   "count": 7,
+   "growth": 2.5
+  },
+  {
+   "term": "google",
+   "count": 15,
+   "growth": 1.2
   }
  ],
  "items": [
+  {
+   "title": "En su loca carrera hacia los 100 millones de turistas, España se ha encontrado con un peaje: hoteles más caros que nunca",
+   "link": "https://www.xataka.com/magnet/su-loca-carrera-100-millones-turistas-espana-se-ha-encontrado-peaje-hoteles-caros-que-nunca",
+   "date": "2026-11-29T12:00:26+00:00",
+   "summary": "Si te gusta viajar por España y conocer sus pueblos, montañas y playas, probablemente ya lo hayas experimentado en tus carnes bolsillos: turistear en nuestro país cuesta cada vez más dinero. Tanto se ha encarecido, de hecho, que en función de la fecha es probable que te compense…",
+   "image": "https://i.blogs.es/28a80f/john-legrand-ifqvtco49u0-unsplash/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-29T12:21:49.827355+00:00",
+   "topics": []
+  },
+  {
+   "title": "Movistar Plus ha preparado un aluvión de estrenos para diciembre. Prepárate para un maratón de cine y series",
+   "link": "https://www.xataka.com/internet-y-television/movistar-plus-ha-preparado-aluvion-estrenos-para-diciembre-preparate-para-maraton-cine-series",
+   "date": "2026-11-29T11:30:22+00:00",
+   "summary": "Ya estamos a las puertas de diciembre y, con la vista puesta en Navidad, Movistar Plus ha adelantado este año la activación de su canal navideño con contenidos para todos los públicos. Además, tiene preparado un puñado de estrenos de cine y series entre los que también hay…",
+   "image": "https://i.blogs.es/66f1f6/movistar-plus-dispositivos/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-29T12:21:49.827355+00:00",
+   "topics": []
+  },
   {
    "title": "Llevo años usando KeePassXC como gestor de contraseñas. El hackeo de 1Password me recuerda las ventajas (y los riesgos) de hacerlo",
    "link": "https://www.xataka.com/aplicaciones/llevo-anos-usando-keepassxc-como-gestor-contrasenas-hackeo-1password-me-recuerda-ventajas-riesgos-hacerlo",
@@ -109,6 +135,22 @@
    "type": "article",
    "first_seen": "2026-11-29T11:25:01.469515+00:00",
    "topics": []
+  },
+  {
+   "title": "Estrenos de diciembre en las plataformas de streaming: la Navidad llega a Netflix, Prime Video y HBO",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/medios/estrenos-diciembre-plataformas-streaming-navidad-llega-netflix-prime-video-hbo",
+   "date": "2026-11-29T11:00:00+00:00",
+   "summary": "Estas son todas las novedades que trae el mes de diciembre a Netflix, Disney +, Amazon Prime Video, Movistar +, HBO Max y Filmin.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/harry-potter-y-la-piedra-filosofal.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-29T12:21:49.827355+00:00",
+   "og_tried": true,
+   "topics": [
+    "ecommerce"
+   ]
   },
   {
    "title": "Disneyland París ha convertido 11.200 plazas de su aparcamiento en una de las mayores centrales solares sobre parkings de Europa",
@@ -207,7 +249,7 @@
    "topics": []
   },
   {
-   "title": "Aragón montará un gimnasio para robots en 2027: allí aprenderán el oficio de los operarios de las fábricas",
+   "title": "Aragón montará un gimnasio para robots en 2027: allí aprenderán el oficio de los operarios de fábrica",
    "link": "https://www.xataka.com/robotica-e-ia/aragon-montara-gimnasio-para-robots-2027-donde-aprenderan-oficio-operarios-fabricas",
    "date": "2026-11-29T08:25:00+00:00",
    "summary": "Los prototipos e invenciones pueden dejarnos con la boca abierta, pero la auténtica hora de la verdad llega con el salto del laboratorio a la fábrica. Y en el caso de los robots, con todo el sentido del mundo: la carrera de los robots humanoides tiene como objetivo automatizar…",
@@ -12808,47 +12850,6 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": []
-  },
-  {
-   "title": "Welcome to elite impunity, Jensen Huang",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1040819/welcome-to-elite-impunity-jensen-huang",
-   "date": "2026-11-23T22:09:26+00:00",
-   "summary": "I suppose I must issue a hearty congratulations to Jensen Huang. Huang is CEO of Nvidia again, to the surprise of basically everyone except President Donald Trump and Vice President JD Vance, who made sure it happened. Now, those of us who had some kind of basic education on…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_06.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "source": "The Verge IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": []
-  },
-  {
-   "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-   "link": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-   "date": "2026-11-23T22:05:50+00:00",
-   "summary": "As AI-generated code piles up, Anthropic's new developer tools aim to eliminate another bottleneck by letting agents handle routine approvals.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": []
-  },
-  {
-   "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-   "link": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
-   "date": "2026-11-23T22:02:05+00:00",
-   "summary": "Think you know where the market is headed? A startup called Supertake lets you put money behind your ideas without having to pick the stocks yourself.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/supertake-header.jpg?resize=1200,675",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
    "first_seen": "2026-11-24T15:23:43.870119+00:00",
    "topics": []
   }
