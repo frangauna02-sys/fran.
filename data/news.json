@@ -1,19 +1,16 @@
 {
- "updated": "2026-11-29T13:38:44.605488+00:00",
- "sources_ok": 32,
+ "updated": "2026-11-29T14:45:07.642059+00:00",
+ "sources_ok": 31,
  "sources_total": 32,
- "sources_failed": [],
+ "sources_failed": [
+  "Marketing4eCommerce"
+ ],
  "count": 900,
  "trends": [
   {
    "term": "black friday",
    "count": 41,
    "growth": 1.9
-  },
-  {
-   "term": "españa",
-   "count": 11,
-   "growth": 3.4
   },
   {
    "term": "samsung",
@@ -31,19 +28,24 @@
    "growth": 3.8
   },
   {
+   "term": "era",
+   "count": 7,
+   "growth": 5.6
+  },
+  {
    "term": "dónde",
    "count": 7,
    "growth": 5.6
   },
   {
-   "term": "precio",
-   "count": 12,
-   "growth": 2.3
+   "term": "españa",
+   "count": 10,
+   "growth": 2.8
   },
   {
-   "term": "era",
-   "count": 6,
-   "growth": 4.9
+   "term": "ofertas",
+   "count": 11,
+   "growth": 2.3
   },
   {
    "term": "marcas",
@@ -56,9 +58,9 @@
    "growth": 3.8
   },
   {
-   "term": "ofertas",
-   "count": 10,
-   "growth": 2.1
+   "term": "precio",
+   "count": 11,
+   "growth": 2.0
   },
   {
    "term": "cuatro",
@@ -69,6 +71,11 @@
    "term": "está",
    "count": 12,
    "growth": 1.6
+  },
+  {
+   "term": "menos",
+   "count": 9,
+   "growth": 2.1
   },
   {
    "term": "cuesta",
@@ -89,14 +96,50 @@
    "term": "claro",
    "count": 4,
    "growth": 5.0
-  },
-  {
-   "term": "alerta",
-   "count": 4,
-   "growth": 5.0
   }
  ],
  "items": [
+  {
+   "title": "JBL Pulse 6, análisis: pensaba que era un simple altavoz y ahora es un fijo en la mesita de noche",
+   "link": "https://www.xataka.com/analisis/jbl-pulse-6-analisis-caracteristicas-precio-especificaciones",
+   "date": "2026-11-29T14:32:22+00:00",
+   "summary": "Desde hace unos días estoy probando el JBL Pulse 6 y tenía especial curiosidad. Eeste tipo de altavoces no es nuevo para mí ya que tengo en casa un JBL Pulse 2 que compré en su momento. Una prueba que me va a servir para comprobar cuánto ha evolucionado este altavoz y su sistema…",
+   "image": "https://i.blogs.es/c8a4eb/img_0647/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-29T14:45:07.642059+00:00",
+   "topics": []
+  },
+  {
+   "title": "El Black Friday ha terminado, pero las ofertas no. AliExpress tiene todos estos descuentos en smartwatches, tablets y más",
+   "link": "https://www.xataka.com/seleccion/black-friday-ha-terminado-ofertas-no-aliexpress-tiene-todos-estos-descuentos-smartwatches-tablets",
+   "date": "2026-11-29T14:16:21+00:00",
+   "summary": "El Black Friday ha finalizado, pero todavía quedan muchas ofertas por delante con un inminente Cyber Monday. No obstante, no hace falta esperar, AliExpress ya ha lanzado un buen surtido de ofertas en dispositivos como relojes inteligentes, tablets y más. iPad por 433,99 euros,…",
+   "image": "https://i.blogs.es/6ecef2/powerbank-xiaomi-y-smartwatch-cmf/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-29T14:45:07.642059+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "La factura del gas tiene una “trampa” para este invierno: estamos pagando menos solo de momento",
+   "link": "https://www.xataka.com/energia/factura-gas-tiene-trampa-para-este-invierno-estamos-pagando-solo-momento",
+   "date": "2026-11-29T14:00:26+00:00",
+   "summary": "Con la subida de los precios de la energía, el Gobierno ha puesto límites a la tarifa regulada del gas (TUR) para mitigar el impacto que pueda tener en plena temporada de frío. Sin embargo, esa diferencia de precio entre la factura y el real no va a desaparecer: tan solo se va a…",
+   "image": "https://i.blogs.es/0c7075/hessam-nabavi-gpu0zxk6o5w-unsplash/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-29T14:45:07.642059+00:00",
+   "topics": []
+  },
   {
    "title": "Coding is solved—now what do we do? | Simon Willison",
    "link": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
@@ -9781,7 +9824,7 @@
    "title": "Emplifi shares notes on social media marketing trends",
    "link": "https://www.socialmediatoday.com/news/emplifi-shares-notes-on-social-media-marketing-trends/875699/",
    "date": "2026-11-24T22:15:49+00:00",
-   "summary": "A survey of industry professionals reveals trends observed around AI use and product and brand discovery.",
+   "summary": "The company shared a range of insights from a recent survey of industry professionals.",
    "image": "https://imgproxy.divecdn.com/HJPp2SY_--u6jzofdlp_1Zs6yD43yphkYSHsBOR5kRw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9lbXBsaWZpX3NvY2lhbF9tZWRpYV9yZXBvcnQzLnBuZw==.webp",
    "source": "Social Media Today",
    "category": "marketing",
@@ -9880,10 +9923,10 @@
    "topics": []
   },
   {
-   "title": "Meta expands Muse to the UK",
+   "title": "Meta expands Muse to the U.K.",
    "link": "https://www.socialmediatoday.com/news/meta-expands-muse-to-the-uk/875697/",
    "date": "2026-11-24T21:47:38+00:00",
-   "summary": "The launch comes amid ongoing security concerns about what kind of user data the AI agent may be accessing.",
+   "summary": "The launch comes amid ongoing security concerns about what kind of user data the artificial intelligence agent may be accessing.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -12805,47 +12848,6 @@
    "type": "article",
    "first_seen": "2026-11-24T18:54:44.619754+00:00",
    "og_tried": true,
-   "topics": []
-  },
-  {
-   "title": "How Intentful uses dots to make more time for growth",
-   "link": "https://openai.com/business/customer-stories/intentful-dots",
-   "date": "2026-11-24T00:00:00+00:00",
-   "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/2DH2aby1xmlzvADCraI7Xi/bbe8b8956578492f2c3fd7326ecbd9e1/intentful-dots-social-c.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T19:58:51.548086+00:00",
-   "topics": []
-  },
-  {
-   "title": "Clay helps sales teams win with Codex and ChatGPT",
-   "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
-   "date": "2026-11-24T00:00:00+00:00",
-   "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/24rUSNlLR8iXQysKA6dq12/38954f25812d30bf772691824f747b84/clay-seo-1920.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T23:45:51.011315+00:00",
-   "topics": []
-  },
-  {
-   "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-   "link": "https://simonwillison.net/2026/Nov/23/glm-54/",
-   "date": "2026-11-23T23:40:49+00:00",
-   "summary": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer GLM 5.4 is now available from Chinese AI lab Z.ai. It's their first model to use a looped transformer architecture, which they describe like this: In a standard Transformer, each layer runs once per forward pass.…",
-   "image": "https://static.simonwillison.net/static/2026/glm-5.4-max.webp",
-   "source": "Simon Willison",
-   "category": "ia",
-   "lang": "en",
-   "type": "newsletter",
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
    "topics": []
   }
  ]
