@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:45:32.391293+00:00",
+ "updated": "2026-11-29T19:51:55.379785+00:00",
  "sources_ok": 31,
  "sources_total": 32,
  "sources_failed": [
@@ -9,7 +9,7 @@
  "trends": [
   {
    "term": "black friday",
-   "count": 36,
+   "count": 35,
    "growth": 1.5
   },
   {
@@ -38,6 +38,11 @@
    "growth": 2.0
   },
   {
+   "term": "search",
+   "count": 8,
+   "growth": 2.9
+  },
+  {
    "term": "menos",
    "count": 10,
    "growth": 2.3
@@ -46,11 +51,6 @@
    "term": "artificial",
    "count": 6,
    "growth": 3.8
-  },
-  {
-   "term": "google",
-   "count": 16,
-   "growth": 1.3
   },
   {
    "term": "alerta",
@@ -63,29 +63,19 @@
    "growth": 1.6
   },
   {
-   "term": "search",
-   "count": 7,
-   "growth": 2.5
-  },
-  {
-   "term": "cuesta",
-   "count": 7,
-   "growth": 2.5
-  },
-  {
    "term": "colección",
    "count": 7,
    "growth": 2.5
   },
   {
+   "term": "google",
+   "count": 15,
+   "growth": 1.2
+  },
+  {
    "term": "consumidor",
    "count": 4,
    "growth": 5.0
-  },
-  {
-   "term": "navidad",
-   "count": 12,
-   "growth": 1.2
   },
   {
    "term": "españa",
@@ -96,9 +86,74 @@
    "term": "ofertas",
    "count": 9,
    "growth": 1.6
+  },
+  {
+   "term": "aire",
+   "count": 4,
+   "growth": 3.5
+  },
+  {
+   "term": "marketing",
+   "count": 7,
+   "growth": 1.8
   }
  ],
  "items": [
+  {
+   "title": "En 1913, Argentina tuvo una idea de negocio: repartir semillas de gusanos de seda. Hoy sabemos por qué la industria nunca despegó",
+   "link": "https://www.xataka.com/ecologia-y-naturaleza/1913-argentina-tuvo-idea-negocio-repartir-semillas-gusanos-seda-hoy-sabemos-que-industria-nunca-despego",
+   "date": "2026-11-29T19:30:22+00:00",
+   "summary": "Corría el año 1913 cuando en la provincia argentina de San Luis tuvieron una idea para generar ingresos extra a las familias rurales: criar gusanos de seda. Así que la Dirección General de Enseñanza Agrícola envió dos onzas de \"semillas\" de gusano (unos 57 gramos) desde Córdoba…",
+   "image": "https://i.blogs.es/224968/jackie-best-xlvcgaxh9nk-unsplash/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-29T19:51:55.379785+00:00",
+   "topics": []
+  },
+  {
+   "title": "Click Data Coming To Google Search Console Generative Al Report",
+   "link": "https://www.seroundtable.com/google-search-console-to-add-click-data-for-generative-al-features-report-42639.html",
+   "date": "2026-11-29T19:10:00+00:00",
+   "summary": "In the coming weeks, Google will add click data to reports for its Search Console Generative AI features report, according to an anonymous source. Google will likely roll this out slowly, I'd guess via NDA, to a number of Search Console users and then expand access to this data…",
+   "image": "https://images.seroundtable.com/google-search-console-ai-click-data-mock-p4JJlLID.png",
+   "source": "Search Engine Roundtable",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-11-29T19:51:55.379785+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "Mientras que La Esperanza tiene un bollo parecido a la rosca de reyes, Soriana lanza su Pan de Reyes Tradicional por $21.90 pesos",
+   "link": "https://www.merca20.com/mientras-que-la-esperanza-tiene-un-bollo-parecido-a-la-rosca-de-reyes-soriana-lanza-su-pan-de-reyes-tradicional-por-21-90-pesos/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-que-la-esperanza-tiene-un-bollo-parecido-a-la-rosca-de-reyes-soriana-lanza-su-pan-de-reyes-tradicional-por-21-90-pesos",
+   "date": "2026-11-29T19:07:38+00:00",
+   "summary": "La temporada de Reyes Magos ya comenzó a moverse en las cadenas de autoservicio y panaderías",
+   "image": "https://files.merca20.com/uploads/2026/11/pan-reyes-fotos-soriana-esperanza.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-29T19:51:55.379785+00:00",
+   "topics": []
+  },
+  {
+   "title": "Hace 2.800 años, los jinetes nómadas de la estepa siberiana ya consumían cannabis: la prueba estaba en su pelo",
+   "link": "https://www.xataka.com/magnet/hace-2-800-anos-jinetes-nomadas-estepa-siberiana-consumian-cannabis-prueba-estaba-su-pelo",
+   "date": "2026-11-29T19:02:19+00:00",
+   "summary": "Hace unos 2.800 años, al sur de Siberia, un grupo de élite de la cultura escita acabó enterrado en el gran túmulo de Tunnug 1. A su alrededor había decenas de caballos y probablemente, también víctimas humanas. Y no solo eso: entre los restos aparecieron más de mil semillas de…",
+   "image": "https://i.blogs.es/cc3cb8/fadhil-abhimantra-qgpfkldqkq0-unsplash/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-29T19:51:55.379785+00:00",
+   "topics": []
+  },
   {
    "title": "Rey Mysterio se retira y deja un reto para WWE: mantener vigente una de sus marcas más reconocidas",
    "link": "https://www.merca20.com/rey-mysterio-se-retira-y-deja-un-reto-para-wwe-mantener-vigente-una-de-sus-marcas-mas-reconocidas/?utm_source=rss&utm_medium=rss&utm_campaign=rey-mysterio-se-retira-y-deja-un-reto-para-wwe-mantener-vigente-una-de-sus-marcas-mas-reconocidas",
@@ -10038,7 +10093,7 @@
    "title": "Emplifi shares notes on social media marketing trends",
    "link": "https://www.socialmediatoday.com/news/emplifi-shares-notes-on-social-media-marketing-trends/875699/",
    "date": "2026-11-24T22:15:49+00:00",
-   "summary": "A survey of industry professionals reveals trends observed around AI use and product and brand discovery.",
+   "summary": "The company shared a range of insights from a recent survey of industry professionals.",
    "image": "https://imgproxy.divecdn.com/HJPp2SY_--u6jzofdlp_1Zs6yD43yphkYSHsBOR5kRw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9lbXBsaWZpX3NvY2lhbF9tZWRpYV9yZXBvcnQzLnBuZw==.webp",
    "source": "Social Media Today",
    "category": "marketing",
@@ -10137,10 +10192,10 @@
    "topics": []
   },
   {
-   "title": "Meta expands Muse to the UK",
+   "title": "Meta expands Muse to the U.K.",
    "link": "https://www.socialmediatoday.com/news/meta-expands-muse-to-the-uk/875697/",
    "date": "2026-11-24T21:47:38+00:00",
-   "summary": "The launch comes amid ongoing security concerns about what kind of user data the AI agent may be accessing.",
+   "summary": "The launch comes amid ongoing security concerns about what kind of user data the artificial intelligence agent may be accessing.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -12763,67 +12818,6 @@
     "seo",
     "ecommerce"
    ]
-  },
-  {
-   "title": "Google da por finalizada la November 2026 Core Update",
-   "link": "https://marketing4ecommerce.net/google-lanza-la-november-2026-core-update/",
-   "date": "2026-11-24T09:00:09+00:00",
-   "summary": "Google ha concluido su Core Update de noviembre 2026. Conoce cuánto ha durado y cómo vigilar el posicionamiento de tu web.[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/11/Google-November-2026-Core-Update-1024x614.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-24T16:07:41.581881+00:00",
-   "topics": [
-    "seo",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Inside AWS’s Bid to Be a Brand for Everyone, Including AI Agents",
-   "link": "https://www.adweek.com/brand-marketing/inside-awss-bid-to-be-a-brand-for-everyone-including-ai-agents/",
-   "date": "2026-11-24T09:00:00+00:00",
-   "summary": "The cloud company’s brand overhaul addresses a wider audience of professionals, whom it hopes to win over on its way to becoming a $1 trillion business.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/11/02_AWS-2026-Brand-System_Application4033.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Origen del Black Friday: historia de la gran celebración del eCommerce mundial",
-   "link": "https://marketing4ecommerce.net/origen-del-black-friday-historia-grandes-cifras-e-impacto-mundial-de-la-fiesta-del-ecommerce/",
-   "date": "2026-11-24T08:48:13+00:00",
-   "summary": "Descubre el origen del Black Friday, desde su conexión con los grandes almacenes Macy's hasta mitos históricos desmentidos.[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2024/11/origen-del-black-friday-1-1024x614.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-24T16:07:41.581881+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Carnet de manipulador de alimentos: quién lo necesita y cómo sacarlo online con Grupo Formación Magna",
-   "link": "https://www.marketingdirecto.com/digital-general/digital/carnet-manipulador-alimentos-quien-necesita-como-sacarlo-online-grupo-formacion-magna",
-   "date": "2026-11-24T08:35:59+00:00",
-   "summary": "Con el carnet y la formación en alérgenos al día, quien busca trabajo en hostelería o alimentación llega a la entrevista con dos de los requisitos más habituales ya resueltos",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2021/12/alimentos-comida-samsung-tetris.png",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": []
   }
  ]
 }
