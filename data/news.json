@@ -1,14 +1,16 @@
 {
- "updated": "2026-11-30T20:45:15.054609+00:00",
- "sources_ok": 32,
+ "updated": "2026-11-30T21:52:53.207023+00:00",
+ "sources_ok": 31,
  "sources_total": 32,
- "sources_failed": [],
+ "sources_failed": [
+  "Marketing4eCommerce"
+ ],
  "count": 900,
  "trends": [
   {
    "term": "google",
-   "count": 26,
-   "growth": 2.3
+   "count": 27,
+   "growth": 2.4
   },
   {
    "term": "cyber monday",
@@ -31,6 +33,11 @@
    "growth": 2.5
   },
   {
+   "term": "china",
+   "count": 10,
+   "growth": 2.5
+  },
+  {
    "term": "marca",
    "count": 7,
    "growth": 3.5
@@ -41,9 +48,9 @@
    "growth": 7.0
   },
   {
-   "term": "china",
-   "count": 10,
-   "growth": 2.3
+   "term": "mayores",
+   "count": 6,
+   "growth": 4.9
   },
   {
    "term": "primer",
@@ -61,24 +68,24 @@
    "growth": 2.5
   },
   {
+   "term": "openai",
+   "count": 8,
+   "growth": 2.5
+  },
+  {
    "term": "youtube",
    "count": 5,
    "growth": 4.2
   },
   {
-   "term": "mayores",
-   "count": 5,
-   "growth": 4.2
+   "term": "anthropic",
+   "count": 6,
+   "growth": 3.1
   },
   {
    "term": "apple",
    "count": 7,
    "growth": 2.5
-  },
-  {
-   "term": "está",
-   "count": 12,
-   "growth": 1.4
   },
   {
    "term": "search",
@@ -89,14 +96,51 @@
    "term": "aire",
    "count": 5,
    "growth": 3.2
-  },
-  {
-   "term": "podría",
-   "count": 4,
-   "growth": 5.0
   }
  ],
  "items": [
+  {
+   "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+   "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+   "date": "2026-11-30T21:17:40+00:00",
+   "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305721727.jpg?w=1024",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-11-30T21:52:53.207023+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Microsoft y Google llevan años dominando la ofimática. Amazon acaba de presentar sus propias alternativas con una gran apuesta por la IA",
+   "link": "https://www.xataka.com/aplicaciones/microsoft-google-llevan-anos-dominando-ofimatica-amazon-acaba-presentar-sus-propias-alternativas-gran-apuesta-ia",
+   "date": "2026-11-30T21:00:25+00:00",
+   "summary": "En 2006, Google se propuso competir en un terreno en el que Microsoft llevaba mucho tiempo marcando el ritmo: el de la ofimática. Recuerdo que aquella propuesta de trabajar con documentos desde el navegador, sin instalar nada en el ordenador, despertó tanto mi curiosidad como…",
+   "image": "https://i.blogs.es/0f9945/aws-quick-office-featured/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T21:52:53.207023+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Is ChatGPT down right now? OpenAI provides information on the status and meaning of “Unable to load conversation”",
+   "link": "https://www.merca20.com/is-chatgpt-down-right-now-openai-provides-information-on-the-status-and-meaning-of-unable-to-load-conversation/?utm_source=rss&utm_medium=rss&utm_campaign=is-chatgpt-down-right-now-openai-provides-information-on-the-status-and-meaning-of-unable-to-load-conversation",
+   "date": "2026-11-30T20:53:17+00:00",
+   "summary": "Is ChatGPT down right now? OpenAI confirms a partial outage as Google searches for \"Unable to load conversation\" and ChatGPT errors surge",
+   "image": "https://files.merca20.com/uploads/2026/11/OPENAI-GEMINI.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T21:52:53.207023+00:00",
+   "topics": []
+  },
   {
    "title": "The College Board says SAT test taker data was breached with help from AI",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
@@ -176,8 +220,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-11-30T20:45:15.054609+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-30T20:45:15.054609+00:00",
    "topics": []
   },
   {
@@ -203,8 +247,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-11-30T20:45:15.054609+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-30T20:45:15.054609+00:00",
    "topics": [
     "seo",
     "publicidad"
@@ -527,6 +571,19 @@
    "topics": []
   },
   {
+   "title": "L’Oréal Paris liquida en 101 pesos su sérum hidratante y antiedad para mayores de 25 años: con ácido hialurónico",
+   "link": "https://www.merca20.com/loreal-paris-liquida-en-101-pesos-su-serum-hidratante-y-antiedad-para-mayores-de-25-anos-con-acido-hialuronico/?utm_source=rss&utm_medium=rss&utm_campaign=loreal-paris-liquida-en-101-pesos-su-serum-hidratante-y-antiedad-para-mayores-de-25-anos-con-acido-hialuronico",
+   "date": "2026-11-30T17:43:31+00:00",
+   "summary": "El sérum Revitalift de L’Oréal Paris con 1.5% de ácido hialurónico puro tiene 72% de descuento en Mercado Libre y cuesta 101.50 pesos",
+   "image": "https://files.merca20.com/uploads/2026/11/loreal-CORTESIA-4.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T21:52:53.207023+00:00",
+   "topics": []
+  },
+  {
    "title": "Star Wars: Starfighter lanza su primer tráiler, ¿cuándo se estrena?",
    "link": "https://www.merca20.com/star-wars-starfighter-lanza-su-primer-trailer-cuando-se-estrena/?utm_source=rss&utm_medium=rss&utm_campaign=star-wars-starfighter-lanza-su-primer-trailer-cuando-se-estrena",
    "date": "2026-11-30T17:41:08+00:00",
@@ -686,7 +743,7 @@
    "date": "2026-11-30T17:00:00+00:00",
    "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -736,6 +793,22 @@
    "og_tried": true,
    "first_seen": "2026-11-30T17:05:25.692666+00:00",
    "topics": []
+  },
+  {
+   "title": "Monday, Nov. 23 Daily Cable News Ratings: CNN Takes Primetime Demo",
+   "link": "https://www.adweek.com/tvnewser/monday-nov-23-daily-cable-news-ratings/",
+   "date": "2026-11-30T16:26:57+00:00",
+   "summary": "Fox News remained the No. 1 network in total viewers.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/09/Overnight-Ratings-Mon-e1791240687917.jpg?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-11-30T21:52:53.207023+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
   },
   {
    "title": "En Japón hay un tren amarillo que circula cada diez días y nunca lleva pasajeros: es el encargado de que su sistema ferroviario funcione",
@@ -12703,75 +12776,6 @@
    "topics": [
     "ecommerce"
    ]
-  },
-  {
-   "title": "En silencio, Ryanair ha modificado las normas para los pasajeros que no reservan asiento antes del vuelo",
-   "link": "https://www.xataka.com/movilidad/silencio-ryanair-ha-modificado-normas-para-pasajeros-que-no-reservan-asiento-antes-vuelo",
-   "date": "2026-11-25T10:31:02+00:00",
-   "summary": "En el negocio de los vuelos de bajo coste, pequeños cambios en las condiciones de viaje pueden tener enormes consecuencias. Ryanair, la mayor aerolínea europea por número de pasajeros, acaba de introducir uno de esos cambios sin apenas hacer ruido. Y afecta directamente a…",
-   "image": "https://i.blogs.es/de3308/ryanair_737_max_8200_departing_man/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-25T11:57:12.233775+00:00",
-   "topics": []
-  },
-  {
-   "title": "Nike, Zara o Adidas, las marcas que más conectan con la Gen Z",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/nike-zara-adidas-marcas-mas-conectan-gen-z",
-   "date": "2026-11-25T10:30:59+00:00",
-   "summary": "Nike, Zara y Adidas lideran las marcas que más conectan con la Generación Z en España, según el último estudio de IAB Spain y Mazinn.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/Marcas-que-mas-conectan-Gen-Z.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-25T11:57:12.233775+00:00",
-   "topics": []
-  },
-  {
-   "title": "China ya tiene fecha para sacar agua y oxígeno de la Luna: 2030",
-   "link": "https://www.xataka.com/espacio/china-tiene-fecha-para-sacar-agua-oxigeno-luna-2030",
-   "date": "2026-11-25T10:30:10+00:00",
-   "summary": "Aunque la NASA está haciendo mucho más ruido en lo referente a su carrera particular hacia la Luna, China también está en la lid, pisándole los talones. La agencia espacial estadounidense espera volver a pisar la Luna en 2028, con su misión Artemis IV. China es más cautelosa y…",
-   "image": "https://i.blogs.es/ad86c9/recursos-lunares/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-25T11:57:12.233775+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Albert Einstein sobre la pedagogía y educación: “La sobrecarga conduce a la superficialidad. La enseñanza debe ser tal que lo que se ofrece se perciba como un valioso regalo y no como una obligación pesada”",
-   "link": "https://www.merca20.com/albert-einstein-sobre-la-pedagogia-y-educacion-la-sobrecarga-conduce-a-la-superficialidad-la-ensenanza-debe-ser-tal-que-lo-que-se-ofrece-se-perciba-como-un-valioso-regalo-y-no-como-una-obligacion/?utm_source=rss&utm_medium=rss&utm_campaign=albert-einstein-sobre-la-pedagogia-y-educacion-la-sobrecarga-conduce-a-la-superficialidad-la-ensenanza-debe-ser-tal-que-lo-que-se-ofrece-se-perciba-como-un-valioso-regalo-y-no-como-una-obligacion",
-   "date": "2026-11-25T10:21:09+00:00",
-   "summary": "Albert Einstein, físico de origen alemán y ganador del Premio Nobel de Física, defendió una educación capaz de despertar la curiosidad",
-   "image": "https://files.merca20.com/uploads/2026/11/fotoarte-de-albert-einstein-generado-con-gemini-1.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-25T10:32:32.718091+00:00",
-   "topics": []
-  },
-  {
-   "title": "Las cinco tendencias de diseño que marcarán el 2027: más creatividad, autenticidad y fantasía",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/cinco-tendencias-diseno-marcaran-2027-creatividad-autenticidad-fantasia",
-   "date": "2026-11-25T10:19:24+00:00",
-   "summary": "El informe anual de Canva detecta un cambio hacia propuestas visuales más personales y alejadas de la uniformidad.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/TENDENCIAS-DISENOS-2027-CANVA.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-25T11:57:12.233775+00:00",
-   "topics": []
   }
  ]
 }
