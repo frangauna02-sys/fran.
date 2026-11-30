@@ -10,6 +10,12 @@
 <meta property="og:title" content="Norte Estudio · Estrategia y campañas para marcas y eventos">
 <meta property="og:description" content="Marketing digital y presencial para marcas, negocios y eventos. Cipolletti, Neuquén y el Alto Valle.">
 <meta property="og:type" content="website">
+<!-- Imagen para compartir: cuando haya dominio, cambiá la ruta por la dirección completa (por ejemplo https://norteestudio.com.ar/marca/compartir.jpg), que es lo que piden WhatsApp y las redes. -->
+<meta property="og:image" content="marca/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Norte Estudio: estrategia y campañas para marcas y eventos, digital y presencial.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600&display=swap" rel="stylesheet">
@@ -298,16 +304,14 @@
     <div class="ej-cab">
       <div>
         <span class="sello">Ejemplo ilustrativo</span>
-        <h2>Una jornada empresarial, de la planificación al informe</h2>
-        <p>Así se vería el trabajo para una jornada de un día. El evento y los datos son ficticios: sirven para mostrar qué recibirías.</p>
+        <h2>Así se ve el trabajo, de la planificación al informe</h2>
+        <p>Dos proyectos ficticios, uno de evento y otro de marca, para que veas qué recibirías. Los nombres y los datos son inventados.</p>
+        <div class="ej-elegir" role="group" aria-label="Elegí un ejemplo">
+          <button type="button" class="ej-opcion" data-ejemplo="jornada" aria-pressed="true"><span>Evento</span><strong>Jornada empresarial</strong></button>
+          <button type="button" class="ej-opcion" data-ejemplo="apertura" aria-pressed="false"><span>Marca</span><strong>Apertura de un local</strong></button>
+        </div>
       </div>
-      <dl class="ficha">
-        <div><dt>Evento</dt><dd>Jornada empresarial de un día</dd></div>
-        <div><dt>Lugar</dt><dd>Neuquén capital</dd></div>
-        <div><dt>Público</dt><dd>Dueños y gerentes de pymes</dd></div>
-        <div><dt>Cupos</dt><dd>250, con inscripción previa</dd></div>
-        <div><dt>Convocatoria</dt><dd>6 semanas</dd></div>
-      </dl>
+      <dl class="ficha" aria-live="polite"></dl>
     </div>
 
     <div class="vistas-tabs" role="tablist" aria-label="Vistas del ejemplo">
@@ -321,8 +325,8 @@
       <!-- Vista 1: calendario -->
       <div class="vista hoja" id="vista-cal" role="tabpanel" aria-labelledby="tab-cal" tabindex="0">
         <div class="hoja-cab">
-          <h3>Calendario de convocatoria</h3>
-          <p>Seis semanas por canal, con lo que hacemos y lo que medimos en cada etapa. Elegí una acción para ver el detalle.</p>
+          <h3 data-ej="calTitulo"></h3>
+          <p data-ej="calTexto"></p>
         </div>
         <div class="cal-grid" style="--semanas:8"></div>
         <div class="cal-lista"></div>
@@ -333,7 +337,7 @@
       <div class="vista hoja" id="vista-pieza" role="tabpanel" aria-labelledby="tab-pieza" tabindex="0" hidden>
         <div class="hoja-cab">
           <h3>Pieza de campaña</h3>
-          <p>Un anuncio de inscripción y las decisiones detrás de cada parte. Pasá el cursor o tocá cada punto para verlo en la pieza.</p>
+          <p data-ej="piezaTexto"></p>
         </div>
         <div class="pieza-layout">
           <div class="pieza-escenario">
@@ -347,19 +351,19 @@
                 <path d="M78 6 84 22 78 19 72 22Z" fill="#6CC4F5"/>
               </svg>
               <div class="pz-in">
-              <span class="pz-zona pz-publico" data-zona="publico">Para dueños y gerentes de pymes del Alto Valle</span>
-              <p class="pz-zona pz-titulo" data-zona="mensaje">Un día para hacer negocios con quienes deciden en la región</p>
-              <p class="pz-zona pz-datos" data-zona="datos"><span>Jueves 15 de abril, Neuquén</span><span>250 cupos con inscripción previa</span></p>
-              <span class="pz-zona pz-cta" data-zona="accion">Inscribite</span>
-              <span class="pz-pie">Jornada Empresarial · Pieza de ejemplo</span>
+              <span class="pz-zona pz-publico" data-zona="publico" data-ej="pzPublico"></span>
+              <p class="pz-zona pz-titulo" data-zona="mensaje" data-ej="pzTitulo"></p>
+              <p class="pz-zona pz-datos" data-zona="datos"><span data-ej="pzDato1"></span><span data-ej="pzDato2"></span></p>
+              <span class="pz-zona pz-cta" data-zona="accion" data-ej="pzCta"></span>
+              <span class="pz-pie" data-ej="pzPie"></span>
               </div>
             </div>
           </div>
           <ul class="notas" role="list">
-            <li><button type="button" class="nota" data-zona="publico"><strong>Público</strong><span>Dueños y gerentes de pymes de Neuquén y el Alto Valle. Los anuncios se segmentan por cargo, rubro y localidad.</span></button></li>
-            <li><button type="button" class="nota" data-zona="mensaje"><strong>Mensaje</strong><span>Un beneficio concreto en una frase: hacer negocios con quienes deciden. Sin jerga.</span></button></li>
-            <li><button type="button" class="nota" data-zona="datos"><strong>Datos clave</strong><span>Fecha, lugar y cupos a la vista, para decidir sin buscar más información.</span></button></li>
-            <li><button type="button" class="nota" data-zona="accion"><strong>Llamado a la acción</strong><span>Un solo verbo que lleva a la página de inscripción. Medimos clics e inscripciones de cada pieza.</span></button></li>
+            <li><button type="button" class="nota" data-zona="publico"><strong>Público</strong><span></span></button></li>
+            <li><button type="button" class="nota" data-zona="mensaje"><strong>Mensaje</strong><span></span></button></li>
+            <li><button type="button" class="nota" data-zona="datos"><strong>Datos clave</strong><span></span></button></li>
+            <li><button type="button" class="nota" data-zona="accion"><strong>Llamado a la acción</strong><span></span></button></li>
           </ul>
         </div>
       </div>
@@ -370,30 +374,21 @@
           <h3>Informe de medición</h3>
           <p>Elaborado por Event Intelligence. Datos ficticios con fines ilustrativos.</p>
         </div>
-        <div class="kpis">
-          <div class="kpi"><span class="kpi-t">Inscripciones</span><strong>231</strong><span>92% de los 250 cupos</span></div>
-          <div class="kpi"><span class="kpi-t">Asistencia</span><strong>184</strong><span>80% de los inscriptos</span></div>
-          <div class="kpi"><span class="kpi-t">Con pauta activa</span><strong>129</strong><span>56% de las inscripciones</span></div>
-          <div class="kpi"><span class="kpi-t">Satisfacción</span><strong>4,5<small> / 5</small></strong><span>Encuesta posterior, 96 respuestas</span></div>
-        </div>
+        <div class="kpis"></div>
         <div class="inf-cuerpo">
           <figure class="inf-bloque">
-            <figcaption>Las inscripciones se aceleraron mientras corrió la pauta</figcaption>
-            <p class="inf-sub">Inscripciones acumuladas por semana, sobre 250 cupos</p>
-            <div class="graf"><svg role="img" aria-label="Inscripciones acumuladas: 18, 40, 78, 125, 169, 203 y 231 sobre 250 cupos."></svg><div class="graf-tip" hidden></div></div>
+            <figcaption data-ej="grafTitulo"></figcaption>
+            <p class="inf-sub" data-ej="grafSub"></p>
+            <div class="graf"><svg role="img"></svg><div class="graf-tip" hidden></div></div>
           </figure>
           <div class="inf-lado">
             <figure class="inf-bloque">
-              <figcaption>El email a la base propia aportó más de un tercio de las inscripciones</figcaption>
+              <figcaption data-ej="canTitulo"></figcaption>
               <div class="canales"></div>
             </figure>
             <div class="inf-bloque">
-              <h4>Para la próxima edición</h4>
-              <ul class="aprendizajes">
-                <li>Abrir con la base propia: aportó 82 inscripciones.</li>
-                <li>Sostener la pauta hasta la semana previa: al terminar, las inscripciones semanales bajaron de 44 a 34.</li>
-                <li>Repetir el recordatorio con datos logísticos: asistió el 80% de los inscriptos.</li>
-              </ul>
+              <h4 data-ej="aprTitulo"></h4>
+              <ul class="aprendizajes"></ul>
             </div>
           </div>
         </div>
@@ -402,12 +397,12 @@
 
     <div class="ej-cierre">
       <div>
-        <h3>¿Tenés una jornada en agenda?</h3>
-        <p>Este recorrido corresponde a Event Business 360°: planificación, campaña e informe.</p>
+        <h3 data-ej="cierreTitulo"></h3>
+        <p data-ej="cierreTexto"></p>
       </div>
       <a class="btn btn-primary" href="#propuesta" data-consultar="360" data-impulsar="evento" data-evento="Jornada empresarial" data-magnetic>Consultar por este servicio <svg class="flecha" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
-    <p class="ej-otro">¿Tu proyecto no es un evento? El mismo método sirve para una marca, un negocio o un lanzamiento, en digital y en presencial. <a href="#propuesta" data-impulsar="marca">Consultar por una marca o negocio</a></p>
+    <p class="ej-otro"><span data-ej="otroTexto"></span> <button type="button" class="ej-cambiar"></button></p>
   </div>
 </section>
 
