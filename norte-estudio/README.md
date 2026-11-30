@@ -23,6 +23,28 @@ Después abrí <http://localhost:8000>.
 
 Cada sección responde al cursor con un movimiento sutil y al toque en el celular. Con «reducir movimiento» activado en el sistema, los movimientos se desactivan.
 
+## Marca
+
+El logo es una brújula: **un mismo norte, dos formas de llegar**.
+
+- **Mitad continua (izquierda): presencial.** Una línea sólida, como lo que se toca: activaciones, stands, experiencias.
+- **Mitad en puntos (derecha): digital.** Píxeles y datos: redes, anuncios, email. Cada punto se mide.
+- **La aguja: el objetivo.** Sus dos mitades, presencial y digital, apuntan al mismo norte.
+
+La mitad presencial queda a la izquierda y la digital a la derecha, igual que en la brújula del hero.
+
+Archivos en `marca/`:
+
+| Archivo | Uso |
+| --- | --- |
+| `logo.svg` | Logo completo sobre fondos claros |
+| `logo-negativo.svg` | Logo completo sobre azul tinta |
+| `isotipo.svg` / `isotipo-negativo.svg` | Solo la brújula (avatar de redes, sellos) |
+| `favicon.svg` | Ícono de la pestaña del navegador |
+| `presentacion.png` | Lámina que explica el concepto |
+
+Los textos del logo están convertidos a curvas (Inter Tight 600 para «Norte» y 400 para «Estudio»), así que se ven igual sin tener la fuente instalada.
+
 ## Canal de recepción (pendiente)
 
 El formulario **no envía nada** mientras el atributo `data-canal` del `<form id="form-propuesta">` (en `index.html`) esté vacío. En ese caso:
