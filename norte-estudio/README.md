@@ -50,6 +50,30 @@ Archivos en `marca/`:
 
 Los textos del logo están convertidos a curvas (Inter Tight 600 para «Norte» y 400 para «Estudio»), así que se ven igual sin tener la fuente instalada.
 
+## Publicación: norteestudiomkt.com
+
+El dominio se registra en Cloudflare y la página se publica con Cloudflare Pages, directo desde la carpeta `norte-estudio/` de este repositorio. No hay paso de compilación.
+
+Configuración del proyecto en Cloudflare Pages:
+
+| Opción | Valor |
+| --- | --- |
+| Repositorio | `frangauna02-sys/fran.` |
+| Rama de producción | la rama donde está esta carpeta (hoy `claude/magical-goodall-90s9f3`; pasa a `main` cuando se una) |
+| Framework | Ninguno |
+| Comando de compilación | vacío (si lo exige, `exit 0`) |
+| Directorio de salida | `norte-estudio` |
+| Rutas que disparan publicación | `norte-estudio/*` |
+| Despliegues de vista previa | Ninguno, para que las actualizaciones de noticias de `main` no gasten publicaciones |
+| Dominios | `norteestudiomkt.com` y `www.norteestudiomkt.com` |
+
+Archivos para esta publicación:
+
+- `robots.txt` y `sitemap.xml`: para los buscadores.
+- `404.html`: la página que aparece si alguien entra a una dirección que no existe.
+- `_headers`: cabeceras de seguridad y caché de la carpeta `marca/`.
+- En `index.html`, la dirección canónica, la imagen para compartir y los datos estructurados ya apuntan a `https://norteestudiomkt.com/`.
+
 ## Canal de recepción: Gmail
 
 Las solicitudes llegan a un Gmail de Norte Estudio y quedan registradas en una planilla de Google Sheets. No hace falta pagar nada ni instalar otro servicio.
@@ -74,4 +98,3 @@ Cada solicitud llega como email con asunto «Solicitud de propuesta: proyecto (n
 - **Servicios**: Diagnóstico y estrategia y Campañas y convocatoria ahora hablan de marcas, negocios y eventos. Las definiciones originales eran solo para eventos.
 - **Tu tiempo** (en cada servicio): describe reuniones y validaciones, sin duraciones. Agregá horas o días si querés comprometerlos.
 - **Ejemplos ilustrativos**: los dos proyectos (la jornada del jueves 15 de abril y la apertura del sábado 6 de marzo), sus cifras y sus aprendizajes son ficticios y están marcados así en la página.
-- **Imagen para compartir**: en `index.html`, la etiqueta `og:image` usa una ruta relativa. Cuando haya dominio, cambiala por la dirección completa (por ejemplo `https://norteestudio.com.ar/marca/compartir.jpg`), que es lo que piden WhatsApp y las redes.
