@@ -684,6 +684,17 @@
     $('#aviso-canal').hidden = true;
     btnEnviar.textContent = 'Solicitar una propuesta';
     estadoTxt.textContent = 'Te respondemos al email que indiques.';
+  } else if (emailNorte) {
+    // Sin envío automático, pero con Gmail: el borrador se manda por email
+    $('#aviso-canal p').textContent = `Por ahora este formulario no envía solicitudes por sí solo. Al completarlo, prepara un borrador que podés mandar por email a ${emailNorte} con un toque.`;
+    estadoTxt.textContent = `No se envía solo: después lo mandás por email a ${emailNorte}.`;
+  }
+  if (emailNorte) {
+    // Con Gmail configurado, «Enviar por email» pasa a ser la acción principal del borrador
+    const copiar = $('#res-copiar');
+    resMail.className = 'btn btn-dark btn-s';
+    copiar.className = 'btn btn-line btn-s';
+    copiar.parentNode.insertBefore(resMail, copiar);
   }
 
   const leer = () => {
@@ -818,7 +829,8 @@
     resBorrador.value = texto;
     if (emailNorte) {
       const asunto = 'Solicitud de propuesta: ' + (leer().proyecto || 'nuevo proyecto');
-      resMail.href = `mailto:${emailNorte}?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(texto)}`;
+      // El email lleva el texto como solicitud enviada, no como borrador
+      resMail.href = `mailto:${emailNorte}?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(componer(leer(), true))}`;
     }
   }
 

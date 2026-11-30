@@ -54,7 +54,7 @@ Los textos del logo están convertidos a curvas (Inter Tight 600 para «Norte» 
 
 Las solicitudes llegan a un Gmail de Norte Estudio y quedan registradas en una planilla de Google Sheets. No hace falta pagar nada ni instalar otro servicio.
 
-**Paso 1. Crear el Gmail.** Lo crea una persona en <https://accounts.google.com/signup>. Por ejemplo `norteestudio.propuestas@gmail.com` o `hola.norteestudio@gmail.com`, según cuál esté libre.
+**Paso 1. Gmail: listo.** La cuenta es `norteestudiomkt@gmail.com`. Ya está en `data-email` del formulario, en el pie de la página y en los datos estructurados para buscadores.
 
 **Paso 2. Activar la recepción** (unos 5 minutos, con esa cuenta abierta):
 

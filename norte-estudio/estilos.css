@@ -497,6 +497,9 @@ section[id] { scroll-margin-top: calc(var(--top-h) + env(safe-area-inset-top, 0p
 .pie nav { display: grid; gap: 8px; align-content: start; }
 .pie nav a { text-decoration: none; justify-self: start; background: linear-gradient(var(--celeste), var(--celeste)) left bottom / 0 1px no-repeat; transition: color .25s, background-size .35s var(--ease); }
 .pie nav a:hover { color: #fff; background-size: 100% 1px; }
+.pie-contacto { margin-bottom: 4px; }
+.pie-contacto a { color: #fff; text-decoration: none; background: linear-gradient(var(--celeste), var(--celeste)) left bottom / 100% 1px no-repeat; padding-bottom: 2px; overflow-wrap: anywhere; }
+.pie-contacto a:hover { color: var(--celeste); }
 .pie-legal { margin-top: 36px; font-size: 13px; }
 @media (max-width: 760px) { .pie-grid { grid-template-columns: minmax(0, 1fr); } }
 
