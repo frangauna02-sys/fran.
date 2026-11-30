@@ -669,6 +669,8 @@
   /* ---------- 6. Solicitar una propuesta ---------- */
   const form = $('#form-propuesta');
   const canal = (form.dataset.canal || '').trim();
+  const emailNorte = (form.dataset.email || '').trim();
+  const resMail = $('#res-mail');
   const btnEnviar = $('#f-enviar');
   const estadoTxt = $('#f-estado-txt');
   const res = $('#resultado');
@@ -696,12 +698,12 @@
       email: (d.email || '').trim(), telefono: (d.telefono || '').trim()
     };
   };
-  const componer = d => {
+  const componer = (d, enviada) => {
     const v = x => x || 'Sin completar';
     const hoy = new Date().toLocaleDateString('es-AR', { day: '2-digit', month: '2-digit', year: 'numeric' });
     return [
       'Solicitud de propuesta para Norte Estudio',
-      `Borrador preparado el ${hoy}. Todavía no se envió.`,
+      enviada ? `Enviada desde la web el ${hoy}.` : `Borrador preparado el ${hoy}. Todavía no se envió.`,
       '',
       'PROYECTO',
       `Qué quiere impulsar: ${v(d.impulsar)}`,
@@ -727,6 +729,7 @@
     try {
       const d = {};
       for (const [k, val] of new FormData(form)) {
+        if (k === 'sitio_web') continue;
         if (k === 'formas') (d[k] = d[k] || []).push(val); else d[k] = val;
       }
       localStorage.setItem(CLAVE, JSON.stringify(d));
@@ -788,27 +791,41 @@
     $('.res-label', res).hidden = !borrador;
     resBorrador.hidden = !borrador;
     $('.res-acciones', res).hidden = !borrador;
+    resMail.hidden = !(borrador && emailNorte);
     if (tipo === 'pendiente') {
       resSello.textContent = 'Borrador · No enviado';
       resTitulo.textContent = 'Tu solicitud quedó como borrador';
-      resTexto.textContent = 'Todavía no habilitamos el canal de recepción, así que esta solicitud no se envió a Norte Estudio. Copiá el texto o descargalo para no perderlo.' + (guardado ? ' También queda guardado en este navegador.' : '');
+      resTexto.textContent = (emailNorte
+        ? `Todavía no habilitamos el envío automático, así que esta solicitud no se envió. Mandala con «Enviar por email» a ${emailNorte}, o copiá el texto para no perderlo.`
+        : 'Todavía no habilitamos el canal de recepción, así que esta solicitud no se envió a Norte Estudio. Copiá el texto o descargalo para no perderlo.') +
+        (guardado ? ' También queda guardado en este navegador.' : '');
     } else if (tipo === 'error') {
       resSello.textContent = 'Borrador · No enviado';
       resTitulo.textContent = 'No pudimos enviar tu solicitud';
-      resTexto.textContent = 'Falló la conexión con el canal de recepción, así que la solicitud no llegó. Preparamos un borrador con tus datos para que no se pierdan.';
+      resTexto.textContent = 'Falló la conexión con el canal de recepción, así que la solicitud no llegó. Preparamos un borrador con tus datos para que no se pierdan.' +
+        (emailNorte ? ` También podés mandarlo con «Enviar por email» a ${emailNorte}.` : '');
     } else {
       resSello.textContent = 'Enviada';
       resTitulo.textContent = 'Recibimos tu solicitud';
       resTexto.textContent = 'Te vamos a responder al email que indicaste. — Event Intelligence';
     }
-    if (borrador) resBorrador.value = texto;
+    if (borrador) ponerBorrador(texto);
     res.scrollIntoView({ behavior: comportamiento(), block: 'nearest' });
+  }
+
+  // El borrador y el enlace «Enviar por email» se actualizan juntos
+  function ponerBorrador(texto) {
+    resBorrador.value = texto;
+    if (emailNorte) {
+      const asunto = 'Solicitud de propuesta: ' + (leer().proyecto || 'nuevo proyecto');
+      resMail.href = `mailto:${emailNorte}?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(texto)}`;
+    }
   }
 
   form.addEventListener('input', e => {
     guardar();
     if (e.target.matches('[aria-invalid="true"]') && e.target.value.trim()) marcarError(e.target, '');
-    if (modoBorrador && !res.hidden) resBorrador.value = componer(leer());
+    if (modoBorrador && !res.hidden) ponerBorrador(componer(leer()));
   });
   form.addEventListener('change', guardar);
 
@@ -823,8 +840,15 @@
     btnEnviar.disabled = true;
     btnEnviar.textContent = 'Enviando…';
     try {
-      const r = await fetch(canal, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...datos, texto }) });
+      const cuerpo = JSON.stringify({ ...datos, texto: componer(datos, true), sitio_web: form.elements.sitio_web.value });
+      // Google Apps Script no acepta la consulta previa de CORS: se envía como texto plano.
+      const esAppsScript = /script\.google\.com/.test(canal);
+      const r = await fetch(canal, esAppsScript
+        ? { method: 'POST', body: cuerpo }
+        : { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: cuerpo });
       if (!r.ok) throw new Error('HTTP ' + r.status);
+      const respuesta = await r.json().catch(() => ({}));
+      if (respuesta.ok === false) throw new Error(respuesta.error || 'Rechazada');
       mostrarResultado('enviado');
       try { localStorage.removeItem(CLAVE); } catch (err) { /* nada */ }
     } catch (err) {
@@ -877,7 +901,7 @@
     if (a.dataset.interes && !del.value.trim()) del.value = `Me interesa: ${a.dataset.interes}.`;
     const destino = a.dataset.consultar ? sel : imp;
     guardar();
-    if (modoBorrador && !res.hidden) resBorrador.value = componer(leer());
+    if (modoBorrador && !res.hidden) ponerBorrador(componer(leer()));
     $('#propuesta').scrollIntoView({ behavior: comportamiento(), block: 'start' });
     const campo = destino.closest('.campo');
     campo.classList.remove('destello');

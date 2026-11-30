@@ -477,6 +477,7 @@ section[id] { scroll-margin-top: calc(var(--top-h) + env(safe-area-inset-top, 0p
 .form-estado-txt { font-size: 14px; color: var(--gris); }
 @media (max-width: 600px) { .form-pie .btn { width: 100%; } }
 
+.trampa { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .resultado { display: grid; gap: 10px; padding: 22px; border-radius: var(--radio-s); border: 1px solid #BFE0F6; background: var(--blanco); }
 .res-sello { justify-self: start; font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 999px; background: #FFF4D6; color: #6B4B00; border: 1px solid #F1D48A; }
 .resultado.es-enviado .res-sello { background: #E3F5EA; color: #1D5B36; border-color: #A9DABA; }

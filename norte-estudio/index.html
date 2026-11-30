@@ -437,8 +437,15 @@
       <p class="firma">Event Intelligence</p>
     </div>
 
-    <form class="form" id="form-propuesta" data-canal="" novalidate>
-      <!-- data-canal: cuando el canal comercial esté listo, poné acá la URL que recibe las solicitudes (POST con JSON). Mientras esté vacío, el formulario solo prepara un borrador. -->
+    <form class="form" id="form-propuesta" data-canal="" data-email="" novalidate>
+      <!-- data-canal: URL que recibe las solicitudes. Puede ser la aplicación web de Google Apps Script
+           (canal/recepcion-gmail.gs, termina en /exec) o un servicio que acepte JSON, como Formspree.
+           Mientras esté vacío, el formulario solo prepara un borrador.
+           data-email: el Gmail de Norte Estudio. Si está completo, el borrador ofrece «Enviar por email». -->
+      <div class="trampa" aria-hidden="true">
+        <label for="f-sitio">No completes este campo</label>
+        <input id="f-sitio" name="sitio_web" type="text" tabindex="-1" autocomplete="off">
+      </div>
       <div class="aviso-canal" id="aviso-canal">
         <strong>Canal de recepción pendiente</strong>
         <p>Por ahora este formulario no envía solicitudes. Al completarlo, prepara un borrador que podés copiar o descargar.</p>
@@ -552,6 +559,7 @@
         <textarea id="res-borrador" rows="12" readonly></textarea>
         <div class="res-acciones">
           <button type="button" class="btn btn-dark btn-s" id="res-copiar">Copiar texto</button>
+          <a class="btn btn-line btn-s" id="res-mail" href="#" hidden>Enviar por email</a>
           <button type="button" class="btn btn-line btn-s" id="res-descargar">Descargar .txt</button>
           <span class="res-aviso" id="res-aviso" aria-live="polite"></span>
         </div>
