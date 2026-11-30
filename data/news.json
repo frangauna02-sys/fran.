@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:58:59.566778+00:00",
+ "updated": "2026-11-30T17:05:25.692666+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,13 +7,18 @@
  "trends": [
   {
    "term": "google",
-   "count": 26,
-   "growth": 2.5
+   "count": 27,
+   "growth": 2.8
   },
   {
    "term": "samsung",
    "count": 10,
-   "growth": 4.8
+   "growth": 4.1
+  },
+  {
+   "term": "oferta",
+   "count": 10,
+   "growth": 5.9
   },
   {
    "term": "cyber monday",
@@ -31,24 +36,14 @@
    "growth": 2.4
   },
   {
-   "term": "china",
-   "count": 11,
-   "growth": 3.0
-  },
-  {
-   "term": "está",
-   "count": 15,
-   "growth": 2.2
-  },
-  {
-   "term": "oferta",
+   "term": "colección",
    "count": 8,
    "growth": 4.8
   },
   {
-   "term": "hoy",
-   "count": 11,
-   "growth": 2.7
+   "term": "está",
+   "count": 15,
+   "growth": 2.0
   },
   {
    "term": "black friday",
@@ -61,9 +56,24 @@
    "growth": 4.3
   },
   {
-   "term": "colección",
+   "term": "dónde",
    "count": 7,
    "growth": 4.3
+  },
+  {
+   "term": "marketing",
+   "count": 10,
+   "growth": 2.5
+  },
+  {
+   "term": "china",
+   "count": 10,
+   "growth": 2.5
+  },
+  {
+   "term": "puedes",
+   "count": 7,
+   "growth": 3.5
   },
   {
    "term": "aire",
@@ -71,14 +81,9 @@
    "growth": 4.9
   },
   {
-   "term": "marketing",
+   "term": "hoy",
    "count": 10,
    "growth": 2.3
-  },
-  {
-   "term": "dónde",
-   "count": 6,
-   "growth": 3.8
   },
   {
    "term": "search",
@@ -86,17 +91,393 @@
    "growth": 2.5
   },
   {
-   "term": "frío",
-   "count": 5,
-   "growth": 6.0
-  },
-  {
-   "term": "era",
-   "count": 6,
-   "growth": 3.1
+   "term": "apple",
+   "count": 7,
+   "growth": 2.9
   }
  ],
  "items": [
+  {
+   "title": "Este pequeño cubo tiene lo mejor de los Amazon Echo y de los Fire TV Stick, incluye Alexa y está de oferta casi a mitad de precio",
+   "link": "https://www.xataka.com/seleccion/este-pequeno-cubo-tiene-mejor-amazon-echo-fire-tv-stick-incluye-alexa-esta-oferta-casi-a-mitad-precio",
+   "date": "2026-11-30T17:00:21+00:00",
+   "summary": "Quedan pocas horas para que finalice el Cyber Monday, y con él la campaña del Black Friday que ha durado todo el mes de noviembre. Por ello, es un buen (y último) momento para aprovechar las ofertas de Amazon, como es la que tiene el Fire TV Cube, uno de los dispositivos más…",
+   "image": "https://i.blogs.es/90eac6/fire-tv-cube/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T17:05:25.692666+00:00",
+   "topics": [
+    "publicidad",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Frente Obrero ha duplicado sus votos compartiendo parte del nombre con Frente Amplio: la pregunta es si ha habido confusiones",
+   "link": "https://www.xataka.com/magnet/29n-deja-polemica-frente-amplio-frente-obrero-duda-afecto-al-resultado-urnas",
+   "date": "2026-11-30T17:00:20+00:00",
+   "summary": "Basta una lectura rápida de sus respectivos programas para comprobar las profundas diferencias ideológicas que separan a Frente Amplio (FA) y Frente Obrero (FO). El primer partido, encabezado por Ada Colau, es una coalición de 15 fuerzas de izquierda entre las que se encuentran…",
+   "image": "https://i.blogs.es/4262de/fo/1024_2000.png",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T17:05:25.692666+00:00",
+   "topics": []
+  },
+  {
+   "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+   "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+   "date": "2026-11-30T17:00:00+00:00",
+   "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2288910327.jpeg?resize=1200,800",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-11-30T17:05:25.692666+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Google AI Impressions Moved With No Clear Traffic Change In 10 Tests via @sejournal, @MattGSouthern",
+   "link": "https://www.searchenginejournal.com/google-ai-impressions-no-clear-traffic-change-searchpilot/599461/",
+   "date": "2026-11-30T16:48:02+00:00",
+   "summary": "SearchPilot found that Google AI impressions moved in 10 page tests where organic traffic showed no clear change.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/google-ai-impressions-featured-2707239729.jpg",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-11-30T17:05:25.692666+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "Google backtracks on controversial AI training policy",
+   "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+   "date": "2026-11-30T16:44:41+00:00",
+   "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+   "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-11-30T17:05:25.692666+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Here’s what you need to know about AI’s potential threat to encryption",
+   "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+   "date": "2026-11-30T16:40:30+00:00",
+   "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes…",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/encryption.jpg?resize=1200,600",
+   "source": "MIT Technology Review",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-11-30T17:05:25.692666+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "En Japón hay un tren amarillo que circula cada diez días y nunca lleva pasajeros: es el encargado de que su sistema ferroviario funcione",
+   "link": "https://www.xataka.com/movilidad/japon-hay-tren-amarillo-que-circula-cada-diez-dias-nunca-lleva-pasajeros-encargado-que-su-sistema-ferroviario-funcione",
+   "date": "2026-11-30T16:22:59+00:00",
+   "summary": "Entre los trenes en circulación más rápidos de Japón, los llamados Shinkansen, hay una línea caracterizada por su color amarillo que se desplaza por el corredor de alta velocidad más transitado del país sin pasajeros a bordo. Eso sí, no le queda mucho, pues ya tiene los días…",
+   "image": "https://i.blogs.es/dbf528/type923-t4/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T17:05:25.692666+00:00",
+   "topics": []
+  },
+  {
+   "title": "KitKat amplía su portafolio con una bebida lista para tomar inspirada en su chocolate",
+   "link": "https://www.merca20.com/kitkat-amplia-su-portafolio-con-una-bebida-lista-para-tomar-inspirada-en-su-chocolate/?utm_source=rss&utm_medium=rss&utm_campaign=kitkat-amplia-su-portafolio-con-una-bebida-lista-para-tomar-inspirada-en-su-chocolate",
+   "date": "2026-11-30T16:20:54+00:00",
+   "summary": "La propuesta conserva el logotipo y el característico color rojo de KitKat, elementos que facilitan su reconocimiento en el punto de venta.",
+   "image": "https://files.merca20.com/uploads/2026/11/KitKat-bigstock-158653598.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T17:05:25.692666+00:00",
+   "topics": []
+  },
+  {
+   "title": "MUBI lanza promoción de Black Friday 2026: fechas, requisitos y películas que puedes ver",
+   "link": "https://www.merca20.com/mubi-lanza-promocion-de-black-friday-2026-fechas-requisitos-y-peliculas-que-puedes-ver/?utm_source=rss&utm_medium=rss&utm_campaign=mubi-lanza-promocion-de-black-friday-2026-fechas-requisitos-y-peliculas-que-puedes-ver",
+   "date": "2026-11-30T16:17:21+00:00",
+   "summary": "MUBI activó una promoción para disfrutar todo su catálogo de películas, documentales y series durante un año a cambio de un precio especial.",
+   "image": "https://files.merca20.com/uploads/2026/10/bigstock-Empty-Movie-Theatre-Cinema-Ha-318290341.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T17:05:25.692666+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Elon Musk planea construir el edificio más grande del mundo: así será Terafab y busca competir con Nvidia",
+   "link": "https://www.merca20.com/elon-musk-planea-construir-el-edificio-mas-grande-del-mundo-asi-sera-terafab-y-busca-competir-con-nvidia/?utm_source=rss&utm_medium=rss&utm_campaign=elon-musk-planea-construir-el-edificio-mas-grande-del-mundo-asi-sera-terafab-y-busca-competir-con-nvidia",
+   "date": "2026-11-30T16:17:08+00:00",
+   "summary": "Elon Musk planea construir una fábrica gigante en Texas que será utilizada para almacenar semiconductores con IA para Tesla y SpaceX.",
+   "image": "https://files.merca20.com/uploads/2026/09/bigstock-June-Famous-Founder-245987011.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T17:05:25.692666+00:00",
+   "topics": []
+  },
+  {
+   "title": "¿Dónde ver Avengers: Doomsday en Infinity Vision en México? Lista con las salas de Cinépolis y Cinemex que tendrán funciones especiales",
+   "link": "https://www.merca20.com/donde-ver-avengers-doomsday-en-infinity-vision-en-mexico-lista-con-las-salas-de-cinepolis-y-cinemex-que-tendran-funciones-especiales/?utm_source=rss&utm_medium=rss&utm_campaign=donde-ver-avengers-doomsday-en-infinity-vision-en-mexico-lista-con-las-salas-de-cinepolis-y-cinemex-que-tendran-funciones-especiales",
+   "date": "2026-11-30T16:17:00+00:00",
+   "summary": "La tecnología Infinity Vision de Marvel es necesaria para ver Avengers: Doomsday en su máxima calidad de audio y video en cines.",
+   "image": "https://files.merca20.com/uploads/2026/04/bigstock-Moscow-Russia-March-240917248-scaled.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T17:05:25.692666+00:00",
+   "topics": []
+  },
+  {
+   "title": "DAZN deja a mitad de precio por primera vez en la historia su Plan Fútbol: podrás ver el Barcelona-Atlético de Madrid y más partidos",
+   "link": "https://www.xataka.com/seleccion/dazn-deja-a-mitad-precio-primera-vez-historia-su-plan-futbol-podras-ver-barcelona-atletico-madrid-partidos",
+   "date": "2026-11-30T16:16:20+00:00",
+   "summary": "Sabemos que el Black Friday ya pasó, pero hoy es el Cyber Monday. Tenemos una última ventana para aprovechar varios descuentos o promociones, incluyendo algunas plataformas de streaming. Una de las más destacadas que sigue disponible la tiene DAZN, que ha rebajado por primera…",
+   "image": "https://i.blogs.es/bfc357/dazn-black-friday/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T17:05:25.692666+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+   "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+   "date": "2026-11-30T16:15:45+00:00",
+   "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2303769281.jpg?resize=1200,800",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-11-30T17:05:25.692666+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Steps supera a KPop Demon Hunters durante su estreno en Netflix: ¿será nominada a los Premios Óscar 2027?",
+   "link": "https://www.merca20.com/steps-supera-a-kpop-demon-hunters-durante-su-estreno-en-netflix-sera-nominada-a-los-premios-oscar-2027/?utm_source=rss&utm_medium=rss&utm_campaign=steps-supera-a-kpop-demon-hunters-durante-su-estreno-en-netflix-sera-nominada-a-los-premios-oscar-2027",
+   "date": "2026-11-30T16:14:49+00:00",
+   "summary": "Steps superó por más de dos millones el total de visualizaciones que logró KPop Demon Hunters durante su primera semana en Netflix.",
+   "image": "https://files.merca20.com/uploads/2026/09/bigstock-Sankt-petersburg-Russia-Febr-227801113.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T17:05:25.692666+00:00",
+   "topics": []
+  },
+  {
+   "title": "WhatsApp busca competir con Holafly: anuncia el lanzamiento de su propia eSIM para viajeros",
+   "link": "https://www.merca20.com/whatsapp-busca-competir-con-holafly-anuncia-el-lanzamiento-de-su-propia-esim-para-viajeros/?utm_source=rss&utm_medium=rss&utm_campaign=whatsapp-busca-competir-con-holafly-anuncia-el-lanzamiento-de-su-propia-esim-para-viajeros",
+   "date": "2026-11-30T16:14:39+00:00",
+   "summary": "WhatsApp anunció el lanzamiento de Travel eSIM para convertirse en una alternativa para gestionar la conectividad móvil durante los viajes.",
+   "image": "https://files.merca20.com/uploads/2025/10/bigstock-223521637.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T17:05:25.692666+00:00",
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "Paramount+ lanza promoción por el Black Friday 2026: ofrece hasta 75% de descuento en la suscripción mensual",
+   "link": "https://www.merca20.com/paramount-lanza-promocion-por-el-black-friday-2026-ofrece-hasta-75-de-descuento-en-la-suscripcion-mensual/?utm_source=rss&utm_medium=rss&utm_campaign=paramount-lanza-promocion-por-el-black-friday-2026-ofrece-hasta-75-de-descuento-en-la-suscripcion-mensual",
+   "date": "2026-11-30T16:14:30+00:00",
+   "summary": "Paramount+ anunció una de las mayores promociones del Black Friday 2026 para disfrutar de producciones como Yellowstone, Tulsa King y South Park.",
+   "image": "https://files.merca20.com/uploads/2025/12/bigstock-Man-Watching-Tv-Or-Streaming-M-226408240.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T17:05:25.692666+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Samay Raina supera a MrBeast: es la primera persona del mundo en conseguir un millón de miembros de pago en YouTube",
+   "link": "https://www.merca20.com/samay-raina-supera-a-mrbeast-es-la-primera-persona-del-mundo-en-conseguir-un-millon-de-miembros-de-pago-en-youtube/?utm_source=rss&utm_medium=rss&utm_campaign=samay-raina-supera-a-mrbeast-es-la-primera-persona-del-mundo-en-conseguir-un-millon-de-miembros-de-pago-en-youtube",
+   "date": "2026-11-30T16:14:19+00:00",
+   "summary": "Samay Raina se convirtió en el primer creador de contenido con más de un millón de miembros de pago dentro de YouTube.",
+   "image": "https://files.merca20.com/uploads/2026/10/bigstock-220456099.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T17:05:25.692666+00:00",
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "Dunesday: ¿el nuevo Barbenheimer que podría conquistar las salas de cine en 2026?",
+   "link": "https://www.merca20.com/dunesday-el-nuevo-barbenheimer-que-podria-conquistar-las-salas-de-cine-en-2026/?utm_source=rss&utm_medium=rss&utm_campaign=dunesday-el-nuevo-barbenheimer-que-podria-conquistar-las-salas-de-cine-en-2026",
+   "date": "2026-11-30T16:14:09+00:00",
+   "summary": "El fenómeno Dunesday fue acuñado porque las películas Avengers: Doomsday y Dune: Part Three se estrenan en cines el mismo día.",
+   "image": "https://files.merca20.com/uploads/2026/10/bigstock-Empty-Movie-Theatre-Cinema-Ha-318290341.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T17:05:25.692666+00:00",
+   "topics": []
+  },
+  {
+   "title": "De Nike a Visa: así han conquistado las marcas el negocio de la publicidad dentro de los videojuegos",
+   "link": "https://www.merca20.com/de-nike-a-visa-asi-han-conquistado-las-marcas-el-negocio-de-la-publicidad-dentro-de-los-videojuegos/?utm_source=rss&utm_medium=rss&utm_campaign=de-nike-a-visa-asi-han-conquistado-las-marcas-el-negocio-de-la-publicidad-dentro-de-los-videojuegos",
+   "date": "2026-11-30T16:14:00+00:00",
+   "summary": "La publicidad siempre se transforma y como parte de su constante evolución ha encontrado en los videojuegos a un nuevo aliado.",
+   "image": "https://files.merca20.com/uploads/2025/08/bigstock-Vilnius-Lithuania-March-287113141.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T17:05:25.692666+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "De The Rolling Stones a Daft Punk: la música que protagoniza los comerciales de navidad en 2026",
+   "link": "https://www.merca20.com/de-the-rolling-stones-a-daft-punk-la-musica-que-protagoniza-los-comerciales-de-navidad-en-2026/?utm_source=rss&utm_medium=rss&utm_campaign=de-the-rolling-stones-a-daft-punk-la-musica-que-protagoniza-los-comerciales-de-navidad-en-2026",
+   "date": "2026-11-30T16:13:51+00:00",
+   "summary": "Los comerciales de navidad ayudan a las marcas a posicionar sus productos y para lograr mejores resultados pueden recurrir a la música.",
+   "image": "https://files.merca20.com/uploads/2026/11/Merry-Christmas-Foto-de-bigstock-442265957.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T17:05:25.692666+00:00",
+   "topics": []
+  },
+  {
+   "title": "TikTok Shop, Facebook e Instagram: cuando las redes sociales se convierten en aliadas del e-commerce",
+   "link": "https://www.merca20.com/tiktok-shop-facebook-e-instagram-cuando-las-redes-sociales-se-convierten-en-aliadas-del-e-commerce/?utm_source=rss&utm_medium=rss&utm_campaign=tiktok-shop-facebook-e-instagram-cuando-las-redes-sociales-se-convierten-en-aliadas-del-e-commerce",
+   "date": "2026-11-30T16:13:43+00:00",
+   "summary": "TikTok Shop está disponible en México desde hace poco más de un año y desde entonces ha impulsado el social commerce.",
+   "image": "https://files.merca20.com/uploads/2026/01/bigstock-Child-Holding-Smartphone-With-456403987.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T17:05:25.692666+00:00",
+   "topics": [
+    "redes",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Apple lanza una colección especial en rojo para conmemorar el Día Mundial del Sida: así lucen",
+   "link": "https://www.merca20.com/apple-lanza-una-coleccion-especial-en-rojo-para-conmemorar-el-dia-mundial-del-sida-asi-lucen/?utm_source=rss&utm_medium=rss&utm_campaign=apple-lanza-una-coleccion-especial-en-rojo-para-conmemorar-el-dia-mundial-del-sida-asi-lucen",
+   "date": "2026-11-30T16:10:44+00:00",
+   "summary": "La estrategia de Apple también puede analizarse a partir de la investigación sobre marketing vinculado con causas sociales.",
+   "image": "https://files.merca20.com/uploads/2026/11/bigstock-Iphone-RED-338738863.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T17:05:25.692666+00:00",
+   "topics": []
+  },
+  {
+   "title": "3D Printing in OPEN SPACE?!",
+   "link": "https://www.youtube.com/shorts/7URsZ4F9BNs",
+   "date": "2026-11-30T16:02:33+00:00",
+   "summary": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Instagram: https://instagram.com/mr.eflow 🧵 Threads:…",
+   "image": "https://www.youtube.com/v/7URsZ4F9BNs?version=3",
+   "source": "Matt Wolfe (YouTube)",
+   "category": "ia",
+   "lang": "en",
+   "type": "video",
+   "first_seen": "2026-11-30T17:05:25.692666+00:00",
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
+   "link": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
+   "date": "2026-11-30T16:02:00+00:00",
+   "summary": "Your weekly listens from How I AI, part of the Lenny's Podcast Network",
+   "image": "https://substack-post-media.s3.amazonaws.com/public/images/5081832f-5e04-4e23-a876-8746092837ea_1456x1048.png",
+   "source": "Lenny's Newsletter",
+   "category": "marketing",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-11-30T17:05:25.692666+00:00",
+   "topics": []
+  },
+  {
+   "title": "Ser noctámbulo en un mundo de madrugadores pasa factura: los \"búhos\" tienen un 70% más de riesgo de acabar con una pensión de incapacidad",
+   "link": "https://www.xataka.com/medicina-y-salud/ser-noctambulo-mundo-madrugadores-pasa-factura-buhos-tienen-70-riesgo-acabar-pension-incapacidad",
+   "date": "2026-11-30T16:00:22+00:00",
+   "summary": "Hay gente que vive a contracorriente del reloj biológico y decide irse a dormir cuando otros están levantándose para ir a trabajar. Esto es tener un cronotipo vespertino, que son los llamados \"búhos\" puesto que tienen un pico de energía tarde y, por tanto, necesitan acostarse y…",
+   "image": "https://i.blogs.es/0d4e28/sueno-en-el-trabajo/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T17:05:25.692666+00:00",
+   "topics": []
+  },
+  {
+   "title": "Esta tele es enorme, pero su precio no. Nueva oferta en la Samsung QLED con Alexa y pantalla de 75 pulgadas",
+   "link": "https://www.xataka.com/seleccion/esta-tele-enorme-su-precio-no-nueva-oferta-samsung-qled-alexa-pantalla-75-pulgadas",
+   "date": "2026-11-30T16:00:21+00:00",
+   "summary": "Si has esperado al Black Friday para comprar un televisor para el salón y no llegaste a encontrar ningún modelo que te gustase, durante el Cyber Monday hay bastantes ofertas. Un buen ejemplo lo tenemos en el Samsung Q8F, un televisor enorme que ahora ha bajado hasta los 699…",
+   "image": "https://i.blogs.es/ce6928/samsung-q8f/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T17:05:25.692666+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+   "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+   "date": "2026-11-30T15:59:45+00:00",
+   "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/12/amodei-at-dealbook-2025.png?resize=1200,675",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-11-30T17:05:25.692666+00:00",
+   "og_tried": true,
+   "topics": []
+  },
   {
    "title": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
    "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
@@ -107,8 +488,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-11-30T15:58:59.566778+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-30T15:58:59.566778+00:00",
    "topics": []
   },
   {
@@ -121,8 +502,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-11-30T15:58:59.566778+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-30T15:58:59.566778+00:00",
    "topics": []
   },
   {
@@ -184,6 +565,19 @@
     "publicidad",
     "ecommerce"
    ]
+  },
+  {
+   "title": "Piden a adultos mayores que acudan a los módulos del Bienestar a realizar este trámite antes de que concluya 2026",
+   "link": "https://www.merca20.com/piden-a-adultos-mayores-que-acudan-a-los-modulos-del-bienestar-a-realizar-este-tramite-antes-de-que-concluya-2026/?utm_source=rss&utm_medium=rss&utm_campaign=piden-a-adultos-mayores-que-acudan-a-los-modulos-del-bienestar-a-realizar-este-tramite-antes-de-que-concluya-2026",
+   "date": "2026-11-30T15:20:58+00:00",
+   "summary": "La Secretaría del Bienestar hizo un llamado a los adultos mayores y a las personas con discapacidad para que acudan a los Módulos del Bienestar",
+   "image": "https://files.merca20.com/uploads/2026/11/CORTESIA-SCRIA-BIENESTAR-ADULTOS-MAYORES-SERVICIO-UNIVERSAL-SALUD-CREDENCIAL.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T17:05:25.692666+00:00",
+   "topics": []
   },
   {
    "title": "Rebranding en la era de la IA: cómo evolucionar sin perder lo que hace única a una marca",
@@ -253,8 +647,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-11-30T15:58:59.566778+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-30T15:58:59.566778+00:00",
    "topics": []
   },
   {
@@ -293,8 +687,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-11-30T15:58:59.566778+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-30T15:58:59.566778+00:00",
    "topics": [
     "seo"
    ]
@@ -338,8 +732,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-11-30T15:58:59.566778+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-30T15:58:59.566778+00:00",
    "topics": [
     "seo"
    ]
@@ -395,8 +789,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-11-30T15:58:59.566778+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-30T15:58:59.566778+00:00",
    "topics": [
     "publicidad"
    ]
@@ -625,7 +1019,7 @@
    "topics": []
   },
   {
-   "title": "Varios de los criptógrafos más destacados del mundo crean un comité de crisis para prepararse ante un posible avance de IA contra RSA",
+   "title": "Varios de los criptógrafos más destacados del mundo crean un comité de crisis para estar preparados ante un posible avance de IA contra RSA",
    "link": "https://www.xataka.com/seguridad/varios-criptografos-destacados-mundo-crean-comite-crisis-para-dia-que-ia-rompa-cifrado-rsa-hay-quien-dice-que-ha-pasado",
    "date": "2026-11-30T13:39:00+00:00",
    "summary": "Veintiuno de los principales criptógrafos del mundo han formado el Cryptography Incident Review Group (CIRG, por sus siglas). El objetivo de este grupo independiente es evaluar y coordinar la respuesta ante un posible avance en criptoanálisis impulsado o facilitado por la IA. De…",
@@ -1526,8 +1920,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-11-30T15:58:59.566778+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-30T15:58:59.566778+00:00",
    "topics": [
     "publicidad",
     "ecommerce"
@@ -1571,8 +1965,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-11-30T15:58:59.566778+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-30T15:58:59.566778+00:00",
    "topics": [
     "publicidad"
    ]
@@ -2430,7 +2824,7 @@
    "title": "TikTok celebrates gamers at awards event",
    "link": "https://www.socialmediatoday.com/news/tiktok-celebrates-gamers-at-awards-event/875829/",
    "date": "2026-11-29T23:23:16+00:00",
-   "summary": "The Game Awards in December will be held at the Peacock Theater in Los Angeles and be broadcast live on the TikTok app.",
+   "summary": "The Game Awards in December will be held at the Peacock Theater in Los Angeles and broadcast live on the app.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -2477,7 +2871,7 @@
    "title": "WhatsApp adds message scheduling",
    "link": "https://www.socialmediatoday.com/news/whatsapp-adds-message-scheduling/875827/",
    "date": "2026-11-29T23:00:40+00:00",
-   "summary": "Messages can now be sent at a chosen date and time.",
+   "summary": "Now, all users can plan messages to be sent at a chosen date and time.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -12407,404 +12801,6 @@
    "topics": [
     "publicidad"
    ]
-  },
-  {
-   "title": "Ted Lasso regresa para su temporada 5: Apple TV busca repetir la fórmula de fútbol, comedia y motivación",
-   "link": "https://www.merca20.com/ted-lasso-regresa-para-su-temporada-5-apple-tv-busca-repetir-la-formula-de-futbol-comedia-y-motivacion/?utm_source=rss&utm_medium=rss&utm_campaign=ted-lasso-regresa-para-su-temporada-5-apple-tv-busca-repetir-la-formula-de-futbol-comedia-y-motivacion",
-   "date": "2026-11-25T03:00:12+00:00",
-   "summary": "Apple TV confirmó que Ted Lasso tendrá una temporada 5 para continuar con las aventuras del equipo de fútbol Richmond FC.",
-   "image": "https://files.merca20.com/uploads/2026/10/bigstock-220456099.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-25T03:57:58.231900+00:00",
-   "topics": []
-  },
-  {
-   "title": "El Super Bowl se verá en IMAX por primera vez: Disney y la NFL firman un convenio para llevar el partido a las salas de cine",
-   "link": "https://www.merca20.com/el-super-bowl-se-vera-en-imax-por-primera-vez-disney-y-la-nfl-firman-un-convenio-para-llevar-el-partido-a-las-salas-de-cine/?utm_source=rss&utm_medium=rss&utm_campaign=el-super-bowl-se-vera-en-imax-por-primera-vez-disney-y-la-nfl-firman-un-convenio-para-llevar-el-partido-a-las-salas-de-cine",
-   "date": "2026-11-25T02:33:59+00:00",
-   "summary": "El Super Bowl 2027 será el primero de la historia que se transmitirá en salas IMAX, ¿llegará a las salas de cine de México?",
-   "image": "https://files.merca20.com/uploads/2026/09/bigstock-nfl-crocs.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-25T02:36:45.718130+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Anthropic lanza Claude Ship: ¿cómo cambiará la productividad de las empresas?",
-   "link": "https://www.merca20.com/anthropic-lanza-claude-ship-como-cambiara-la-productividad-de-las-empresas/?utm_source=rss&utm_medium=rss&utm_campaign=anthropic-lanza-claude-ship-como-cambiara-la-productividad-de-las-empresas",
-   "date": "2026-11-25T01:04:56+00:00",
-   "summary": "Con Claude Ship lo que Anthropic busca es demostrar que la IA puede ser de utilidad para aumentar la productividad de las empresas.",
-   "image": "https://files.merca20.com/uploads/2026/09/bigstock-Artificial-Intelligence-For-Cr-475590131.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-25T02:36:45.718130+00:00",
-   "topics": []
-  },
-  {
-   "title": "Meta lleva Edits al iPad: así funciona la nueva versión de su editor de videos que quiere competir con CapCut",
-   "link": "https://www.merca20.com/meta-lleva-edits-al-ipad-asi-funciona-la-nueva-version-de-su-editor-de-videos-que-quiere-competir-con-capcut/?utm_source=rss&utm_medium=rss&utm_campaign=meta-lleva-edits-al-ipad-asi-funciona-la-nueva-version-de-su-editor-de-videos-que-quiere-competir-con-capcut",
-   "date": "2026-11-25T00:47:15+00:00",
-   "summary": "Meta anunció el lanzamiento de una nueva versión de Edits exclusiva para iPad para impulsar la producción de reels y otros contenidos audiovisuales.",
-   "image": "https://files.merca20.com/uploads/2026/11/Logo-de-Meta.-Imagen-de-bigstock-Wroclaw-Poland-Apr-452196527.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-25T01:02:16.792030+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion",
-   "link": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
-   "date": "2026-11-25T00:12:02+00:00",
-   "summary": "Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House–backed return as Nvidia's CEO and board member, could prove a giant mistake, exposing the directors to \"historic\" personal liability from a growing pile of lawsuits and raising the…",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/Jensen-ChatGPT.png?resize=1200,675",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-25T01:02:16.792030+00:00",
-   "topics": []
-  },
-  {
-   "title": "Krispy Kreme Launches Rudolph Holiday Collection: What’s Included and When Will It Be Available?",
-   "link": "https://www.merca20.com/krispy-kreme-launches-rudolph-holiday-collection-whats-included-and-when-will-it-be-available/?utm_source=rss&utm_medium=rss&utm_campaign=krispy-kreme-launches-rudolph-holiday-collection-whats-included-and-when-will-it-be-available",
-   "date": "2026-11-24T23:50:07+00:00",
-   "summary": "Krispy Kreme Is Preparing a Collection Inspired by Rudolph the Red-Nosed Reindeer, Featuring Designs Based on Its Most Beloved Characters",
-   "image": "https://files.merca20.com/uploads/2026/11/Krispy-Kreme-x-Rudolph-Krispy-Kreme-Newsroom.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-25T01:02:16.792030+00:00",
-   "topics": []
-  },
-  {
-   "title": "Jensen Huang’s Return Shows Nvidia Is Too Big to Police",
-   "link": "https://www.wired.com/story/jensen-huang-nvidia-us-national-security-risks/",
-   "date": "2026-11-24T23:39:04+00:00",
-   "summary": "Nvidia’s place at the center of the US economy may have outweighed concerns about its CEO’s ties to a suspected Chinese intelligence asset, national security and foreign policy experts say.",
-   "image": "https://media.wired.com/photos/6b05a2cb470266bfec0ce9be/master/pass/GettyImages-2306037065.jpg",
-   "source": "Wired IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-11-24T23:45:51.011315+00:00",
-   "topics": []
-  },
-  {
-   "title": "TikTok revela las tendencias de navidad en 2026: de Whimsy Christmas a Pinksmas van a dominar la temporada",
-   "link": "https://www.merca20.com/tiktok-revela-las-tendencias-de-navidad-en-2026-de-whimsy-christmas-a-pinksmas-van-a-dominar-la-temporada/?utm_source=rss&utm_medium=rss&utm_campaign=tiktok-revela-las-tendencias-de-navidad-en-2026-de-whimsy-christmas-a-pinksmas-van-a-dominar-la-temporada",
-   "date": "2026-11-24T23:32:04+00:00",
-   "summary": "A partir del comportamiento de los usuarios en sus publicaciones, TikTok anticipó las tendencias de navidad que podrían dominar en 2026.",
-   "image": "https://files.merca20.com/uploads/2026/11/bigstock-Christmas-Gift-For-You-110331245.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-24T23:45:51.011315+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "El poder de la cultura pop para construir relaciones duraderas entre marcas y consumidores",
-   "link": "https://www.merca20.com/el-poder-de-la-cultura-pop-para-construir-relaciones-duraderas-entre-marcas-y-consumidores/?utm_source=rss&utm_medium=rss&utm_campaign=el-poder-de-la-cultura-pop-para-construir-relaciones-duraderas-entre-marcas-y-consumidores",
-   "date": "2026-11-24T23:25:27+00:00",
-   "summary": "El diseño publicitario ya no se limita a informar, ahora diseña para emocionar, dialogar y crear comunidad.",
-   "image": "https://files.merca20.com/uploads/2026/11/Cultura-foto-bigstock-352372100.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-24T23:45:51.011315+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Instagram y Shein se unen: ahora los creadores pueden ganar dinero con enlaces de afiliados",
-   "link": "https://www.merca20.com/instagram-y-shein-se-unen-ahora-los-creadores-pueden-ganar-dinero-con-enlaces-de-afiliados/?utm_source=rss&utm_medium=rss&utm_campaign=instagram-y-shein-se-unen-ahora-los-creadores-pueden-ganar-dinero-con-enlaces-de-afiliados",
-   "date": "2026-11-24T23:15:59+00:00",
-   "summary": "La alianza entre Instagram y Shein incluye enlaces de afiliados exclusivos y comisiones más atractivas para los creadores de contenido.",
-   "image": "https://files.merca20.com/uploads/2026/10/bigstock-220456099.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-24T23:45:51.011315+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Three LLM inflection points in twelve months",
-   "link": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-   "date": "2026-11-24T23:02:07+00:00",
-   "summary": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months. Here's the video of the talk. In this post I'm going…",
-   "image": "https://static.simonwillison.net/static/2026/fable-class.webp",
-   "source": "Simon Willison",
-   "category": "ia",
-   "lang": "en",
-   "type": "newsletter",
-   "first_seen": "2026-11-24T23:45:51.011315+00:00",
-   "topics": []
-  },
-  {
-   "title": "Retiran ibuprofeno de 800 mg del mercado por posible contaminación con aluminio: FDA advierte sobre riesgos para el estómago",
-   "link": "https://www.merca20.com/retiran-ibuprofeno-de-800-mg-del-mercado-por-posible-contaminacion-con-aluminio-fda-advierte-sobre-riesgos-para-el-estomago/?utm_source=rss&utm_medium=rss&utm_campaign=retiran-ibuprofeno-de-800-mg-del-mercado-por-posible-contaminacion-con-aluminio-fda-advierte-sobre-riesgos-para-el-estomago",
-   "date": "2026-11-24T22:55:28+00:00",
-   "summary": "La FDA publicó una alerta sanitaria relacionada con el retiro voluntario de un lote de ibuprofeno de 800 miligramos",
-   "image": "https://files.merca20.com/uploads/2026/11/IBUPROFENO-800-FOTO-CORTESIA-FDA-4.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-25T01:02:16.792030+00:00",
-   "topics": []
-  },
-  {
-   "title": "Japón tiene un problema con el futuro de sus semiconductores. Su respuesta es una fábrica de chips sobre ruedas",
-   "link": "https://www.xataka.com/empresas-y-economia/japon-tiene-problema-futuro-sus-semiconductores-su-respuesta-fabrica-chips-ruedas",
-   "date": "2026-11-24T22:54:10+00:00",
-   "summary": "Cuando hablamos de fabricar semiconductores, solemos pensar en enormes instalaciones, máquinas de una precisión extraordinaria e inversiones de miles de millones de euros. Pero detrás de todo ese despliegue tecnológico hay algo que no se puede resolver únicamente con dinero: la…",
-   "image": "https://i.blogs.es/30463d/semiconductores-camion/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-24T23:45:51.011315+00:00",
-   "topics": []
-  },
-  {
-   "title": "Crunchyroll ofrece 66% de descuento en su suscripción por Black Friday 2026",
-   "link": "https://www.merca20.com/crunchyroll-ofrece-66-de-descuento-en-su-suscripcion-por-black-friday-2026/?utm_source=rss&utm_medium=rss&utm_campaign=crunchyroll-ofrece-66-de-descuento-en-su-suscripcion-por-black-friday-2026",
-   "date": "2026-11-24T22:45:48+00:00",
-   "summary": "La plataforma de anime lanzó una promoción de seis meses para usuarios nuevos y recurrentes en México, con planes desde 44 pesos y vigencia hasta el 30 de noviembre.",
-   "image": "https://files.merca20.com/uploads/2026/11/my-hero-academia-crunchyroll-blackfriday-cortesia.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-24T22:53:45.317906+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Steven Hack, ‘Seinfeld’ and ‘American Horror Story’ Actor, Dies: Cause of Death and Net Worth",
-   "link": "https://www.merca20.com/steven-hack-seinfeld-and-american-horror-story-actor-dies-cause-of-death-and-net-worth/?utm_source=rss&utm_medium=rss&utm_campaign=steven-hack-seinfeld-and-american-horror-story-actor-dies-cause-of-death-and-net-worth",
-   "date": "2026-11-24T22:30:33+00:00",
-   "summary": "Steven Hack's death was announced by Interact Theatre Company, the Los Angeles-based theater company he helped co-found",
-   "image": "https://files.merca20.com/uploads/2026/11/Steven-Hack-Gemini-AI.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-24T22:53:45.317906+00:00",
-   "topics": []
-  },
-  {
-   "title": "Meta presenta “The Play”, su comercial de navidad que critica la obsesión por los smartphones (VIDEO)",
-   "link": "https://www.merca20.com/meta-presenta-the-play-su-comercial-de-navidad-que-critica-la-obsesion-por-los-smartphones-video/?utm_source=rss&utm_medium=rss&utm_campaign=meta-presenta-the-play-su-comercial-de-navidad-que-critica-la-obsesion-por-los-smartphones-video",
-   "date": "2026-11-24T22:30:08+00:00",
-   "summary": "El nuevo comercial de navidad de Meta tiene como objetivo impulsar y promover sus nuevos lentes inteligentes.",
-   "image": "https://files.merca20.com/uploads/2026/11/Merry-Christmas-Foto-de-bigstock-442265957.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-24T22:53:45.317906+00:00",
-   "topics": []
-  },
-  {
-   "title": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
-   "link": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/",
-   "date": "2026-11-24T22:27:52+00:00",
-   "summary": "It's a remarkable stance for a company that spent the last two weeks finding out what happens without its founder.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T22:53:45.317906+00:00",
-   "topics": []
-  },
-  {
-   "title": "Google transforma su página de inicio: ahora puedes recuperar tus búsquedas anteriores con IA",
-   "link": "https://www.merca20.com/google-transforma-su-pagina-de-inicio-ahora-puedes-recuperar-tus-busquedas-anteriores-con-ia/?utm_source=rss&utm_medium=rss&utm_campaign=google-transforma-su-pagina-de-inicio-ahora-puedes-recuperar-tus-busquedas-anteriores-con-ia",
-   "date": "2026-11-24T22:20:39+00:00",
-   "summary": "Google incorporó un nuevo panel desplegable que muestra las conversaciones recientes realizadas con AI Mode de cada usuario.",
-   "image": "https://files.merca20.com/uploads/2026/09/bigstock-148611569.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-24T22:53:45.317906+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Emplifi shares notes on social media marketing trends",
-   "link": "https://www.socialmediatoday.com/news/emplifi-shares-notes-on-social-media-marketing-trends/875699/",
-   "date": "2026-11-24T22:15:49+00:00",
-   "summary": "A survey of industry professionals reveals trends observed around AI use and product and brand discovery.",
-   "image": "https://imgproxy.divecdn.com/HJPp2SY_--u6jzofdlp_1Zs6yD43yphkYSHsBOR5kRw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9lbXBsaWZpX3NvY2lhbF9tZWRpYV9yZXBvcnQzLnBuZw==.webp",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-11-25T03:57:58.231900+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Cinemex lanza promoción de Black Friday; tendrá boletos de cine a 39 pesos",
-   "link": "https://www.merca20.com/cinemex-lanza-promocion-de-black-friday-tendra-boletos-de-cine-a-39-pesos/?utm_source=rss&utm_medium=rss&utm_campaign=cinemex-lanza-promocion-de-black-friday-tendra-boletos-de-cine-a-39-pesos",
-   "date": "2026-11-24T22:13:30+00:00",
-   "summary": "La oferta estará disponible durante todo el día y aplicará en salas tradicionales y Premium, exclusivamente para funciones en formato 2D",
-   "image": "https://files.merca20.com/uploads/2026/11/cinemex-promo-black-friday-ChatGPT.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-24T22:53:45.317906+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Australian government moves ahead with algorithm opt-out legislation",
-   "link": "https://www.socialmediatoday.com/news/australian-government-moves-ahead-with-algorithm-opt-out-legislation/875698/",
-   "date": "2026-11-24T22:09:16+00:00",
-   "summary": "The proposed bill has passed another Senate hurdle, according to Australia’s ABC News.",
-   "image": "",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-25T03:57:58.231900+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Google Explains How To Send Feedback On A Core Update via @sejournal, @MattGSouthern",
-   "link": "https://www.searchenginejournal.com/google-documents-advance-notice-for-significant-ranking-updates/598773/",
-   "date": "2026-11-24T22:06:57+00:00",
-   "summary": "New Search documentation explains when sites get advance notice of significant ranking updates, how to send feedback on them, and a new UK appeal route.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/google-ranking-update-featured-larger-wordmark.jpg",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T22:53:45.317906+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Al MacBook Neo le faltaba un rival de la talla de los LG gram: la espera ha terminado y LG ha apostado por la ligereza",
-   "link": "https://www.xataka.com/ordenadores/al-macbook-neo-le-faltaba-rival-talla-lg-gram-espera-ha-terminado-lg-ha-apostado-ligereza",
-   "date": "2026-11-24T22:00:59+00:00",
-   "summary": "Apple nos tenía acostumbrados a que entrar en el universo Mac con un portátil nuevo implicaba hacer un desembolso considerable. El MacBook Neo cambió esa situación en marzo y lo hizo de una manera bastante interesante: conservando buena parte de la identidad de los ordenadores…",
-   "image": "https://i.blogs.es/77dea4/gram-book-14-/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-24T22:53:45.317906+00:00",
-   "topics": []
-  },
-  {
-   "title": "Ángel Alverde Losada será el nuevo presidente del Consejo de Santander México",
-   "link": "https://www.merca20.com/angel-alverde-losada-sera-el-nuevo-presidente-del-consejo-de-santander-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=angel-alverde-losada-sera-el-nuevo-presidente-del-consejo-de-santander-mexico",
-   "date": "2026-11-24T21:54:02+00:00",
-   "summary": "Ángel Alverde Losada asumirá la presidencia del Consejo de Administración de Banco Santander México a partir del 5 de febrero de 2027",
-   "image": "https://files.merca20.com/uploads/2026/11/NUEVO-PRESIDENTE-CONSEJO-SANTANDER-MX-FOTO-SANTANDER.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-24T21:54:12.843015+00:00",
-   "topics": []
-  },
-  {
-   "title": "In all-hands meeting, Jensen Huang thanks White House and says he’s in therapy",
-   "link": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
-   "date": "2026-11-24T21:48:27+00:00",
-   "summary": "The Nvidia founder apologized to his staff on Tuesday and said he was grateful for a second chance to lead the company.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294936867.jpg?resize=1200,800",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T21:54:12.843015+00:00",
-   "topics": []
-  },
-  {
-   "title": "Meta expands Muse to the UK",
-   "link": "https://www.socialmediatoday.com/news/meta-expands-muse-to-the-uk/875697/",
-   "date": "2026-11-24T21:47:38+00:00",
-   "summary": "The launch comes amid ongoing security concerns about what kind of user data the AI agent may be accessing.",
-   "image": "",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-25T03:57:58.231900+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Google On How Links Are Selected & Shown In AI Overviews & AI Mode",
-   "link": "https://www.seroundtable.com/google-ai-overviews-ai-mode-link-selection-42617.html",
-   "date": "2026-11-24T21:41:00+00:00",
-   "summary": "As part of the updated documentation and Google Search ranking hub we covered a new document named Attribution and factuality in Search generative AI features. This document is chock-full of information on how Google selects which links to show in AI Mode, AI Overviews and other…",
-   "image": "https://images.seroundtable.com/google-ai-ranking-4SCsEIMy.jpg",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T22:53:45.317906+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Even the best AI agents struggle with everyday life",
-   "link": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-   "date": "2026-11-24T21:33:29+00:00",
-   "summary": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new problems.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2296543552.jpg?w=1024",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T21:54:12.843015+00:00",
-   "topics": []
   }
  ]
 }
