@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T07:27:39.222799+00:00",
+ "updated": "2026-11-30T09:06:12.335557+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,13 +7,13 @@
  "trends": [
   {
    "term": "black friday",
-   "count": 33,
-   "growth": 1.4
+   "count": 32,
+   "growth": 1.3
   },
   {
    "term": "samsung",
-   "count": 8,
-   "growth": 3.9
+   "count": 9,
+   "growth": 4.4
   },
   {
    "term": "search",
@@ -28,7 +28,7 @@
   {
    "term": "españa",
    "count": 10,
-   "growth": 2.3
+   "growth": 2.5
   },
   {
    "term": "era",
@@ -38,7 +38,12 @@
   {
    "term": "está",
    "count": 12,
-   "growth": 1.8
+   "growth": 1.9
+  },
+  {
+   "term": "google",
+   "count": 16,
+   "growth": 1.4
   },
   {
    "term": "colección",
@@ -46,9 +51,9 @@
    "growth": 2.9
   },
   {
-   "term": "google",
-   "count": 16,
-   "growth": 1.2
+   "term": "marca",
+   "count": 5,
+   "growth": 3.2
   },
   {
    "term": "inteligencia",
@@ -56,19 +61,14 @@
    "growth": 2.6
   },
   {
-   "term": "marcas",
-   "count": 10,
-   "growth": 1.5
-  },
-  {
    "term": "ofertas",
    "count": 9,
    "growth": 1.6
   },
   {
-   "term": "marketing",
-   "count": 7,
-   "growth": 2.0
+   "term": "coche",
+   "count": 4,
+   "growth": 3.5
   },
   {
    "term": "aire",
@@ -97,6 +97,152 @@
   }
  ],
  "items": [
+  {
+   "title": "Farmacias Direct, de casi cerrar en su primer año a facturar más de 40 millones online",
+   "link": "https://marketing4ecommerce.net/farmacias-direct-de-casi-cerrar-en-su-primer-ano-a-facturar-mas-de-40-millones-online/",
+   "date": "2026-11-30T08:42:52+00:00",
+   "summary": "Hablamos con Antonio Campos, uno de sus fundadores, para entender cómo el sector farmacéutico encaja en el mundo online y como se prepara para el futuro.[…]",
+   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/11/Copia-de-Articulo-podcast-750x450-5.jpg",
+   "source": "Marketing4eCommerce",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T09:06:12.335557+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "En 1974 había apenas 418 ballenas en el océano Austral. Ahora hemos logrado superar las 4.000",
+   "link": "https://www.xataka.com/ecologia-y-naturaleza/1974-habia-apenas-418-ballenas-oceano-austral-ahora-hemos-logrado-superar-4-000",
+   "date": "2026-11-30T08:39:00+00:00",
+   "summary": "Durante mucho tiempo, la historia de la ballena azul antártica fue el ejemplo más extremo de hasta dónde podía llegar la caza industrial. Hoy es también una historia de supervivencia, aunque bastante modesta, puesto que hemos conseguido que su población pase de apenas 418…",
+   "image": "https://i.blogs.es/318fff/ballenass/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T09:06:12.335557+00:00",
+   "topics": []
+  },
+  {
+   "title": "La marca de snacks Çizi aprovecha el soporte del móvil del coche para dar visibilidad a su producto",
+   "link": "https://www.reasonwhy.es/actualidad/cizi-holder-snacks-packaging-magnetico-soporte-movil-coche",
+   "date": "2026-11-30T08:38:00+00:00",
+   "summary": "Çizi incorpora un disco magnético a sus envases para aprovechar los atascos y dar visibilidad a sus productos en el coche.",
+   "image": "https://www.reasonwhy.es/media/library/cizi-holder.jpg",
+   "source": "Reason Why",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T09:06:12.335557+00:00",
+   "topics": []
+  },
+  {
+   "title": "Gemini alcanza 1,000 millones de usuarios mensuales y se convierte en el producto de mayor crecimiento en la historia de Google",
+   "link": "https://www.merca20.com/gemini-alcanza-1000-millones-de-usuarios-mensuales-y-se-convierte-en-el-producto-de-mayor-crecimiento-en-la-historia-de-google/?utm_source=rss&utm_medium=rss&utm_campaign=gemini-alcanza-1000-millones-de-usuarios-mensuales-y-se-convierte-en-el-producto-de-mayor-crecimiento-en-la-historia-de-google",
+   "date": "2026-11-30T08:00:38+00:00",
+   "summary": "Con 1,000 millones de usuarios activos mensuales, Gemini se consolida como uno de los principales pilares de la estrategia de inteligencia artificial de Google",
+   "image": "https://files.merca20.com/uploads/2026/08/GOOGLE-GEMINI-AI.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T09:06:12.335557+00:00",
+   "topics": []
+  },
+  {
+   "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+   "link": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+   "date": "2026-11-30T08:00:00+00:00",
+   "summary": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
+   "image": "https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/master/pass/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif",
+   "source": "Wired IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-11-30T09:06:12.335557+00:00",
+   "topics": []
+  },
+  {
+   "title": "Teddy Bread, el oso hecho con pan duro que busca combatir el desperdicio alimentario",
+   "link": "https://www.reasonwhy.es/actualidad/teddy-bread-oso-pan-duro-combatir-desperdicio-alimentario",
+   "date": "2026-11-30T08:00:00+00:00",
+   "summary": "La cadena italiana de supermercados Bennet ha creado un kit para enseñar a las familias a aprovechar las sobras del pan.",
+   "image": "https://www.reasonwhy.es/media/library/bennet-teddy-bread.jpg",
+   "source": "Reason Why",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T09:06:12.335557+00:00",
+   "topics": []
+  },
+  {
+   "title": "Cataluña acaba de soltar 52 almejas en un río tras diez años de laboratorio. Son sus particulares detectives de la contaminación",
+   "link": "https://www.xataka.com/ecologia-y-naturaleza/cataluna-acaba-soltar-52-almejas-rio-diez-anos-laboratorio-sus-particulares-detectives-contaminacion",
+   "date": "2026-11-30T07:55:00+00:00",
+   "summary": "Hay animales cuya desaparición puede pasar completamente inadvertida para el ser humano, pero que esconden información valiosísima sobre el estado de la naturaleza. En Cataluña, un grupo de técnicos lleva más de una década trabajando para recuperar uno de ellos. Su supervivencia…",
+   "image": "https://i.blogs.es/dcf2c0/cataluna_libera_52_nayades_criadas_durante_diez_anos_en_un_laboratorio_son_indicadores_de_la_calidad_del_agua_del_rio_fluvia_8207_1200/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T09:06:12.335557+00:00",
+   "topics": []
+  },
+  {
+   "title": "Liger, la app de citas española que hace de la afinidad ideológica de derechas su propuesta de valor",
+   "link": "https://www.reasonwhy.es/actualidad/liger-app-citas-derechas-espana-segmentacion-ideologica",
+   "date": "2026-11-30T07:51:00+00:00",
+   "summary": "La plataforma se dirige a personas que se identifican con la derecha y comenzará a operar en Madrid,",
+   "image": "https://www.reasonwhy.es/media/library/pareja-cita.jpg",
+   "source": "Reason Why",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T09:06:12.335557+00:00",
+   "topics": []
+  },
+  {
+   "title": "Así reconquistó DYC al consumidor en un sector a la baja y sin presupuestos millonarios",
+   "link": "https://www.marketingdirecto.com/especiales/enamorando-al-consumidor/dyc-reconquistar-consumidor-enamorando",
+   "date": "2026-11-30T07:50:51+00:00",
+   "summary": "Charo Egea (Jungle PS21) y Paco Recuero (Suntory Global Spirits Iberia) desvelaron en Enamorando al Consumidor cómo DYC logró revertir la caída de su categoría y disparar sus ventas a base de escucha real, orgullo patrio y cero complejos pese a contar con un presupuesto ajustado.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/133818.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T09:06:12.335557+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Gráfica del día: Los peores países para los extranjeros en 2026",
+   "link": "https://www.merca20.com/grafica-del-dia-los-peores-paises-para-los-extranjeros-en-2026/?utm_source=rss&utm_medium=rss&utm_campaign=grafica-del-dia-los-peores-paises-para-los-extranjeros-en-2026",
+   "date": "2026-11-30T07:50:07+00:00",
+   "summary": "En estos lugares, los visitantes se enfrentan a la hostilidad de los habitantes",
+   "image": "https://files.merca20.com/uploads/2026/11/Grafica-del-dia-Los-peores-paises-para-los-extranjeros-en-2026.jpeg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T09:06:12.335557+00:00",
+   "topics": []
+  },
+  {
+   "title": "Samsung, Apple y Xiaomi: los smartphones que dominan la mente del consumidor mexicano",
+   "link": "https://www.merca20.com/samsung-apple-y-xiaomi-los-smartphones-que-dominan-la-mente-del-consumidor-mexicano/?utm_source=rss&utm_medium=rss&utm_campaign=samsung-apple-y-xiaomi-los-smartphones-que-dominan-la-mente-del-consumidor-mexicano",
+   "date": "2026-11-30T07:40:57+00:00",
+   "summary": "Los smartphones se encuentran entre las categorías de productos con mayor reconocimiento de marca entre los consumidores mexicanos",
+   "image": "https://files.merca20.com/uploads/2026/11/smartphones-consumidor-mexicanos-chatgpt.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T09:06:12.335557+00:00",
+   "topics": []
+  },
   {
    "title": "Cómo construir marcas que mantengan su relevancia en un mundo que cambia, desde la visión de la industria",
    "link": "https://www.merca20.com/como-construir-marcas-que-mantengan-su-relevancia-en-un-mundo-que-cambia-desde-la-vision-de-la-industria/?utm_source=rss&utm_medium=rss&utm_campaign=como-construir-marcas-que-mantengan-su-relevancia-en-un-mundo-que-cambia-desde-la-vision-de-la-industria",
@@ -580,7 +726,7 @@
   {
    "title": "En 1913, Argentina tuvo una idea de negocio: repartir semillas de gusanos de seda. Hoy sabemos por qué la industria nunca despegó",
    "link": "https://www.xataka.com/ecologia-y-naturaleza/1913-argentina-tuvo-idea-negocio-repartir-semillas-gusanos-seda-hoy-sabemos-que-industria-nunca-despego",
-   "date": "2026-11-29T19:30:22+00:00",
+   "date": "2026-11-29T19:30:00+00:00",
    "summary": "Corría el año 1913 cuando en la provincia argentina de San Luis tuvieron una idea para generar ingresos extra a las familias rurales: criar gusanos de seda. Así que la Dirección General de Enseñanza Agrícola envió dos onzas de \"semillas\" de gusano (unos 57 gramos) desde Córdoba…",
    "image": "https://i.blogs.es/224968/jackie-best-xlvcgaxh9nk-unsplash/1024_2000.jpeg",
    "source": "Xataka",
@@ -620,9 +766,9 @@
    "topics": []
   },
   {
-   "title": "Hace 2.800 años, los jinetes nómadas de la estepa siberiana ya consumían cannabis: la prueba estaba en su pelo",
+   "title": "El pelo de unos jinetes de hace 2.800 años revela un secreto: ya consumían cannabis",
    "link": "https://www.xataka.com/magnet/hace-2-800-anos-jinetes-nomadas-estepa-siberiana-consumian-cannabis-prueba-estaba-su-pelo",
-   "date": "2026-11-29T19:02:19+00:00",
+   "date": "2026-11-29T19:00:00+00:00",
    "summary": "Hace unos 2.800 años, al sur de Siberia, un grupo de élite de la cultura escita acabó enterrado en el gran túmulo de Tunnug 1. A su alrededor había decenas de caballos y probablemente, también víctimas humanas. Y no solo eso: entre los restos aparecieron más de mil semillas de…",
    "image": "https://i.blogs.es/cc3cb8/fadhil-abhimantra-qgpfkldqkq0-unsplash/1024_2000.jpeg",
    "source": "Xataka",
@@ -646,9 +792,9 @@
    "topics": []
   },
   {
-   "title": "'GTA VI' a veces parece más 'Los Sims' que un 'GTA'. Y por eso me encanta",
+   "title": "'GTA VI' a veces parece más 'Los Sims' que un 'GTA'. Y por eso mismo me encanta",
    "link": "https://www.xataka.com/videojuegos/gta-vi-a-veces-parece-sims-que-gta-eso-me-encanta",
-   "date": "2026-11-29T18:30:24+00:00",
+   "date": "2026-11-29T18:30:00+00:00",
    "summary": "\"Llevo 40 horas de 'GTA VI' y aún no me he pasado el primer capítulo\". Eso lo comentaba un compañero de 3DJuegos hace unos días y lo entiendo perfectamente. ' GTA VI ' no sólo es un juego enorme en extensión, sino que tiene una profundidad a la que no estamos nada acostumbrados.…",
    "image": "https://i.blogs.es/cee794/grand-theft-auto-vi_20261125230720/1024_2000.jpeg",
    "source": "Xataka",
@@ -713,9 +859,9 @@
    "topics": []
   },
   {
-   "title": "China convierte la IA en material escolar: ya reparte tokens gratis en la universidad",
+   "title": "Ya es oficial en China: la IA pasa a ser material escolar con tokens gratis en la universidad",
    "link": "https://www.xataka.com/robotica-e-ia/china-convierte-ia-material-escolar-reparte-tokens-gratis-universidad",
-   "date": "2026-11-29T17:00:25+00:00",
+   "date": "2026-11-29T17:00:00+00:00",
    "summary": "Cuando pensamos en infraestructura universitaria, se nos vienen a la cabeza en tangibles como una buena biblioteca, salas de estudio o gimnasio, pero en tiempos de inteligencia artificial y la nube, la capacidad de computación puede ser un elemento diferencial. Y aquí, China ya…",
    "image": "https://i.blogs.es/fd64c3/nguyen-dang-hoang-nhu-tymwzhqnflu-unsplash/1024_2000.jpeg",
    "source": "Xataka",
@@ -818,9 +964,9 @@
    "topics": []
   },
   {
-   "title": "Los videojuegos llevan dos generaciones llevándonos de la mano. 'GTA VI' ha vuelto a confiar en la inteligencia de los jugadores",
+   "title": "'GTA VI' ha vuelto a confiar en la inteligencia de los jugadores de la forma más inesperada: no diciéndoles cómo jugar",
    "link": "https://www.xataka.com/videojuegos/videojuegos-llevan-dos-generaciones-llevandonos-mano-gta-vi-ha-vuelto-a-confiar-inteligencia-jugadores",
-   "date": "2026-11-29T15:00:26+00:00",
+   "date": "2026-11-29T15:00:00+00:00",
    "summary": "Si mantienes pulsado R1 en el mando mientras conduces, le enseñarás el dedo medio a quien te cruces, sin bajar del coche. También lo puedes hacer a pie, usando L2 para fijar tu mirada en alguien, y luego R1 para hacerles el fuck you, que decía Karpov. 'GTA VI' no enseña este…",
    "image": "https://i.blogs.es/3414b9/captura-de-pantalla-2026-11-26-a-las-10.49.15/1024_2000.jpeg",
    "source": "Xataka",
@@ -1988,7 +2134,7 @@
    "title": "For Macy’s, Its 100th Thanksgiving Day Parade Is About So Much More Than Balloons",
    "link": "https://www.adweek.com/brand-marketing/for-macys-its-100th-thanksgiving-day-parade-is-about-so-much-more-than-balloons/",
    "date": "2026-11-28T06:00:00+00:00",
-   "summary": "Beyond flying 100 inflatables and a roster of brand partners, Macy's is airing a 90-second love letter to its history this holiday. CMO Sharon Otterman explains why.",
+   "summary": "Macy's is airing a 90-second love letter to its history this holiday. CMO Sharon Otterman explains why.",
    "image": "https://static-www.adweek.com/wp-content/uploads/2026/11/mr-peanut-macys-parade-1.png?w=600&h=315&crop=1",
    "source": "Adweek",
    "category": "marketing",
@@ -12662,168 +12808,6 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-11-24T16:04:26.392260+00:00",
-   "topics": []
-  },
-  {
-   "title": "Google Burying Links Deeper Down In AI Overviews",
-   "link": "https://www.seroundtable.com/google-pushing-links-in-ai-overviews-down-42600.html",
-   "date": "2026-11-24T12:21:00+00:00",
-   "summary": "New data show that Google is pushing links within AI Overviews further down in AI-generated responses. A few months ago, Google AI Overviews had their first inline link in the first third of the answer over 75% of the time; that is now down to about 50%.",
-   "image": "https://images.seroundtable.com/google-pushing-links-in-ai-overviews-down-W3SJTU6r.jpg",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T16:04:26.392260+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Tesla en Argentina: Elon Musk desembarca con autos fabricados en China, precios desde US$ 41,590 y sin concesionarios tradicionales",
-   "link": "https://www.merca20.com/tesla-en-argentina-precios-estrategia-comercial/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-en-argentina-precios-estrategia-comercial",
-   "date": "2026-11-24T12:12:14+00:00",
-   "summary": "La compañía de Elon Musk eligió los centros comerciales para exhibir sus vehículos eléctricos y una plataforma digital para venderlos directamente a los consumidores argentinos.",
-   "image": "https://files.merca20.com/uploads/2026/11/bigstock-153427508.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-24T16:04:26.392260+00:00",
-   "topics": []
-  },
-  {
-   "title": "Google Ads Book Appointment Conversion Goals",
-   "link": "https://www.seroundtable.com/google-ads-book-appointment-conversion-goal-42599.html",
-   "date": "2026-11-24T12:11:00+00:00",
-   "summary": "Google Ads has updated its About Partner bookings help document to now be About the Book Appointment conversion goal. \"The Book Appointment conversion goal helps you measure and optimize campaigns to drive scheduled appointments, reservations, and service bookings,\" Google wrote.",
-   "image": "https://images.seroundtable.com/about-the-book-appointment-conversion-goal-google-ads-help-11-23-2026-07-50-am-qnNVxjz2.png",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T16:04:26.392260+00:00",
-   "topics": [
-    "seo",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Advertising Is a Top Priority for Best Buy’s New CEO",
-   "link": "https://www.adweek.com/commerce/advertising-is-a-top-priority-for-best-buys-new-ceo/",
-   "date": "2026-11-24T12:10:45+00:00",
-   "summary": "The retailer expects its advertising business to grow 10% this year.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/11/Jason-Bonfig.jpg?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T17:50:30.804505+00:00",
-   "topics": [
-    "publicidad",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Vender una casa con hipoteca sí es posible; esto recomienda REMAX",
-   "link": "https://www.merca20.com/vender-una-casa-con-hipoteca-si-es-posible-esto-recomienda-remax/?utm_source=rss&utm_medium=rss&utm_campaign=vender-una-casa-con-hipoteca-si-es-posible-esto-recomienda-remax",
-   "date": "2026-11-24T12:10:31+00:00",
-   "summary": "REMAX puede acompañar a los propietarios durante la comercialización de su vivienda, ayudarlos a identificar su valor en el mercado y orientar el proceso para coordinar la venta con los trámites necesarios",
-   "image": "https://files.merca20.com/uploads/2026/11/hipoteca-remax-imagen-chatgpt.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-24T16:04:26.392260+00:00",
-   "topics": []
-  },
-  {
-   "title": "Google Thanksgiving Easter Egg Will Turn You Into A Parade Balloon",
-   "link": "https://www.seroundtable.com/google-thanksgiving-easter-egg-parade-balloon-42606.html",
-   "date": "2026-11-24T12:05:00+00:00",
-   "summary": "If you search for Thanksgiving on Google Search, an AI Mode easter egg will show up at the bottom of the results asking you to \"Join the parade.\" You can then upload a photo of yourself and Google AI Mode, not AI Overviews, will turn you into a Macy's Thanksgiving Day parade…",
-   "image": "https://images.seroundtable.com/google-ai-mode-thanksgiving-balloon-barry-ai-mode-17wsoQ4a.gif",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T16:04:26.392260+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Hasbro ya no depende solamente de vender juguetes: sus licencias generan 417 millones de dólares en nueve meses",
-   "link": "https://www.merca20.com/hasbro-ya-no-depende-solamente-de-vender-juguetes-sus-licencias-generan-417-millones-de-dolares-en-nueve-meses/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-ya-no-depende-solamente-de-vender-juguetes-sus-licencias-generan-417-millones-de-dolares-en-nueve-meses",
-   "date": "2026-11-24T12:00:48+00:00",
-   "summary": "La estrategia de licencias permite a Hasbro aprovechar el valor comercial de sus personajes y franquicias mediante acuerdos con otras empresas",
-   "image": "https://files.merca20.com/uploads/2026/09/cortesia-hasbro.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-24T16:04:26.392260+00:00",
-   "topics": []
-  },
-  {
-   "title": "El mapa de todos los centros de datos en España: radiografía de la infraestructura digital más polémica de 2026",
-   "link": "https://www.xataka.com/magnet/mapa-que-muestra-cuantos-centros-datos-hay-espana",
-   "date": "2026-11-24T12:00:00+00:00",
-   "summary": "¿Cuántos centros de datos hay en España? Depende de a quién preguntes. La asociación del sector, SpainDC, contabilizó en su informe anual algo menos de cien instalaciones comerciales de al menos 50 kW. Hay varias webs que han creado una base de datos, como Data Center Map. Su…",
-   "image": "https://i.blogs.es/ce5f75/merlin/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": []
-  },
-  {
-   "title": "Google’s Expansion Of Personal Intelligence Will Change SEO via @sejournal, @martinibuster",
-   "link": "https://www.searchenginejournal.com/googles-expansion-of-personal-intelligence-will-change-seo/598724/",
-   "date": "2026-11-24T11:55:13+00:00",
-   "summary": "Google's expanded Personal Intelligence represents a change in the relationship between Search and SEO.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/google-personal-intelligence-828.jpg",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "La climatología extrema está provocando que los petroleros cada vez tengan más difícil y más caro mover su mercancía",
-   "link": "https://www.xataka.com/energia/petroleo-tiene-nuevo-enemigo-clima-extremo-amenaza-encarecer-energia",
-   "date": "2026-11-24T11:49:00+00:00",
-   "summary": "Ni guerras, ni geopolítica, ni ataques a infraestructuras clave: el último informe de la Agencia Internacional de Energía (AIE) apunta a un nuevo factor que amenaza el transporte y la logística energética y, en última instancia, el suministro mundial de crudo. Se trata del clima…",
-   "image": "https://i.blogs.es/2d0669/zetong-li-zryoqguerti-unsplash/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Carl Pei, CEO de Nothing: \"No veo ningún momento tipo iPhone para la IA de consumo a corto plazo\"",
-   "link": "https://www.xataka.com/auriculares/nuevos-auriculares-nothing-quieren-ser-tu-secretario-ia-su-ceo-advierte-no-espereis-momento-iphone",
-   "date": "2026-11-24T11:47:00+00:00",
-   "summary": "Llevaban un tiempo rumiándolo, pero finalmente Nothing ya tiene listo su primer dispositivo diseñado en torno a la IA. En este caso son un par de auriculares inalámbricos que pueden grabar y transcribir tanto llamadas como cualquier conversación cara a cara. Es una función que…",
-   "image": "https://i.blogs.es/9500e5/nothing-carl-pei/1024_2000.png",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
    "topics": []
   }
  ]
