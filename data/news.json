@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T10:47:30.527940+00:00",
+ "updated": "2026-11-30T11:57:24.790234+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,18 +7,23 @@
  "trends": [
   {
    "term": "black friday",
-   "count": 30,
-   "growth": 1.2
+   "count": 28,
+   "growth": 1.1
   },
   {
    "term": "search",
    "count": 10,
-   "growth": 4.1
+   "growth": 4.8
   },
   {
    "term": "españa",
    "count": 11,
    "growth": 2.7
+  },
+  {
+   "term": "google",
+   "count": 17,
+   "growth": 1.7
   },
   {
    "term": "está",
@@ -36,14 +41,19 @@
    "growth": 2.5
   },
   {
-   "term": "google",
-   "count": 16,
-   "growth": 1.5
+   "term": "cyber",
+   "count": 6,
+   "growth": 3.8
   },
   {
    "term": "colección",
    "count": 7,
    "growth": 2.9
+  },
+  {
+   "term": "aire",
+   "count": 5,
+   "growth": 4.2
   },
   {
    "term": "marca",
@@ -56,12 +66,12 @@
    "growth": 2.5
   },
   {
-   "term": "después",
-   "count": 5,
-   "growth": 3.2
+   "term": "oferta",
+   "count": 7,
+   "growth": 2.5
   },
   {
-   "term": "cyber",
+   "term": "después",
    "count": 5,
    "growth": 3.2
   },
@@ -71,22 +81,12 @@
    "growth": 4.0
   },
   {
-   "term": "ofertas",
-   "count": 9,
-   "growth": 1.6
-  },
-  {
-   "term": "creado",
+   "term": "monday",
    "count": 4,
    "growth": 3.5
   },
   {
    "term": "claro",
-   "count": 4,
-   "growth": 3.5
-  },
-  {
-   "term": "aire",
    "count": 4,
    "growth": 3.5
   },
@@ -97,6 +97,159 @@
   }
  ],
  "items": [
+  {
+   "title": "En mitad del frío extremo, el husky desarrolló una poderosísima bufanda natural. Es tan bueno que ahora se ha vuelto un problema",
+   "link": "https://www.xataka.com/ecologia-y-naturaleza/mitad-frio-extremo-husky-desarrollo-poderosisima-bufanda-natural-bueno-que-ahora-se-ha-vuelto-problema",
+   "date": "2026-11-30T11:47:30+00:00",
+   "summary": "El aire estaba a 19 grados bajo cero y el perro llevaba cuatro termómetros encima. Uno en el recto ( marcaba 40 °C ), otro debajo de la piel (38,2), uno más en la superficie de la piel (30) y el cuarto en la punta del pelo (y marcaba 10 bajo cero). Es decir, de los 59 grados que…",
+   "image": "https://i.blogs.es/45000d/jonas-degener-4bfeoua4q68-unsplash/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T11:57:24.790234+00:00",
+   "topics": []
+  },
+  {
+   "title": "Google le bloqueó la cuenta a un usuario por un falso positivo. La moraleja es que dependemos mucho de iniciar sesión con Google",
+   "link": "https://www.xataka.com/servicios/google-le-bloqueo-cuenta-a-usuario-falso-positivo-moraleja-que-dependemos-mucho-iniciar-sesion-google",
+   "date": "2026-11-30T11:45:08+00:00",
+   "summary": "Este fin de semana se hizo viral en redes una publicación de un usuario en la que afirmaba que Google le había prohibido el acceso permanentemente a su cuenta. Los indicios apuntaban a un “uso indebido” de Antigravity, la herramienta de desarrollo con IA de Google. Eso suscitaba…",
+   "image": "https://i.blogs.es/fb276c/shutter-speed-0umu42urw28-unsplash/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T11:57:24.790234+00:00",
+   "topics": []
+  },
+  {
+   "title": "Anatomía de una caída: cómo Podemos pasó de sumar 70 diputados y “asaltar los cielos” a desaparecer en diez años",
+   "link": "https://www.xataka.com/magnet/anatomia-caida-como-podemos-paso-sumar-70-diputados-asaltar-cielos-a-desaparecer-diez-anos",
+   "date": "2026-11-30T11:32:19+00:00",
+   "summary": "Con las urnas ya cerradas y el horizonte político prácticamente despejado, el 29N deja una enorme ironía. Las elecciones se convocaron con cientos de acampados en la Puerta del Sol de Madrid en lo que parecía el resurgir del espíritu del 15M y han acabado defenestrando a…",
+   "image": "https://i.blogs.es/5954b7/podemos/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T11:57:24.790234+00:00",
+   "topics": []
+  },
+  {
+   "title": "Los comercios de Shopify baten su récord de ventas en Black Friday al alcanzar los 7.600M$ (+21% interanual)",
+   "link": "https://marketing4ecommerce.net/shopify-record-ventas-black-friday/",
+   "date": "2026-11-30T11:25:11+00:00",
+   "summary": "Durante el viernes 27, el tráfico procedente de herramientas de IA hacia los comercios de Shopify aumentó casi 5,7 veces.[…]",
+   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/11/shopify-black-friday-resultados-1024x614.jpg",
+   "source": "Marketing4eCommerce",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T11:57:24.790234+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Mientras los mexicanos mantienen una tradición de posadas y piñatas que nació en la época colonial, en Alemania los calendarios de Adviento se transformaron en un negocio para las marcas antes de Navidad",
+   "link": "https://www.merca20.com/mientras-los-mexicanos-mantienen-una-tradicion-de-posadas-y-pinatas-que-nacio-en-la-epoca-colonial-en-alemania-los-calendarios-de-adviento-se-transformaron-en-un-negocio-para-las-marcas-antes-de-navi/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-mantienen-una-tradicion-de-posadas-y-pinatas-que-nacio-en-la-epoca-colonial-en-alemania-los-calendarios-de-adviento-se-transformaron-en-un-negocio-para-las-marcas-antes-de-navi",
+   "date": "2026-11-30T11:23:21+00:00",
+   "summary": "Desde una perspectiva de marketing, los calendarios de Adviento ofrecen ventajas comerciales que van más allá de la venta de un regalo navideño",
+   "image": "https://files.merca20.com/uploads/2026/11/posadas-calendario-de-adviento-gemini.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T11:57:24.790234+00:00",
+   "topics": []
+  },
+  {
+   "title": "Se acaba la mejor oferta del año para la Ninja Crispi: una freidora de aire con recipientes de cristal muy fácil de limpiar",
+   "link": "https://www.xataka.com/seleccion/se-acaba-mejor-oferta-ano-para-ninja-crispi-freidora-aire-recipientes-cristal-muy-facil-limpiar",
+   "date": "2026-11-30T11:12:20+00:00",
+   "summary": "Con la llegada del Cyber Monday, hoy tenemos la última oportunidad de aprovechar alguna de las mejores ofertas del Black Friday 2026. De entre todas las que os hemos ido trayendo en los últimos días, una de las más destacadas está protagonizada por esta Ninja Crispi, una de las…",
+   "image": "https://i.blogs.es/5350c7/ninja-crispi-cyber-monday/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T11:57:24.790234+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Mientras el Ejército Mexicano tiene a los murciélagos del Cuerpo de Fuerzas Especiales, la Marina cuenta con UNOPES que reciben adiestramiento de los Navy SEALs",
+   "link": "https://www.merca20.com/mientras-el-ejercito-mexicano-tiene-a-los-murcielagos-del-cuerpo-de-fuerzas-especiales-la-marina-cuenta-con-unopes-que-reciben-adiestramiento-de-los-navy-seals/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-el-ejercito-mexicano-tiene-a-los-murcielagos-del-cuerpo-de-fuerzas-especiales-la-marina-cuenta-con-unopes-que-reciben-adiestramiento-de-los-navy-seals",
+   "date": "2026-11-30T11:01:00+00:00",
+   "summary": "La Secretaría de la Defensa Nacional (antes SEDENA) y la Secretaría de Marina (Semar) cuentan con cuerpos de de Fuerzas Especiales que realizan operaciones militares de élite",
+   "image": "https://files.merca20.com/uploads/2026/11/FUERZAS-ESPECIALES-FOTO-LAURA-ISLAS.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T11:57:24.790234+00:00",
+   "topics": []
+  },
+  {
+   "title": "Carrefour liquida este iPhone ideal para quienes no quieren el último modelo: cuesta 549 euros",
+   "link": "https://www.xataka.com/seleccion/carrefour-liquida-este-iphone-ideal-para-quienes-no-quieren-ultimo-modelo-cuesta-549-euros",
+   "date": "2026-11-30T11:00:23+00:00",
+   "summary": "Cuando se trata de comprar un teléfono de Apple, una de las estrategias más inteligentes suele ser mirar una o dos generaciones hacia atrás. Los modelos más recientes acaparan los focos (como es el caso del más reciente iPhone 18 Pro ), pero también se mueven en cifras en torno…",
+   "image": "https://i.blogs.es/89fae6/iphone-15-carrefour-1-/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T11:57:24.790234+00:00",
+   "topics": []
+  },
+  {
+   "title": "Encryption may be AI's next math target",
+   "link": "https://therundownai.beehiiv.com/p/encryption-may-be-ai-next-math-target",
+   "date": "2026-11-30T11:00:00+00:00",
+   "summary": "PLUS: Let Claude check and fix your code before it ships",
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/ce82f1ee-aeeb-45ec-ba2a-d7ca8c99230e/Cryptography_Breach__Cracked_Digital_Lock.png",
+   "source": "The Rundown AI",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-11-30T11:57:24.790234+00:00",
+   "topics": []
+  },
+  {
+   "title": "Geotelecom lanza Pulso para medir el margen real de tu eCommerce",
+   "link": "https://marketing4ecommerce.net/pulso-geotelecom-rentabilidad-ecommerce/",
+   "date": "2026-11-30T10:51:06+00:00",
+   "summary": "Centraliza los datos de ventas, publicidad, email marketing y redes sociales para identificar qué productos y campañas son rentables.[…]",
+   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/11/geotelecom-1.jpg",
+   "source": "Marketing4eCommerce",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T11:57:24.790234+00:00",
+   "topics": [
+    "redes",
+    "publicidad",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Con RTX 5080, Intel Core Ultra 9 y una pantalla brutal: así es el portátil gaming (a precio mínimo) que destaca en el Cyber Monday de Amazon",
+   "link": "https://www.xataka.com/seleccion/rtx-5080-intel-core-ultra-9-pantalla-brutal-asi-portatil-gaming-a-precio-minimo-que-destaca-cyber-monday-amazon",
+   "date": "2026-11-30T10:50:54+00:00",
+   "summary": "El 2026 que ya casi toca a su fin ha sido uno de los peores años que recordamos para renovar o estrenar hardware, sobre todo cuando se trata de equipos gaming. Pero sobre la bocina, ha llegado el Black Friday con algunas ofertas que han sorprendido en plena crisis de la memoria…",
+   "image": "https://i.blogs.es/1cc9f5/oferta-hp/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T11:57:24.790234+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
   {
    "title": "SpaceX está cada vez más cerca de fusionarse con Tesla en un movimiento empresarial de consecuencias inciertas",
    "link": "https://www.xataka.com/espacio/spacex-esta-cada-vez-cerca-fusionarse-tesla-movimiento-empresarial-consecuencias-inciertas",
@@ -265,8 +418,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-11-30T10:47:30.527940+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-30T10:47:30.527940+00:00",
    "topics": []
   },
   {
@@ -279,8 +432,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-11-30T10:47:30.527940+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-30T10:47:30.527940+00:00",
    "topics": []
   },
   {
@@ -293,8 +446,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-11-30T10:47:30.527940+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-30T10:47:30.527940+00:00",
    "topics": [
     "publicidad"
    ]
@@ -322,8 +475,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-11-30T10:47:30.527940+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-30T10:47:30.527940+00:00",
    "topics": [
     "publicidad"
    ]
@@ -351,8 +504,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-11-30T10:47:30.527940+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-30T10:47:30.527940+00:00",
    "topics": []
   },
   {
@@ -378,8 +531,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-11-30T10:47:30.527940+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-30T10:47:30.527940+00:00",
    "topics": [
     "publicidad"
    ]
@@ -394,8 +547,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-11-30T10:47:30.527940+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-30T10:47:30.527940+00:00",
    "topics": [
     "seo"
    ]
@@ -438,8 +591,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-11-30T10:47:30.527940+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-30T10:47:30.527940+00:00",
    "topics": [
     "publicidad"
    ]
@@ -454,8 +607,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-11-30T10:47:30.527940+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-30T10:47:30.527940+00:00",
    "topics": []
   },
   {
@@ -468,8 +621,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-11-30T10:47:30.527940+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-30T10:47:30.527940+00:00",
    "topics": [
     "publicidad"
    ]
@@ -525,8 +678,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-11-30T10:47:30.527940+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-30T10:47:30.527940+00:00",
    "topics": []
   },
   {
@@ -757,6 +910,86 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-11-30T07:27:39.222799+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "ADWEEK Tech Advantage: AI Pushes Enterprise Tech To Advertise to Everyone",
+   "link": "https://www.adweek.com/media/adweek-tech-advantage-ai-pushes-enterprise-tech-to-advertise-to-everyone/",
+   "date": "2026-11-30T06:00:00+00:00",
+   "summary": "For decades, enterprise technology companies sold sophisticated tools to people, mostly companies, with expertise to use them. AI is changing that. Tools like Claude and Higgsfield let people create and build […]",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/11/GettyImages-2183147109.jpg?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-11-30T11:57:24.790234+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "The 20 Best Ads of 2026",
+   "link": "https://www.adweek.com/creativity/the-20-best-ads-of-2026/",
+   "date": "2026-11-30T06:00:00+00:00",
+   "summary": "ADWEEK picks the 20 best ads of 2026.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/11/BestAds2026.png?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-11-30T11:57:24.790234+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "ADWEEK TV Advantage: Disney Layoffs Amid Strong Results Are Sobering for TV; So Are Billionaire Election Fails",
+   "link": "https://www.adweek.com/convergent-tv/adweek-tv-advantage-disney-layoffs-amid-strong-results-are-sobering-for-tv-so-are-billionaire-election-fails/",
+   "date": "2026-11-30T06:00:00+00:00",
+   "summary": "If TV is tough for Disney and billionaires, what does that say for industry?",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/11/Disney-doomsday-2026.jpg?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-11-30T11:57:24.790234+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Brands Are Outsourcing the Hard Thinking Behind Creativity to AI",
+   "link": "https://www.adweek.com/creativity/brands-are-outsourcing-the-hard-thinking-behind-creativity-to-ai/",
+   "date": "2026-11-30T06:00:00+00:00",
+   "summary": "From Dior to REI, brands accused of leaning on AI risk losing the human judgment that connects them with consumers.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/11/DiorHoliday2026.png?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-11-30T11:57:24.790234+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "ADWEEK Creativity Advantage: Advertising’s Human vs. AI Divide Is Only Getting Wider",
+   "link": "https://www.adweek.com/creativity/adweek-creativity-advantage-advertisings-human-vs-ai-divide-is-only-getting-wider/",
+   "date": "2026-11-30T06:00:00+00:00",
+   "summary": "The holiday ad rush underscored people’s disdain for AI-made ads, as brands continue to grapple with the technology’s place in marketing.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/11/HumanCraftHolidays.png?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-11-30T11:57:24.790234+00:00",
+   "og_tried": true,
    "topics": [
     "publicidad"
    ]
@@ -12554,246 +12787,6 @@
    "topics": [
     "ecommerce"
    ]
-  },
-  {
-   "title": "Raising the stakes for enterprise networks with AI modernization",
-   "link": "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-   "date": "2026-11-24T15:15:16+00:00",
-   "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more…",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Tata-report-cover.jpg?w=840",
-   "source": "MIT Technology Review",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": []
-  },
-  {
-   "title": "Google Announces December 2026 Core Update Ahead Of Rollout via @sejournal, @MattGSouthern",
-   "link": "https://www.searchenginejournal.com/google-december-2026-core-update/598760/",
-   "date": "2026-11-24T15:10:30+00:00",
-   "summary": "Google announced a December core update focused on ranking relevant content for longer questions and improving results when personalization is on.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/google-core-update-featured.jpg",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Inflation, AI, and Tech Outages Will Reshape Holiday Shopping",
-   "link": "https://www.adweek.com/commerce/inflation-ai-and-tech-outages-will-reshape-holiday-shopping/",
-   "date": "2026-11-24T15:05:36+00:00",
-   "summary": "Consumers will spend $1 trillion but use more budgeting strategies, according to the National Retail Federation.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/11/GettyImages-2248829912.jpg?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T20:55:42.430105+00:00",
-   "topics": [
-    "publicidad",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "InfoJobs busca a una persona para cobrar 1.000 euros por asistir a la Super Bowl",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/infojobs-busca-persona-cobrar-1-000-euros-asistir-super-bowl",
-   "date": "2026-11-24T15:05:29+00:00",
-   "summary": "InfoJobs lanza una oferta para que un aficionado acuda como invitado VIP a la Super Bowl, con viaje, alojamiento y entradas incluidas.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/SUPER-BOWL-LXI.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T16:38:33.550319+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Este es el smartwatch que me compraría durante el Black Friday: en diseño se parece a un Apple Watch y tiene mucha autonomía",
-   "link": "https://www.xataka.com/seleccion/este-smartwatch-que-me-compraria-durante-black-friday-diseno-se-parece-a-apple-watch-tiene-mucha-autonomia",
-   "date": "2026-11-24T15:03:01+00:00",
-   "summary": "Durante el Black Friday 2026 estamos viendo muy buenas ofertas en smartwatches, ya tengan diseños más elegantes o que estén orientados al deporte. El Huawei Watch Fit 4 tiene una de las mejores relaciones calidad-precio, sobre todo ahora que se encuentra en Amazon por 99 euros.…",
-   "image": "https://i.blogs.es/2c843c/huawei-watch-fit-4/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "El mejor televisor de 2026 es MicroRGB y no OLED. La batalla del televisor de gama alta necesita una explicación",
-   "link": "https://www.xataka.com/televisores/mejor-televisor-2026-microrgb-no-oled-batalla-televisor-gama-alta-necesita-explicacion",
-   "date": "2026-11-24T15:03:01+00:00",
-   "summary": "Con los aplausos de la gala de entrega de los Premios Xataka Verisure 2026 todavía resonando en los oídos, llega el momento de analizar los resultados que llevaron a la Samsung MicroRGB R95H a ser reconocida por nuestros lectores como el Mejor televisor de gama alta de 2026.…",
-   "image": "https://i.blogs.es/f04fad/ganadores-tv-gama-alta/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": []
-  },
-  {
-   "title": "WordPress Drops To 38.4% Of The Web, Down Nearly 5 Points In A Year via @sejournal, @MattGSouthern",
-   "link": "https://www.searchenginejournal.com/wordpress-drops-to-38-5-of-the-web-down-nearly-5-points-in-a-year/598175/",
-   "date": "2026-11-24T15:00:28+00:00",
-   "summary": "WordPress fell to 38.4% of all websites as the share with no detected CMS rose to 33.0%.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/wordpress-usage-decline-featured-598175.jpg",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Daily Search Forum Recap: November 24, 2026",
-   "link": "https://www.seroundtable.com/recap-11-24-2026-42608.html",
-   "date": "2026-11-24T15:00:00+00:00",
-   "summary": "Here is a recap of what happened in the search forums today...",
-   "image": "https://www.seroundtable.com/images/ser-feature-graphic-recap.png",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T16:04:26.392260+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "How Trump and Silicon Valley forced Nvidia to take Jensen Huang back",
-   "link": "https://arstechnica.com/tech-policy/2026/11/how-trump-and-silicon-valley-forced-nvidia-to-take-jensen-huang-back/",
-   "date": "2026-11-24T14:56:50+00:00",
-   "summary": "Huang’s allies enlisted Trump and Vance to pressure Nvidia’s board into taking him back.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/GettyImages-2297759490-1024x648.jpg",
-   "source": "Ars Technica IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-11-24T16:04:26.392260+00:00",
-   "topics": []
-  },
-  {
-   "title": "Domino’s revoluciona a la comunidad gamer en las calles tras el lanzamiento de GTA VI",
-   "link": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/dominos-pizza-gta-vi-calles-lanzamiento-repartidores",
-   "date": "2026-11-24T14:55:27+00:00",
-   "summary": "La iniciativa involucró a creadores y jugadores en una experiencia omnicanal que conectó Twitch, redes sociales y las calles de la capital.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/dominos-pizza-gamer-gta-videojuegos.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Mientras en Alemania los mercaditos navideños tienen siglos de historia, El Palacio de Hierro convierte esta tradición europea en una estrategia comercial para México",
-   "link": "https://www.merca20.com/mientras-en-alemania-los-mercaditos-navidenos-tienen-siglos-de-historia-el-palacio-de-hierro-convierte-esta-tradicion-europea-en-una-estrategia-comercial-para-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-en-alemania-los-mercaditos-navidenos-tienen-siglos-de-historia-el-palacio-de-hierro-convierte-esta-tradicion-europea-en-una-estrategia-comercial-para-mexico",
-   "date": "2026-11-24T14:52:54+00:00",
-   "summary": "El Palacio de Hierro recrea en Perisur los mercados navideños de Alemania como estrategia de marketing con marcas, regalos, gastronomía y experiencias en Navidad 2026",
-   "image": "https://files.merca20.com/uploads/2026/11/mercado-de-navidad-palacio-de-hierro-foto-merca20.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-24T16:04:26.392260+00:00",
-   "topics": []
-  },
-  {
-   "title": "Google Confirms November 2026 Core Update Is Complete via @sejournal, @MattGSouthern",
-   "link": "https://www.searchenginejournal.com/google-november-2026-core-update-complete/598751/",
-   "date": "2026-11-24T14:48:46+00:00",
-   "summary": "Google’s November 2026 core update finished Nov. 24, just before a holiday week that could complicate Search Console comparisons for retailers.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/06/52072d16-85c1-42fe-8ce6-bcf5e6d20877-559.jpeg",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": [
-    "seo",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "The RX Assistant Wants to Help Pharmaceutical Brands Use AI to Reach Patients",
-   "link": "https://www.adweek.com/brand-marketing/the-rx-assistant-wants-to-help-pharmaceutical-brands-use-ai-to-reach-patients/",
-   "date": "2026-11-24T14:41:23+00:00",
-   "summary": "A new platform helps pharmaceutical brands can reach patients through different avenues, including voice, email, and SMS.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/11/Untitled-Design5.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T19:58:51.548086+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Así triplicó Fisura sus ingresos en Europa con Geotelecom: del marketplace a la tienda propia",
-   "link": "https://www.marketingdirecto.com/marketing-general/asi-triplico-fisura-ingresos-europa-geotelecom-marketplace-tienda-propia",
-   "date": "2026-11-24T14:39:51+00:00",
-   "summary": "La marca leonesa ha aumentado un 290% sus ingresos online en Italia, Alemania y Francia este verano gracias a la estrategia de paid media diseñada por la agencia Geotelecom",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/imagen-producto-fisura.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-24T15:23:43.870119+00:00",
-   "topics": [
-    "publicidad",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Hot Wheels Completes the 2026 Formula 1 Grid With All 11 Teams: Mattel Adds Cadillac and Audi to Its Collection",
-   "link": "https://www.merca20.com/hot-wheels-completes-the-2026-formula-1-grid-with-all-11-teams-mattel-adds-cadillac-and-audi-to-its-collection/?utm_source=rss&utm_medium=rss&utm_campaign=hot-wheels-completes-the-2026-formula-1-grid-with-all-11-teams-mattel-adds-cadillac-and-audi-to-its-collection",
-   "date": "2026-11-24T14:36:21+00:00",
-   "summary": "Mattel is also introducing the Hot Wheels Formula 1 Season Display Set, a premium collection featuring the 22 cars representing all 11 teams.",
-   "image": "https://files.merca20.com/uploads/2026/11/hot-wheels-f1-2026-coleccion-mattel-cortesia-4.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-24T16:56:29.470529+00:00",
-   "topics": []
-  },
-  {
-   "title": "KFC lanza su DOOM Menú inspirado en Avengers: Doomsday; qué contiene y cuánto cuesta",
-   "link": "https://www.merca20.com/kfc-lanza-su-doom-menu-inspirado-en-avengers-doomsday-que-contiene-y-cuanto-cuesta/?utm_source=rss&utm_medium=rss&utm_campaign=kfc-lanza-su-doom-menu-inspirado-en-avengers-doomsday-que-contiene-y-cuanto-cuesta",
-   "date": "2026-11-24T14:35:12+00:00",
-   "summary": "A partir de este martes 24 de noviembre, KFC incorpora a su menú una colección especial inspirada en Avengers: Doomsday, la próxima película de Marvel Studio",
-   "image": "https://files.merca20.com/uploads/2026/11/kfc-lanza-menu-doom-foto-kfc.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-24T16:04:26.392260+00:00",
-   "topics": []
   }
  ]
 }
