@@ -54,6 +54,8 @@ Los textos del logo están convertidos a curvas (Inter Tight 600 para «Norte» 
 
 El dominio se registra en Cloudflare y la página se publica con Cloudflare Pages, directo desde la carpeta `norte-estudio/` de este repositorio. No hay paso de compilación.
 
+**En línea:** <https://norte-estudio.pages.dev> (proyecto `norte-estudio` de Cloudflare Pages). Cada cambio que se sube a la rama de producción se publica solo en uno o dos minutos.
+
 Configuración del proyecto en Cloudflare Pages:
 
 | Opción | Valor |
