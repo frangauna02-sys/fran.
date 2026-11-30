@@ -79,6 +79,8 @@
   /* Brújula del hero: el rumbo sigue al cursor o al toque y enciende los canales que apunta */
   const brujula = $('.brujula');
   let alCuadroHero = null;
+  let nodosB = [];
+  let fijado = null; // canal elegido: el rumbo queda apuntándolo
   if (brujula) {
     let marcas = '';
     for (let i = 0; i < 72; i++) {
@@ -88,11 +90,12 @@
     $('.b-marcas', brujula).innerHTML = marcas;
     const rumbo = $('.b-rumbo', brujula);
     const capas = $$('[data-svg-depth]', brujula).map(g => ({ g, d: +g.dataset.svgDepth }));
-    const nodos = $$('.b-nodo', brujula).map(el => ({ el, a: +el.dataset.angulo, t: el.getAttribute('transform') }));
+    nodosB = $$('.b-nodo', brujula).map(el => ({ el, id: el.dataset.canal, a: +el.dataset.angulo }));
+    const nodos = nodosB;
     let ang = 0;
     alCuadroHero = (st, k) => {
-      let meta = 0;
-      if (st.cx != null) {
+      let meta = fijado ? fijado.a : 0;
+      if (!fijado && st.cx != null) {
         const r = brujula.getBoundingClientRect();
         const dx = st.cx - (r.left + r.width / 2), dy = st.cy - (r.top + r.height / 2);
         meta = Math.hypot(dx, dy) > 10 ? Math.atan2(dx, -dy) * 180 / Math.PI : ang;
@@ -106,7 +109,99 @@
     };
   }
 
-  $$('[data-react]').forEach(sec => reaccion(sec, sec.classList.contains('hero') ? alCuadroHero : null));
+  let heroReact = null;
+  $$('[data-react]').forEach(sec => {
+    const esHero = sec.classList.contains('hero');
+    const r = reaccion(sec, esHero ? alCuadroHero : null);
+    if (esHero) heroReact = r;
+  });
+
+  /* Canales de la brújula: al elegir uno aparece el servicio y qué buscamos lograr */
+  const CANALES_INFO = {
+    email: { forma: 'digital', titulo: 'Email marketing',
+      logro: 'Que quienes ya te conocen vuelvan a responder: consultas, compras o inscripciones desde tu propia base.',
+      hace: 'Envíos segmentados por interés: invitaciones, novedades y recordatorios en el momento justo.',
+      mide: 'Aperturas, clics y resultados que llegan desde cada envío.', serv: ['campanas', '360'] },
+    anuncios: { forma: 'digital', titulo: 'Anuncios pagos',
+      logro: 'Llegar a público nuevo que todavía no te conoce y convertirlo en consultas, ventas o inscripciones.',
+      hace: 'Campañas segmentadas por intereses, cargo, rubro o localidad. Redistribuimos el presupuesto según la respuesta.',
+      mide: 'Costo por resultado y conversiones de cada anuncio.', serv: ['campanas', '360'] },
+    redes: { forma: 'digital', titulo: 'Redes sociales',
+      logro: 'Que tu marca o tu evento esté presente y genere confianza antes de que alguien decida.',
+      hace: 'Calendario de publicaciones e historias con mensajes pensados para cada etapa de la campaña.',
+      mide: 'Alcance en tu público, interacciones y visitas a tu página.', serv: ['campanas', '360'] },
+    activaciones: { forma: 'presencial', titulo: 'Activaciones',
+      logro: 'Que te conozcan en persona y sumar contactos para seguir la conversación.',
+      hace: 'Acciones en lugares donde circula tu público, que invitan a participar y a dejar un contacto.',
+      mide: 'Personas que participaron, contactos registrados y consultas con el código de la acción.', serv: ['campanas'] },
+    experiencias: { forma: 'presencial', titulo: 'Experiencias de marca y stands',
+      logro: 'Que tu marca o tu evento quede asociado a una buena experiencia y se recomiende.',
+      hace: 'Experiencias y stands pensados para que el público pruebe, participe y recuerde lo que vivió.',
+      mide: 'Participantes, contactos registrados y consultas posteriores.', serv: ['campanas'] },
+    contacto: { forma: 'presencial', titulo: 'Contacto directo',
+      logro: 'Asegurar la respuesta de quienes más importan: clientes, empresas o instituciones clave.',
+      hace: 'Invitaciones personales y seguimiento uno a uno a una lista de cuentas prioritarias.',
+      mide: 'Respuestas y confirmaciones sobre el total de invitados.', serv: ['campanas', '360'] }
+  };
+  const FORMAS_NOMBRE = { digital: 'Digital y pauta', presencial: 'Presencial y activaciones' };
+  const panelCanal = $('#canal-panel');
+  const panelIdle = $('.canal-idle', panelCanal);
+  const panelDet = $('.canal-det', panelCanal);
+  let canalSel = null;
+
+  function seleccionarCanal(id, enfocar) {
+    if (id === canalSel) { cerrarCanal(true); return; }
+    const c = CANALES_INFO[id];
+    if (!c) return;
+    canalSel = id;
+    fijado = nodosB.find(n => n.id === id) || null;
+    nodosB.forEach(n => {
+      n.el.classList.toggle('sel', n === fijado);
+      n.el.setAttribute('aria-pressed', String(n === fijado));
+    });
+    const servs = c.serv.map(sv => `<a href="#srv-${sv}" data-ver-servicio="${sv}">${SERVICIOS[sv]}</a>`).join(', ');
+    panelDet.innerHTML =
+      `<div class="cd-top"><span class="cd-forma" data-forma="${c.forma}">${FORMAS_NOMBRE[c.forma]}</span>` +
+      `<button type="button" class="cd-cerrar" aria-label="Cerrar y volver a la brújula"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2l10 10M12 2 2 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button></div>` +
+      `<h2 tabindex="-1">${c.titulo}</h2>` +
+      `<p class="cd-logro"><span class="cd-etq">Qué buscamos lograr</span>${c.logro}</p>` +
+      `<div class="cd-grid"><p><span class="cd-etq">Qué hacemos</span>${c.hace}</p><p><span class="cd-etq">Cómo lo medimos</span>${c.mide}</p></div>` +
+      `<div class="cd-pie"><p class="cd-serv"><span class="cd-etq">Servicio</span>${servs}</p>` +
+      `<a class="btn btn-primary btn-s" href="#propuesta" data-forma-interes="${FORMAS_NOMBRE[c.forma]}" data-interes="${c.titulo}">Consultar por esto</a></div>`;
+    panelIdle.hidden = true;
+    panelDet.hidden = false;
+    if (heroReact) heroReact.mover();
+    if (enfocar) $('h2', panelDet).focus({ preventScroll: true });
+    const r = panelDet.getBoundingClientRect();
+    if (r.bottom > innerHeight) panelDet.scrollIntoView({ behavior: comportamiento(), block: 'nearest' });
+  }
+  function cerrarCanal(volverFoco) {
+    const previo = nodosB.find(n => n.id === canalSel);
+    canalSel = null;
+    fijado = null;
+    nodosB.forEach(n => { n.el.classList.remove('sel'); n.el.setAttribute('aria-pressed', 'false'); });
+    panelDet.hidden = true;
+    panelIdle.hidden = false;
+    if (heroReact) heroReact.mover();
+    if (volverFoco && previo) previo.el.focus({ preventScroll: true });
+  }
+  nodosB.forEach(n => {
+    n.el.addEventListener('click', () => seleccionarCanal(n.id, false));
+    n.el.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); seleccionarCanal(n.id, false); }
+    });
+  });
+  $$('.canal-chips button', panelCanal).forEach(b => b.addEventListener('click', () => seleccionarCanal(b.dataset.canal, true)));
+  panelDet.addEventListener('click', e => {
+    if (e.target.closest('.cd-cerrar')) { cerrarCanal(true); return; }
+    const v = e.target.closest('[data-ver-servicio]');
+    if (v) {
+      e.preventDefault();
+      elegir(v.dataset.verServicio, false);
+      document.getElementById('srv-' + v.dataset.verServicio).scrollIntoView({ behavior: comportamiento(), block: 'start' });
+    }
+  });
+  $('.hero').addEventListener('keydown', e => { if (e.key === 'Escape' && canalSel) cerrarCanal(true); });
 
   /* Tarjetas que se inclinan apenas hacia el cursor o el dedo */
   $$('[data-tilt]').forEach(el => {
@@ -599,7 +694,9 @@
   });
 
   /* Botones "Consultar por este servicio": completan el formulario */
-  $$('[data-consultar], [data-impulsar]').forEach(a => a.addEventListener('click', e => {
+  document.addEventListener('click', e => {
+    const a = e.target.closest('[data-consultar], [data-impulsar], [data-interes]');
+    if (!a) return;
     e.preventDefault();
     const sel = form.elements.servicio;
     const imp = form.elements.impulsar;
@@ -607,6 +704,9 @@
     if (a.dataset.consultar) { sel.value = a.dataset.consultar; marcarError(sel, ''); }
     if (a.dataset.impulsar) { imp.value = a.dataset.impulsar; marcarError(imp, ''); }
     if (a.dataset.evento && !pro.value.trim()) { pro.value = a.dataset.evento; marcarError(pro, ''); }
+    if (a.dataset.formaInteres) [...form.elements.formas].forEach(cb => { if (cb.value === a.dataset.formaInteres) cb.checked = true; });
+    const del = form.elements.delegar;
+    if (a.dataset.interes && !del.value.trim()) del.value = `Me interesa: ${a.dataset.interes}.`;
     const destino = a.dataset.consultar ? sel : imp;
     guardar();
     if (modoBorrador && !res.hidden) resBorrador.value = componer(leer());
@@ -617,5 +717,5 @@
     campo.classList.add('destello');
     setTimeout(() => destino.focus({ preventScroll: true }), reduce.matches ? 0 : 600);
     history.replaceState(null, '', '#propuesta');
-  }));
+  });
 }

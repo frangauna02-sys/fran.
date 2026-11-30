@@ -14,7 +14,7 @@ Después abrí <http://localhost:8000>.
 
 ## Recorrido
 
-1. **Hero**: «Estrategia y campañas para marcas y eventos», botón «Solicitar una propuesta» y ubicación. La brújula tiene una mitad presencial y otra digital. Su rumbo sigue al cursor (o al dedo) y enciende los canales hacia los que apunta.
+1. **Hero**: «Estrategia y campañas para marcas y eventos», botón «Solicitar una propuesta» y ubicación. La brújula tiene una mitad presencial y otra digital. Su rumbo sigue al cursor (o al dedo) y enciende los canales hacia los que apunta. Al tocar un canal (Email, Anuncios, Redes sociales, Activaciones, Experiencias o Contacto directo), el rumbo se fija en él y debajo aparece el servicio: qué buscamos lograr, qué hacemos, cómo lo medimos, en qué servicio está incluido y un botón «Consultar por esto» que completa el formulario. Los textos de cada canal están en `CANALES_INFO`, dentro de `app.js`.
 2. **Marketing de distintas formas**: «Digital y pauta» y «Presencial y activaciones», cada una con ilustración, qué incluye y qué se mide. El panel que se señala se agranda.
 3. **¿Qué servicio necesitás?**: tres etapas del proyecto recomiendan uno de los tres servicios. Diagnóstico y Campañas sirven para marcas, negocios y eventos; Event Business 360° es para eventos.
 4. **Ejemplo ilustrativo**: una jornada empresarial ficticia en tres vistas (calendario de convocatoria, pieza de campaña e informe de medición), con una acción presencial incluida. Termina con «Consultar por este servicio» y con un enlace para marcas o negocios. Los dos completan el formulario.
