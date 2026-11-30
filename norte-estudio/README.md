@@ -1,6 +1,7 @@
 # Norte Estudio · página comercial (prototipo)
 
-Página comercial de Norte Estudio: estrategia y campañas para eventos en Cipolletti, Neuquén y el Alto Valle.
+Página comercial de Norte Estudio: estrategia y campañas para marcas, negocios y eventos, en digital y en presencial, en Cipolletti, Neuquén y el Alto Valle. Los eventos siguen siendo la especialidad (Event Business 360°).
+
 Es un sitio estático de tres archivos (`index.html`, `estilos.css`, `app.js`), sin dependencias ni paso de compilación.
 
 ## Verla en tu computadora
@@ -13,11 +14,12 @@ Después abrí <http://localhost:8000>.
 
 ## Recorrido
 
-1. **Hero**: titular, botón «Solicitar una propuesta» y ubicación. La brújula sigue al cursor (o al dedo) y enciende los canales hacia los que apunta.
-2. **¿Qué servicio necesitás?**: tres etapas del evento recomiendan uno de los tres servicios. Cada servicio responde qué se delega, cuánto tiempo requiere y cómo se miden los resultados.
-3. **Ejemplo ilustrativo**: una jornada empresarial ficticia en tres vistas (calendario de convocatoria, pieza de campaña e informe de medición). Termina con «Consultar por este servicio», que completa el formulario.
-4. **Cómo trabajamos**: los cuatro pasos.
-5. **Solicitá una propuesta**: formulario y pie.
+1. **Hero**: «Estrategia y campañas para marcas y eventos», botón «Solicitar una propuesta» y ubicación. La brújula tiene una mitad presencial y otra digital. Su rumbo sigue al cursor (o al dedo) y enciende los canales hacia los que apunta.
+2. **Marketing de distintas formas**: «Digital y pauta» y «Presencial y activaciones», cada una con ilustración, qué incluye y qué se mide. El panel que se señala se agranda.
+3. **¿Qué servicio necesitás?**: tres etapas del proyecto recomiendan uno de los tres servicios. Diagnóstico y Campañas sirven para marcas, negocios y eventos; Event Business 360° es para eventos.
+4. **Ejemplo ilustrativo**: una jornada empresarial ficticia en tres vistas (calendario de convocatoria, pieza de campaña e informe de medición), con una acción presencial incluida. Termina con «Consultar por este servicio» y con un enlace para marcas o negocios. Los dos completan el formulario.
+5. **Cómo trabajamos**: los cuatro pasos.
+6. **Solicitá una propuesta**: formulario y pie.
 
 Cada sección responde al cursor con un movimiento sutil y al toque en el celular. Con «reducir movimiento» activado en el sistema, los movimientos se desactivan.
 
@@ -33,5 +35,7 @@ Cuando el canal esté listo, poné en `data-canal` la URL que recibe las solicit
 
 ## Textos a confirmar
 
+- **Formas de trabajo**: «Digital y pauta» lista redes sociales, anuncios pagos, email y páginas de inscripción y venta. «Presencial y activaciones» lista activaciones, experiencias de marca, stands y acciones en la calle. Sacá lo que no ofrezcan.
+- **Servicios**: Diagnóstico y estrategia y Campañas y convocatoria ahora hablan de marcas, negocios y eventos. Las definiciones originales eran solo para eventos.
 - **Tu tiempo** (en cada servicio): describe reuniones y validaciones, sin duraciones. Agregá horas o días si querés comprometerlos.
-- **Ejemplo ilustrativo**: el evento, la fecha (jueves 15 de abril), las cifras y los aprendizajes son ficticios y están marcados así en la página.
+- **Ejemplo ilustrativo**: el evento, la fecha (jueves 15 de abril), la activación en un encuentro del sector, las cifras y los aprendizajes son ficticios y están marcados así en la página.
