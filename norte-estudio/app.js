@@ -15,6 +15,7 @@
     360: 'Event Business 360°',
     'no-se': 'Todavía no lo sé'
   };
+  const IMPULSAR = { marca: 'Una marca o negocio', evento: 'Un evento' };
 
   /* ---------- 1. Secciones que responden al cursor y al toque ---------- */
   function onda(sec, cx, cy) {
@@ -152,7 +153,18 @@
 
   const comportamiento = () => (reduce.matches ? 'auto' : 'smooth');
 
-  /* ---------- 2. ¿Qué servicio necesitás? ---------- */
+  /* ---------- 2. Formas: digital y presencial ---------- */
+  const formas = $$('.forma');
+  const activarForma = f => formas.forEach(x => x.classList.toggle('on', x === f));
+  formas.forEach(f => {
+    f.addEventListener('pointerenter', e => { if (e.pointerType !== 'touch') activarForma(f); });
+    f.addEventListener('pointerleave', e => { if (e.pointerType !== 'touch') activarForma(null); });
+    f.addEventListener('pointerdown', e => { if (e.pointerType === 'touch') activarForma(f.classList.contains('on') ? null : f); }, { passive: true });
+    f.addEventListener('focus', () => activarForma(f));
+    f.addEventListener('blur', () => activarForma(null));
+  });
+
+  /* ---------- 3. ¿Qué servicio necesitás? ---------- */
   const etapas = $$('.etapa');
   const gridSrv = $('.servicios-grid');
   const tarjetas = $$('.servicio');
@@ -171,7 +183,7 @@
   etapas.forEach(b => b.addEventListener('click', () => elegir(b.getAttribute('aria-pressed') === 'true' ? null : b.dataset.servicio, true)));
   $('.ver-todos').addEventListener('click', () => elegir(null));
 
-  /* ---------- 3. Ejemplo ilustrativo ---------- */
+  /* ---------- 4. Ejemplo ilustrativo ---------- */
   // Calendario de convocatoria (datos ficticios)
   const SEMANAS = ['Sem. −6', 'Sem. −5', 'Sem. −4', 'Sem. −3', 'Sem. −2', 'Sem. −1', 'Jornada', 'Después'];
   const ETAPAS_CAL = [
@@ -194,7 +206,8 @@
     { n: 'Anuncios', items: [
       { s: 2, l: 3, t: 'Campaña de inscripción', que: 'Anuncios segmentados por cargo, rubro y localidad en Neuquén y el Alto Valle. Cada semana redistribuimos el presupuesto según la respuesta de cada canal.', mide: 'Costo por inscripción y conversión de la página de inscripción.' }
     ] },
-    { n: 'Contacto directo', items: [
+    { n: 'Presencial y contacto directo', items: [
+      { s: 3, l: 1, t: 'Activación en un encuentro del sector', que: 'Presencia con un stand breve en un encuentro empresarial de la región para invitar en persona y registrar interesados.', mide: 'Contactos registrados e inscripciones con el código de la acción.' },
       { s: 4, l: 2, t: 'Cuentas clave', que: 'Seguimiento personalizado a las empresas prioritarias que todavía no se inscribieron.', mide: 'Inscripciones de cuentas clave sobre el total invitado.' }
     ] },
     { n: 'Medición', items: [
@@ -335,7 +348,7 @@
   graf.addEventListener('pointerdown', e => mostrarPunto(e.clientX));
   graf.addEventListener('pointerleave', e => { if (e.pointerType !== 'touch') ocultarPunto(); });
 
-  const CAN_INF = [['Email a base propia', 82], ['Anuncios', 64], ['LinkedIn', 41], ['Contacto directo', 30], ['Instagram', 14]];
+  const CAN_INF = [['Email a base propia', 82], ['Anuncios', 64], ['LinkedIn', 41], ['Presencial y contacto directo', 30], ['Instagram', 14]];
   const totalInf = CAN_INF.reduce((a, [, v]) => a + v, 0);
   const maxInf = Math.max(...CAN_INF.map(([, v]) => v));
   $('.canales').innerHTML = CAN_INF.map(([n, v]) => `<div class="can-fila"><span>${n}</span><span class="can-pista"><span class="can-barra" style="width:${(v / maxInf * 100).toFixed(1)}%"></span></span><span class="can-valor">${v} <small>${Math.round(v / totalInf * 100)}%</small></span></div>`).join('');
@@ -376,7 +389,7 @@
   });
   contVistas.addEventListener('pointercancel', () => { sx = null; });
 
-  /* ---------- 4. Cómo trabajamos ---------- */
+  /* ---------- 5. Cómo trabajamos ---------- */
   const pasos = $('.pasos');
   const itemsPaso = $$('.paso');
   const marcarPaso = i => {
@@ -390,7 +403,7 @@
   });
   pasos.addEventListener('pointerleave', e => { if (e.pointerType !== 'touch') marcarPaso(-1); });
 
-  /* ---------- 5. Solicitar una propuesta ---------- */
+  /* ---------- 6. Solicitar una propuesta ---------- */
   const form = $('#form-propuesta');
   const canal = (form.dataset.canal || '').trim();
   const btnEnviar = $('#f-enviar');
@@ -398,7 +411,7 @@
   const res = $('#resultado');
   const resSello = $('#res-sello'), resTitulo = $('#res-titulo'), resTexto = $('#res-texto');
   const resBorrador = $('#res-borrador'), resAviso = $('#res-aviso');
-  const CLAVE = 'norte-estudio-propuesta-v1';
+  const CLAVE = 'norte-estudio-propuesta-v2';
   let modoBorrador = false;
   let guardado = false;
 
@@ -409,11 +422,13 @@
   }
 
   const leer = () => {
-    const d = Object.fromEntries(new FormData(form));
+    const fd = new FormData(form);
+    const d = Object.fromEntries(fd);
     return {
-      servicio: SERVICIOS[d.servicio] || '',
-      evento: (d.evento || '').trim(), fecha: (d.fecha || '').trim(), localidad: d.localidad || '',
-      publico: (d.publico || '').trim(), objetivo: d.objetivo || '', delegar: (d.delegar || '').trim(),
+      impulsar: IMPULSAR[d.impulsar] || '', servicio: SERVICIOS[d.servicio] || '',
+      proyecto: (d.proyecto || '').trim(), formas: fd.getAll('formas').join(', '),
+      fecha: (d.fecha || '').trim(), localidad: d.localidad || '',
+      objetivo: d.objetivo || '', delegar: (d.delegar || '').trim(),
       nombre: (d.nombre || '').trim(), organizacion: (d.organizacion || '').trim(), tipo: d.tipo || '',
       email: (d.email || '').trim(), telefono: (d.telefono || '').trim()
     };
@@ -425,12 +440,13 @@
       'Solicitud de propuesta para Norte Estudio',
       `Borrador preparado el ${hoy}. Todavía no se envió.`,
       '',
-      'EVENTO',
+      'PROYECTO',
+      `Qué quiere impulsar: ${v(d.impulsar)}`,
       `Servicio de interés: ${v(d.servicio)}`,
-      `Tipo de evento: ${v(d.evento)}`,
-      `Fecha estimada: ${v(d.fecha)}`,
+      `En una línea: ${v(d.proyecto)}`,
+      `Formas que le interesan: ${v(d.formas)}`,
+      `Fecha o plazo: ${v(d.fecha)}`,
       `Localidad: ${v(d.localidad)}`,
-      `Asistentes esperados: ${v(d.publico)}`,
       `Objetivo principal: ${v(d.objetivo)}`,
       `Qué le gustaría delegar: ${v(d.delegar)}`,
       '',
@@ -446,7 +462,10 @@
   // Guardar lo escrito en este navegador (comodidad: si falla, la página sigue funcionando)
   const guardar = () => {
     try {
-      const d = Object.fromEntries(new FormData(form));
+      const d = {};
+      for (const [k, val] of new FormData(form)) {
+        if (k === 'formas') (d[k] = d[k] || []).push(val); else d[k] = val;
+      }
       localStorage.setItem(CLAVE, JSON.stringify(d));
       guardado = true;
     } catch (e) { guardado = false; }
@@ -456,7 +475,7 @@
     if (previo) Object.entries(previo).forEach(([k, val]) => {
       const el = form.elements[k];
       if (!el) return;
-      if (el instanceof RadioNodeList) [...el].forEach(r => { r.checked = r.value === val; });
+      if (el instanceof RadioNodeList) [...el].forEach(r => { r.checked = Array.isArray(val) ? val.includes(r.value) : r.value === val; });
       else el.value = val;
     });
   } catch (e) { /* sin almacenamiento disponible */ }
@@ -580,21 +599,23 @@
   });
 
   /* Botones "Consultar por este servicio": completan el formulario */
-  $$('[data-consultar]').forEach(a => a.addEventListener('click', e => {
+  $$('[data-consultar], [data-impulsar]').forEach(a => a.addEventListener('click', e => {
     e.preventDefault();
     const sel = form.elements.servicio;
-    sel.value = a.dataset.consultar;
-    const ev = form.elements.evento;
-    if (a.dataset.evento && !ev.value.trim()) ev.value = a.dataset.evento;
-    marcarError(sel, '');
+    const imp = form.elements.impulsar;
+    const pro = form.elements.proyecto;
+    if (a.dataset.consultar) { sel.value = a.dataset.consultar; marcarError(sel, ''); }
+    if (a.dataset.impulsar) { imp.value = a.dataset.impulsar; marcarError(imp, ''); }
+    if (a.dataset.evento && !pro.value.trim()) { pro.value = a.dataset.evento; marcarError(pro, ''); }
+    const destino = a.dataset.consultar ? sel : imp;
     guardar();
     if (modoBorrador && !res.hidden) resBorrador.value = componer(leer());
     $('#propuesta').scrollIntoView({ behavior: comportamiento(), block: 'start' });
-    const campo = sel.closest('.campo');
+    const campo = destino.closest('.campo');
     campo.classList.remove('destello');
     void campo.offsetWidth;
     campo.classList.add('destello');
-    setTimeout(() => sel.focus({ preventScroll: true }), reduce.matches ? 0 : 600);
+    setTimeout(() => destino.focus({ preventScroll: true }), reduce.matches ? 0 : 600);
     history.replaceState(null, '', '#propuesta');
   }));
 }
