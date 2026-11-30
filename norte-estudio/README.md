@@ -56,22 +56,15 @@ Las solicitudes llegan a un Gmail de Norte Estudio y quedan registradas en una p
 
 **Paso 1. Gmail: listo.** La cuenta es `norteestudiomkt@gmail.com`. Ya está en `data-email` del formulario, en el pie de la página y en los datos estructurados para buscadores.
 
-**Paso 2. Activar la recepción** (unos 5 minutos, con esa cuenta abierta):
+**Paso 2. Recepción: activa.** El script de `canal/recepcion-gmail.gs` está publicado como aplicación web desde norteestudiomkt@gmail.com, y su dirección ya está en `data-canal` del formulario. Se probó el 30/11/2026 con dos solicitudes reales: una directa y otra desde el formulario en el navegador.
 
-1. Entrá a <https://script.google.com> y tocá «Nuevo proyecto».
-2. Borrá lo que aparece y pegá todo el contenido de `canal/recepcion-gmail.gs`. Guardá.
-3. «Implementar» → «Nueva implementación» → tipo «Aplicación web». Ejecutar como «Yo» y acceso «Cualquier usuario».
-4. Autorizá los permisos que pide Google: enviar emails y crear la planilla.
-5. Copiá la «URL de la aplicación web» (termina en `/exec`).
+Cada solicitud llega como email con asunto «Solicitud de propuesta: proyecto (nombre)». Al responder ese email, la respuesta va directo a quien la envió. Además, se suma una fila en la planilla «Norte Estudio · Solicitudes de propuesta», en el Drive de esa cuenta.
 
-**Paso 3. Conectarlo a la página.** En `index.html`, en `<form id="form-propuesta">`:
+**Si cambiás el script:** en Apps Script entrá a «Implementar» → «Gestionar implementaciones» → lápiz → «Nueva versión». Así se mantiene la misma dirección. Si creás una implementación nueva, la dirección cambia y hay que actualizar `data-canal`.
 
-- `data-canal="…/exec"`: la URL del paso anterior. El formulario pasa a enviar de verdad y el botón dice «Solicitar una propuesta».
-- `data-email="…@gmail.com"`: el Gmail. Si un envío falla, el borrador ofrece «Enviar por email» con todo el texto listo.
+**Para revisar que el canal está activo:** abrí la dirección de `data-canal` en el navegador. Tiene que mostrar «Canal de solicitudes de Norte Estudio activo».
 
-Cada solicitud llega como email con asunto «Solicitud de propuesta: proyecto (nombre)». Al responder ese email, la respuesta va directo a quien la envió. Además, se suma una fila en la planilla «Norte Estudio · Solicitudes de propuesta», que se crea sola en tu Google Drive con la primera solicitud.
-
-**Mientras no esté conectado:** el formulario no envía nada. Muestra un aviso de canal pendiente y, al confirmar, «Borrador · No enviado». Si solo completás `data-email`, el borrador ofrece «Enviar por email», que abre el correo de la persona con todo cargado.
+**Si `data-canal` queda vacío:** el formulario no envía nada. Muestra un aviso de canal pendiente y, al confirmar, «Borrador · No enviado». Si solo completás `data-email`, el borrador ofrece «Enviar por email», que abre el correo de la persona con todo cargado.
 
 **Protección contra spam:** el formulario tiene un campo oculto que solo completan los bots, y esas solicitudes se descartan.
 
