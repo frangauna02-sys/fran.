@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:26:57.694316+00:00",
+ "updated": "2026-11-30T19:39:15.842071+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,23 +7,23 @@
  "trends": [
   {
    "term": "google",
-   "count": 26,
-   "growth": 2.5
+   "count": 27,
+   "growth": 2.6
   },
   {
    "term": "cyber monday",
-   "count": 7,
-   "growth": 4.3
+   "count": 8,
+   "growth": 4.8
+  },
+  {
+   "term": "colección",
+   "count": 8,
+   "growth": 3.9
   },
   {
    "term": "españa",
-   "count": 12,
-   "growth": 2.7
-  },
-  {
-   "term": "dónde",
-   "count": 7,
-   "growth": 4.3
+   "count": 11,
+   "growth": 2.3
   },
   {
    "term": "marketing",
@@ -31,7 +31,7 @@
    "growth": 2.5
   },
   {
-   "term": "china",
+   "term": "hoy",
    "count": 10,
    "growth": 2.5
   },
@@ -41,39 +41,14 @@
    "growth": 3.5
   },
   {
-   "term": "colección",
-   "count": 7,
-   "growth": 3.5
-  },
-  {
-   "term": "aire",
-   "count": 6,
-   "growth": 4.9
-  },
-  {
-   "term": "hoy",
-   "count": 10,
-   "growth": 2.3
-  },
-  {
-   "term": "primer",
-   "count": 6,
-   "growth": 3.8
-  },
-  {
    "term": "search",
    "count": 9,
    "growth": 2.5
   },
   {
-   "term": "euros",
-   "count": 12,
-   "growth": 1.9
-  },
-  {
    "term": "está",
    "count": 13,
-   "growth": 1.7
+   "growth": 1.6
   },
   {
    "term": "samsung",
@@ -86,17 +61,212 @@
    "growth": 6.0
   },
   {
-   "term": "black friday",
-   "count": 19,
-   "growth": 0.8
+   "term": "mayores",
+   "count": 5,
+   "growth": 4.2
   },
   {
-   "term": "podría",
-   "count": 4,
-   "growth": 5.0
+   "term": "gratis",
+   "count": 5,
+   "growth": 4.2
+  },
+  {
+   "term": "china",
+   "count": 9,
+   "growth": 2.1
+  },
+  {
+   "term": "dónde",
+   "count": 6,
+   "growth": 3.1
+  },
+  {
+   "term": "apple",
+   "count": 7,
+   "growth": 2.5
+  },
+  {
+   "term": "primer",
+   "count": 5,
+   "growth": 3.2
+  },
+  {
+   "term": "aire",
+   "count": 5,
+   "growth": 3.2
   }
  ],
  "items": [
+  {
+   "title": "Burger King lanza colección navideña de Snoopy, ¿cuántos juguetes son y cuánto cuesta?",
+   "link": "https://www.merca20.com/burger-king-lanza-coleccion-navidena-de-snoopy-cuantos-juguetes-son-y-cuanto-cuesta/?utm_source=rss&utm_medium=rss&utm_campaign=burger-king-lanza-coleccion-navidena-de-snoopy-cuantos-juguetes-son-y-cuanto-cuesta",
+   "date": "2026-11-30T19:34:10+00:00",
+   "summary": "La promoción de Snoopy y Peanuts llegará a Burger King México con figuras coleccionables, menús especiales y empaques inspirados en la Navidad.",
+   "image": "https://files.merca20.com/uploads/2026/11/especial-navidad-buirger-king.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T19:39:15.842071+00:00",
+   "topics": []
+  },
+  {
+   "title": "Quién es Damien Bertrand, el nuevo CEO de Louis Vuitton que reemplaza a Pietro Beccari",
+   "link": "https://www.merca20.com/quien-es-damien-bertrand-el-nuevo-ceo-de-louis-vuitton-que-reemplaza-a-pietro-beccari/?utm_source=rss&utm_medium=rss&utm_campaign=quien-es-damien-bertrand-el-nuevo-ceo-de-louis-vuitton-que-reemplaza-a-pietro-beccari",
+   "date": "2026-11-30T19:19:40+00:00",
+   "summary": "Conoce quién es Damien Bertrand, el nuevo CEO de Louis Vuitton que reemplazará a Pietro Beccari en 2027, en medio de la desaceleración del mercado del lujo",
+   "image": "https://files.merca20.com/uploads/2026/11/Pietro-Beccari-izq-y-Damien-Bertrand-ceo-LOUIS-VUITTON-CORTESIA-LVMH-.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T19:39:15.842071+00:00",
+   "topics": []
+  },
+  {
+   "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+   "date": "2026-11-30T19:14:07+00:00",
+   "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/STKS531_APPLE_V_OPEN_AI2_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "source": "The Verge IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-11-30T19:39:15.842071+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mientras Spotify Wrapped 2026 está por llegar el 2 de diciembre, YouTube Music ya te permite ver tu Recap y cómo fue tu año musical",
+   "link": "https://www.merca20.com/mientras-spotify-wrapped-2026-esta-por-llegar-el-2-de-diciembre-youtube-music-ya-te-permite-ver-tu-recap-y-como-fue-tu-ano-musical/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-spotify-wrapped-2026-esta-por-llegar-el-2-de-diciembre-youtube-music-ya-te-permite-ver-tu-recap-y-como-fue-tu-ano-musical",
+   "date": "2026-11-30T19:11:39+00:00",
+   "summary": "Mientras llega Spotify Wrapped 2026, descubre cómo consultar tu Recap de YouTube Music y conocer tus artistas y canciones más escuchados.",
+   "image": "https://files.merca20.com/uploads/2026/11/Mientras-Spotify-Wrapped-2026-esta-por-llegar-el-3-de-diciembre-YouTube-Music-ya-te-permite-ver-tu-Recap-y-como-fue-tu-ano-musical-.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T19:39:15.842071+00:00",
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "Heinz presenta una ketchup con Tabasco y lleva su lanzamiento a las calles",
+   "link": "https://www.merca20.com/heinz-presenta-una-ketchup-con-tabasco-y-lleva-su-lanzamiento-a-las-calles/?utm_source=rss&utm_medium=rss&utm_campaign=heinz-presenta-una-ketchup-con-tabasco-y-lleva-su-lanzamiento-a-las-calles",
+   "date": "2026-11-30T19:10:19+00:00",
+   "summary": "La combinación aprovecha dos territorios de marca reconocibles, el ketchup de tomate y la salsa picante, para ofrecer una alternativa dirigida a consumidores interesados en sabores más intensos.",
+   "image": "https://files.merca20.com/uploads/2026/11/Heinz-bigstock-56369045.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T19:39:15.842071+00:00",
+   "topics": []
+  },
+  {
+   "title": "Tengo 38 años y estoy gordo. El problema es que tengo miedo a dejar de estarlo",
+   "link": "https://www.xataka.com/opinion/tengo-38-anos-estoy-gordo-problema-que-tengo-miedo-a-dejar-estarlo",
+   "date": "2026-11-30T19:02:20+00:00",
+   "summary": "Hace un momento, justo antes de sentarme a escribir, me he tomado por primera vez en mi vida el telmisartán. En los próximos minutos, la pastilla se descompondrá, se diluirá en la sangre y se unirá a los muchos receptores AT-1 que tengo en las células del cuerpo. Con un poco de…",
+   "image": "https://i.blogs.es/39c303/xataka-opinion-un-gordo-sombra-centrada-v2/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T19:39:15.842071+00:00",
+   "topics": []
+  },
+  {
+   "title": "Bienestar Contigo abre registro en diciembre para mujeres de 18 a 64 años en Edomex",
+   "link": "https://www.merca20.com/bienestar-contigo-abre-registro-en-diciembre-para-mujeres-de-18-a-64-anos-en-edomex/?utm_source=rss&utm_medium=rss&utm_campaign=bienestar-contigo-abre-registro-en-diciembre-para-mujeres-de-18-a-64-anos-en-edomex",
+   "date": "2026-11-30T19:01:10+00:00",
+   "summary": "El Estado de México mantiene abierto el registro a la Clínica de Salud Bienestar Contigo, que ofrece consultas, medicamentos y lentes gratuitos.",
+   "image": "https://files.merca20.com/uploads/2026/11/Bienestar-Contigo-Foto-Delfina-Gomez-Gobernadora-del-Estado-de-Mexico-Cortesia.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T19:39:15.842071+00:00",
+   "topics": []
+  },
+  {
+   "title": "What this year’s Black Friday trends say about how people shop",
+   "link": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/",
+   "date": "2026-11-30T19:00:00+00:00",
+   "summary": "This year’s Black Friday trends reveal how shoppers used AI to research, compare, and find gifts.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Black_Friday_Shopping_Trends_he.max-600x600.format-webp_KTGGV9r.webp",
+   "source": "Google Ads & Commerce",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-11-30T19:39:15.842071+00:00",
+   "topics": [
+    "publicidad",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Nextdoor, Critical Mass and Ziff Davis, Inc. are among this year’s Work/Life Awards winners",
+   "link": "https://digiday.com/announcement/awards/nextdoor-critical-mass-and-ziff-davis-inc-are-among-this-years-work-life-awards-winners/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-11-30T18:59:32+00:00",
+   "summary": "This year’s Work/Life Awards winners reflect a changing workplace, where company culture increasingly encompasses more than traditional measures of employee satisfaction. Their approaches emphasize continuous learning, creativity and employee well-being, while emerging…",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/11/Worklfie-Awards.jpg",
+   "source": "Digiday",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-11-30T19:39:15.842071+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Google Wants Discover To Cover Topics No One Has Written About via @sejournal, @MattGSouthern",
+   "link": "https://www.searchenginejournal.com/google-ai-discover-roadmap/599487/",
+   "date": "2026-11-30T18:57:17+00:00",
+   "summary": "An internal Google Search roadmap describes an AI-driven Discover feed that could catch people up on events even when no one has written about them.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/google-ai-discover-featured.jpg",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-11-30T19:39:15.842071+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "El Cyber Monday de Leroy Merlín nos deja el envío gratis en miles de productos: chimeneas, armarios, casetas y más",
+   "link": "https://www.xataka.com/seleccion/cyber-monday-leroy-merlin-nos-deja-envio-gratis-miles-productos-chimeneas-armarios-casetas",
+   "date": "2026-11-30T18:46:19+00:00",
+   "summary": "El Black Friday ya se ha terminado. Sin embargo, eso no quiere decir que las ofertas y promociones hayan llegado a su fin. Hoy es el Cyber Monday, una fecha que históricamente también ha contado con grandes descuentos y campañas pensadas para facilitar nuestras compras. Leroy…",
+   "image": "https://i.blogs.es/eb1f7c/casa-de-jardin-para-guardar-herramientas/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T19:39:15.842071+00:00",
+   "topics": [
+    "publicidad",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Mientras Bienestar entrega 6 mil 400 pesos a los adultos mayores, INAPAM les ayuda a encontrar trabajo con sueldo y prestaciones de ley",
+   "link": "https://www.merca20.com/mientras-bienestar-entrega-6-mil-400-pesos-a-los-adultos-mayores-inapam-les-ayuda-a-encontrar-trabajo-con-sueldo-y-prestaciones-de-ley/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-bienestar-entrega-6-mil-400-pesos-a-los-adultos-mayores-inapam-les-ayuda-a-encontrar-trabajo-con-sueldo-y-prestaciones-de-ley",
+   "date": "2026-11-30T18:29:52+00:00",
+   "summary": "Mientras Bienestar entrega 6 mil 400 pesos bimestrales, INAPAM ofrece oportunidades laborales desde los 60 años. Conoce cómo solicitarlas.",
+   "image": "https://files.merca20.com/uploads/2026/11/Mientras-Bienestar-entrega-6-mil-400-pesos-a-los-adultos-mayores-INAPAM-les-ayuda-a-encontrar-trabajo-con-sueldo-y-prestaciones-de-ley-.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T19:39:15.842071+00:00",
+   "topics": []
+  },
   {
    "title": "Precio del café en México: el conflicto entre Nestlé y los caficultores que pone en debate a la industria",
    "link": "https://www.merca20.com/precio-del-cafe-en-mexico-el-conflicto-entre-nestle-y-los-caficultores-que-pone-en-debate-a-la-industria/?utm_source=rss&utm_medium=rss&utm_campaign=precio-del-cafe-en-mexico-el-conflicto-entre-nestle-y-los-caficultores-que-pone-en-debate-a-la-industria",
@@ -108,6 +278,20 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-11-30T18:26:57.694316+00:00",
+   "topics": []
+  },
+  {
+   "title": "AI has helped crack the No. 1 problem in math. What now?",
+   "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+   "date": "2026-11-30T18:19:07+00:00",
+   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields…",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/math-wn2.jpg?resize=1200,600",
+   "source": "MIT Technology Review",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-11-30T19:39:15.842071+00:00",
+   "og_tried": true,
    "topics": []
   },
   {
@@ -224,12 +408,25 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-11-30T18:26:57.694316+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-30T18:26:57.694316+00:00",
    "topics": [
     "seo",
     "publicidad"
    ]
+  },
+  {
+   "title": "Luego que Sam’s adelantó la venta de su Rosca Gourmet con queso Philadelphia y La Lechera, Costco lanza preventa de la Rosca de Reyes Kirkland Signature y ahora podrás recibirla en casa del 4 al 6 de enero de 2027",
+   "link": "https://www.merca20.com/luego-que-sams-adelanto-la-venta-de-su-rosca-gourmet-con-queso-philadelphia-y-la-lechera-costco-lanza-preventa-de-la-rosca-de-reyes-kirkland-signature-y-ahora-podras-recibirla-en-casa-del-4-al-6-de/?utm_source=rss&utm_medium=rss&utm_campaign=luego-que-sams-adelanto-la-venta-de-su-rosca-gourmet-con-queso-philadelphia-y-la-lechera-costco-lanza-preventa-de-la-rosca-de-reyes-kirkland-signature-y-ahora-podras-recibirla-en-casa-del-4-al-6-de",
+   "date": "2026-11-30T17:27:54+00:00",
+   "summary": "Mientras Costco lanza la Rosca de Reyes en preventa, Sam's Club adelantó la comercialización de su Rosca Gourmet Member's Mark de dos kilos, elaborada con queso Philadelphia y La Lechera",
+   "image": "https://files.merca20.com/uploads/2026/11/ROSCA-DE-REYES-GEMINI.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-11-30T19:39:15.842071+00:00",
+   "topics": []
   },
   {
    "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
@@ -267,8 +464,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-11-30T18:26:57.694316+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-30T18:26:57.694316+00:00",
    "topics": [
     "publicidad"
    ]
@@ -1164,7 +1361,7 @@
    "title": "Less than half of programmatic ad spend reaches quality media: report",
    "link": "https://www.marketingdive.com/news/less-than-half-of-programmatic-ad-spend-reaches-quality-media-report/875694/",
    "date": "2026-11-30T14:00:00+00:00",
-   "summary": "Nearly a quarter of programmatic CTV spending went to nonmeasurable inventory in Q3, up from 16.9% in the prior quarter, the ANA found.",
+   "summary": "Nearly a quarter of programmatic CTV spending went to non-measurable inventory in Q3, up from 16.9% in the prior quarter, the ANA found.",
    "image": "https://imgproxy.divecdn.com/5l9-zJ_wFpTj_wfV2Raz6_xrgJajMGsAiNFpXqeweFk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9UVmNvdWNoLmpwZw==.webp",
    "source": "Marketing Dive",
    "category": "marketing",
@@ -1820,8 +2017,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-11-30T18:26:57.694316+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-30T18:26:57.694316+00:00",
    "topics": [
     "publicidad"
    ]
@@ -2626,6 +2823,20 @@
    ]
   },
   {
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "link": "https://openai.com/business/customer-stories/netomi-2026",
+   "date": "2026-11-30T08:00:00+00:00",
+   "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1cciROJdXYO19P5WOvGQYF/4eec6a1c63d6a8dd0b38b93ab7a583c7/netomi-texture-b-seo.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-11-30T19:39:15.842071+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
    "title": "Mientras medio mundo diseña máquinas para depurar el agua, Cataluña lleva diez años criando una que tiene cuatro centímetros y dos conchas",
    "link": "https://www.xataka.com/ecologia-y-naturaleza/cataluna-acaba-soltar-52-almejas-rio-diez-anos-laboratorio-sus-particulares-detectives-contaminacion",
    "date": "2026-11-30T07:55:00+00:00",
@@ -3036,6 +3247,34 @@
    "topics": [
     "seo"
    ]
+  },
+  {
+   "title": "People must remain in control of the future",
+   "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "date": "2026-11-30T00:00:00+00:00",
+   "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-11-30T19:39:15.842071+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+   "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+   "date": "2026-11-30T00:00:00+00:00",
+   "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/3wpZ4EhQxXBbBI7CUXgvAD/b7e797bbef2740be65994083bbd7b984/smart-biz-it-dots-social.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-11-30T19:39:15.842071+00:00",
+   "og_tried": true,
+   "topics": []
   },
   {
    "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
@@ -12532,258 +12771,6 @@
    "topics": [
     "ecommerce"
    ]
-  },
-  {
-   "title": "The Aflac Duck Finally Meets Its Match in Ben Affleck",
-   "link": "https://www.adweek.com/creativity/the-aflac-duck-finally-meets-its-match-in-ben-affleck/",
-   "date": "2026-11-25T10:00:00+00:00",
-   "summary": "Aflac teamed up with Artists Equity, Affleck and Matt Damon's production company, for a cinematic ad.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/11/AflacBenAffleck.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-25T16:00:33.575488+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "El canal online, clave en el plan estratégico por el que El Corte Inglés prevé invertir 5.000 millones de euros en cinco años",
-   "link": "https://marketing4ecommerce.net/el-canal-online-clave-en-el-plan-estrategico-por-el-que-el-corte-ingles-preve-invertir-5-000-millones-de-euros-en-cinco-anos/",
-   "date": "2026-11-25T09:59:19+00:00",
-   "summary": "Experiencia de cliente, canal online y desarrollo de nuevos servicios, ejes del futuro plan estratégico de El Corte Inglés para 2027-2032.[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/11/el-corte-ingles-plan-estrategico-1-1024x614.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-25T16:00:33.575488+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "El «efecto GTA VI» desató una fiebre de búsquedas en Internet",
-   "link": "https://www.marketingdirecto.com/digital-general/medicion-sin-filtros-gfk/efecto-gta-vi-internet-audiencias-digitales",
-   "date": "2026-11-25T09:50:35+00:00",
-   "summary": "El interés masivo por el videojuego de Rockstar Games se tradujo en un fuerte fenómeno de audiencia digital, según los datos de GfK.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/gta-vi-busquedas-internet.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-25T11:57:12.233775+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Cheetos México crea un micrófono con la forma de su snack para creadores de contenido",
-   "link": "https://www.reasonwhy.es/actualidad/cheetos-mexico-microfono-forma-snack-creadores-contenido",
-   "date": "2026-11-25T09:50:00+00:00",
-   "summary": "La marca busca integrarse en el lenguaje digital y llevar su personalidad desenfadada a los contenidos.",
-   "image": "https://www.reasonwhy.es/media/library/cheetos-mexico-microfono.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-25T10:32:32.718091+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Tidal va a borrar 27 millones de canciones hechas con IA. El 96% no ha sonado ni una vez en tres meses",
-   "link": "https://www.xataka.com/musica/tidal-va-a-borrar-27-millones-canciones-hechas-ia-96-no-ha-sonado-vez-tres-meses",
-   "date": "2026-11-25T09:46:39+00:00",
-   "summary": "Tidal empieza el 9 de diciembre a borrar de su catálogo todas las canciones generadas íntegramente con IA, unos 27 millones de temas en total. La purga es enorme pero, a juzgar por los datos que proporciona la propia plataforma, casi ningún suscriptor va a notar los cambios: el…",
-   "image": "https://i.blogs.es/ce96db/captura-de-pantalla-2026-11-25-a-las-9.36.42/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-25T10:32:32.718091+00:00",
-   "topics": []
-  },
-  {
-   "title": "Perrhijos: ¿y si el próximo influenciador en el punto de venta tiene cuatro patas?",
-   "link": "https://www.merca20.com/perrhijos-marketing-punto-de-venta/?utm_source=rss&utm_medium=rss&utm_campaign=perrhijos-marketing-punto-de-venta",
-   "date": "2026-11-25T09:45:40+00:00",
-   "summary": "Algunos supermercados permiten hacer las compras acompañado por perros. La iniciativa abre una discusión sobre cómo las marcas podrían incorporar a las mascotas en sus estrategias comerciales.",
-   "image": "https://files.merca20.com/uploads/2026/11/Compras-con-mascota-en-el-supermercado.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-25T10:32:32.718091+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "ESIC University inviste a Pablo Isla como su primer doctor honoris causa",
-   "link": "https://www.marketingdirecto.com/marketing-general/eventos-y-formacion/esic-university-inviste-pablo-isla-primer-doctor-honoris-causa",
-   "date": "2026-11-25T09:20:49+00:00",
-   "summary": "La Universidad reconoce la trayectoria internacional del directivo y su contribución a la transformación empresarial, la digitalización y la sostenibilidad",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/DoctorHonorisCausa-PabloIsla-2.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-25T10:32:32.718091+00:00",
-   "topics": []
-  },
-  {
-   "title": "Las gangas del día hoy, 25 de noviembre en Amazon, MediaMarkt, Ninja y más",
-   "link": "https://www.xataka.com/seleccion/gangas-dia-hoy-25-noviembre-amazon-mediamarkt-ninja",
-   "date": "2026-11-25T09:17:04+00:00",
-   "summary": "No ha llegado aún el Black Friday (que tiene lugar oficialmente este viernes, 27 de noviembre) pero prácticamente todas las tiendas tienen ya activas miles de ofertas. Y entre los chollos disponibles hoy, miércoles 25, destacamos todos estos: Nintendo Switch 2 Hoy en Amazon —…",
-   "image": "https://i.blogs.es/bcf3d7/gangas-dia/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-25T10:32:32.718091+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "AI Agent Traffic to Surge 150x This Cyber Week, Driven Mostly by Meta Muse",
-   "link": "https://www.adweek.com/commerce/ai-agent-traffic-to-surge-150x-this-cyber-week-driven-mostly-by-meta-muse/",
-   "date": "2026-11-25T09:13:52+00:00",
-   "summary": "Meta's popular personal assistant Muse accounts for the vast majority of agent-led site requests, new data indicates.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/11/meta-muse-agentic-checkout-cyber-week-2026.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-25T14:41:53.339064+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "LG se lleva el premio a mejor televisor innovador no por llamar la atención en el salón, sino por querer desaparecer de él",
-   "link": "https://www.xataka.com/televisores/lg-se-lleva-premio-a-mejor-televisor-innovador-no-llamar-atencion-salon-sino-querer-desaparecer",
-   "date": "2026-11-25T09:00:59+00:00",
-   "summary": "Durante años, la innovación en televisores se centraba en hacer paneles de más resolución, con negros más profundos, más brillantes y con la mejor tecnología. Hay otro frente en el que los fabricantes están empujando cada vez más y es el diseño, concretamente en hacer que la…",
-   "image": "https://i.blogs.es/cc488e/lg-oled-evo-w6-ai/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-25T10:32:32.718091+00:00",
-   "topics": []
-  },
-  {
-   "title": "Scrooge es un apuesto galán con el rostro de Jonathan Bailey en el spot navideño de Verizon",
-   "link": "https://www.marketingdirecto.com/campanas-navidenas/scrooge-es-apuesto-galan-rostro-jonathan-bailey-spot-navideno-verizon",
-   "date": "2026-11-25T08:59:31+00:00",
-   "summary": "Verizon ha fichado a Jonathan Bailey, que fue ungido el año pasado con el título de hombre más sexy del mundo por la revista People, para meterse en la piel de Mr. Scrooge.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/verizon-jonathan-bailey.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-25T10:32:32.718091+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "¿Trend or Hype?: Cómo sobrevivir a la fiebre tecnológica cuando el yo virtual y el real se confunden",
-   "link": "https://www.marketingdirecto.com/especiales/reportajes-a-fondo/trend-or-hype-sobrevivir-fiebre-tecnologica",
-   "date": "2026-11-25T08:42:16+00:00",
-   "summary": "En el nuevo capítulo del podcast de MarketingDirecto.com y Publicis Groupe, Alfredo Torres y Jorge Morata repasan las claves tecnológicas del observatorio Trend or Hype y explican cómo posicionar una marca cuando son los propios modelos de lenguaje quienes prescriben qué comprar.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/MASTER-2.00_01_57_01.Still001.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-25T09:04:20.925405+00:00",
-   "topics": []
-  },
-  {
-   "title": "Gentle Monster presenta sus gafas inteligentes con un cortometraje surrealista junto a Joaquin Phoenix",
-   "link": "https://www.reasonwhy.es/actualidad/gentle-monster-cortometraje-surrealista-joaquin-phoenix-gafas-inteligentes",
-   "date": "2026-11-25T08:31:00+00:00",
-   "summary": "La marca promociona la colección con un universo fantástico en el que lo extraordinario forma parte de la cotidianidad.",
-   "image": "https://www.reasonwhy.es/media/library/gentle-monster-gafas-inteligentes.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-25T09:04:20.925405+00:00",
-   "topics": []
-  },
-  {
-   "title": "El móvil bueno, bonito y por menos de 300 euros durante el Black Friday. Un Nothing que destaca hasta por su cámara principal",
-   "link": "https://www.xataka.com/seleccion/movil-bueno-bonito-300-euros-durante-black-friday-nothing-que-destaca-su-camara-principal",
-   "date": "2026-11-25T08:30:23+00:00",
-   "summary": "El precio de los móviles se ha disparado por la crisis de la memoria RAM, pero afortunadamente podemos encontrara algunos smartphones que se siguen manteniendo con precios comedidos, sobre todo ahora durante el Black Friday. Si queremos un móvil que no sobrepase los 300 euros,…",
-   "image": "https://i.blogs.es/7a0abb/nothing-phone-4b-/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-25T09:04:20.925405+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Instagram no escucha las conversaciones para saber qué anuncios mostrar, según Adam Mosseri",
-   "link": "https://www.reasonwhy.es/actualidad/instagram-no-escucha-conversaciones-usuarios-personalizacion-publicidad-adam-mosseri",
-   "date": "2026-11-25T08:28:00+00:00",
-   "summary": "Adam Mosseri ha asegurado en un vídeo que todo responde a la capacidad predictiva de la tecnología publicitaria de Meta.",
-   "image": "https://www.reasonwhy.es/media/library/chica-mirando-movil-instagram.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-25T09:04:20.925405+00:00",
-   "topics": [
-    "redes",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "No, Instagram no te escucha a través de tu móvil: su CEO desmiente esta leyenda urbana",
-   "link": "https://marketing4ecommerce.net/meta-no-te-escucha/",
-   "date": "2026-11-25T08:08:55+00:00",
-   "summary": "¿Tu móvil te espía? Adam Mosseri ha explicado la psicología tras las leyendas sobre los productos que mencionas y los anuncios que ves después[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2025/10/el-movil-te-escucha-1-1024x614.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-25T13:17:47.906371+00:00",
-   "topics": [
-    "redes",
-    "publicidad",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Un agricultor uruguayo quería sustituir los herbicidas. Ha acabado inventando el negocio del siglo: las ovejas cortacésped que no miran hacia arriba",
-   "link": "https://www.xataka.com/ecologia-y-naturaleza/agricultor-uruguayo-queria-sustituir-herbicidas-ha-acabado-inventando-negocio-siglo-ovejas-cortacesped-que-no-puede-mirar-arriba",
-   "date": "2026-11-25T08:02:59+00:00",
-   "summary": "En la agricultura hay problemas que se resuelven con maquinaria de última generación, otros con productos químicos y algunos con una buena dosis de imaginación. En Uruguay, un productor de limones ecológicos acabó desarrollando un insólito invento después de descubrir que sus…",
-   "image": "https://i.blogs.es/87264a/ovejas-con-bozales-entre-vinedos-verdosos/1024_2000.png",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-25T09:04:20.925405+00:00",
-   "topics": []
   }
  ]
 }
