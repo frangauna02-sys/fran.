@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T15:03:22.367817+00:00",
+ "updated": "2026-12-01T17:18:06.237843+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,18 +7,18 @@
  "trends": [
   {
    "term": "google",
-   "count": 45,
-   "growth": 5.6
-  },
-  {
-   "term": "search",
-   "count": 16,
-   "growth": 4.8
+   "count": 48,
+   "growth": 6.2
   },
   {
    "term": "líderes",
-   "count": 14,
-   "growth": 15.0
+   "count": 22,
+   "growth": 23.0
+  },
+  {
+   "term": "search",
+   "count": 21,
+   "growth": 6.2
   },
   {
    "term": "cyber monday",
@@ -26,29 +26,34 @@
    "growth": 7.7
   },
   {
+   "term": "marketing",
+   "count": 13,
+   "growth": 3.9
+  },
+  {
+   "term": "china",
+   "count": 14,
+   "growth": 3.4
+  },
+  {
+   "term": "openai",
+   "count": 11,
+   "growth": 4.4
+  },
+  {
+   "term": "media",
+   "count": 11,
+   "growth": 5.2
+  },
+  {
    "term": "anthropic",
    "count": 11,
    "growth": 6.5
   },
   {
-   "term": "marketing",
-   "count": 13,
-   "growth": 3.2
-  },
-  {
-   "term": "china",
-   "count": 13,
-   "growth": 3.2
-  },
-  {
-   "term": "media",
-   "count": 10,
-   "growth": 4.1
-  },
-  {
    "term": "hoy",
    "count": 11,
-   "growth": 3.4
+   "growth": 3.8
   },
   {
    "term": "colección",
@@ -56,47 +61,537 @@
    "growth": 4.4
   },
   {
+   "term": "apple",
+   "count": 10,
+   "growth": 3.5
+  },
+  {
    "term": "euros",
    "count": 13,
    "growth": 2.6
   },
   {
+   "term": "puedes",
+   "count": 8,
+   "growth": 4.8
+  },
+  {
    "term": "españa",
    "count": 13,
-   "growth": 2.6
-  },
-  {
-   "term": "openai",
-   "count": 9,
-   "growth": 3.7
-  },
-  {
-   "term": "apple",
-   "count": 9,
-   "growth": 3.2
-  },
-  {
-   "term": "youtube",
-   "count": 7,
-   "growth": 5.6
-  },
-  {
-   "term": "puedes",
-   "count": 7,
-   "growth": 4.3
-  },
-  {
-   "term": "model",
-   "count": 7,
-   "growth": 8.0
+   "growth": 2.4
   },
   {
    "term": "amazon",
    "count": 13,
-   "growth": 2.1
+   "growth": 2.3
+  },
+  {
+   "term": "youtube",
+   "count": 7,
+   "growth": 8.0
+  },
+  {
+   "term": "primer",
+   "count": 7,
+   "growth": 4.3
   }
  ],
  "items": [
+  {
+   "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+   "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+   "date": "2026-12-01T17:15:52+00:00",
+   "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+   "image": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1384240404.jpg?resize=1200,798",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Llega el Spotify Wrapped 2026: cómo y cuándo ver tu resumen musical del año",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/spotify-wrapped-2026-resumen-musical-anual",
+   "date": "2026-12-01T17:08:01+00:00",
+   "summary": "La plataforma ultima los detalles de una de sus campañas más esperadas del año, convertida en un auténtico fenómeno de masas anclado en la cultura popular.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/spotify-wrapped-2026-fecha.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "date": "2026-12-01T17:01:46+00:00",
+   "summary": "",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+   "source": "Google DeepMind",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "OpenAI ha descubierto que quien paga, manda. Y en la cadena de suministro asiática paga Apple",
+   "link": "https://www.xataka.com/opinion/openai-ha-descubierto-que-quien-paga-manda-cadena-suministro-asiatica-paga-apple",
+   "date": "2026-12-01T17:00:22+00:00",
+   "summary": "OpenAI presentó el viernes doce contrademandas contra Apple en un juzgado de Estados Unidos. Hay acusaciones de secretos robados y de contratos laborales abusivos, pero yo me quedo con un detalle ínfimo que en realidad cuenta media historia: un proveedor de anodizado pasaba…",
+   "image": "https://i.blogs.es/e3907a/fabrica-apple-con-cinta-transportadora-2/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "topics": []
+  },
+  {
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "date": "2026-12-01T16:58:29+00:00",
+   "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+   "image": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo",
+   "source": "Google DeepMind",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "topics": []
+  },
+  {
+   "title": "RTVE después de las elecciones: los cambios que puede hacer el nuevo Gobierno y los que no",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/medios/rtve-despues-elecciones-cambios-puede-hacer-nuevo-gobierno-que-no",
+   "date": "2026-12-01T16:57:25+00:00",
+   "summary": "La llegada del PP y Vox abre interrogantes sobre RTVE, aunque los mandatos y acuerdos vigentes limitan los cambios en la televisión pública.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/RTVE-Gobierno-.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "El futuro del sponsorship pasa por la estrategia, la afinidad y las relaciones a largo plazo",
+   "link": "https://www.marketingdirecto.com/marketing-general/eventos-y-formacion/futuro-sponsorship-pasa-estrategia-afinidad-relaciones-largo-plazo",
+   "date": "2026-12-01T16:54:58+00:00",
+   "summary": "La AMKT y sponso.com reúnen a representantes de marcas y agencias para analizar la evolución del patrocinio y las nuevas oportunidades que abren los datos, la tecnología y los cambios en el consumo.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/AMKT-X-SPONSO.COM_.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Día del Químico 2026, 30 frases bonitas, divertidas e inspiradoras para felicitar este 1 de diciembre a quienes se dedican a la ciencia",
+   "link": "https://www.merca20.com/dia-del-quimico-2026-30-frases-bonitas-divertidas-e-inspiradoras-para-felicitar-este-1-de-diciembre-a-quienes-se-dedican-a-la-ciencia/?utm_source=rss&utm_medium=rss&utm_campaign=dia-del-quimico-2026-30-frases-bonitas-divertidas-e-inspiradoras-para-felicitar-este-1-de-diciembre-a-quienes-se-dedican-a-la-ciencia",
+   "date": "2026-12-01T16:49:45+00:00",
+   "summary": "Celebra el Día del Químico 2026 este 1 de diciembre con 30 frases bonitas, divertidas y originales para felicitar por WhatsApp y redes sociales.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "Real Madrid, Atleti y Barcelona juegan este miércoles: así puedes ver los dos partidazos en Movistar Plus y DAZN",
+   "link": "https://www.xataka.com/seleccion/real-madrid-atleti-barcelona-juegan-jornada-clave-laliga-este-miercoles-asi-puedes-ver-dos-partidazos-movistar-plus-dazn",
+   "date": "2026-12-01T16:46:20+00:00",
+   "summary": "Hemos entrado en el mes de diciembre, pero el fútbol no para. De hecho, esta misma semana se juegan dos partidazos adelantados por la Supercopa de España, competición que es en febrero. Si tienes ganas de verlos, te vamos a contar en qué plataformas se emiten y cuánto cuesta…",
+   "image": "https://i.blogs.es/827f5a/dazn-movistar-plus/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "topics": []
+  },
+  {
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "link": "https://openai.com/index/openai-aws-reinvent-2026",
+   "date": "2026-12-01T16:30:00+00:00",
+   "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Character AI está en quiebra y se le ha ocurrido la genial idea de subastar las conversaciones privadas de más de 21 millones de usuarios",
+   "link": "https://www.xataka.com/empresas-y-economia/character-ai-esta-quiebra-se-le-ha-ocurrido-genial-idea-subastar-conversaciones-privadas-21-millones-usuarios",
+   "date": "2026-12-01T16:28:16+00:00",
+   "summary": "Character.ai, una plataforma que ofrece conversaciones con chatbots personalizados con IA, inició en octubre el proceso para entrar en bancarrota. Sin embargo, la compañía también está sacando su plataforma a subasta, lo que implica que las conversaciones privadas de más de 21…",
+   "image": "https://i.blogs.es/b0026a/character-microdramas-asset-16x9--no-titles--1/1024_2000.png",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "topics": []
+  },
+  {
+   "title": "«Aguas Vivas»: el nuevo maridaje de OBA que explora el agua mineral mediante infusiones",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/aguas-vivas-nuevo-maridaje-oba-que-explora-agua-mineral-mediante-infusiones",
+   "date": "2026-12-01T16:26:58+00:00",
+   "summary": "La iniciativa, desarrollada junto a los chefs Javier Sanz y Juan Sahuquillo, propone un maridaje de bebidas fermentadas a partir del agua mineral Font Vella.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/La-omnicanalidad-gana-protagonismo-en-la-publicidad-exterior-de-la-mano-de-Global-y-Appcelerate-1.png",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Anders Bell, ingeniero de Volvo: “El problema del coche eléctrico no es la autonomía, es la ansiedad del perrito caliente”",
+   "link": "https://www.xataka.com/movilidad/anders-bell-ingeniero-volvo-problema-coche-electrico-no-autonomia-ansiedad-perrito-caliente",
+   "date": "2026-12-01T16:19:49+00:00",
+   "summary": "¿Cuántos kilómetros son suficientes para que, como conductor, dieras por bueno comprar un coche eléctrico? ¿400? ¿500? ¿700? ¿1.000? ¿Y cuántos haces sin parar en el viaje más largo que haces a lo largo de un año? ¿Cuánto tiempo paras en esas ocasiones? Volvo cree tener la…",
+   "image": "https://i.blogs.es/a5e110/perrito-caliente-ansiedad-por-la-autonomia/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "topics": []
+  },
+  {
+   "title": "Si siempre has querido un retrete japonés, una empresa alemana tiene este de oferta que incluye boquilla y calefacción en el asiento",
+   "link": "https://www.xataka.com/seleccion/siempre-has-querido-retrete-japones-empresa-alemana-tiene-este-oferta-que-incluye-boquilla-calefaccion-asiento",
+   "date": "2026-12-01T16:16:20+00:00",
+   "summary": "Siempre he querido un retrete japonés. La mayor parte de conocidos, por no decir todos, me han hablado muy bien de ellos, y siempre me han dado muchísima curiosidad. Afortunadamente desde hace mucho tiempo podemos encontrarlos, adaptados, en España. Los precios varían bastante…",
+   "image": "https://i.blogs.es/ec1eaf/retrete-leeventus-j850r/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "topics": []
+  },
+  {
+   "title": "Quoting Josh Dunsterville",
+   "link": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+   "date": "2026-12-01T16:10:18+00:00",
+   "summary": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh Dunsterville, responding to Cursor is now Grok…",
+   "image": "",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "La inversión publicitaria crece un 0,4% en octubre, impulsada por Search y las redes sociales",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/inversion-publicitaria-infoadex-octubre-2026-search",
+   "date": "2026-12-01T16:08:48+00:00",
+   "summary": "El gasto de los anunciantes alcanza los 714,9 millones de euros durante este mes, según los datos de InfoAdex.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/inversion-publicitaria-octubre-2026-infoadex.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes",
+    "seo",
+    "publicidad"
+   ]
+  },
+  {
+   "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+   "link": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+   "date": "2026-12-01T16:08:37+00:00",
+   "summary": "Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed.",
+   "image": "https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/master/pass/Losing-Our-Greats-Culture.jpg",
+   "source": "Wired IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "topics": []
+  },
+  {
+   "title": "Nvidia ya tiene listo su servidor de IA para el espacio: viajará en un satélite de SpaceX el año que viene",
+   "link": "https://www.xataka.com/empresas-y-economia/nvidia-tiene-listo-su-servidor-ia-para-espacio-viajara-satelite-spacex-ano-que-viene",
+   "date": "2026-12-01T16:07:00+00:00",
+   "summary": "Nvidia ha diseñado una versión de su servidor de IA de próxima generación concebida para operar en órbita, y afirma que la primera unidad se lanzará el año que viene a bordo de un satélite de SpaceX. El sistema, llamado Kyber Galaxy, se ha anunciado este martes en la GTC de…",
+   "image": "https://i.blogs.es/6cb792/l1031167-retouch/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "topics": []
+  },
+  {
+   "title": "Google expands its tools for publishers as search traffic dries up",
+   "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+   "date": "2026-12-01T16:01:24+00:00",
+   "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2206888090.jpg?resize=1200,800",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "Pablo Acedo (33 años): \"Decidí dejar Sevilla y apostar por la vida en el pueblo. En Vejer he cumplido mi sueño\"",
+   "link": "https://www.xataka.com/magnet/pablo-acedo-33-anos-decidi-dejar-sevilla-apostar-vida-pueblo-vejer-he-cumplido-mi-sueno",
+   "date": "2026-12-01T16:00:25+00:00",
+   "summary": "Pablo Acedo tiene 33 años y nació en La Muela, una pedanía de Vejer de la Frontera. Se crio entre La Muela y Vejer, rodeado de vacas y caballos en el cebadero donde trabajaba su padre. En 2015 se fue a Sevilla a trabajar de camarero. Cuando nació su hijo mayor, buscó algo más…",
+   "image": "https://i.blogs.es/9be30c/original-/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "topics": []
+  },
+  {
+   "title": "La inversión publicitaria en España roza el estancamiento en octubre (+0,4%) pese al impulso de las redes sociales y Search",
+   "link": "https://marketing4ecommerce.net/inversion-publicitaria-espana-octubre-2026/",
+   "date": "2026-12-01T15:53:14+00:00",
+   "summary": "En el acumulado de enero a octubre de 2026, la inversión publicitaria aumentó un 3,5% interanual, hasta alcanzar los 5.121,8M€.[…]",
+   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/inversion-publicitaria-octubre-2026-1024x614.jpg",
+   "source": "Marketing4eCommerce",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "topics": [
+    "redes",
+    "seo",
+    "publicidad",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Fuera manos frías en invierno: así son los calentadores con regulador de temperatura que están de oferta",
+   "link": "https://www.xataka.com/seleccion/fuera-manos-frias-invierno-asi-calentadores-regulador-temperatura-que-estan-oferta",
+   "date": "2026-12-01T15:46:21+00:00",
+   "summary": "Ahora que ya ha pasado el Black Friday y que nos encontramos ante la recta final del año, viene bien tener a mano algunos dispositivos que nos permitan evitar el frío, sobre todo cuando salimos de casa. Un buen ejemplo lo tenemos en los calentadores de manos como los de la marca…",
+   "image": "https://i.blogs.es/02d5d2/calentador-de-manos-arbibino/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Cada vez hay menos diagnósticos de VIH, pero cada vez tardamos más en encontrarlos",
+   "link": "https://www.xataka.com/medicina-y-salud/nuevos-diagnosticos-vih-han-descendido-deteccion-tardia-aumenta",
+   "date": "2026-12-01T15:42:00+00:00",
+   "summary": "Hoy conmemoramos el Día Mundial del Sida como una forma de recordarnos la presencia de una enfermedad que en apenas cuatro décadas la ciencia ha logrado transformar de una sentencia de muerte en una condición crónica con una esperanza de vida equiparable a la de la población…",
+   "image": "https://i.blogs.es/4224d6/sida/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "topics": []
+  },
+  {
+   "title": "50 Líderes de la Comunicación: Karla O’Farrill PR Manager de OPPO México",
+   "link": "https://www.merca20.com/50-lideres-de-la-comunicacion-karla-ofarrill-pr-manager-de-oppo-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=50-lideres-de-la-comunicacion-karla-ofarrill-pr-manager-de-oppo-mexico",
+   "date": "2026-12-01T15:35:13+00:00",
+   "summary": "Con 11 años de experiencia en la industria, señala que lo que más disfruta es \"convertir la estrategia global de la marca en historias, campañas y experiencias que conecten con el mercado mexicano\" y ser vocera frente a los medios y distintas audiencias.",
+   "image": "https://files.merca20.com/uploads/2026/12/Karla-Ofarrill.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Google Search Console añade por fin los clics procedentes de sus funciones de IA",
+   "link": "https://marketing4ecommerce.net/google-search-console-anade-por-fin-los-clics-procedentes-de-sus-funciones-de-ia/",
+   "date": "2026-12-01T15:34:13+00:00",
+   "summary": "Google Search Console incorpora clics, CTR y nuevas métricas para analizar la visibilidad y el tráfico procedentes de búsquedas con IA.[…]",
+   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/clics-search-console-3-1-1024x614.jpg",
+   "source": "Marketing4eCommerce",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "topics": [
+    "seo",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "50 Líderes de la Comunicación: José Manuel Azpiroz Director Ejecutivo de Comunicación de Grupo Elektra",
+   "link": "https://www.merca20.com/50-lideres-de-la-comunicacion-jose-manuel-azpiroz-director-ejecutivo-de-comunicacion-de-grupo-elektra/?utm_source=rss&utm_medium=rss&utm_campaign=50-lideres-de-la-comunicacion-jose-manuel-azpiroz-director-ejecutivo-de-comunicacion-de-grupo-elektra",
+   "date": "2026-12-01T15:30:17+00:00",
+   "summary": "Con siete años en la industria pero un camino que incluye el servicio público, la academia, los medios y la sociedad civil, asegura que lo que más disfruta de su función es que \"en las empresas de Grupo Salinas",
+   "image": "https://files.merca20.com/uploads/2026/12/Jose-Manuel-Azpiroz.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "topics": []
+  },
+  {
+   "title": "Reconocimiento para Urbaser en los Premios Empresa Banco Sabadell",
+   "link": "https://www.marketingdirecto.com/marketing-general/eventos-y-formacion/reconocimiento-urbaser-premios-empresa-banco-sabadell",
+   "date": "2026-12-01T15:28:07+00:00",
+   "summary": "La compañía líder global en soluciones medioambientales fue distinguida como Empresa del Año Más Sostenible durante una gala de premios celebrada en la Real Fábrica de Tapices de Madrid",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/URBASER-EMPRESA-DEL-ANO-2-1.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "50 Líderes de la Comunicación: Jimena Rodríguez Head of Communications de Arcos Dorados México (McDonald’s)",
+   "link": "https://www.merca20.com/50-lideres-de-la-comunicacion-jimena-rodriguez-head-of-communications-de-arcos-dorados-mexico-mcdonalds/?utm_source=rss&utm_medium=rss&utm_campaign=50-lideres-de-la-comunicacion-jimena-rodriguez-head-of-communications-de-arcos-dorados-mexico-mcdonalds",
+   "date": "2026-12-01T15:25:56+00:00",
+   "summary": "Con más de diez años de carrera, estudió Relaciones Internacionales convencida de que quería ser embajadora, hasta que un internship en el Consulado de México en Montreal la llevó, por casualidad, al área de prensa",
+   "image": "https://files.merca20.com/uploads/2026/12/Jimena-Rodriguez.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "topics": []
+  },
+  {
+   "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+   "link": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+   "date": "2026-12-01T15:21:28+00:00",
+   "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307195070.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "source": "The Verge IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "topics": []
+  },
+  {
+   "title": "50 Líderes de la Comunicación: Jaspar Eyears CEO de JR Group",
+   "link": "https://www.merca20.com/50-lideres-de-la-comunicacion-jaspar-eyears-ceo-de-jr-group/?utm_source=rss&utm_medium=rss&utm_campaign=50-lideres-de-la-comunicacion-jaspar-eyears-ceo-de-jr-group",
+   "date": "2026-12-01T15:20:55+00:00",
+   "summary": "Con 27 años de trayectoria y al frente de su rol actual desde 2004, lo que más disfruta es la oportunidad permanente de innovar, desde los sistemas y la tecnología hasta las ideas y la creatividad,",
+   "image": "https://files.merca20.com/uploads/2026/12/Jaspar-Eyears.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "topics": []
+  },
+  {
+   "title": "50 Líderes de la Comunicación: Gabriela Gallegos Directora ejecutiva de Comunicación Corporativa de Grupo Financiero Banorte",
+   "link": "https://www.merca20.com/50-lideres-de-la-comunicacion-gabriela-gallegos-directora-ejecutiva-de-comunicacion-corporativa-de-grupo-financiero-banorte/?utm_source=rss&utm_medium=rss&utm_campaign=50-lideres-de-la-comunicacion-gabriela-gallegos-directora-ejecutiva-de-comunicacion-corporativa-de-grupo-financiero-banorte",
+   "date": "2026-12-01T15:15:59+00:00",
+   "summary": "Con más de 25 años de trayectoria, formada en la UVM, recuerda con especial cariño su paso por Pemex, una etapa que marcó su forma de entender la comunicación institucional.",
+   "image": "https://files.merca20.com/uploads/2026/12/Gabriela-Gallegos.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "topics": []
+  },
+  {
+   "title": "El chat es el nuevo mostrador: cómo diseñar conversaciones con IA que no suenen a robot",
+   "link": "https://www.marketingdirecto.com/digital-general/digital/chat-es-nuevo-mostrador-como-disenar-conversaciones-ia-no-suenen-robot",
+   "date": "2026-12-01T15:14:28+00:00",
+   "summary": "Cuando el usuario pregunta, revela a la vez su intención y su fricción, una señal más valiosa que cualquier clic",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2025/12/arte-humano-inteligencia-artificial-columna.jpg",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "50 Líderes de la Comunicación: Francisco Ríos Vicepresidente de Asuntos Corporativos de Mars Snacking Latinoamérica",
+   "link": "https://www.merca20.com/50-lideres-de-la-comunicacion-francisco-rios-vicepresidente-de-asuntos-corporativos-de-mars-snacking-latinoamerica/?utm_source=rss&utm_medium=rss&utm_campaign=50-lideres-de-la-comunicacion-francisco-rios-vicepresidente-de-asuntos-corporativos-de-mars-snacking-latinoamerica",
+   "date": "2026-12-01T15:10:54+00:00",
+   "summary": "Con más de 25 años de experiencia en la industria, diez meses en su rol regional y formado en el Tecnológico de Monterrey, acumula una trayectoria de una década en Mars México",
+   "image": "https://files.merca20.com/uploads/2026/12/Francisco-Rios.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "topics": []
+  },
+  {
+   "title": "Huang defends China chip strategy, denies national security violations",
+   "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+   "date": "2026-12-01T15:10:22+00:00",
+   "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "50 Líderes de la Comunicación: Francisco Luis Rodríguez Director de Comunicación de Grupo Coppel",
+   "link": "https://www.merca20.com/50-lideres-de-la-comunicacion-francisco-luis-rodriguez-director-de-comunicacion-de-grupo-coppel/?utm_source=rss&utm_medium=rss&utm_campaign=50-lideres-de-la-comunicacion-francisco-luis-rodriguez-director-de-comunicacion-de-grupo-coppel",
+   "date": "2026-12-01T15:05:02+00:00",
+   "summary": "Con 22 años en la industria, formado entre la Universidad del Valle de México y la Universidad de Buenos Aires, define lo que más disfruta de su trabajo en una frase tuve grandes mentores, amigos y clientes, y donde desarrollé habilidades que aún aplico”.",
+   "image": "https://files.merca20.com/uploads/2026/12/Francisco-Luis-Rodriguez-1.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "topics": []
+  },
   {
    "title": "Be Careful What You Prompt For: The Risks Of AI-Driven SEO via @sejournal, @cshel",
    "link": "https://www.searchenginejournal.com/be-careful-what-you-prompt-for-the-risks-of-ai-driven-seo/597885/",
@@ -107,10 +602,25 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "topics": [
     "seo"
+   ]
+  },
+  {
+   "title": "New Ways to Find, Start, and Join Communities on Threads",
+   "link": "https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/",
+   "date": "2026-12-01T15:00:37+00:00",
+   "summary": "We’re launching new ways to find, start, and join communities on Threads, making it easier to find your people.",
+   "image": "https://about.fb.com/wp-content/uploads/2026/12/Threads-is-Built-For-Communities_Header.jpg?fit=1920%2C1080",
+   "source": "Meta Newsroom",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "topics": [
+    "redes"
    ]
   },
   {
@@ -126,6 +636,48 @@
    "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "topics": [
     "ecommerce"
+   ]
+  },
+  {
+   "title": "50 Líderes de la Comunicación: Fernanda Martínez Directora de Comunicación y Relaciones Públicas de OCESA",
+   "link": "https://www.merca20.com/50-lideres-de-la-comunicacion-fernanda-martinez-directora-de-comunicacion-y-relaciones-publicas-de-ocesa/?utm_source=rss&utm_medium=rss&utm_campaign=50-lideres-de-la-comunicacion-fernanda-martinez-directora-de-comunicacion-y-relaciones-publicas-de-ocesa",
+   "date": "2026-12-01T15:00:10+00:00",
+   "summary": "Con más de diez años de experiencia en la industria, formada en la Escuela de Periodismo Carlos Septién García",
+   "image": "https://files.merca20.com/uploads/2026/12/Fernanda-Martinez.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "topics": []
+  },
+  {
+   "title": "Building the next cognitive network",
+   "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+   "date": "2026-12-01T15:00:00+00:00",
+   "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more…",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg?w=840",
+   "source": "MIT Technology Review",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "topics": []
+  },
+  {
+   "title": "Daily Search Forum Recap: December 1, 2026",
+   "link": "https://www.seroundtable.com/recap-12-01-2026-42653.html",
+   "date": "2026-12-01T15:00:00+00:00",
+   "summary": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. It's here, we got the Google AI Mode, AI Overview click data in Google Search Console, with query groups...",
+   "image": "https://www.seroundtable.com/images/ser-feature-graphic-recap.png",
+   "source": "Search Engine Roundtable",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
    ]
   },
   {
@@ -170,6 +722,20 @@
    "topics": []
   },
   {
+   "title": "¿Qué fue lo más visto de noviembre?: Los debates del 29N arrasan en televisión",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/medios/que-fue-lo-mas-visto-noviembre-debates-29n-arrasan-television",
+   "date": "2026-12-01T14:53:20+00:00",
+   "summary": "Los debates del 29N superan los diez millones de espectadores en un mes en el que Antena 3 vuelve a liderar las audiencias televisivas.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Lo-mas-visto-TV-noviembre-2026-.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
    "title": "Skims hires familiar face for first CMO as brand scales globally",
    "link": "https://www.marketingdive.com/news/skims-hires-familiar-face-for-first-cmo-as-brand-scales-globally/875974/",
    "date": "2026-12-01T14:52:00+00:00",
@@ -207,8 +773,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "topics": []
   },
   {
@@ -263,6 +829,22 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-01T15:03:22.367817+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "En este desternillante spot navideño el añorado cambio manual de Volkswagen da pie a la carcajada",
+   "link": "https://www.marketingdirecto.com/campanas-navidenas/desternillante-spot-navideno-anorado-cambio-manual-volkswagen-da-pie-carcajada",
+   "date": "2026-12-01T14:35:16+00:00",
+   "summary": "El protagonista del nuevo anuncio navideño de Volkswagen añora sobremanera el cambio manual en el Golf GTI (y ello desata la carcajada).",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/volkswagen-golf-gti-1976.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "og_tried": true,
    "topics": [
     "publicidad"
    ]
@@ -400,19 +982,6 @@
    "topics": []
   },
   {
-   "title": "Uraclio era el único lince ibérico asentado en Madrid. Acaban de encontrarlo ahogado en la balsa de un campo de golf",
-   "link": "https://www.xataka.com/magnet/uraclio-era-unico-lince-iberico-asentado-madrid-acaban-encontrarlo-ahogado-balsa-campo-golf",
-   "date": "2026-12-01T14:00:24+00:00",
-   "summary": "Madrid se despide de un vecino único. Literalmente. El Seprona acaba de localizar el cadáver de Uraclio, el único lince ibérico que parecía asentado en la comunidad. El animal, un ejemplar joven, se dejó ver por primera en el verano de 2025 por la Alcarria alcalaína y para…",
-   "image": "https://i.blogs.es/c96fda/uracliolince/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": []
-  },
-  {
    "title": "50 Líderes de Comunicación: Alejandro Millán Lomelí, CEO de D&A Comunicación",
    "link": "https://www.merca20.com/50-lideres-de-comunicacion-alejandro-millan-lomeli-ceo-de-da-comunicacion/?utm_source=rss&utm_medium=rss&utm_campaign=50-lideres-de-comunicacion-alejandro-millan-lomeli-ceo-de-da-comunicacion",
    "date": "2026-12-01T14:00:08+00:00",
@@ -426,6 +995,19 @@
    "topics": [
     "publicidad"
    ]
+  },
+  {
+   "title": "El primer lince ibérico asentado en Madrid en años no ha durado ni 18 meses: lo han encontrado ahogado en un campo de golf",
+   "link": "https://www.xataka.com/magnet/uraclio-era-unico-lince-iberico-asentado-madrid-acaban-encontrarlo-ahogado-balsa-campo-golf",
+   "date": "2026-12-01T14:00:00+00:00",
+   "summary": "Madrid se despide de un vecino único. Literalmente. El Seprona acaba de localizar el cadáver de Uraclio, el único lince ibérico que parecía asentado en la comunidad. El animal, un ejemplar joven, se dejó ver por primera en el verano de 2025 por la Alcarria alcalaína y para…",
+   "image": "https://i.blogs.es/c96fda/uracliolince/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T15:03:22.367817+00:00",
+   "topics": []
   },
   {
    "title": "AWS is making Anthropic Claude available on-premises for the first time",
@@ -451,8 +1033,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "topics": []
   },
   {
@@ -511,8 +1093,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "topics": [
     "seo"
    ]
@@ -540,8 +1122,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "topics": [
     "seo"
    ]
@@ -556,8 +1138,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "topics": [
     "seo",
     "publicidad"
@@ -573,8 +1155,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "topics": [
     "seo"
    ]
@@ -589,8 +1171,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "topics": [
     "seo"
    ]
@@ -605,8 +1187,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "topics": [
     "seo"
    ]
@@ -621,8 +1203,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "topics": [
     "redes",
     "seo"
@@ -638,8 +1220,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "topics": []
   },
   {
@@ -678,8 +1260,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "topics": []
   },
   {
@@ -748,8 +1330,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "topics": [
     "seo"
    ]
@@ -809,8 +1391,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "topics": [
     "seo"
    ]
@@ -825,9 +1407,25 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "topics": []
+  },
+  {
+   "title": "3 tendencias de CRO para vender más en 2027 sin aumentar tu presupuesto en Ads",
+   "link": "https://marketing4ecommerce.net/tendencias-cro-ecommerce-2027/",
+   "date": "2026-12-01T12:47:40+00:00",
+   "summary": "Los tests A/B de Boost revelan cómo la recurrencia, la personalización y la segmentación ayudan a mejorar la conversión.[…]",
+   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/Boost-1024x614.jpg",
+   "source": "Marketing4eCommerce",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T15:03:22.367817+00:00",
+   "topics": [
+    "publicidad",
+    "ecommerce"
+   ]
   },
   {
    "title": "Las gangas del día hoy (martes 1 de diciembre) en tecnología: 'EA Sports FC 27' para PS5, Android Auto al 72% de descuento y más",
@@ -849,7 +1447,7 @@
    "title": "Los planes de Google para su buscador en 2027: un agente de IA que filtre la información según tus intereses y que actúe en tu nombre",
    "link": "https://marketing4ecommerce.net/planes-nuevo-buscador-google/",
    "date": "2026-12-01T12:46:02+00:00",
-   "summary": "Los planes de Google para 2027 pasan por reinventar la Búsqueda y también su sección Discover apoyándose en la IA y la personalización.[…]",
+   "summary": "Documentos internos de Google revelan que reinventará la Búsqueda y también su sección Discover apoyándose en la IA y la personalización.[…]",
    "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/nuevo-buscador-de-google-2027-1024x614.jpg",
    "source": "Marketing4eCommerce",
    "category": "marketing",
@@ -858,22 +1456,6 @@
    "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "topics": [
     "seo",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "3 tendencias de CRO para vender más en 2027 sin aumentar tu presupuesto en Ads",
-   "link": "https://marketing4ecommerce.net/tendencias-cro-ecommerce-2027/",
-   "date": "2026-12-01T12:43:40+00:00",
-   "summary": "Los tests A/B de Boost revelan cómo la recurrencia, la personalización y la segmentación ayudan a mejorar la conversión.[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/Boost-1024x614.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": [
-    "publicidad",
     "ecommerce"
    ]
   },
@@ -887,8 +1469,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "topics": [
     "seo",
     "ecommerce"
@@ -976,6 +1558,21 @@
    "type": "article",
    "first_seen": "2026-12-01T12:45:26.887832+00:00",
    "topics": []
+  },
+  {
+   "title": "Así es Miross, la plataforma española que gestiona Amazon y otros 50 marketplaces desde un solo sitio",
+   "link": "https://marketing4ecommerce.net/miross-gestion-marketplaces-ecommerce/",
+   "date": "2026-12-01T12:29:53+00:00",
+   "summary": "Incorpora un director de operaciones virtual con IA que analiza datos, detecta incidencias y automatiza tareas de gestión del eCommerce.[…]",
+   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/miross-1024x614.jpg",
+   "source": "Marketing4eCommerce",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T10:10:45.616157+00:00",
+   "topics": [
+    "ecommerce"
+   ]
   },
   {
    "title": "La UE prepara un impuesto del 3% a los gigantes digitales: de Google y Meta a Amazon y Airbnb",
@@ -1155,6 +1752,22 @@
    "topics": []
   },
   {
+   "title": "Inflation Hasn’t Scared Consumers From Holiday Spending—Yet",
+   "link": "https://www.adweek.com/commerce/inflation-hasnt-scared-consumers-from-holiday-spendingyet/",
+   "date": "2026-12-01T12:07:19+00:00",
+   "summary": "Breaking down the numbers behind Cyber Week.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2248773984.jpg?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
    "title": "En 1990, Los Ángeles enterró cables bajo el asfalto para cargar coches eléctricos en marcha. La idea ha resucitado",
    "link": "https://www.xataka.com/movilidad/1990-angeles-enterro-cables-asfalto-para-cargar-coches-electricos-marcha-idea-ha-resucitado",
    "date": "2026-12-01T12:03:07+00:00",
@@ -1271,6 +1884,22 @@
    "type": "article",
    "first_seen": "2026-12-01T12:45:26.887832+00:00",
    "topics": []
+  },
+  {
+   "title": "Don’t Let AI Write Your First Draft",
+   "link": "https://www.adweek.com/brand-marketing/dont-let-ai-write-your-first-draft/",
+   "date": "2026-12-01T11:41:33+00:00",
+   "summary": "A novelist and creative leader explains why his first drafts stay human, and why the real risk of AI is skipping the work that builds a creative voice.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/07/GettyImages-2271701908.jpg?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
   },
   {
    "title": "Mercadotecnia: Marcas mexicanas 2026",
@@ -1391,6 +2020,22 @@
    "type": "article",
    "first_seen": "2026-12-01T12:45:26.887832+00:00",
    "topics": []
+  },
+  {
+   "title": "Burger King Boss Tom Curtis Hit the Road to Eat With Customers. Here’s What They Told Him.",
+   "link": "https://www.adweek.com/brand-marketing/burger-king-boss-tom-curtis-hit-the-road-to-eat-with-customers-heres-what-they-told-him/",
+   "date": "2026-12-01T11:05:02+00:00",
+   "summary": "Burger King's U.S. and Canada president sat down with diners from Georgia to Arizona and came back with lessons every marketer can use.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/11/Tom-Curtis-HERO-image.png?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
   },
   {
    "title": "Antena 3 recupera el liderazgo de la audiencia por la mínima y La Séptima se posiciona en el top 10 de cadenas más vistas",
@@ -1572,6 +2217,23 @@
    "topics": []
   },
   {
+   "title": "Turning Passion Into a Media Business ft. Amanda Hirsch & Mark Mullet",
+   "link": "https://www.adweek.com/brand-marketing/turning-passion-into-a-media-business-ft-amanda-hirsch-mark-mullet/",
+   "date": "2026-12-01T10:12:34+00:00",
+   "summary": "How creators build media brands that last.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2025/10/adspeak-article-image-1.webp?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-01T17:18:06.237843+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes",
+    "publicidad"
+   ]
+  },
+  {
    "title": "\"Ya no hay rutas que no podamos cubrir\": los camiones eléctricos siguen dando pasos adelante para su implantación en Europa",
    "link": "https://www.xataka.com/movilidad/no-hay-rutas-que-no-podamos-cubrir-camiones-electricos-siguen-dando-pasos-adelante-para-su-implantacion-europa",
    "date": "2026-12-01T10:10:03+00:00",
@@ -1734,8 +2396,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "topics": [
     "publicidad"
    ]
@@ -1766,21 +2428,6 @@
    "og_tried": true,
    "first_seen": "2026-12-01T12:45:26.887832+00:00",
    "topics": []
-  },
-  {
-   "title": "Así es Miross, la plataforma española que gestiona Amazon y otros 50 marketplaces desde un solo sitio",
-   "link": "https://marketing4ecommerce.net/miross-gestion-marketplaces-ecommerce/",
-   "date": "2026-12-01T09:22:53+00:00",
-   "summary": "Incorpora un director de operaciones virtual con IA que analiza datos, detecta incidencias y automatiza tareas de gestión del eCommerce.[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/miross-1024x614.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T10:10:45.616157+00:00",
-   "topics": [
-    "ecommerce"
-   ]
   },
   {
    "title": "Sanidad aprueba financiar en toda España el primer fármaco para la Piel de Mariposa",
@@ -1846,8 +2493,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "topics": [
     "publicidad"
    ]
@@ -1862,8 +2509,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "topics": [
     "publicidad"
    ]
@@ -3404,7 +4051,7 @@
    "date": "2026-11-30T17:00:00+00:00",
    "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12134,649 +12781,6 @@
    "og_tried": true,
    "first_seen": "2026-11-26T11:55:52.948231+00:00",
    "topics": []
-  },
-  {
-   "title": "«Feliz Navidad (de verdad)»: EROSKI reivindica una Navidad sin filtros en su nueva campaña",
-   "link": "https://www.marketingdirecto.com/creacion/feliz-navidad-verdad-eroski-reivindica-navidad-sin-filtros-nueva-campana",
-   "date": "2026-11-26T10:07:11+00:00",
-   "summary": "La campaña, creada junto a Sra. Rushmore, se aleja de la Navidad idealizada para poner el foco, con humor, en las situaciones cotidianas e imperfectas de estas fechas",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/RU1-T5439_EROSKI_NAVIDAD_EMPRESA_20s_16X9_TURRONES_CAST-0-00-13-19.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-26T11:55:52.948231+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "How to turn your selfie into GTA 6-inspired cover art with ChatGPT, The prompt to preserve your facial features",
-   "link": "https://www.merca20.com/how-to-turn-your-selfie-into-gta-6-inspired-cover-art-with-chatgpt-the-prompt-to-preserve-your-facial-features/?utm_source=rss&utm_medium=rss&utm_campaign=how-to-turn-your-selfie-into-gta-6-inspired-cover-art-with-chatgpt-the-prompt-to-preserve-your-facial-features",
-   "date": "2026-11-26T10:05:35+00:00",
-   "summary": "Learn how to create a GTA 6-style photo in ChatGPT. Upload a selfie and copy this prompt to preserve your facial features and give your image a Vice City-inspired look.",
-   "image": "https://files.merca20.com/uploads/2026/11/How-to-turn-your-selfie-into-GTA-6-inspired-cover-art-with-ChatGPT-The-prompt-to-preserve-your-facial-features.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T10:31:02.716325+00:00",
-   "topics": []
-  },
-  {
-   "title": "«A la IA no se la enamora, se la convence»: la receta de Cosmo5 para mantener la relevancia",
-   "link": "https://www.marketingdirecto.com/especiales/enamorando-al-consumidor/cosmo5-nueva-mejor-amiga-del-consumidor",
-   "date": "2026-11-26T10:05:04+00:00",
-   "summary": "Lucía González, CBO de Cosmo5 Iberia, desveló en Enamorando al Consumidor cómo convencer a los asistentes de inteligencia artificial mediante estrategias de GEO y ChatGPT Ads para evitar que tu marca quede fuera de sus recomendaciones de compra.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/133071.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-26T11:55:52.948231+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Por qué el ataque a 1Password importa aunque las bóvedas no se hayan visto afectadas",
-   "link": "https://www.xataka.com/seguridad/1password-confirma-robo-datos-clientes-hackeo-cuenta-github-empleado",
-   "date": "2026-11-26T10:03:00+00:00",
-   "summary": "1Password ha ofrecido más detalles sobre su reciente brecha de datos y la información que se extrajo de ella. Y es que tras irrumpir en la cuenta corporativa de GitHub de un empleado, hubo acceso a registros de cuenta de un subconjunto de clientes, a código fuente interno y a…",
-   "image": "https://i.blogs.es/30b278/1password/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T10:31:02.716325+00:00",
-   "topics": []
-  },
-  {
-   "title": "Michelle Obama sobre el trabajo en equipo: “Nadie llega a donde está por sí solo. Cada uno de nosotros tiene una comunidad de personas que nos ayuda a avanzar”",
-   "link": "https://www.merca20.com/michelle-obama-sobre-el-trabajo-en-equipo-nadie-llega-a-donde-esta-por-si-solo-cada-uno-de-nosotros-tiene-una-comunidad-de-personas-que-nos-ayuda-a-avanzar/?utm_source=rss&utm_medium=rss&utm_campaign=michelle-obama-sobre-el-trabajo-en-equipo-nadie-llega-a-donde-esta-por-si-solo-cada-uno-de-nosotros-tiene-una-comunidad-de-personas-que-nos-ayuda-a-avanzar",
-   "date": "2026-11-26T10:01:52+00:00",
-   "summary": "La reflexión de Michelle Obama también puede aplicarse al liderazgo. Un directivo que reconoce las aportaciones de sus colaboradores y escucha diferentes puntos de vista puede favorecer un entorno de confianza y cooperación",
-   "image": "https://files.merca20.com/uploads/2026/11/michelle-obama-foto-CORTESIA-netflix.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T10:31:02.716325+00:00",
-   "topics": []
-  },
-  {
-   "title": "¡Últimas horas para participar en el sorteo de una impresora 3D Elegoo Centauri Carbon 2 Combo! Solo para miembros de Xataka Xtra",
-   "link": "https://www.xataka.com/xataka-xtra/ultimas-horas-para-participar-sorteo-impresora-3d-elegoo-centauri-carbon-2-combo-solo-para-miembros-xataka-xtra",
-   "date": "2026-11-26T10:00:00+00:00",
-   "summary": "Última llamada, xatakeros. Mañana se termina el plazo para llevarte una Elegoo Centauri Carbon 2 Combo, una impresora 3D cerrada de alta velocidad preparada para la impresión multicolor, valorada en 439 euros y reservada, como es habitual, a los miembros de Xataka Xtra. Si…",
-   "image": "https://i.blogs.es/e583ef/sorteo-elegoo-centauri-carbon-2-combo-1-/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T10:31:02.716325+00:00",
-   "topics": []
-  },
-  {
-   "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-   "link": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-   "date": "2026-11-26T09:54:40+00:00",
-   "summary": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25557391/STK278_character_ai_B.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "source": "The Verge IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-11-26T10:31:02.716325+00:00",
-   "topics": []
-  },
-  {
-   "title": "Compras “aprobadas por el marido” o cómo visibilizar la violencia económica",
-   "link": "https://www.reasonwhy.es/actualidad/compras-pegatina-aprobado-marido-concienciacion-violencia-economica",
-   "date": "2026-11-26T09:51:00+00:00",
-   "summary": "La organización israelí No2Violence ha incluido una pegatina en las entregas de la plataforma Wolt para concienciar.",
-   "image": "https://www.reasonwhy.es/media/library/no2violence-pegatina-marido.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T10:31:02.716325+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Google no para de decirme que no me queda espacio en Drive. Este disco duro de 5 TB (muy barato) me solucionaría la papeleta",
-   "link": "https://www.xataka.com/seleccion/google-no-para-decirme-que-no-me-queda-espacio-drive-este-disco-duro-5-tb-muy-barato-me-solucionaria-papeleta",
-   "date": "2026-11-26T09:46:18+00:00",
-   "summary": "Llevo ya bastantes meses en los que el mensaje de \" tienes el almacenamiento lleno \" me aparece casi a diario en Drive. Elimino archivos, pero hay algunos que me gusta tenerlos ahí para poder utilizarlos en todos mis dispositivos. De momento, no tengo planeado suscribirme al…",
-   "image": "https://i.blogs.es/49be95/seagate-expansion/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T10:31:02.716325+00:00",
-   "topics": []
-  },
-  {
-   "title": "LIT se presenta a las elecciones con promesas que sí puede cumplir",
-   "link": "https://www.marketingdirecto.com/creacion/lit-presenta-elecciones-promesas-si-puede-cumplir",
-   "date": "2026-11-26T09:44:39+00:00",
-   "summary": "La marca madrileña de electrolitos aprovecha la coincidencia de las elecciones generales del 29N y el Black Friday para lanzar «No hacemos falsas promesas», una campaña que se apropia de los códigos de la comunicación política",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/18_11-Carrusel-04.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-26T11:55:52.948231+00:00",
-   "topics": [
-    "publicidad",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Ya van 1.400 choques en un año: los jabalíes ya representan la tercera causa de retrasos de los trenes en Francia",
-   "link": "https://www.xataka.com/ecologia-y-naturaleza/van-1-400-choques-ano-jabalies-representan-tercera-causa-retrasos-trenes-francia",
-   "date": "2026-11-26T09:40:16+00:00",
-   "summary": "Cuando un tren regional o de alta velocidad circula a más de 160 kilómetros por hora, el mayor enemigo de su puntualidad no siempre es una avería en la catenaria ni un fallo de señalización. En Francia, el operador ferroviario nacional lleva meses lidiando con un problema…",
-   "image": "https://i.blogs.es/30dc15/jabalines/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T10:31:02.716325+00:00",
-   "topics": []
-  },
-  {
-   "title": "La IA se afianza en la agenda de los CMO, que ponen simultáneamente ojitos al «brand building»",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/ia-afianza-agenda-cmo-ponen-simultaneamente-ojitos-brand-building",
-   "date": "2026-11-26T09:38:16+00:00",
-   "summary": "El 66% de los CMO contempla la IA como el tema más importante con la vista puesta en el futuro en el seno del departamento de marketing.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/cmo-ia-brand-building.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-26T11:55:52.948231+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "La Guardia Civil encuentra bajo un parque infantil de Granada un búnker de 180 metros con más de 2.000 plantas de marihuana",
-   "link": "https://www.xataka.com/magnet/guardia-civil-encuentra-parque-infantil-granada-bunker-180-metros-2-000-plantas-marihuana",
-   "date": "2026-11-26T09:30:24+00:00",
-   "summary": "En una finca de Las Gabias, a las afueras de Granada, se construyó un rincón pensado para no levantar sospechas: césped artificial, un columpio, una casita de juegos y una colchoneta. Cualquier vecino, o cualquier agente, habría visto lo que era, el típico espacio para niños.…",
-   "image": "https://i.blogs.es/551896/captura-de-pantalla-2026-11-26-a-las-09.17.28/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T10:31:02.716325+00:00",
-   "topics": []
-  },
-  {
-   "title": "Los mejores relojes de HUAWEI, con doble descuento: últimos días del Black Friday de su tienda oficial",
-   "link": "https://www.xataka.com/seleccion/mejores-relojes-huawei-doble-descuento-ultimos-dias-black-friday-su-tienda-oficial",
-   "date": "2026-11-26T09:16:20+00:00",
-   "summary": "Aunque muchas ofertas de Black Friday volaron, todavía quedan muchas que merece la pena aprovechar. Nuestros compañeros de TikTok han estado buscando en la tienda de HUAWEI las más destacadas y han dado con cuatro que sobresalen sobre el resto. Lo mejor es que tienen doble…",
-   "image": "https://i.blogs.es/f0e91a/huawei-watch-d3-portada-black-friday-2026/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T10:31:02.716325+00:00",
-   "topics": [
-    "redes",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Renfe retira trenes de la línea de Cercanías más concurrida de Madrid por un problema en la infraestructura",
-   "link": "https://www.xataka.com/movilidad/renfe-retira-trenes-linea-cercanias-concurrida-madrid-problema-infraestructura",
-   "date": "2026-11-26T09:13:00+00:00",
-   "summary": "La historia de la princesa y el garbanzo explica bien lo que está sucediendo con Cercanías en Madrid. Hay un problema en la infraestructura que, con el paso continuado de los trenes, ha provocado un desgaste anormal en la rueda de los mismos. ¿Cuál es el problema y dónde está?…",
-   "image": "https://i.blogs.es/abb628/c-5_renfe_cercanias_arrives_at_las_retamas_station_in_madrid-_spain_in_december-_2016/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T10:31:02.716325+00:00",
-   "topics": []
-  },
-  {
-   "title": "La FEDE y CEOE reivindican el papel de la publicidad como motor de crecimiento",
-   "link": "https://www.marketingdirecto.com/marketing-general/eventos-y-formacion/fede-ceoe-reivindican-papel-publicidad-motor-crecimiento",
-   "date": "2026-11-26T09:06:10+00:00",
-   "summary": "El V Foro de la Publicidad reúne a representantes del sector para debatir sobre innovación, IA, talento y creatividad.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/Alex-Pallete-Picnic-Fran-Ares-Globally-Mikel-Lekaroz-Programmatic-Spain-Yolanda-Dominguez-Univ.-Pontificia-Comillas-Alberto-Martinez-DarwinVerne-y-Juan-Antonio-Munoz-Gallego-Skiller.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-26T11:55:52.948231+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Diseñar el móvil alrededor de la cámara y no al revés: el secreto del Vivo X300 Ultra para ser el móvil fotográfico del año",
-   "link": "https://www.xataka.com/moviles/disenar-movil-alrededor-camara-no-al-reves-secreto-vivo-x300-ultra-para-ser-movil-fotografico-ano",
-   "date": "2026-11-26T09:00:24+00:00",
-   "summary": "En una dura batalla que se jugaba en las distancias largas (hablando de focales), el Vivo X300 Ultra ha sido el ganador del 'Mejor móvil fotográfico' en los Premios Xataka Verisure 2026. Este año la competencia era realmente dura porque todos los fabricantes chinos han echado el…",
-   "image": "https://i.blogs.es/12ec22/prremios-xataka/1024_2000.png",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T10:31:02.716325+00:00",
-   "topics": []
-  },
-  {
-   "title": "Premios W!N: el Gran Premio recae en manos de AcentoenlaCé, Havas Play, Arena Media y Pikolin",
-   "link": "https://www.marketingdirecto.com/marketing-general/eventos-y-formacion/premios-wn-gran-premio-recae-manos-acentoenlace-havas-play-arena-media-pikolin",
-   "date": "2026-11-26T08:57:33+00:00",
-   "summary": "Los Premios W!N han otorgado el Gran Premio del Jurado a la campaña \"Intimidad y Pantallas: #21NochesConectados\" de AcentoenlaCé, Havas Play y Arena Media para Pikolin.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/pikolin-premios-wn.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-26T09:00:32.033250+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "El formato digital arrasa en Black Friday: el gasto online superó en un 190% a las tiendas físicas",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/black-friday-gasto-online-supera-tiendas-fisicas-global",
-   "date": "2026-11-26T08:34:46+00:00",
-   "summary": "El análisis de las transacciones de 2025 ofrece pistas para este año sobre el peso de las compras por internet y un consumidor cada vez más dispuesto a comprar fuera de España.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/black-friday-2026-compras-online.jpg",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-26T09:00:32.033250+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Una llamada cada 16 minutos: Ikea Portugal escenifica las denuncias por violencia doméstica en una de sus tiendas",
-   "link": "https://www.reasonwhy.es/actualidad/ikea-portugal-telefono-escenificacion-llamadas-denuncias-violencia-domestica",
-   "date": "2026-11-26T08:27:00+00:00",
-   "summary": "Ha llevado a cabo una acción de concienciación en Portugal por el Día Internacional de la Eliminación de la Violencia contra la Mujer.",
-   "image": "https://www.reasonwhy.es/media/library/ikea-portugal-violencia-domestica.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T09:00:32.033250+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Hay un modelo de IA local que está causando furor. Se llama Inkling 2 Mini y tenemos sorpresa: no es chino",
-   "link": "https://www.xataka.com/robotica-e-ia/hay-modelo-ia-local-que-esta-causando-furor-se-llama-inkling-2-mini-tenemos-sorpresa-no-chino",
-   "date": "2026-11-26T08:15:38+00:00",
-   "summary": "El pasado 5 de noviembre Thinking Machines Lab, la startup de Mira Murati, presentaba su modelo Inkling 2 Mini sin demasiada fanfarria. En tan solo tres semanas el modelo se ha convertido en una de las sensaciones de los expertos en IA, y hay buenas razones para ello. Es bueno,…",
-   "image": "https://i.blogs.es/8da5ad/murati/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T09:00:32.033250+00:00",
-   "topics": []
-  },
-  {
-   "title": "En 2014, EEUU envió a sus marines al Pirineo español. Su capitán regresó con una revelación: \"Son auténticos expertos en guerra de montaña\"",
-   "link": "https://www.xataka.com/magnet/2014-eeuu-envio-a-sus-marines-al-pirineo-espanol-su-capitan-regreso-revelacion-autenticos-expertos-guerra-montana",
-   "date": "2026-11-26T08:12:00+00:00",
-   "summary": "Estados Unidos dispone de centros de entrenamiento militar repartidos por todo el planeta y de algunos de los escenarios naturales más exigentes del mundo. Sin embargo, en 2014, cuando un grupo de marines quiso perfeccionar sus conocimientos sobre la guerra de montaña, puso…",
-   "image": "https://i.blogs.es/a014cd/candanchu_enfocada/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T09:00:32.033250+00:00",
-   "topics": []
-  },
-  {
-   "title": "Un oso pardo ha muerto de un disparo durante una batida de jabalíes en Picos de Europa. Ahora hay una investigación abierta",
-   "link": "https://www.xataka.com/magnet/oso-pardo-ha-muerto-disparo-durante-batida-jabalies-picos-europa-ahora-hay-investigacion-abierta",
-   "date": "2026-11-26T08:00:27+00:00",
-   "summary": "El viernes 20 de noviembre se rastreó la zona y no apareció ningún indicio de oso. Sin embargo, al día siguiente, en Posada de Valdeón, dentro del Parque Nacional de los Picos de Europa, un disparo mataba a un oso pardo durante una batida de jabalíes. Este es uno de los grandes…",
-   "image": "https://i.blogs.es/99229f/53521371534_4819649487_k/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T09:00:32.033250+00:00",
-   "topics": []
-  },
-  {
-   "title": "Cómo eliminar tu cuenta de Instagram desde el móvil",
-   "link": "https://marketing4ecommerce.net/como-eliminar-tu-cuenta-de-instagram-desde-el-movil/",
-   "date": "2026-11-26T08:00:22+00:00",
-   "summary": "Descubre cómo eliminar tu cuenta de Instagram o desactivarla temporalmente, y todo paso a paso fácilmente desde cualquier dispositivo.[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2024/03/Eliminar-cuenta-de-Instagram-desde-el-movil.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T10:31:02.716325+00:00",
-   "topics": [
-    "redes",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "YouTube presume más de 3 millones de creadores en su programa de influencer marketing y así lo pueden aprovechar las marcas",
-   "link": "https://www.merca20.com/youtube-presume-mas-de-3-millones-de-creadores-en-su-programa-de-influencer-marketing-y-asi-lo-pueden-aprovechar-las-marcas/?utm_source=rss&utm_medium=rss&utm_campaign=youtube-presume-mas-de-3-millones-de-creadores-en-su-programa-de-influencer-marketing-y-asi-lo-pueden-aprovechar-las-marcas",
-   "date": "2026-11-26T08:00:05+00:00",
-   "summary": "Google informó que más de 20 millones de videos se suben diariamente a YouTube, una cifra que refleja la magnitud de su ecosistema de producción audiovisual",
-   "image": "https://files.merca20.com/uploads/2026/08/youtube-marketing-influencer-shorts-imagen-gemini-1.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T09:00:32.033250+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "RetroMarketing: Parece una película de terror, pero es un comercial del año 2000 protagonizado por un bailarín de ballet de más de 1.90 metros",
-   "link": "https://www.merca20.com/retromarketing-parece-una-pelicula-de-terror-pero-es-un-comercial-del-ano-2000-protagonizado-por-un-bailarin-de-ballet-de-mas-de-1-90-metros/?utm_source=rss&utm_medium=rss&utm_campaign=retromarketing-parece-una-pelicula-de-terror-pero-es-un-comercial-del-ano-2000-protagonizado-por-un-bailarin-de-ballet-de-mas-de-1-90-metros",
-   "date": "2026-11-26T07:55:01+00:00",
-   "summary": "En 2000, Metz creó al Judderman, un monstruo interpretado por un bailarín de ballet que protagonizó un premiado comercial de terror británico.",
-   "image": "https://files.merca20.com/uploads/2026/11/Este-articulo-forma-parte-de-RetroMarketing-una-seccion-que-recupera-campanas.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T07:55:53.514292+00:00",
-   "topics": []
-  },
-  {
-   "title": "Moritz Schularick, economista alemán: \"Deberíamos vender Volkswagen a los chinos mientras consigamos algo\"",
-   "link": "https://www.xataka.com/movilidad/moritz-schularick-economista-aleman-deberiamos-vender-volkswagen-a-chinos-consigamos-algo",
-   "date": "2026-11-26T07:52:30+00:00",
-   "summary": "Sin medias tintas. Moritz Schularick, presidente del Instituto de Economía Mundial de Kiel (centro de investigación y asesoramiento económico con gran renombre en Alemania) apuesta por vender \"cierta marca de Wolfsburgo\" a China. Las declaraciones las ha pronunciado en la…",
-   "image": "https://i.blogs.es/fd865e/vw/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T09:00:32.033250+00:00",
-   "topics": []
-  },
-  {
-   "title": "Gráfica del día: Las profesiones peor pagadas en México",
-   "link": "https://www.merca20.com/grafica-del-dia-las-profesiones-peor-pagadas-en-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=grafica-del-dia-las-profesiones-peor-pagadas-en-mexico",
-   "date": "2026-11-26T07:50:34+00:00",
-   "summary": "Estas carreras tienen los salarios mensuales más bajos del país",
-   "image": "https://files.merca20.com/uploads/2026/11/Grafica-del-dia-Las-profesiones-peor-pagadas-en-Mexico.jpeg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T07:55:53.514292+00:00",
-   "topics": []
-  },
-  {
-   "title": "Las gangas del día hoy, 26 de noviembre en Amazon, PcComponentes y más",
-   "link": "https://www.xataka.com/seleccion/gangas-dia-hoy-26-noviembre-amazon-pccomponentes",
-   "date": "2026-11-26T07:46:18+00:00",
-   "summary": "Aunque el Black Friday oficial de 2026 tendrá lugar mañana, viernes 27 de noviembre, muchas tiendas tienen aplicadas cientos de descuentos desde hace semanas. Y estas son algunas de las mejores (y mayores) rebajas que encontramos hoy, jueves 26: roborock Qrevo 2 Pro Set Hoy en…",
-   "image": "https://i.blogs.es/734531/gangas-hoy/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T07:55:53.514292+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Las apps conquistan la atención de los consumidores y abren nuevas oportunidades para las marcas",
-   "link": "https://www.merca20.com/las-apps-conquistan-la-atencion-de-los-consumidores-y-abren-nuevas-oportunidades-para-las-marcas/?utm_source=rss&utm_medium=rss&utm_campaign=las-apps-conquistan-la-atencion-de-los-consumidores-y-abren-nuevas-oportunidades-para-las-marcas",
-   "date": "2026-11-26T07:40:35+00:00",
-   "summary": "El teléfono móvil se convirtió en uno de los principales puntos de contacto entre consumidores y marcas",
-   "image": "https://files.merca20.com/uploads/2026/11/apps-marcas-chatgpt.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T07:55:53.514292+00:00",
-   "topics": []
-  },
-  {
-   "title": "«El gran diferencial de la publicidad exterior seguirá siendo estar presente donde transcurre la vida», M. Kühnel (Amvia)",
-   "link": "https://www.marketingdirecto.com/marketing-general/entrevistas/entrevista-monica-kuhnel-directora-comercial-de-amvia",
-   "date": "2026-11-26T07:30:00+00:00",
-   "summary": "Mónica Kühnel explica cómo Amvia afronta su nueva etapa tras incorporarse a Atresmedia, con la mirada puesta en el futuro de la publicidad exterior.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/Monica-Kuhnel.-Amvia.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-26T09:00:32.033250+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Marketing 2027: cómo cambiará la distribución de los presupuestos publicitarios",
-   "link": "https://www.merca20.com/marketing-2027-como-cambiara-la-distribucion-de-los-presupuestos-publicitarios/?utm_source=rss&utm_medium=rss&utm_campaign=marketing-2027-como-cambiara-la-distribucion-de-los-presupuestos-publicitarios",
-   "date": "2026-11-26T07:00:42+00:00",
-   "summary": "La presión por demostrar resultados seguirá influyendo en la distribución de los presupuestos, pero una estrategia centrada exclusivamente en conversiones puede limitar el crecimiento de las marcas.",
-   "image": "https://files.merca20.com/uploads/2026/11/Marketing-foto-de-bigstock-4046272-1.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T07:55:53.514292+00:00",
-   "topics": []
-  },
-  {
-   "title": "Rusia acaba de convertir una tranquila isla volcánica de Corea del Sur en un simulacro de la Tercera Guerra Mundial",
-   "link": "https://www.xataka.com/magnet/rusia-acaba-conseguir-que-corea-sur-haga-algo-inedito-mandar-a-toda-isla-a-refugios-antiaereos",
-   "date": "2026-11-26T07:00:00+00:00",
-   "summary": "Una pequeña isla volcánica situada frente a la costa oriental de Corea del Sur se ha convertido en el escenario de un incidente militar sin precedentes. Lo ocurrido el martes ilustra hasta qué punto las tensiones entre Rusia y los aliados de Estados Unidos han trascendido las…",
-   "image": "https://i.blogs.es/a4d811/tu160-restaurada/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T07:55:53.514292+00:00",
-   "topics": []
-  },
-  {
-   "title": "La televisión se mantiene como el medio más fiable para informarse, según el Barómetro 2026 de UTECA",
-   "link": "https://www.reasonwhy.es/actualidad/barometro-uteca-2026-confianza-television-redes-sociales",
-   "date": "2026-11-26T06:58:00+00:00",
-   "summary": "El 59% consideran que ofrece la información más veraz y confiable, frente al 10% que señalan las redes.",
-   "image": "https://www.reasonwhy.es/media/library/familia-viendo-la-tv.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T07:55:53.514292+00:00",
-   "topics": []
-  },
-  {
-   "title": "El calefactor retro y de colores que querrás para tu casa este invierno está rebajado en el Black Friday",
-   "link": "https://www.xataka.com/seleccion/calefactor-retro-colores-que-querras-para-tu-casa-este-invierno-esta-rebajado-black-friday",
-   "date": "2026-11-26T06:57:00+00:00",
-   "summary": "El Black Friday es uno de esos momentos del año en el que solemos esperar para comprar muchas de las cosas que llevamos queriendo desde hace tiempo, los regalos de Navidad o incluso equipar nuestro hogar de cara al frío del invierno. Para esto último, en Amazon hemos encontrado…",
-   "image": "https://i.blogs.es/bca3ef/create-warm-handy/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T07:55:53.514292+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Tetra Pak presenta Reva, un envase a base de papel diseñado para alimentos que se comen con cuchara",
-   "link": "https://www.reasonwhy.es/actualidad/tetra-pak-reva-envase-papel-alimentos-cuchara",
-   "date": "2026-11-26T06:56:00+00:00",
-   "summary": "Está fabricado en papel, tiene forma cuadrada y cuenta con una tapa con anilla que facilita el consumo “on the go”.",
-   "image": "https://www.reasonwhy.es/media/library/tetra-pak-tetra-reva.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T07:55:53.514292+00:00",
-   "topics": []
-  },
-  {
-   "title": "Lenovo explora la creatividad de lo ordinario con una miniserie musical hecha con artistas en IA",
-   "link": "https://www.reasonwhy.es/actualidad/lenovo-explora-creatividad-ordinario-miniserie-inteligencia-artificial",
-   "date": "2026-11-26T06:55:00+00:00",
-   "summary": "La campaña forma parte de la plataforma “Made with Lenovo Yoga x Microsoft” y destaca las capacidades de su ordenador.",
-   "image": "https://www.reasonwhy.es/media/library/lenovo-ode-to-ordinary.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T07:55:53.514292+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
-   "link": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
-   "date": "2026-11-26T06:08:25+00:00",
-   "summary": "sqlite3_rsync: Database Remote-Copy Tool For SQLite This additional SQLite tool has been around for a while now - it was added as \"experimental\" in SQLite 3.47.0 in October 2024 and enhanced in SQLite 3.50.0 in May 2025. It was only today that I understood one of its most…",
-   "image": "",
-   "source": "Simon Willison",
-   "category": "ia",
-   "lang": "en",
-   "type": "newsletter",
-   "og_tried": true,
-   "first_seen": "2026-11-26T06:25:08.576843+00:00",
-   "topics": []
-  },
-  {
-   "title": "El nombre de la fuente no es el precio de informar.",
-   "link": "https://www.merca20.com/el-nombre-de-la-fuente-no-es-el-precio-de-informar/?utm_source=rss&utm_medium=rss&utm_campaign=el-nombre-de-la-fuente-no-es-el-precio-de-informar",
-   "date": "2026-11-26T06:05:45+00:00",
-   "summary": "“Descalificar al mensajero es mas barato que cambiar la estrategia.” Anónimo.",
-   "image": "https://files.merca20.com/uploads/2026/03/Guillermo_Pous_2026.jpeg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T06:25:08.576843+00:00",
-   "topics": []
-  },
-  {
-   "title": "En Jerez, un hombre con tres órdenes judiciales para ir a prisión aparece haciendo ejercicio tranquilamente en el gimnasio de un polígono",
-   "link": "https://www.xataka.com/magnet/jerez-hombre-tres-ordenes-judiciales-para-ir-a-prision-aparece-haciendo-ejercicio-tranquilamente-gimnasio-poligono",
-   "date": "2026-11-26T06:02:20+00:00",
-   "summary": "Dos años en paradero desconocido. Tres órdenes de ingreso en prisión. Y, aun así, la Policía lo encontró en ese lugar donde cualquiera puede entrar con mochila e ir a su bola: el gimnasio de un polígono. Esconderse de la justicia suena a vida de película pero, en la práctica,…",
-   "image": "https://i.blogs.es/f8af02/poli/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T06:25:08.576843+00:00",
-   "topics": []
-  },
-  {
-   "title": "The New York Times warns photographers not to update Photoshop over AI features",
-   "link": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
-   "date": "2026-11-26T05:08:46+00:00",
-   "summary": "My comment on The New York Times warns photographers not to update Photoshop over AI features — Hacker News. I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I asked if they could fix things up if I…",
-   "image": "",
-   "source": "Simon Willison",
-   "category": "ia",
-   "lang": "en",
-   "type": "newsletter",
-   "og_tried": true,
-   "first_seen": "2026-11-26T15:57:18.402808+00:00",
-   "topics": []
-  },
-  {
-   "title": "Cómo convertir tu selfie en una portada inspirada en GTA 6 con ChatGPT y qué prompt usar para conservar tus rasgos",
-   "link": "https://www.merca20.com/como-convertir-tu-selfie-en-una-portada-inspirada-en-gta-6-con-chatgpt-y-que-prompt-usar-para-conservar-tus-rasgos/?utm_source=rss&utm_medium=rss&utm_campaign=como-convertir-tu-selfie-en-una-portada-inspirada-en-gta-6-con-chatgpt-y-que-prompt-usar-para-conservar-tus-rasgos",
-   "date": "2026-11-26T05:07:22+00:00",
-   "summary": "Aprende a crear tu foto al estilo GTA 6 en ChatGPT. Sube una selfie y copia este prompt para conservar tu rostro y darle a la imagen un aire de Vice City.",
-   "image": "https://files.merca20.com/uploads/2026/11/Como-convertir-tu-selfie-en-una-portada-inspirada-en-GTA-6-con-ChatGPT-y-que-prompt-usar-para-conservar-tus-rasgos.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T06:25:08.576843+00:00",
-   "topics": []
-  },
-  {
-   "title": "Brands race to systematize how to know what makes creator content worth paying for",
-   "link": "https://digiday.com/marketing/brands-race-to-systematize-how-to-know-what-makes-creator-content-worth-paying-for/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-11-26T05:01:00+00:00",
-   "summary": "As social trends accelerate, brands like General Mills are scoring creator posts for shareability to bridge the gap between organic buzz and paid media.",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2022/02/social-platforms-money.png",
-   "source": "Digiday",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-26T05:02:09.256336+00:00",
-   "topics": [
-    "redes",
-    "seo",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Dick’s Sporting Goods is turning youth sports into a premium ad business",
-   "link": "https://digiday.com/marketing/dicks-sporting-goods-is-turning-youth-sports-into-a-premium-ad-business/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-11-26T05:01:00+00:00",
-   "summary": "Dick’s is betting that youth sports can fuel its next phase of ad growth through GameChanger—if it can overcome limits on scale.",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2024/07/sports-revenue-digiday.gif",
-   "source": "Digiday",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-26T05:02:09.256336+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "In Graphic Detail: The GTA 6 creator industrial complex",
-   "link": "https://digiday.com/media/in-graphic-detail-the-gta-6-creator-industrial-complex/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-11-26T05:01:00+00:00",
-   "summary": "A look at how GTA 6 has impacted the creator economy, with stream numbers, viewership, top creators, and organic hype.",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/11/GTA_MR_5.jpg",
-   "source": "Digiday",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-26T20:50:54.338062+00:00",
-   "topics": [
-    "redes",
-    "seo",
-    "publicidad"
-   ]
   }
  ]
 }
