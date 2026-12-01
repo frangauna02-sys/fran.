@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:05:39.345853+00:00",
+ "updated": "2026-12-01T00:22:44.744304+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -41,6 +41,11 @@
    "growth": 3.5
   },
   {
+   "term": "anthropic",
+   "count": 7,
+   "growth": 3.5
+  },
+  {
    "term": "model",
    "count": 6,
    "growth": 7.0
@@ -71,12 +76,7 @@
    "growth": 4.2
   },
   {
-   "term": "marketing",
-   "count": 9,
-   "growth": 2.1
-  },
-  {
-   "term": "anthropic",
+   "term": "dos",
    "count": 6,
    "growth": 3.1
   },
@@ -97,6 +97,32 @@
   }
  ],
  "items": [
+  {
+   "title": "Anthropic ha desvelado su hallazgo: Claude ha descubierto un ataque teórico contra los fundamentos de dos estándares poscuánticos",
+   "link": "https://www.xataka.com/robotica-e-ia/anthropic-ha-desvelado-su-hallazgo-claude-ha-descubierto-ataque-teorico-fundamentos-dos-estandares-poscuanticos",
+   "date": "2026-11-30T23:56:00+00:00",
+   "summary": "Internet lleva años preparándose para la llegada de ordenadores cuánticos capaces de comprometer su seguridad. La comunidad científica no ha esperado a que existan esas máquinas para buscar alternativas. En agosto de 2024, el Instituto Nacional de Estándares y Tecnología de…",
+   "image": "https://i.blogs.es/c236d9/crypto-rev1/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T00:22:44.744304+00:00",
+   "topics": []
+  },
+  {
+   "title": "A mystery cybersecurity paper is sowing panic in the AI world",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+   "date": "2026-11-30T23:06:28+00:00",
+   "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford,…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "source": "The Verge IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-01T00:22:44.744304+00:00",
+   "topics": []
+  },
   {
    "title": "KFC breaks its 11 herbs and spices tradition for Dune Part Three with a 12th spice, giveaways and a restaurant makeover",
    "link": "https://www.merca20.com/kfc-breaks-its-11-herbs-and-spices-tradition-for-dune-part-three-with-a-12th-spice-giveaways-and-a-restaurant-makeover/?utm_source=rss&utm_medium=rss&utm_campaign=kfc-breaks-its-11-herbs-and-spices-tradition-for-dune-part-three-with-a-12th-spice-giveaways-and-a-restaurant-makeover",
@@ -146,8 +172,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-11-30T23:05:39.345853+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-30T23:05:39.345853+00:00",
    "topics": [
     "publicidad"
    ]
@@ -865,8 +891,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-11-30T23:05:39.345853+00:00",
    "og_tried": true,
+   "first_seen": "2026-11-30T23:05:39.345853+00:00",
    "topics": [
     "publicidad"
    ]
@@ -1709,7 +1735,7 @@
    "title": "Less than half of programmatic ad spend reaches quality media: report",
    "link": "https://www.marketingdive.com/news/less-than-half-of-programmatic-ad-spend-reaches-quality-media-report/875694/",
    "date": "2026-11-30T14:00:00+00:00",
-   "summary": "Nearly a quarter of programmatic CTV spending went to nonmeasurable inventory in Q3, up from 16.9% in the prior quarter, the ANA found.",
+   "summary": "Nearly a quarter of programmatic CTV spending went to non-measurable inventory in Q3, up from 16.9% in the prior quarter, the ANA found.",
    "image": "https://imgproxy.divecdn.com/5l9-zJ_wFpTj_wfV2Raz6_xrgJajMGsAiNFpXqeweFk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9UVmNvdWNoLmpwZw==.webp",
    "source": "Marketing Dive",
    "category": "marketing",
@@ -3155,7 +3181,7 @@
    "topics": []
   },
   {
-   "title": "Lightspeed Ventures Unveils Retrofuturist Rebrand to Court Gen Z Founders",
+   "title": "Lightspeed Venture Partners Unveils Retrofuturist Rebrand to Court Gen Z Founders",
    "link": "https://www.adweek.com/brand-marketing/lightspeed-ventures-retrofuturist-rebrand/",
    "date": "2026-11-30T08:00:00+00:00",
    "summary": "The tactic aims to help the venture firm improve its brand awareness among younger demographics, marking a shift in its marketing strategy.",
@@ -12743,33 +12769,6 @@
    "topics": [
     "publicidad"
    ]
-  },
-  {
-   "title": "Cabify propone descubrir las luces de Navidad de Madrid bajo un techo de cristal",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/cabify-propone-descubrir-luces-navidad-madrid-bajo-techo-cristal",
-   "date": "2026-11-25T11:02:53+00:00",
-   "summary": "Cabify estrena \"Luces\", una experiencia para recorrer Madrid en Navidad desde vehículos con techo de cristal y disfrutar del alumbrado.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/Cabify-Luces-Navidad.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-25T11:57:12.233775+00:00",
-   "topics": []
-  },
-  {
-   "title": "Hace años compré un Echo Dot pensando que lo utilizaría con Alexa. El mayor uso que le he dado es con una Nintendo Switch",
-   "link": "https://www.xataka.com/seleccion/hace-anos-compre-echo-dot-pensando-que-utilizaria-alexa-mayor-uso-que-le-he-dado-nintendo-switch",
-   "date": "2026-11-25T11:01:00+00:00",
-   "summary": "Han pasado ya casi cuatro años desde que compré mi Echo Dot para construir una red inteligente en casa. Si bien es cierto que lo he utilizado de este modo, al final me he decantado más por conectarlo a una Nintendo Switch. Se trata de un dispositivo más práctico de lo que…",
-   "image": "https://i.blogs.es/a6caf8/echo-dot/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-25T11:57:12.233775+00:00",
-   "topics": []
   }
  ]
 }
