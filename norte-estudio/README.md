@@ -22,7 +22,7 @@ Después abrí <http://localhost:8000>.
    - **Marca: apertura de una tienda de indumentaria** en Cipolletti, con anuncios, redes, activaciones en la calle y email. Termina en Campañas y convocatoria.
 
    El botón «Consultar por este servicio» completa el formulario según el ejemplo elegido. Todos los datos están en `EJEMPLOS`, dentro de `app.js`.
-4b. **Trabajos que hicimos**: tres proyectos reales (Fanny Ferrere, RUTRAC y Samsara), cada uno con año, tipo, lugar, qué se hizo, canales y resultado. Los canales usan el lenguaje del logo: puntos para lo digital, línea para lo presencial y un círculo para estrategia e identidad. Está en `index.html`, sección `#trabajos`.
+4b. **Trabajos que hicimos**: tres proyectos reales (Fanny Ferrere Eventos, RUTRAC y Samsara), cada uno con año, tipo, lugar, qué se hizo, canales y resultado. Los canales usan el lenguaje del logo: puntos para lo digital, línea para lo presencial y un círculo para estrategia e identidad. Está en `index.html`, sección `#trabajos`.
 5. **Cómo trabajamos**: los cuatro pasos.
 6. **Solicitá una propuesta**: formulario y pie. El formulario pide solo lo esencial (qué impulsar, servicio, una línea, nombre y email); el resto queda en «Sumar más detalles», que se abre solo si ya hay datos cargados o si se llegó desde un botón «Consultar por este canal».
 
