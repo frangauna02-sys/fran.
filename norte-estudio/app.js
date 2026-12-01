@@ -383,13 +383,13 @@
       pieza: {
         texto: 'Un anuncio de apertura y las decisiones detrás de cada parte. Pasá el cursor o tocá cada punto para verlo en la pieza.',
         publico: 'Para quienes viven o trabajan en Cipolletti',
-        titulo: 'Abrimos en Cipolletti. Vení a conocernos',
+        titulo: 'Nueva tienda, nuevo estilo',
         datos: ['Sábado 6 de marzo, de 10 a 20 h', '20% en tu primera compra con este anuncio'],
         cta: 'Guardá tu beneficio',
         pie: 'Tienda de indumentaria · Pieza de ejemplo',
         notas: {
           publico: 'Personas de 18 a 40 años a menos de 5 km del local. Los anuncios se segmentan por zona e intereses.',
-          mensaje: 'Una invitación directa: primero que conozcan el lugar, después la venta.',
+          mensaje: 'Una frase corta que presenta la tienda y su propuesta. El motivo para ir llega en los datos.',
           datos: 'Día, horario y un beneficio concreto, para que la visita tenga un motivo y una fecha.',
           accion: 'Cada anuncio tiene su propio código de descuento: así sabemos cuántas ventas trajo.'
         }
