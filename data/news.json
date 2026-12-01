@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:35:44.583142+00:00",
+ "updated": "2026-12-01T04:57:44.186028+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -31,11 +31,6 @@
    "growth": 3.9
   },
   {
-   "term": "hoy",
-   "count": 10,
-   "growth": 2.8
-  },
-  {
    "term": "españa",
    "count": 11,
    "growth": 2.5
@@ -56,6 +51,16 @@
    "growth": 3.8
   },
   {
+   "term": "marca",
+   "count": 7,
+   "growth": 2.9
+  },
+  {
+   "term": "hoy",
+   "count": 9,
+   "growth": 2.3
+  },
+  {
    "term": "samsung",
    "count": 8,
    "growth": 2.5
@@ -67,6 +72,11 @@
   },
   {
    "term": "youtube",
+   "count": 5,
+   "growth": 4.2
+  },
+  {
+   "term": "construir",
    "count": 5,
    "growth": 4.2
   },
@@ -84,16 +94,6 @@
    "term": "marketing",
    "count": 9,
    "growth": 1.9
-  },
-  {
-   "term": "search",
-   "count": 8,
-   "growth": 2.0
-  },
-  {
-   "term": "aire",
-   "count": 5,
-   "growth": 3.2
   }
  ],
  "items": [
@@ -124,6 +124,19 @@
    "topics": []
   },
   {
+   "title": "Cuánto cuesta construir una marca que se vive fuera de la pantalla",
+   "link": "https://www.merca20.com/cuanto-cuesta-construir-una-marca-que-se-vive-fuera-de-la-pantalla/?utm_source=rss&utm_medium=rss&utm_campaign=cuanto-cuesta-construir-una-marca-que-se-vive-fuera-de-la-pantalla",
+   "date": "2026-11-30T23:37:38+00:00",
+   "summary": "Construir una marca fuera de la pantalla implica invertir en experiencias, espacios y conexión con el consumidor. ¿Cuánto cuesta y cómo medir su retorno?",
+   "image": "https://files.merca20.com/uploads/2026/11/Fuera-de-la-pantalla-bigstock-9077836.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T04:57:44.186028+00:00",
+   "topics": []
+  },
+  {
    "title": "Anthropic says its AI hasn’t broken current encryption standards",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
    "date": "2026-11-30T23:06:28+00:00",
@@ -147,6 +160,19 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-11-30T23:05:39.345853+00:00",
+   "topics": []
+  },
+  {
+   "title": "El negocio detrás de las marcas que logran conectar con la pasión de los consumidores",
+   "link": "https://www.merca20.com/el-negocio-detras-de-las-marcas-que-logran-conectar-con-la-pasion-de-los-consumidores/?utm_source=rss&utm_medium=rss&utm_campaign=el-negocio-detras-de-las-marcas-que-logran-conectar-con-la-pasion-de-los-consumidores",
+   "date": "2026-11-30T22:32:34+00:00",
+   "summary": "Las marcas que construyen vínculos emocionales con sus consumidores pueden convertir la afinidad en lealtad, recomendaciones y disposición a pagar más.",
+   "image": "https://files.merca20.com/uploads/2026/11/conectar-bigstock-127357196.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T04:57:44.186028+00:00",
    "topics": []
   },
   {
@@ -12735,32 +12761,6 @@
    "topics": [
     "redes"
    ]
-  },
-  {
-   "title": "Una franja marrón de 8.850 km de longitud atraviesa el Atlántico. Está creciendo enormemente y ahora conecta el Caribe con África Occidental",
-   "link": "https://www.xataka.com/ecologia-y-naturaleza/franja-marron-8-850-km-longitud-atraviesa-atlantico-esta-creciendo-enormemente-ahora-conecta-caribe-africa-occidental",
-   "date": "2026-11-25T11:30:21+00:00",
-   "summary": "En el Caribe, desde que tenemos memoria, el invierno es la temporada baja del sargazo. La serie satelital toca fondo y los boletines que publica la Universidad del Sur de Florida cada fin de mes se vuelven un mero trámite. Pero en enero de 2026, alguien miró los datos y se llevó…",
-   "image": "https://i.blogs.es/a76e36/hugh-whyte-ybs-k7o73ik-unsplash-1-/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-25T11:57:12.233775+00:00",
-   "topics": []
-  },
-  {
-   "title": "Airplane Turbulence Is Extremely Hard to Predict, but Maybe Not for Long",
-   "link": "https://www.wired.com/story/airplane-turbulence-is-extremely-hard-to-predict-and-avoid/",
-   "date": "2026-11-25T11:30:00+00:00",
-   "summary": "The “hardest remaining problem in classical physics” gets a boost from terabytes of crowdsourced data and new ways of using machine learning and AI.",
-   "image": "https://media.wired.com/photos/6b0548d39ef0144d4a117a16/master/pass/GettyImages-1291069581.jpg",
-   "source": "Wired IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-11-25T11:57:12.233775+00:00",
-   "topics": []
   }
  ]
 }
