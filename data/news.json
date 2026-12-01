@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:29:56.383926+00:00",
+ "updated": "2026-12-01T23:17:11.758742+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,8 +7,8 @@
  "trends": [
   {
    "term": "google",
-   "count": 49,
-   "growth": 6.7
+   "count": 50,
+   "growth": 6.9
   },
   {
    "term": "líderes",
@@ -17,8 +17,8 @@
   },
   {
    "term": "search",
-   "count": 22,
-   "growth": 6.4
+   "count": 23,
+   "growth": 6.7
   },
   {
    "term": "anthropic",
@@ -31,6 +31,16 @@
    "growth": 3.9
   },
   {
+   "term": "china",
+   "count": 15,
+   "growth": 3.3
+  },
+  {
+   "term": "españa",
+   "count": 14,
+   "growth": 3.4
+  },
+  {
    "term": "amazon",
    "count": 15,
    "growth": 3.0
@@ -38,12 +48,7 @@
   {
    "term": "media",
    "count": 11,
-   "growth": 6.5
-  },
-  {
-   "term": "china",
-   "count": 14,
-   "growth": 3.1
+   "growth": 8.4
   },
   {
    "term": "openai",
@@ -76,27 +81,190 @@
    "growth": 4.1
   },
   {
-   "term": "españa",
-   "count": 14,
-   "growth": 2.8
-  },
-  {
    "term": "model",
    "count": 9,
    "growth": 10.0
   },
   {
+   "term": "marca",
+   "count": 9,
+   "growth": 4.4
+  },
+  {
    "term": "apple",
    "count": 9,
    "growth": 3.7
-  },
-  {
-   "term": "youtube",
-   "count": 8,
-   "growth": 9.0
   }
  ],
  "items": [
+  {
+   "title": "Google will allow you to opt out of AI training without losing your search history",
+   "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+   "date": "2026-12-01T22:15:33+00:00",
+   "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "source": "The Verge IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-01T23:17:11.758742+00:00",
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "China ha decidido restringir las exportaciones de algunos de sus robots más avanzados",
+   "link": "https://www.xataka.com/empresas-y-economia/china-ha-decidido-restringir-exportaciones-algunos-sus-robots-avanzados",
+   "date": "2026-12-01T22:13:45+00:00",
+   "summary": "Los robots que hace unos años nos sorprendían en las demostraciones tecnológicas han encontrado aplicaciones fuera de los laboratorios. Hoy tenemos máquinas capaces de recorrer instalaciones industriales, llegar a lugares de difícil acceso y transportar cargas sobre terrenos…",
+   "image": "https://i.blogs.es/d6df6d/unitree1.png/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T23:17:11.758742+00:00",
+   "topics": []
+  },
+  {
+   "title": "Buscan a Inti, un perrito de 10 años perdido en Xochimilco; cómo evitar extorsiones si alguien dice que encontró a tu perro",
+   "link": "https://www.merca20.com/buscan-a-inti-un-perrito-de-10-anos-perdido-en-xochimilco-como-evitar-extorsiones-si-alguien-dice-que-encontro-a-tu-perro/?utm_source=rss&utm_medium=rss&utm_campaign=buscan-a-inti-un-perrito-de-10-anos-perdido-en-xochimilco-como-evitar-extorsiones-si-alguien-dice-que-encontro-a-tu-perro",
+   "date": "2026-12-01T22:10:25+00:00",
+   "summary": "La familia de Inti busca a su perrito en Xochimilco. Conoce cómo verificar si alguien encontró a tu perro, evitar extorsiones y reportarlas en CDMX.",
+   "image": "https://files.merca20.com/uploads/2026/11/IMG_4928.jpeg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T23:17:11.758742+00:00",
+   "topics": []
+  },
+  {
+   "title": "Shrek sale del pantano para conquistar la Navidad",
+   "link": "https://www.merca20.com/shrek-sale-del-pantano-para-conquistar-la-navidad/?utm_source=rss&utm_medium=rss&utm_campaign=shrek-sale-del-pantano-para-conquistar-la-navidad",
+   "date": "2026-12-01T22:08:29+00:00",
+   "summary": "La franquicia lleva su humor e irreverencia a productos, tiendas y experiencias que buscan conectar con sus fans.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T23:17:11.758742+00:00",
+   "og_tried": true,
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "La marca no puede ser una invitada en su propia historia",
+   "link": "https://www.merca20.com/la-marca-no-puede-ser-una-invitada-en-su-propia-historia/?utm_source=rss&utm_medium=rss&utm_campaign=la-marca-no-puede-ser-una-invitada-en-su-propia-historia",
+   "date": "2026-12-01T21:59:14+00:00",
+   "summary": "Euphoria Creative convierte el entretenimiento social en una vía para construir marcas y conectar con audiencias de forma real.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T23:17:11.758742+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Food & Wine Festival: un mundo de sabores",
+   "link": "https://www.merca20.com/food-wine-festival-un-mundo-de-sabores/?utm_source=rss&utm_medium=rss&utm_campaign=food-wine-festival-un-mundo-de-sabores",
+   "date": "2026-12-01T21:56:21+00:00",
+   "summary": "Food & Wine en español y Dynamic transformaron los Jardines de Campo Marte en una experiencia donde la gastronomía fue protagonista.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T23:17:11.758742+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Saba convierte sus promociones en experiencias de marca",
+   "link": "https://www.merca20.com/saba-convierte-sus-promociones-en-experiencias-de-marca/?utm_source=rss&utm_medium=rss&utm_campaign=saba-convierte-sus-promociones-en-experiencias-de-marca",
+   "date": "2026-12-01T21:54:35+00:00",
+   "summary": "La marca incorpora licencias, belleza y colaboraciones para generar valor agregado y fortalecer el vínculo con sus consumidoras.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T23:17:11.758742+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "ty 1.0",
+   "link": "https://simonwillison.net/2026/Dec/1/ty/",
+   "date": "2026-12-01T21:53:09+00:00",
+   "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted…",
+   "image": "",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-01T23:17:11.758742+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Cotemar: una empresa preparada para el futuro energético",
+   "link": "https://www.merca20.com/cotemar-una-empresa-preparada-para-el-futuro-energetico/?utm_source=rss&utm_medium=rss&utm_campaign=cotemar-una-empresa-preparada-para-el-futuro-energetico",
+   "date": "2026-12-01T21:52:31+00:00",
+   "summary": "Cotemar mantiene el sello que la ha distinguido por años: considerar a su gente un elemento central de sus operaciones",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T23:17:11.758742+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Destinan 500 mil pesos a impulsar la investigación sobre envejecimiento saludable en México",
+   "link": "https://www.merca20.com/destinan-500-mil-pesos-a-impulsar-la-investigacion-sobre-envejecimiento-saludable-en-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=destinan-500-mil-pesos-a-impulsar-la-investigacion-sobre-envejecimiento-saludable-en-mexico",
+   "date": "2026-12-01T21:47:59+00:00",
+   "summary": "Comprender los cambios que experimenta la microbiota intestinal a lo largo de la vida podría abrir nuevas perspectivas para promover un envejecimiento saludable. Con este objetivo, el Instituto Danone México reconoció a la Dra. Isabel Arrieta Cruz, investigadora del Instituto…",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T23:17:11.758742+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "La IA ha dado un vuelco a las exportaciones de Corea del Sur. En noviembre, los chips superaron a todos los demás productos",
+   "link": "https://www.xataka.com/empresas-y-economia/ia-ha-dado-vuelco-a-exportaciones-corea-sur-noviembre-chips-superaron-a-todos-demas-productos",
+   "date": "2026-12-01T21:32:20+00:00",
+   "summary": "Cuando hablamos de la carrera por la inteligencia artificial, buena parte de nuestra atención se centra en las empresas que desarrollan los modelos y en los servicios que llegan a nuestros dispositivos. Sin embargo, hacer posibles esos avances requiere una infraestructura física…",
+   "image": "https://i.blogs.es/fb1a8e/samsung-corea/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T23:17:11.758742+00:00",
+   "topics": []
+  },
+  {
+   "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+   "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+   "date": "2026-12-01T21:31:12+00:00",
+   "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/06/elon-nasdaq-spacex-ipo.jpg?resize=1200,801",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-01T23:17:11.758742+00:00",
+   "og_tried": true,
+   "topics": []
+  },
   {
    "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
    "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
@@ -107,8 +275,21 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-01T21:29:56.383926+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-01T21:29:56.383926+00:00",
+   "topics": []
+  },
+  {
+   "title": "ADO, ETN, Primera Plus, Estrella Blanca, Futura y Ómnibus de México lanzan promoción para adultos mayores con INAPAM en diciembre 2026",
+   "link": "https://www.merca20.com/ado-etn-primera-plus-estrella-blanca-futura-y-omnibus-de-mexico-lanzan-promocion-para-adultos-mayores-con-inapam-en-diciembre-2026/?utm_source=rss&utm_medium=rss&utm_campaign=ado-etn-primera-plus-estrella-blanca-futura-y-omnibus-de-mexico-lanzan-promocion-para-adultos-mayores-con-inapam-en-diciembre-2026",
+   "date": "2026-12-01T21:15:46+00:00",
+   "summary": "Empresas como ADO, ETN-Turistar, Primera Plus, Estrella Blanca, ofrecen tarifas preferenciales para adultos mayores con INAPAM rumbo a las vacaciones de diciembre 2026",
+   "image": "https://files.merca20.com/uploads/2026/09/AUTOBUS-ADO-ETN-PRIMERA-PLUS-.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T23:17:11.758742+00:00",
    "topics": []
   },
   {
@@ -121,8 +302,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-01T21:29:56.383926+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-01T21:29:56.383926+00:00",
    "topics": [
     "seo"
    ]
@@ -150,8 +331,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-01T21:29:56.383926+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-01T21:29:56.383926+00:00",
    "topics": []
   },
   {
@@ -164,8 +345,8 @@
    "category": "ia",
    "lang": "en",
    "type": "newsletter",
-   "first_seen": "2026-12-01T21:29:56.383926+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-01T21:29:56.383926+00:00",
    "topics": [
     "redes"
    ]
@@ -221,8 +402,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-01T21:29:56.383926+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-01T21:29:56.383926+00:00",
    "topics": []
   },
   {
@@ -248,8 +429,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-01T21:29:56.383926+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-01T21:29:56.383926+00:00",
    "topics": [
     "redes"
    ]
@@ -277,8 +458,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-01T21:29:56.383926+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-01T21:29:56.383926+00:00",
    "topics": [
     "seo"
    ]
@@ -297,6 +478,19 @@
    "topics": []
   },
   {
+   "title": "Las marcas quieren conquistar a la Gen Z, pero ¿están entendiendo lo que realmente busca?",
+   "link": "https://www.merca20.com/las-marcas-quieren-conquistar-a-la-gen-z-pero-estan-entendiendo-lo-que-realmente-busca/?utm_source=rss&utm_medium=rss&utm_campaign=las-marcas-quieren-conquistar-a-la-gen-z-pero-estan-entendiendo-lo-que-realmente-busca",
+   "date": "2026-12-01T19:42:06+00:00",
+   "summary": "El reto para las empresas no es únicamente captar su atención, sino comprender qué hace que una marca merezca su dinero y su confianza.",
+   "image": "https://files.merca20.com/uploads/2026/11/Generation-Z-bigstock-175082647-1.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-01T23:17:11.758742+00:00",
+   "topics": []
+  },
+  {
    "title": "Netflix recibe multa por burlarse del David de Miguel Ángel en una película",
    "link": "https://www.merca20.com/netflix-recibe-multa-por-burlarse-del-david-de-miguel-angel-en-una-pelicula/?utm_source=rss&utm_medium=rss&utm_campaign=netflix-recibe-multa-por-burlarse-del-david-de-miguel-angel-en-una-pelicula",
    "date": "2026-12-01T19:41:55+00:00",
@@ -306,8 +500,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-01T21:29:56.383926+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-01T21:29:56.383926+00:00",
    "topics": []
   },
   {
@@ -346,8 +540,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-01T21:29:56.383926+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-01T21:29:56.383926+00:00",
    "topics": [
     "redes"
    ]
@@ -601,6 +795,22 @@
    "first_seen": "2026-12-01T19:17:39.854902+00:00",
    "topics": [
     "ecommerce"
+   ]
+  },
+  {
+   "title": "News Networks Share Coverage Plans for Severe Weather in Los Angeles Area",
+   "link": "https://www.adweek.com/tvnewser/news-networks-share-coverage-plans-for-severe-weather-in-los-angeles-area/",
+   "date": "2026-12-01T17:37:42+00:00",
+   "summary": "Officials have declared a local emergency for the Los Angeles area.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/Robert-Ray-Fox-Weather-e1796163319620.jpg?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-01T23:17:11.758742+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
    ]
   },
   {
@@ -1316,8 +1526,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-01T21:29:56.383926+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-01T21:29:56.383926+00:00",
    "topics": [
     "publicidad"
    ]
@@ -12556,223 +12766,6 @@
    "type": "article",
    "first_seen": "2026-11-26T15:57:18.402808+00:00",
    "topics": []
-  },
-  {
-   "title": "Mientras los mexicanos se preparan para el Black Friday, BBVA, Santander, Banamex y HSBC dan este importante anuncio en el DOF",
-   "link": "https://www.merca20.com/mientras-los-mexicanos-se-preparan-para-el-black-friday-bbva-santander-banamex-y-hsbc-dan-este-importante-anuncio-en-el-dof/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-se-preparan-para-el-black-friday-bbva-santander-banamex-y-hsbc-dan-este-importante-anuncio-en-el-dof",
-   "date": "2026-11-26T15:27:18+00:00",
-   "summary": "BBVA, Banorte, Santander, Banamex y HSBC, entre otros, forman parte del sistema financiero al que impactan las nuevas disposiciones",
-   "image": "https://files.merca20.com/uploads/2026/11/BANCOS-DOF-ANTONIO-MIRANDA-CHATGPT.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T15:57:18.402808+00:00",
-   "topics": [
-    "publicidad",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Acciona vuelve a apostar por la animación artesanal en su anuncio de Navidad, hecho a mano con tiza",
-   "link": "https://www.reasonwhy.es/actualidad/anuncio-navidad-acciona-2026-animacion-artesanal-tiza",
-   "date": "2026-11-26T15:17:00+00:00",
-   "summary": "La compañía da continuidad al territorio de comunicación inaugurado el año pasado y reivindica el cuidado de las personas.",
-   "image": "https://www.reasonwhy.es/media/library/anuncio-navidad-acciona-2026.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T15:57:18.402808+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Hisense presenta el 32S6S, un televisor portátil con Hi-QLED y hasta 10 horas de batería para moverlo o llevarlo fuera de casa",
-   "link": "https://www.xataka.com/seleccion/hisense-presenta-32s6s-televisor-portatil-hi-qled-10-horas-bateria-para-moverlo-llevarlo-fuera-casa",
-   "date": "2026-11-26T15:16:20+00:00",
-   "summary": "Los televisores han pasado históricamente por un mismo guión: se anclan a la pared o a un mueble del salón y ahí se quedan. Hisense busca romper esa dinámica en España con el lanzamiento del 32S6S, un televisor portátil de su familia lifestyle que integra batería propia y…",
-   "image": "https://i.blogs.es/e9ea8f/tele-portatil-hisense-32s6s/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T15:57:18.402808+00:00",
-   "topics": []
-  },
-  {
-   "title": "Quoting Jack Despain Zhou",
-   "link": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-   "date": "2026-11-26T15:09:31+00:00",
-   "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with…",
-   "image": "",
-   "source": "Simon Willison",
-   "category": "ia",
-   "lang": "en",
-   "type": "newsletter",
-   "og_tried": true,
-   "first_seen": "2026-11-26T15:57:18.402808+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "FIFA sufre ciberataque y hackers aseguran tener 12 GB de información confidencial",
-   "link": "https://www.merca20.com/fifa-sufre-ciberataque-y-hackers-aseguran-tener-12-gb-de-informacion-confidencial/?utm_source=rss&utm_medium=rss&utm_campaign=fifa-sufre-ciberataque-y-hackers-aseguran-tener-12-gb-de-informacion-confidencial",
-   "date": "2026-11-26T15:09:11+00:00",
-   "summary": "La FIFA confirmó que fue víctima de un ciberataque que permitió el acceso no autorizado a una cantidad limitada de información personal y empresarial",
-   "image": "https://files.merca20.com/uploads/2026/11/FIFA-CIBERATAQUE-NEWSROOM-FIFA.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T15:57:18.402808+00:00",
-   "topics": []
-  },
-  {
-   "title": "Javier Alagón asume la AMAI y busca reposicionar la investigación de mercados frente al avance de la IA",
-   "link": "https://www.merca20.com/javier-alagon-asume-la-amai-y-busca-reposicionar-la-investigacion-de-mercados-frente-al-avance-de-la-ia/?utm_source=rss&utm_medium=rss&utm_campaign=javier-alagon-asume-la-amai-y-busca-reposicionar-la-investigacion-de-mercados-frente-al-avance-de-la-ia",
-   "date": "2026-11-26T15:01:59+00:00",
-   "summary": "El nuevo periodo de la Asociación Mexicana de Agencias de Inteligencia de Mercado y Opinión, deja sobre la mesa un desafío que va más allá de la adopción tecnológica.",
-   "image": "https://files.merca20.com/uploads/2026/11/Javier-Alagon-asume-la-AMAI-Foto-Merca2.0-e1795715172968.jpeg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T17:07:23.121252+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Una marca llamada deseo: así nace (y se mantiene en la cresta de la ola) una «love brand»",
-   "link": "https://www.marketingdirecto.com/especiales/enamorando-al-consumidor/love-brand-ikea-burger-king-cheil-experiencia",
-   "date": "2026-11-26T15:00:44+00:00",
-   "summary": "IKEA y Burger King comparten junto a Cheil, INNN, Spark Foundry y Dakari Brand Experience el elixir para convertirse en una marca que enamora al consumidor.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/Enamorando-Consumidor-lovebrands.jpg",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-26T17:07:23.121252+00:00",
-   "topics": []
-  },
-  {
-   "title": "The Missing Step In Prompt Tracking Was Written Down In 1995 via @sejournal, @DuaneForrester",
-   "link": "https://www.searchenginejournal.com/the-missing-step-in-prompt-tracking-was-written-down-in-1995/598461/",
-   "date": "2026-11-26T15:00:36+00:00",
-   "summary": "Competency questions, a 30-year-old knowledge engineering method, define which questions matter and what a correct answer is.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/duane-forrester-tracking-featured-598461-1600x840-1.webp",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-26T15:57:18.402808+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "La teoría de la conspiración del \"pucherazo\" domina la recta final de la campaña electoral en España",
-   "link": "https://www.xataka.com/magnet/sombra-pucherazo-esta-marcando-recta-final-29n-pregunta-donde-viene-posible-espana",
-   "date": "2026-11-26T15:00:00+00:00",
-   "summary": "Lo lógico (lo esperable al menos) es que a estas alturas de la campaña estuviésemos hablando de vivienda, migración, política social, infraestructura ferroviaria o, en fin, cualquiera de las cuestiones que han marcado la agenda de las últimas semanas. La realidad, a 72 horas de…",
-   "image": "https://i.blogs.es/cdd740/55667337499_807ee960d0_k/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T15:57:18.402808+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Los expertos lo tienen claro: el tipo de calefacción que tienes en casa determina cuánto ahorrarás este invierno",
-   "link": "https://www.xataka.com/energia/expertos-tienen-claro-tipo-calefaccion-que-tienes-casa-determina-cuanto-ahorraras-este-invierno",
-   "date": "2026-11-26T14:46:21+00:00",
-   "summary": "La bajada en el mercurio ya se ha hecho notar y muchos hogares ya han tenido que encender la calefacción en algún momento. Con el invierno a la vuelta de la esquina, este gesto se repetirá cada vez más en las próximas semanas, con el consecuente aumento de la factura. Y este…",
-   "image": "https://i.blogs.es/b4995d/daniel-targonskyi-kon7vsdtmqk-unsplash/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T15:57:18.402808+00:00",
-   "topics": []
-  },
-  {
-   "title": "Mientras los mexicanos compran piñatas para las posadas, en Alemania los cascanueces representan protección y abundancia y se venden como regalos en los mercados navideños",
-   "link": "https://www.merca20.com/mientras-los-mexicanos-compran-pinatas-para-las-posadas-en-alemania-los-cascanueces-representan-proteccion-y-abundancia-y-se-venden-como-regalos-en-los-mercados-navidenos/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-compran-pinatas-para-las-posadas-en-alemania-los-cascanueces-representan-proteccion-y-abundancia-y-se-venden-como-regalos-en-los-mercados-navidenos",
-   "date": "2026-11-26T14:21:07+00:00",
-   "summary": "Las piñatas mexicanas simbolizan la lucha contra los pecados, mientras los cascanueces alemanes representan protección, buena suerte y abundancia en Navidad",
-   "image": "https://files.merca20.com/uploads/2026/11/posadas-cascanueces-mercado-aleman-navidad-GEMINI-1.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T15:57:18.402808+00:00",
-   "topics": []
-  },
-  {
-   "title": "WhatsApp, basta ya, te lo pedimos por favor",
-   "link": "https://www.xataka.com/aplicaciones/whatsapp-basta",
-   "date": "2026-11-26T14:00:00+00:00",
-   "summary": "WhatsApp ha tomado esta semana dos decisiones (una y media, realmente) a las que habría que darles una vuelta. La primera: los mensajes programados. La segunda, o la media, los stickers con sonido que, de acuerdo a WaBetaInfo, están en el horno. No lo veo. No lo veo, pero para…",
-   "image": "https://i.blogs.es/13cf40/original/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T14:38:31.178819+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "PHD Media nombra a Ester García Cosín Directora General en España",
-   "link": "https://www.reasonwhy.es/actualidad/phd-media-nombra-ester-garcia-cosin-directora-general-espana",
-   "date": "2026-11-26T13:53:00+00:00",
-   "summary": "La directiva, que fue CEO de Havas Media Network durante cinco años, toma el relevo de Sandra Sotelo.",
-   "image": "https://www.reasonwhy.es/media/library/ester-garcia-cosin-phd.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T14:38:31.178819+00:00",
-   "topics": []
-  },
-  {
-   "title": "Café de barista en casa a precio de Black Friday: esta cafetera De’Longhi con molinillo integrado es muy fácil de usar y de limpiar",
-   "link": "https://www.xataka.com/seleccion/cafe-barista-casa-a-precio-black-friday-esta-cafetera-longhi-molinillo-integrado-muy-facil-usar-limpiar",
-   "date": "2026-11-26T13:46:21+00:00",
-   "summary": "De entre todas las opciones que hay de cafeteras, una de las más fáciles de usar son las superautomáticas. Son cafeteras que, pulsando uno o unos pocos botones, preparan muy buenas bebidas, ya sea café solo o incluso bebidas con leche. Este Black Friday es un buen momento para…",
-   "image": "https://i.blogs.es/95df4f/delonghi-magnifica-evo-portada/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T14:38:31.178819+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Los descuentos de este Black Friday son más reducidos que nunca: la culpa la tiene la gran crisis de componentes",
-   "link": "https://www.xataka.com/componentes/black-friday-crisis-chips-que-descuentos-productos-este-ano-no-que-eran",
-   "date": "2026-11-26T13:34:00+00:00",
-   "summary": "El auge de la IA ha desatado una carrera por desarrollar los mejores chips de memoria y por construir y alimentar cada vez más centros de datos que los alberguen. Y como consecuencia de ello, muchos dispositivos de consumo han encarecido significativamente su precio durante el…",
-   "image": "https://i.blogs.es/94f25b/black-friday-destacada/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T14:38:31.178819+00:00",
-   "topics": [
-    "ecommerce"
-   ]
   }
  ]
 }
