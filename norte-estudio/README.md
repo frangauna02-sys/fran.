@@ -14,16 +14,16 @@ Después abrí <http://localhost:8000>.
 
 ## Recorrido
 
-1. **Hero**: «Estrategia y campañas para marcas y eventos», botón «Solicitar una propuesta» y ubicación. La brújula tiene una mitad presencial y otra digital. Su rumbo sigue al cursor (o al dedo) y enciende los canales hacia los que apunta. Al tocar un canal (Email, Anuncios, Redes sociales, Activaciones, Experiencias o Contacto directo), el rumbo se fija en él y debajo aparece el servicio: qué buscamos lograr, qué hacemos, cómo lo medimos, en qué servicio está incluido y un botón «Consultar por esto» que completa el formulario. Los textos de cada canal están en `CANALES_INFO`, dentro de `app.js`.
+1. **Hero**: «Estrategia y campañas para marcas y eventos», botón «Solicitar una propuesta» y ubicación. La brújula tiene una mitad presencial y otra digital. Su rumbo sigue al cursor (o al dedo) y enciende los canales hacia los que apunta. Al tocar un canal (Email, Anuncios, Redes sociales, Activaciones, Experiencias o Contacto directo), el rumbo se fija en él y debajo aparece el servicio: qué buscamos lograr, qué hacemos, cómo lo medimos, en qué servicio está incluido y un botón «Consultar por este canal» que completa el formulario. En pantallas táctiles o angostas, debajo de la brújula aparecen también los canales como botones. Los textos de cada canal están en `CANALES_INFO`, dentro de `app.js`.
 2. **Marketing de distintas formas**: «Digital y pauta» y «Presencial y activaciones», cada una con ilustración, qué incluye y qué se mide. El panel que se señala se agranda.
 3. **¿Qué servicio necesitás?**: tres etapas del proyecto recomiendan uno de los tres servicios. Diagnóstico y Campañas sirven para marcas, negocios y eventos; Event Business 360° es para eventos.
-4. **Ejemplos ilustrativos**: dos proyectos ficticios para elegir, cada uno en tres vistas (calendario, pieza de campaña e informe de medición).
+4. **Ejemplos ilustrativos**: dos casos tipo para elegir (nombres y cifras de ejemplo), cada uno en tres vistas (calendario, pieza de campaña e informe de medición).
    - **Evento: jornada empresarial** en Neuquén. Termina en Event Business 360°.
    - **Marca: apertura de una tienda de indumentaria** en Cipolletti, con anuncios, redes, activaciones en la calle y email. Termina en Campañas y convocatoria.
 
    El botón «Consultar por este servicio» completa el formulario según el ejemplo elegido. Todos los datos están en `EJEMPLOS`, dentro de `app.js`.
 5. **Cómo trabajamos**: los cuatro pasos.
-6. **Solicitá una propuesta**: formulario y pie.
+6. **Solicitá una propuesta**: formulario y pie. El formulario pide solo lo esencial (qué impulsar, servicio, una línea, nombre y email); el resto queda en «Sumar más detalles», que se abre solo si ya hay datos cargados o si se llegó desde un botón «Consultar por este canal».
 
 Cada sección responde al cursor con un movimiento sutil y al toque en el celular. Con «reducir movimiento» activado en el sistema, los movimientos se desactivan.
 
@@ -99,4 +99,4 @@ Cada solicitud llega como email con asunto «Solicitud de propuesta: proyecto (n
 - **Formas de trabajo**: «Digital y pauta» lista redes sociales, anuncios pagos, email y páginas de inscripción y venta. «Presencial y activaciones» lista activaciones, experiencias de marca, stands y acciones en la calle. Sacá lo que no ofrezcan.
 - **Servicios**: Diagnóstico y estrategia y Campañas y convocatoria ahora hablan de marcas, negocios y eventos. Las definiciones originales eran solo para eventos.
 - **Tu tiempo** (en cada servicio): describe reuniones y validaciones, sin duraciones. Agregá horas o días si querés comprometerlos.
-- **Ejemplos ilustrativos**: los dos proyectos (la jornada del jueves 15 de abril y la apertura del sábado 6 de marzo), sus cifras y sus aprendizajes son ficticios y están marcados así en la página.
+- **Ejemplos ilustrativos**: los dos proyectos (la jornada del jueves 15 de abril y la apertura del sábado 6 de marzo), sus cifras y sus aprendizajes son de ejemplo y la página lo aclara una vez, en la presentación de la sección.

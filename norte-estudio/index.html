@@ -48,9 +48,9 @@
       <span class="marca-txt"><b>Norte</b> Estudio</span>
     </a>
     <nav class="top-nav" aria-label="Secciones">
-      <a href="#formas">Formas</a>
+      <a href="#formas">Qué hacemos</a>
       <a href="#servicios">Servicios</a>
-      <a href="#ejemplo">Ejemplo</a>
+      <a href="#ejemplo">Ejemplos</a>
       <a href="#proceso">Cómo trabajamos</a>
     </nav>
     <a class="btn btn-primary btn-s" href="#propuesta" data-magnetic><span class="solo-ancho">Solicitar una propuesta</span><span class="solo-angosto">Propuesta</span></a>
@@ -67,7 +67,7 @@
       <p class="hero-lead">Hacemos marketing digital y presencial. Definimos a quién llegar, por qué canales y cómo medir los resultados.</p>
       <div class="acciones">
         <a class="btn btn-primary" href="#propuesta" data-magnetic>Solicitar una propuesta <svg class="flecha" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        <a class="btn btn-ghost" href="#formas" data-magnetic>Ver cómo trabajamos</a>
+        <a class="btn btn-ghost" href="#formas" data-magnetic>Ver qué hacemos</a>
       </div>
       <p class="hero-ubicacion">Cipolletti, Neuquén y el Alto Valle</p>
     </div>
@@ -288,7 +288,7 @@
       <article class="servicio" id="srv-360" data-servicio="360" data-tilt>
         <header class="srv-cab">
           <span class="srv-rec">Recomendado para tu etapa</span>
-          <span class="srv-para">Eventos</span>
+          <span class="srv-para">Eventos · acompañamiento completo</span>
           <h3>Event Business 360°</h3>
           <p>Te acompañamos desde la planificación hasta el informe posterior.</p>
         </header>
@@ -312,7 +312,7 @@
       <div>
         <span class="sello">Ejemplo ilustrativo</span>
         <h2>Así se ve el trabajo, de la planificación al informe</h2>
-        <p>Dos proyectos ficticios, uno de evento y otro de marca, para que veas qué recibirías. Los nombres y los datos son inventados.</p>
+        <p>Dos casos tipo, uno de evento y otro de marca, para que veas qué recibirías. Los nombres y las cifras son de ejemplo.</p>
         <div class="ej-elegir" role="group" aria-label="Elegí un ejemplo">
           <button type="button" class="ej-opcion" data-ejemplo="jornada" aria-pressed="true"><span>Evento</span><strong>Jornada empresarial</strong></button>
           <button type="button" class="ej-opcion" data-ejemplo="apertura" aria-pressed="false"><span>Marca</span><strong>Apertura de un local</strong></button>
@@ -379,7 +379,7 @@
       <div class="vista hoja" id="vista-inf" role="tabpanel" aria-labelledby="tab-inf" tabindex="0" hidden>
         <div class="hoja-cab">
           <h3>Informe de medición</h3>
-          <p>Elaborado por Event Intelligence. Datos ficticios con fines ilustrativos.</p>
+          <p>Así te lo entregamos al cierre. Las cifras son de ejemplo.</p>
         </div>
         <div class="kpis"></div>
         <div class="inf-cuerpo">
@@ -441,7 +441,6 @@
         <li>Cómo vas a evaluar los resultados</li>
         <li>Alcance, plazos e inversión</li>
       </ul>
-      <p class="firma">Event Intelligence</p>
     </div>
 
     <form class="form" id="form-propuesta" data-canal="https://script.google.com/macros/s/AKfycbzTco-UP1GGBlUOgEk_vacw-WNhyKBN4yCUF2bPSdLp4Oz4auEGo2hoyZl5XTI33pOSKA/exec" data-email="norteestudiomkt@gmail.com" novalidate>
@@ -473,22 +472,36 @@
             <label for="f-servicio">Servicio que te interesa <span class="req" aria-hidden="true">*</span></label>
             <select id="f-servicio" name="servicio" required>
               <option value="">Elegí una opción</option>
+              <option value="no-se">Todavía no lo sé</option>
               <option value="diagnostico">Diagnóstico y estrategia</option>
               <option value="campanas">Campañas y convocatoria</option>
               <option value="360">Event Business 360° (eventos)</option>
-              <option value="no-se">Todavía no lo sé</option>
             </select>
           </div>
           <div class="campo campo-ancho">
             <label for="f-proyecto">Contanos en una línea <span class="req" aria-hidden="true">*</span></label>
             <input id="f-proyecto" name="proyecto" type="text" required placeholder="Ej.: jornada empresarial, apertura de un local, lanzamiento de un producto" autocomplete="off">
           </div>
-          <fieldset class="campo campo-ancho opciones">
-            <legend>Formas que te interesan</legend>
-            <label class="chip"><input type="checkbox" name="formas" value="Digital y pauta"><span>Digital y pauta</span></label>
-            <label class="chip"><input type="checkbox" name="formas" value="Presencial y activaciones"><span>Presencial y activaciones</span></label>
-            <label class="chip"><input type="checkbox" name="formas" value="Todavía no lo sé"><span>Todavía no lo sé</span></label>
-          </fieldset>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Tus datos</legend>
+        <div class="campos">
+          <div class="campo">
+            <label for="f-nombre">Nombre y apellido <span class="req" aria-hidden="true">*</span></label>
+            <input id="f-nombre" name="nombre" type="text" required autocomplete="name">
+          </div>
+          <div class="campo">
+            <label for="f-email">Email <span class="req" aria-hidden="true">*</span></label>
+            <input id="f-email" name="email" type="email" required autocomplete="email" placeholder="nombre@empresa.com">
+          </div>
+        </div>
+      </fieldset>
+
+      <details class="mas" id="f-mas">
+        <summary><span>Sumar más detalles</span> <small>Opcional · nos ayuda a preparar mejor la propuesta</small></summary>
+        <div class="campos">
           <div class="campo">
             <label for="f-fecha">Fecha o plazo</label>
             <input id="f-fecha" name="fecha" type="text" placeholder="Ej.: abril de 2027 o a definir" autocomplete="off">
@@ -504,6 +517,12 @@
             </select>
           </div>
           <fieldset class="campo campo-ancho opciones">
+            <legend>Formas que te interesan</legend>
+            <label class="chip"><input type="checkbox" name="formas" value="Digital y pauta"><span>Digital y pauta</span></label>
+            <label class="chip"><input type="checkbox" name="formas" value="Presencial y activaciones"><span>Presencial y activaciones</span></label>
+            <label class="chip"><input type="checkbox" name="formas" value="Todavía no lo sé"><span>Todavía no lo sé</span></label>
+          </fieldset>
+          <fieldset class="campo campo-ancho opciones">
             <legend>Objetivo principal</legend>
             <label class="chip"><input type="radio" name="objetivo" value="Consultas"><span>Consultas</span></label>
             <label class="chip"><input type="radio" name="objetivo" value="Ventas"><span>Ventas</span></label>
@@ -515,16 +534,6 @@
           <div class="campo campo-ancho">
             <label for="f-delegar">¿Qué te gustaría delegar?</label>
             <textarea id="f-delegar" name="delegar" rows="3" placeholder="Ej.: la campaña digital y una activación en el local"></textarea>
-          </div>
-        </div>
-      </fieldset>
-
-      <fieldset>
-        <legend>Tus datos</legend>
-        <div class="campos">
-          <div class="campo">
-            <label for="f-nombre">Nombre y apellido <span class="req" aria-hidden="true">*</span></label>
-            <input id="f-nombre" name="nombre" type="text" required autocomplete="name">
           </div>
           <div class="campo">
             <label for="f-org">Organización</label>
@@ -543,15 +552,11 @@
             </select>
           </div>
           <div class="campo">
-            <label for="f-email">Email <span class="req" aria-hidden="true">*</span></label>
-            <input id="f-email" name="email" type="email" required autocomplete="email" placeholder="nombre@empresa.com">
-          </div>
-          <div class="campo">
             <label for="f-tel">Teléfono</label>
             <input id="f-tel" name="telefono" type="tel" autocomplete="tel">
           </div>
         </div>
-      </fieldset>
+      </details>
 
       <div class="form-pie">
         <button type="submit" class="btn btn-dark" id="f-enviar">Preparar borrador de solicitud</button>
@@ -586,14 +591,14 @@
         <p>Estrategia y campañas para marcas y eventos, en digital y en presencial.<br>Cipolletti, Neuquén y el Alto Valle.</p>
       </div>
       <nav aria-label="Pie de página">
-        <a href="#formas">Formas de trabajo</a>
+        <a href="#formas">Qué hacemos</a>
         <a href="#servicios">Servicios</a>
-        <a href="#ejemplo">Ejemplo ilustrativo</a>
+        <a href="#ejemplo">Ejemplos</a>
         <a href="#proceso">Cómo trabajamos</a>
         <a href="#propuesta">Solicitar una propuesta</a>
       </nav>
       <div>
-        <p class="pie-firma">Event Intelligence</p>
+        <p class="pie-firma">Norte Estudio</p>
         <p class="pie-contacto"><a href="mailto:norteestudiomkt@gmail.com">norteestudiomkt@gmail.com</a></p>
         <p>O completá el formulario de propuesta.</p>
       </div>

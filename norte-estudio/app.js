@@ -167,7 +167,7 @@
       `<p class="cd-logro"><span class="cd-etq">Qué buscamos lograr</span>${c.logro}</p>` +
       `<div class="cd-grid"><p><span class="cd-etq">Qué hacemos</span>${c.hace}</p><p><span class="cd-etq">Cómo lo medimos</span>${c.mide}</p></div>` +
       `<div class="cd-pie"><p class="cd-serv"><span class="cd-etq">Servicio</span>${servs}</p>` +
-      `<a class="btn btn-primary btn-s" href="#propuesta" data-forma-interes="${FORMAS_NOMBRE[c.forma]}" data-interes="${c.titulo}">Consultar por esto</a></div>`;
+      `<a class="btn btn-primary btn-s" href="#propuesta" data-forma-interes="${FORMAS_NOMBRE[c.forma]}" data-interes="${c.titulo}">Consultar por este canal</a></div>`;
     panelIdle.hidden = true;
     panelDet.hidden = false;
     if (heroReact) heroReact.mover();
@@ -279,7 +279,7 @@
   $('.ver-todos').addEventListener('click', () => elegir(null));
 
   /* ---------- 4. Ejemplos ilustrativos ---------- */
-  // Dos proyectos ficticios: uno de evento y otro de marca. Todos los datos son inventados.
+  // Dos casos tipo: uno de evento y otro de marca. Los nombres y las cifras son de ejemplo.
   const EJEMPLOS = {
     jornada: {
       ficha: [['Evento', 'Jornada empresarial de un día'], ['Lugar', 'Neuquén capital'], ['Público', 'Dueños y gerentes de pymes'], ['Cupos', '250, con inscripción previa'], ['Convocatoria', '6 semanas']],
@@ -756,6 +756,10 @@
       else el.value = val;
     });
   } catch (e) { /* sin almacenamiento disponible */ }
+  // Si ya hay detalles opcionales cargados, se muestran abiertos
+  const masDetalles = $('#f-mas');
+  const abrirMas = () => { if (masDetalles) masDetalles.open = true; };
+  if (masDetalles && $$('input, select, textarea', masDetalles).some(el => (el.type === 'checkbox' || el.type === 'radio') ? el.checked : el.value.trim())) abrirMas();
 
   const MENSAJES = { requerido: 'Completá este dato.', email: 'Revisá el email: debería verse como nombre@empresa.com.' };
   function marcarError(el, msj) {
@@ -818,7 +822,7 @@
     } else {
       resSello.textContent = 'Enviada';
       resTitulo.textContent = 'Recibimos tu solicitud';
-      resTexto.textContent = 'Te vamos a responder al email que indicaste. — Event Intelligence';
+      resTexto.textContent = 'Te vamos a responder al email que indicaste.';
     }
     if (borrador) ponerBorrador(texto);
     res.scrollIntoView({ behavior: comportamiento(), block: 'nearest' });
@@ -908,9 +912,9 @@
     if (a.dataset.consultar) { sel.value = a.dataset.consultar; marcarError(sel, ''); }
     if (a.dataset.impulsar) { imp.value = a.dataset.impulsar; marcarError(imp, ''); }
     if (a.dataset.evento && !pro.value.trim()) { pro.value = a.dataset.evento; marcarError(pro, ''); }
-    if (a.dataset.formaInteres) [...form.elements.formas].forEach(cb => { if (cb.value === a.dataset.formaInteres) cb.checked = true; });
+    if (a.dataset.formaInteres) { [...form.elements.formas].forEach(cb => { if (cb.value === a.dataset.formaInteres) cb.checked = true; }); abrirMas(); }
     const del = form.elements.delegar;
-    if (a.dataset.interes && !del.value.trim()) del.value = `Me interesa: ${a.dataset.interes}.`;
+    if (a.dataset.interes && !del.value.trim()) { del.value = `Me interesa: ${a.dataset.interes}.`; abrirMas(); }
     const destino = a.dataset.consultar ? sel : imp;
     guardar();
     if (modoBorrador && !res.hidden) ponerBorrador(componer(leer()));
