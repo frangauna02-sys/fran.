@@ -24,7 +24,7 @@ Otras opciones que quedaron afuera:
 | `logo-01-principal.png` | Logo sobre fondo claro | 1600 × 800 |
 | `logo-02-negativo.png` | Logo sobre azul tinta | 1600 × 800 |
 | `logo-03-isotipo.png` | Solo la brújula | 1200 × 1200 |
-| `logo-04-avatar.png` | Foto de perfil de Instagram, Facebook y LinkedIn | 1080 × 1080 |
+| `logo-04-avatar.png` | **Foto de perfil oficial** (Instagram, Facebook y LinkedIn). Es la versión A de `foto-de-perfil/` | 1080 × 1080 |
 | `logo-05-celeste.png` | Logo en un color sobre celeste | 1600 × 800 |
 | `logo-06-vertical.png` | Logo vertical para cuadrados y portadas | 1200 × 1200 |
 | `banner-01-instagram-eslogan.png` | Posteo de Instagram con el eslogan | 1080 × 1350 |
