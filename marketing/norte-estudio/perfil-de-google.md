@@ -15,9 +15,9 @@ Se crea en **business.google.com** con la cuenta norteestudiomkt@gmail.com. Llev
 | Teléfono | Opcional. Si no querés publicar uno, dejalo vacío. |
 | Horario | El que puedas cumplir, por ejemplo lunes a viernes de 9 a 18 (definilo vos). |
 
-## 2. Descripción (745 de 750 caracteres)
+## 2. Descripción (750 de 750 caracteres)
 
-> Norte Estudio es un estudio de marketing de Cipolletti que arma estrategias y campañas para marcas, negocios, emprendimientos y eventos del Alto Valle de Río Negro y Neuquén. Combinamos lo digital (redes sociales, anuncios, email y sitios web) con lo presencial (activaciones, stands y experiencias de marca) en un mismo plan, y desde el inicio definimos cómo medir los resultados: consultas, ventas, inscripciones o entradas vendidas. Trabajamos en tres formatos: Diagnóstico y estrategia, Campañas y convocatoria, y Event Business 360° para eventos. También acompañamos proyectos a distancia en otras provincias. Pedinos una propuesta desde nuestra web: te contamos qué trabajo podés delegar, cuánto tiempo te va a llevar y cómo vamos a medir.
+> Norte Estudio es un estudio de marketing de Cipolletti para emprendimientos, comercios y eventos del Alto Valle. Unimos lo digital (redes, anuncios, email y sitios web) con lo presencial (activaciones, stands y experiencias) en un mismo plan, y medimos qué trae cada canal: consultas, ventas o inscripciones. Hacemos diagnósticos de rumbo, planes de crecimiento a 90 días, campañas mixtas y lanzamientos de locales. Para eventos, armamos la convocatoria completa y el informe posterior, clave para conseguir sponsors. Y algo que pocos ofrecen: herramientas internas a medida para ordenar stock, pedidos o turnos. Trabajamos en Cipolletti, Neuquén, General Roca y alrededores, y a distancia en todo el país. Pedinos hoy tu propuesta desde nuestra web.
 
 Sin links ni precios: Google no acepta URLs en la descripción, y los precios van en la propuesta.
 
