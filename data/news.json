@@ -1,14 +1,16 @@
 {
- "updated": "2026-12-02T09:02:41.009001+00:00",
- "sources_ok": 32,
+ "updated": "2026-12-02T11:47:27.788123+00:00",
+ "sources_ok": 31,
  "sources_total": 32,
- "sources_failed": [],
+ "sources_failed": [
+  "Marketing4eCommerce"
+ ],
  "count": 900,
  "trends": [
   {
    "term": "google",
-   "count": 52,
-   "growth": 8.1
+   "count": 53,
+   "growth": 8.8
   },
   {
    "term": "líderes",
@@ -21,14 +23,29 @@
    "growth": 6.7
   },
   {
-   "term": "amazon",
-   "count": 15,
+   "term": "euros",
+   "count": 17,
    "growth": 4.5
   },
   {
    "term": "china",
+   "count": 17,
+   "growth": 4.1
+  },
+  {
+   "term": "amazon",
+   "count": 17,
+   "growth": 5.0
+  },
+  {
+   "term": "españa",
    "count": 16,
-   "growth": 3.5
+   "growth": 4.2
+  },
+  {
+   "term": "anthropic",
+   "count": 14,
+   "growth": 8.1
   },
   {
    "term": "marketing",
@@ -36,24 +53,14 @@
    "growth": 3.8
   },
   {
-   "term": "españa",
-   "count": 14,
-   "growth": 3.8
-  },
-  {
-   "term": "anthropic",
-   "count": 13,
-   "growth": 7.5
-  },
-  {
    "term": "hoy",
-   "count": 12,
-   "growth": 4.1
+   "count": 13,
+   "growth": 4.5
   },
   {
-   "term": "euros",
-   "count": 14,
-   "growth": 3.4
+   "term": "marca",
+   "count": 12,
+   "growth": 5.7
   },
   {
    "term": "openai",
@@ -89,14 +96,476 @@
    "term": "apple",
    "count": 10,
    "growth": 4.1
-  },
-  {
-   "term": "model",
-   "count": 9,
-   "growth": 10.0
   }
  ],
  "items": [
+  {
+   "title": "\"Aquí ya no manda un Excel. Mandáis vosotros\": Goiko inicia nueva etapa de marca con una propuesta gastronómica renovada",
+   "link": "https://www.reasonwhy.es/actualidad/goiko-transformacion-nueva-etapa-marca-propuesta-gastronomica",
+   "date": "2026-12-02T11:44:00+00:00",
+   "summary": "La cadena de hamburgueserías asegura que pone fin a una época “marcada por los números y las decisiones financieras” y reivindica su esencia.",
+   "image": "https://www.reasonwhy.es/media/library/goiko-nueva-etapa-excel.jpg",
+   "source": "Reason Why",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "topics": []
+  },
+  {
+   "title": "EEUU ha apretado más las tuercas, así que Tencent, Alibaba y ByteDance empiezan a desviar su presupuesto de Nvidia hacia chips chinos, según Reuters",
+   "link": "https://www.xataka.com/empresas-y-economia/eeuu-ha-apretado-tuercas-asi-que-tencent-alibaba-bytedance-empiezan-a-desviar-su-presupuesto-nvidia-chips-chinos-reuters",
+   "date": "2026-12-02T11:30:53+00:00",
+   "summary": "Tres de los mayores grupos tecnológicos de China están redirigiendo parte de su gasto de 2027 en hardware y servicios de Nvidia y otros proveedores extranjeros hacia empresas nacionales, según Reuters. Y es que el panorama está mucho más negro ahora que se ha aplicado una nueva…",
+   "image": "https://i.blogs.es/76da5e/nvidia-culitho/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "topics": []
+  },
+  {
+   "title": "Anthropic no quiere que frenemos la IA: quiere que le tengamos miedo a la suya",
+   "link": "https://www.xataka.com/opinion/anthropic-no-quiere-que-frenemos-ia-quiere-que-le-tengamos-miedo-a-suya",
+   "date": "2026-12-02T11:30:22+00:00",
+   "summary": "Reconozco que siempre que Dario Amodei habla sobre ralentizar la IA frontera, me sale esa media sonrisa del meme de Vegeta. No me lo creo del todo porque, mientras pide echar el freno, Anthropic sigue lanzando modelos avanzados sin parar. Y cuando lo hacen veo siempre el mismo…",
+   "image": "https://i.blogs.es/e1a7d2/xataka-opinion-anthropic-miedo-sombra/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "topics": []
+  },
+  {
+   "title": "Una automotriz vietnamita acuerda comprar la planta de Nissan y Mercedes-Benz en México mientras BYD busca expandirse en América Latina",
+   "link": "https://www.merca20.com/automotriz-vietnamita-vinfast-planta-nissan-mercedes-benz-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=automotriz-vietnamita-vinfast-planta-nissan-mercedes-benz-mexico",
+   "date": "2026-12-02T11:25:04+00:00",
+   "summary": "VinFast se adelanta a sus competidores chinos con un acuerdo millonario para adquirir una fábrica en Aguascalientes capaz de producir 200,000 vehículos anuales.",
+   "image": "https://files.merca20.com/uploads/2026/10/bigstock-Shenzhen-China-February-410435266.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "topics": []
+  },
+  {
+   "title": "Más potencia gráfica en tu consola portátil o miniPC sin tener que cacharrear: así es la tarjeta gráfica externa de Asus",
+   "link": "https://www.xataka.com/seleccion/potencia-grafica-tu-consola-portatil-minipc-tener-que-cacharrear-asi-tarjeta-grafica-externa-asus",
+   "date": "2026-12-02T11:20:23+00:00",
+   "summary": "Si pensamos en darle más potencia gráfica a un PC gaming convencional, la solución no es otra que cambiar la tarjeta gráfica. Este cacharreo, aunque no es muy complicado, nos exigirá un poco de cuidado a la hora de cambiar la gráfica. Pero, ¿y si queremos hacer esto mismo en un…",
+   "image": "https://i.blogs.es/07da66/tarjeta-asus-externa-portada/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "topics": []
+  },
+  {
+   "title": "Un agricultor de 58 años fue multado con 1.500 euros tras alterar un arroyo en Irlanda con una excavadora para mejorar sus tierras",
+   "link": "https://www.xataka.com/medicina-y-salud/agricultor-58-anos-fue-multado-1-500-euros-alterar-arroyo-irlanda-excavadora-para-mejorar-sus-tierras",
+   "date": "2026-12-02T11:12:10+00:00",
+   "summary": "El pasado 8 de enero, la autoridad responsable de la pesca continental en Irlanda recibió un aviso por un vertido en un arroyo de Sillahertane, una zona rural próxima a Dunmanway, en el condado de Cork. Y cuando fueron a ver lo que había ocurrido, se encontraron con que no se…",
+   "image": "https://i.blogs.es/91e437/excavadora/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mientras Bisquets Obregón ofrece descuentos a los adultos mayores con INAPAM, Sanborns tiene esta promoción para los militares mexicanos",
+   "link": "https://www.merca20.com/mientras-bisquets-obregon-ofrece-descuentos-a-los-adultos-mayores-con-inapam-sanborns-tiene-esta-promocion-para-los-militares-mexicanos/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-bisquets-obregon-ofrece-descuentos-a-los-adultos-mayores-con-inapam-sanborns-tiene-esta-promocion-para-los-militares-mexicanos",
+   "date": "2026-12-02T11:00:52+00:00",
+   "summary": "Marcas y cadenas de restaurantes como Sanborns y Bisquets Obregón ofrecen descuentos y promociones a adultos mayores o militares mexicanos, en una estrategia de fidelización",
+   "image": "https://files.merca20.com/uploads/2026/12/militares-marinos-foto-laura-islas-1-ipm87260b73db694dbd9d779853a5acac24.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "topics": []
+  },
+  {
+   "title": "Este reloj con GPS y botón SOS avisa si hay una caída y no necesita móvil: cuesta 99,99 euros",
+   "link": "https://www.xataka.com/seleccion/este-reloj-gps-boton-sos-avisa-hay-caida-no-necesita-movil-cuesta-99-99-euros",
+   "date": "2026-12-02T11:00:23+00:00",
+   "summary": "Cuando un familiar vive solo o sale a pasar a diario, una de las mayores preocupaciones para los hijos y nietos es no saber qué ocurre si sufre una caída o un mareo sin tener el móvil a mano. En MediaMarkt hemos encontrado este reloj Durcal de teleasistencia por 99,99 euros, una…",
+   "image": "https://i.blogs.es/af50df/reloj-de-teleasistencia-durcal-1-/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "topics": []
+  },
+  {
+   "title": "La jota ya es Patrimonio de la Humanidad y ya ocupa el mismo rango cultural del flamenco o el tango",
+   "link": "https://www.xataka.com/magnet/jota-patrimonio-humanidad-ocupa-rango-cultural-flamenco-tango",
+   "date": "2026-12-02T11:00:22+00:00",
+   "summary": "La jota ya es Patrimonio Cultural Inmaterial de la Humanidad. ¡Ojo! Que nadie se pelee: la riojana, la castellana, la aragonesa… hablamos de un género con \"numerosas variantes regionales\". El Comité Intergubernamental de la UNESCO, reunido en la ciudad china de Xiamen, ha…",
+   "image": "https://i.blogs.es/d9e693/jota-aragonesa/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "topics": []
+  },
+  {
+   "title": "AI Has So Many Problems. Local AI Might Solve Them All",
+   "link": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+   "date": "2026-12-02T11:00:00+00:00",
+   "summary": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.",
+   "image": "https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/master/pass/Local-AI-still.jpg",
+   "source": "Wired IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "topics": []
+  },
+  {
+   "title": "Tras años dependiendo de SpaceX, Europa ya tiene planes para construir su propio “Super Heavy”",
+   "link": "https://www.xataka.com/espacio/anos-dependiendo-spacex-europa-tiene-planes-para-construir-su-propio-super-heavy",
+   "date": "2026-12-02T10:56:52+00:00",
+   "summary": "El pasado mes de septiembre, Isar Aerospace logró poner su cohete Spectrum en órbita terrestre. Era el segundo lanzamiento de esta compañía alemana, que no ha hecho más que crecer en los últimos años. Por eso, ya tienen la vista puesta en su siguiente gran reto: un cohete más…",
+   "image": "https://i.blogs.es/4a8911/spectrum-super-heavy/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mientras las autoridades buscan combatir las estafas telefónicas, WhatsApp en India propone limitar las restricciones a los usuarios de alto riesgo",
+   "link": "https://www.merca20.com/whatsapp-en-india-restricciones-tarjeta-sim-mexico-2027/?utm_source=rss&utm_medium=rss&utm_campaign=whatsapp-en-india-restricciones-tarjeta-sim-mexico-2027",
+   "date": "2026-12-02T10:48:10+00:00",
+   "summary": "Meta propone limitar las nuevas restricciones de WhatsApp en India a entre el 3% y el 4% de sus usuarios, mientras otros países endurecen sus medidas contra el fraude digital.",
+   "image": "https://files.merca20.com/uploads/2026/04/Whatsapp1.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "Ikea adapta su catálogo a la IA convirtiéndolo en un único prompt y una experiencia interactiva",
+   "link": "https://www.reasonwhy.es/actualidad/ikea-inteligencia-artificial-catalogo-productos-unico-prompt",
+   "date": "2026-12-02T10:39:00+00:00",
+   "summary": "La compañía ha creado una experiencia interactiva que se activa al introducir una instrucción predefinida en un chatbot.",
+   "image": "https://www.reasonwhy.es/media/library/ikea-the-prompted-catalogue.jpg",
+   "source": "Reason Why",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "topics": []
+  },
+  {
+   "title": "Durante años ningún modelo de IA ha sido capaz de entender qué pasa dentro de las células. CellGemma de Google está a punto de hacerlo y eso cambia todo",
+   "link": "https://www.xataka.com/medicina-y-salud/durante-anos-ningun-modelo-ia-ha-sido-capaz-entender-que-apsa-dentro-celulas-cellgemma-google-esta-a-punto-hacerlo-eso-cambia-todo",
+   "date": "2026-12-02T10:32:00+00:00",
+   "summary": "Esta historia empieza con una línea celular de carcinoma de tiroides (TPC-1) que hace exactamente lo que un modelo de inteligencia artificial había predicho que haría. Ese es el corazón de lo que ha presentado Google DeepMind el 1 de diciembre: CellGemma (el modelo de IA para…",
+   "image": "https://i.blogs.es/26a53a/captura-de-pantalla-2026-12-02-a-las-11.26.41/1024_2000.png",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "topics": []
+  },
+  {
+   "title": "Miguel de Cervantes Saavedra sobre la responsabilidad: “Cada uno es hijo de sus obras”",
+   "link": "https://www.merca20.com/miguel-de-cervantes-saavedra-sobre-la-responsabilidad-cada-uno-es-hijo-de-sus-obras/?utm_source=rss&utm_medium=rss&utm_campaign=miguel-de-cervantes-saavedra-sobre-la-responsabilidad-cada-uno-es-hijo-de-sus-obras",
+   "date": "2026-12-02T10:31:32+00:00",
+   "summary": "Más de 400 años después de la publicación de Don Quijote de la Mancha, la frase de Miguel de Cervantes conserva relevancia en el ámbito educativo, profesional y empresarial.",
+   "image": "https://files.merca20.com/uploads/2026/11/miguel-de-cervantes-saavedra-GEMINI-IA.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "topics": []
+  },
+  {
+   "title": "En MediaMarkt puedes comprar un perro robot con IA. Aguanta hasta 8 kg de peso, es rápido y no es nada barato",
+   "link": "https://www.xataka.com/seleccion/mediamarkt-puedes-comprar-perro-robot-ia-aguanta-8-kg-peso-rapido-no-nada-barato",
+   "date": "2026-12-02T10:30:24+00:00",
+   "summary": "Los marketplace son perfectos para que ciertas marcas vendan productos que no se encuentran en el catálogo de la tienda principal. Lo vemos mucho en Amazon, pero también en otras tantas como MediaMarkt. Esta última, por ejemplo, tiene el Unitree Go2 Pro, un perro robot que se…",
+   "image": "https://i.blogs.es/d06451/unitree-go2-pro/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "China quiere resolver uno de los límites históricos del tanque con una idea salvaje: un reactor nuclear, un railgun y proyectiles a 12.600 km/h",
+   "link": "https://www.xataka.com/magnet/china-quiere-resolver-uno-limites-historicos-tanque-idea-salvaje-reactor-nuclear-railgun-proyectiles-a-12-600-km-h",
+   "date": "2026-12-02T10:28:20+00:00",
+   "summary": "Durante décadas, hablar de hacer mejores tanques era un debate más centrado en el grosor del blindaje y el calibre de la artillería convencional, pero las nuevas armas están abriendo otras posibilidades, y desde China se han dispuesto explorarlas. En este sentido, investigadores…",
+   "image": "https://i.blogs.es/5c1e00/china-quiere-resolver-uno-de-los-limites-historicos-del-tanque-con-una-idea-salvaje-un-reactor-nuclear-un-railgun-y-proyectiles-a-12.600-km/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "topics": []
+  },
+  {
+   "title": "LOLA y su multipremiada campaña «Tiny Coffee Shops» atrapan dos Grand Prix en Eurobest 2026",
+   "link": "https://www.marketingdirecto.com/marketing-general/eventos-y-formacion/lola-multipremiada-campana-tiny-coffee-shops-atrapan-grand-prix-eurobest",
+   "date": "2026-12-02T10:23:30+00:00",
+   "summary": "La multipremiada campaña \"Tiny Coffe Shops\" de LOLA Madrid para D'Longhi ha conquistado dos Grandes Premios en Eurobest 2026.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/eurobest-tiny-coffee-shops.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Malcolm X sobre la educación: “La educación es el pasaporte para el futuro, el mañana pertenece a aquellos que se preparan para él hoy”",
+   "link": "https://www.merca20.com/malcolm-x-sobre-la-educacion-la-educacion-es-el-pasaporte-para-el-futuro-el-manana-pertenece-a-aquellos-que-se-preparan-para-el-hoy/?utm_source=rss&utm_medium=rss&utm_campaign=malcolm-x-sobre-la-educacion-la-educacion-es-el-pasaporte-para-el-futuro-el-manana-pertenece-a-aquellos-que-se-preparan-para-el-hoy",
+   "date": "2026-12-02T10:21:58+00:00",
+   "summary": "Para Malcolm X, el conocimiento también representaba un instrumento de emancipación intelectual y una forma de cuestionar las condiciones de desigualdad",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Dos juegos por menos de 20 euros: así es la Deluxe Edition de una de las sagas más sorprendentes de los últimos años",
+   "link": "https://www.xataka.com/seleccion/dos-juegos-20-euros-asi-deluxe-edition-sagas-sorprendentes-ultimos-anos",
+   "date": "2026-12-02T10:16:23+00:00",
+   "summary": "Ahora que se acerca la Navidad, es un buen momento de ir comprando los regalos. Si tenemos que hacer un regalo a una persona jugona, Amazon tiene uno de los videojuegos más particulares de los últimos años: ' Alan Wake II '. Lo bueno no es solo que su precio haya bajado hasta…",
+   "image": "https://i.blogs.es/134758/alan-wake-ii/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "“Cuando veo el tipo de personas que la critican, no puedo estar más orgulloso de ella”: el inesperado beef entre Mbappé y El Xokas",
+   "link": "https://www.xataka.com/magnet/cuando-veo-tipo-personas-que-critican-no-puedo-estar-orgulloso-ella-inesperado-beef-mbappe-xokas",
+   "date": "2026-12-02T10:11:41+00:00",
+   "summary": "\"He puesto a bailar hasta a Mbappé. Impacto monumental. El dios del contenido.\" Así presumió El Xokas en X de que el delantero del Real Madrid hubiera contestado a sus provocaciones de la noche electoral, burlándose de Ester Expósito porque había pedido a las mujeres que fueran…",
+   "image": "https://i.blogs.es/cfc25c/captura-de-pantalla-2026-12-02-a-las-10.44.01/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "topics": []
+  },
+  {
+   "title": "Enzo Ferrari, fundador de la marca y scuderia Ferrari: “Cuando usted compra un Ferrari, está pagando por el motor. El resto se lo doy gratis”",
+   "link": "https://www.merca20.com/enzo-ferrari-fundador-de-la-marca-y-scuderia-ferrari-cuando-usted-compra-un-ferrari-esta-pagando-por-el-motor-el-resto-se-lo-doy-gratis/?utm_source=rss&utm_medium=rss&utm_campaign=enzo-ferrari-fundador-de-la-marca-y-scuderia-ferrari-cuando-usted-compra-un-ferrari-esta-pagando-por-el-motor-el-resto-se-lo-doy-gratis",
+   "date": "2026-12-02T10:11:39+00:00",
+   "summary": "Enzo Ferrari, fundador de Ferrari y de la Scuderia Ferrari, encontró en la ingeniería de sus motores uno de los principales elementos de diferenciación de sus automóviles",
+   "image": "https://files.merca20.com/uploads/2026/11/enzo-ferrari-gemini.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "topics": []
+  },
+  {
+   "title": "INNN desarrolla la transformación de ASICI en «Ibéricos de España» con una nueva identidad y «Toca Ibérico»",
+   "link": "https://www.marketingdirecto.com/creacion/innn-desarrolla-transformacion-asici-ibericos-espana-nueva-identidad-toca-iberico",
+   "date": "2026-12-02T10:07:04+00:00",
+   "summary": "La agencia acompaña a la interprofesional en una evolución estratégica de la categoría con una nueva marca dirigida al consumidor que busca acercar el jamón ibérico a nuevos públicos y ampliar sus ocasiones de consumo",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Diseno-sin-titulo-2026-12-02T110553.871.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "María Montessori, pedagoga italiana: “Para ejercer una influencia sobre la sociedad es necesario orientarse hacia la infancia. De esta verdad nace la importancia de crear escuelas para niños”",
+   "link": "https://www.merca20.com/maria-montessori-pedagoga-italiana-para-ejercer-una-influencia-sobre-la-sociedad-es-necesario-orientarse-hacia-la-infancia-de-esta-verdad-nace-la-importancia-de-crear-escuelas-para-ninos/?utm_source=rss&utm_medium=rss&utm_campaign=maria-montessori-pedagoga-italiana-para-ejercer-una-influencia-sobre-la-sociedad-es-necesario-orientarse-hacia-la-infancia-de-esta-verdad-nace-la-importancia-de-crear-escuelas-para-ninos",
+   "date": "2026-12-02T10:01:04+00:00",
+   "summary": "Para María Montessori, educar a un niño no significaba solamente prepararlo para el futuro, sino contribuir a la construcción de la sociedad en la que vivirán las próximas generaciones",
+   "image": "https://files.merca20.com/uploads/2026/08/MARIA-MONTESSORI-PEDAGOGA-ITALIANA-EDUCACION-ESCUELAS.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "topics": []
+  },
+  {
+   "title": "En 2018, seis médicos se tragaron una cabeza de LEGO para cronometrar su tránsito intestinal. Uno de ellos sigue sin poder cerrar el experimento",
+   "link": "https://www.xataka.com/investigacion/2018-seis-medicos-se-tragaron-cabeza-lego-para-cronometrar-su-transito-intestinal-uno-ellos-sigue-poder-cerrar-experimento",
+   "date": "2026-12-02T10:00:27+00:00",
+   "summary": "La historia de la medicina está llena de valientes que han utilizado sus propios cuerpos para resolver incógnitas científicas. Algunos se han inoculado enfermedades, otros han probado medicamentos experimentales y unos cuantos han llevado sus organismos al límite. En 2018, seis…",
+   "image": "https://i.blogs.es/9f8e11/iron-man-lego-toy-head-figurine-close-up-1611537-pxhere.com/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "topics": []
+  },
+  {
+   "title": "Amazon, the open-weight AI lab",
+   "link": "https://therundownai.beehiiv.com/p/amazon-the-open-weight-ai-lab",
+   "date": "2026-12-02T10:00:00+00:00",
+   "summary": "PLUS: Get feedback on difficult emails with AI",
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a5790d03-49bd-4ba8-ba7c-62b88f073641/Ergo.png",
+   "source": "The Rundown AI",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Publicis Groupe España da un paso más en su estrategia en Barcelona con Alexis Ferran como CGO",
+   "link": "https://www.marketingdirecto.com/marketing-general/gente/publicis-groupe-espana-da-paso-estrategia-barcelona-alexis-ferran-cgo",
+   "date": "2026-12-02T09:52:50+00:00",
+   "summary": "Alexis Ferran liderará el desarrollo de nuevas oportunidades de negocio en Barcelona, acercando al mercado catalán todas las capacidades integradas de Publicis Groupe",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Alexis-Ferran_Publicis-Groupe-Barcelona.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Una marca de bolsas de basura crea una agencia de adopción para los gusanos que deja sin hogar",
+   "link": "https://www.reasonwhy.es/actualidad/tossr-campana-adopcion-gusanos-bolsas-basura-innocean",
+   "date": "2026-12-02T09:51:00+00:00",
+   "summary": "La compañía australiana Tossr ha ideado la campaña junto a Innocean para comunicar la resistencia de sus bolsas.",
+   "image": "https://www.reasonwhy.es/media/library/casita-rosa-con-gusano.jpg",
+   "source": "Reason Why",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Tiene barrotes, candado y temporizador: así es la cárcel para móviles perfecta para las cenas de Navidad",
+   "link": "https://www.xataka.com/seleccion/tiene-barrotes-candado-temporizador-asi-carcel-para-moviles-perfecta-para-cenas-navidad",
+   "date": "2026-12-02T09:46:20+00:00",
+   "summary": "En las cenas de Navidad, comidas familiares o quedadas con amigos suele repetirse la misma escena: basta un segundo de silencio en la conversación para que la mayoría mire la pantalla del teléfono, o incluso que los adolescentes no dejen el móvil ni a regañadientes. Si quieres…",
+   "image": "https://i.blogs.es/103bb8/prision-moviles/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "topics": []
+  },
+  {
+   "title": "Amazon no ha conseguido el mejor modelo de IA del mundo. Con Ergo ha hecho otra cosa: liberar uno muy rápido y muy barato",
+   "link": "https://www.xataka.com/robotica-e-ia/amazon-no-ha-conseguido-mejor-modelo-ia-mundo-ergo-ha-hecho-otra-cosa-liberar-uno-muy-rapido-muy-barato",
+   "date": "2026-12-02T09:35:57+00:00",
+   "summary": "La mayor parte de los laboratorios de IA suele liberar algún modelo de pesos abiertos con el que complementar su catálogo de modelos comerciales. Los chinos son más generosos en el lado de los pesos abiertos, mientras que los estadounidenses han apostado fuerte por la otra cara…",
+   "image": "https://i.blogs.es/5406ac/amazon-ergo-portada/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Warren Buffett, el genio de las inversiones que hizo historia en Wall Street, muere a los 96 años",
+   "link": "https://www.marketingdirecto.com/marketing-general/gente/warren-buffett-genio-inversiones-hizo-historia-wall-street-muere-96-anos",
+   "date": "2026-12-02T09:21:04+00:00",
+   "summary": "Muere Warren Buffett, el inversor que construyó uno de los mayores imperios empresariales con una estrategia basada en el largo plazo.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Warren-Buffet.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Sans AI, una tipografía ilegible para la inteligencia artificial pensada para proteger el trabajo humano",
+   "link": "https://www.reasonwhy.es/actualidad/sans-ai-tipografia-proteccion-trabajo-humano-inteligencia-artificial",
+   "date": "2026-12-02T09:21:00+00:00",
+   "summary": "La universidad australiana RMIT ha creado Sans AI, una fuente comprensible para los humanos pero inteligible para las máquinas.",
+   "image": "https://www.reasonwhy.es/media/library/tipografia-sans-ai.jpg",
+   "source": "Reason Why",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "topics": []
+  },
+  {
+   "title": "INFERNO, proyecto ganador de La FEDE Emprende 26",
+   "link": "https://www.marketingdirecto.com/marketing-general/eventos-y-formacion/inferno-proyecto-ganador-fede-emprende-26",
+   "date": "2026-12-02T09:20:20+00:00",
+   "summary": "El Galardón a la Innovación de la IX edición de los Premios al Emprendimiento en Marketing, Publicidad y Comunicación ha recaído sobre la startup Swapmind.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/inferno-la-fede-emprende-2026-2.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Alejandro Martín Peces-Barba (BOND LABS): «Hemos nacido adoptando la IA desde el minuto cero»",
+   "link": "https://www.marketingdirecto.com/marketing-general/entrevistas/entrevista-alejandro-martin-peces-barba-bond-labs",
+   "date": "2026-12-02T08:45:09+00:00",
+   "summary": "Alejandro Martín Peces-Barba, Cofundador y COO de BOND LABS, explica cómo la consultora aplica la IA a sí misma y qué hace falta para que un agente pase de la demo a atender clientes reales a escala.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/Diseno-sin-titulo-10.jpg",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "og_tried": true,
+   "topics": []
+  },
   {
    "title": "Las gangas del día hoy (miércoles 2 de diciembre) en televisiones, videojuegos, auriculares y más",
    "link": "https://www.xataka.com/seleccion/gangas-dia-hoy-miercoles-2-diciembre-televisiones-videojuegos-auriculares",
@@ -127,7 +596,7 @@
    "topics": []
   },
   {
-   "title": "Miguel Pereira y el equipo de los Inspirational crean una página interactiva con las lecciones del año",
+   "title": "El equipo de Darwin & Verne crea una página interactiva con las lecciones de Inspirational’26",
    "link": "https://www.marketingdirecto.com/marketing-general/eventos-y-formacion/miguel-pereira-inspirational-phileas-pagina",
    "date": "2026-12-02T08:06:08+00:00",
    "summary": "El equipo de Phileas (Darwin & Verne) crea una completa herramienta que compila todos los aprendizajes de las Jornadas Inspirational 2026 y permite navegar por ella.",
@@ -136,8 +605,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-02T09:02:41.009001+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-02T09:02:41.009001+00:00",
    "topics": []
   },
   {
@@ -191,8 +660,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-02T09:02:41.009001+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-02T09:02:41.009001+00:00",
    "topics": []
   },
   {
@@ -231,8 +700,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-02T09:02:41.009001+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-02T09:02:41.009001+00:00",
    "topics": [
     "redes"
    ]
@@ -296,6 +765,22 @@
    ]
   },
   {
+   "title": "Buffalo Trace Will Be the First Bourbon Brand to Advertise Nationally in the Super Bowl",
+   "link": "https://www.adweek.com/creativity/buffalo-trace-will-be-the-first-bourbon-brand-to-advertise-nationally-in-the-super-bowl/",
+   "date": "2026-12-02T06:42:14+00:00",
+   "summary": "Sazerac's Buffalo Trace Kentucky Straight Bourbon will make its Super Bowl debut.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/BuffaloTraceBigGame.png?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
    "title": "¿Cuándo aprenderemos a construir un mundo para todos?",
    "link": "https://www.merca20.com/cuando-aprenderemos-a-construir-un-mundo-para-todos/?utm_source=rss&utm_medium=rss&utm_campaign=cuando-aprenderemos-a-construir-un-mundo-para-todos",
    "date": "2026-12-02T06:35:43+00:00",
@@ -318,8 +803,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-02T09:02:41.009001+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-02T09:02:41.009001+00:00",
    "topics": []
   },
   {
@@ -362,6 +847,22 @@
    "type": "article",
    "first_seen": "2026-12-02T09:02:41.009001+00:00",
    "topics": []
+  },
+  {
+   "title": "ADWEEK Agencies Advantage: Humans are in Limbo as Agencies Adopt Agentic",
+   "link": "https://www.adweek.com/agencies/adweek-agencies-advantage-humans-are-in-limbo-as-agencies-adopt-agentic/",
+   "date": "2026-12-02T06:00:00+00:00",
+   "summary": "Agencies are putting the pieces in place to adopt agentic AI at scale, as employee roles hang in the balance",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/agentic-ai-agencies-advantage.png?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
   },
   {
    "title": "Future of TV Briefing: The creator economy isn’t getting a measurement currency for brand deals anytime soon",
@@ -425,6 +926,22 @@
    "type": "article",
    "og_tried": true,
    "first_seen": "2026-12-02T06:03:19.979026+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "The Late Warren Buffett Bought a Slew of Famous Brands—But Not Without Trying Them First",
+   "link": "https://www.adweek.com/brand-marketing/the-late-warren-buffett-bought-a-slew-of-famous-brandsbut-not-without-trying-them-first/",
+   "date": "2026-12-02T04:23:47+00:00",
+   "summary": "Warren Buffett, who died on Dec. 1, kept his investing approach simple: buy what you know.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/Buffett-hero.png?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-02T11:47:27.788123+00:00",
+   "og_tried": true,
    "topics": [
     "publicidad"
    ]
@@ -5662,7 +6179,7 @@
    "date": "2026-11-30T17:00:00+00:00",
    "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12280,510 +12797,6 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-11-27T07:57:23.090952+00:00",
-   "topics": []
-  },
-  {
-   "title": "Pedro Sánchez llama “Wanda” al Metropolitano poniendo en evidencia los retos del naming right",
-   "link": "https://www.reasonwhy.es/actualidad//actualidad/pedro-sanchez-wanda-metropolitano-riyadh-air-naming-rights",
-   "date": "2026-11-27T07:50:00+00:00",
-   "summary": "Durante el debate electoral se refirió así al estadio que lleva el nombre de la aerolínea Riyadh Air desde hace dos años.",
-   "image": "https://www.reasonwhy.es/media/library/pedro-sanchez-wanda-metropolitano.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-27T07:57:23.090952+00:00",
-   "topics": []
-  },
-  {
-   "title": "Autos nuevos ganan terreno en México y Nissan, Toyota, Kia y Volkswagen pelean por el consumidor",
-   "link": "https://www.merca20.com/autos-nuevos-ganan-terreno-en-mexico-y-nissan-toyota-kia-y-volkswagen-pelean-por-el-consumidor/?utm_source=rss&utm_medium=rss&utm_campaign=autos-nuevos-ganan-terreno-en-mexico-y-nissan-toyota-kia-y-volkswagen-pelean-por-el-consumidor",
-   "date": "2026-11-27T07:40:14+00:00",
-   "summary": "El consumidor mexicano mantiene el interés por cambiar de vehículo y el auto nuevo concentra la mayor intención de compra",
-   "image": "https://files.merca20.com/uploads/2026/11/autos-nuevos-chatgpt.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-27T07:57:23.090952+00:00",
-   "topics": []
-  },
-  {
-   "title": "Marcas digitales 2026, Enrique K. Cornish Stanton de BBVA México explica por qué la confianza es clave",
-   "link": "https://www.merca20.com/marcas-digitales-2026-enrique-k-cornish-stanton-de-bbva-mexico-explica-por-que-la-confianza-es-clave/?utm_source=rss&utm_medium=rss&utm_campaign=marcas-digitales-2026-enrique-k-cornish-stanton-de-bbva-mexico-explica-por-que-la-confianza-es-clave",
-   "date": "2026-11-27T07:00:30+00:00",
-   "summary": "El avance confirma que los canales digitales forman parte de la operación financiera cotidiana, pero también eleva las expectativas sobre lo que una marca debe ofrecer.",
-   "image": "https://files.merca20.com/uploads/2026/11/Marcas-digitales-foto-de-bigstock-49710851.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-27T07:57:23.090952+00:00",
-   "topics": []
-  },
-  {
-   "title": "Un pueblo de Castellón regala hasta 900 euros por la decoración navideña de sus calles y balcones. Es el modelo contrario a Vigo",
-   "link": "https://www.xataka.com/magnet/pueblo-castellon-regala-900-euros-decoracion-navidena-sus-calles-balcones-modelo-contrario-a-vigo",
-   "date": "2026-11-27T07:00:00+00:00",
-   "summary": "Que la Navidad empieza cada año un poco antes lo saben hasta los supermercados. Y que las ciudades la convirtieron en negocio, también: Madrid enciende más de 14 millones de bombillas en poco más de 250 emplazamientos. Luego están las de Vigo (aunque en realidad la mayor parte…",
-   "image": "https://i.blogs.es/e8a83b/lucces/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-27T07:57:23.090952+00:00",
-   "topics": []
-  },
-  {
-   "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
-   "link": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
-   "date": "2026-11-27T07:00:00+00:00",
-   "summary": "German company Q.ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations.",
-   "image": "https://media.wired.com/photos/6b073e1d34813a006d725bef/master/pass/QANT-CEO-QandA-Business.jpg",
-   "source": "Wired IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-11-27T07:57:23.090952+00:00",
-   "topics": []
-  },
-  {
-   "title": "Nvidia y el regreso con gloria",
-   "link": "https://www.merca20.com/nvidia-y-el-regreso-con-gloria/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-y-el-regreso-con-gloria",
-   "date": "2026-11-27T06:15:41+00:00",
-   "summary": "Hay regresos que se negocian en un consejo de administración y regresos que se resuelven en el terreno político.",
-   "image": "https://files.merca20.com/uploads/2024/04/Federico.jpeg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-27T06:28:52.494275+00:00",
-   "topics": []
-  },
-  {
-   "title": "La carrera por la inteligencia artificial ya no se libra solo en la Tierra: China acaba de dar otro paso desde el espacio",
-   "link": "https://www.xataka.com/espacio/carrera-inteligencia-artificial-no-se-libra-solo-tierra-china-acaba-dar-otro-paso-espacio",
-   "date": "2026-11-27T06:02:16+00:00",
-   "summary": "Cuando hablamos del espacio, estamos acostumbrados a pensar en satélites que nos permiten anticipar el tiempo que hará mañana, comunicarnos con lugares remotos o estudiar la superficie de nuestro planeta. También en telescopios como el Hubble, que llevan décadas ayudándonos a…",
-   "image": "https://i.blogs.es/5b79dc/adaspace/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-27T06:28:52.494275+00:00",
-   "topics": []
-  },
-  {
-   "title": "La dictadura del descuento",
-   "link": "https://www.merca20.com/la-dictadura-del-descuento/?utm_source=rss&utm_medium=rss&utm_campaign=la-dictadura-del-descuento",
-   "date": "2026-11-27T06:00:11+00:00",
-   "summary": "Black Friday, Cyber Monday, El Buen Fin y las ventas especiales siguen moviendo millones, pero hay algo que las marcas quizá no han calculado: nos han acostumbrado tanto a los descuentos que ahora muchos preferimos esperar antes que comprar.",
-   "image": "https://files.merca20.com/uploads/2023/06/Arturo-Mora-Columnista.jpeg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-27T06:28:52.494275+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Show Your Work: Platforms Must Make Safety Decisions That Brands Can Verify",
-   "link": "https://www.adweek.com/social-marketing/show-your-work-platforms-must-make-safety-decisions-that-brands-can-verify/",
-   "date": "2026-11-27T06:00:00+00:00",
-   "summary": "To build trust, swap the black box for a glass box.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/11/voice-piece-black-box-glass-box.jpg?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-27T11:26:41.552066+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "5 Black Friday Truths About Gen Z Shoppers and the Mall",
-   "link": "https://www.adweek.com/brand-marketing/5-black-friday-truths-about-gen-z-shoppers-and-the-mall/",
-   "date": "2026-11-27T06:00:00+00:00",
-   "summary": "Mall rats never went away, but the current ones differ from previous generations.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/11/Hero-mall-story.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-27T11:26:41.552066+00:00",
-   "topics": [
-    "publicidad",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "The gaming creator with more than 26 million followers just launched his own holding company",
-   "link": "https://digiday.com/media/the-gaming-creator-with-more-than-26-million-followers-just-launched-his-own-holding-company/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-11-27T05:01:00+00:00",
-   "summary": "Cody \"Clix\" Conrod is a professional Fortnite player with over 26 million followers and nine creator-focused businesses. Now he has his own holdco.",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/11/cody.jpg",
-   "source": "Digiday",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-27T05:03:50.035180+00:00",
-   "topics": [
-    "redes",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Get Your Uber Eats Via Drone",
-   "link": "https://www.youtube.com/shorts/4omPdu3mAEE",
-   "date": "2026-11-27T01:01:54+00:00",
-   "summary": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Instagram: https://instagram.com/mr.eflow 🧵 Threads:…",
-   "image": "https://www.youtube.com/v/4omPdu3mAEE?version=3",
-   "source": "Matt Wolfe (YouTube)",
-   "category": "ia",
-   "lang": "en",
-   "type": "video",
-   "first_seen": "2026-11-27T02:35:51.996694+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "datasette-mcp 0.4",
-   "link": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
-   "date": "2026-11-27T00:26:17+00:00",
-   "summary": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44. Tags: model-context-protocol, datasette",
-   "image": "",
-   "source": "Simon Willison",
-   "category": "ia",
-   "lang": "en",
-   "type": "newsletter",
-   "og_tried": true,
-   "first_seen": "2026-11-28T01:02:25.801804+00:00",
-   "topics": []
-  },
-  {
-   "title": "Suprema Corte rechaza recurso por concierto cancelado de Luis Miguel y ahora Profeco anuncia una nueva demanda contra Funticket y Musicvibe",
-   "link": "https://www.merca20.com/suprema-corte-rechaza-recurso-por-concierto-cancelado-de-luis-miguel-y-ahora-profeco-anuncia-una-nueva-demanda-contra-funticket-y-musicvibe/?utm_source=rss&utm_medium=rss&utm_campaign=suprema-corte-rechaza-recurso-por-concierto-cancelado-de-luis-miguel-y-ahora-profeco-anuncia-una-nueva-demanda-contra-funticket-y-musicvibe",
-   "date": "2026-11-27T00:11:56+00:00",
-   "summary": "A casi tres años de la cancelación del concierto de Luis Miguel en León, Guanajuato, la Profeco confirma que continuará el proceso legal contra Funticket y Musicvibe para defender los derechos de los consumidores afectados",
-   "image": "https://files.merca20.com/uploads/2026/11/LUIS-MIGUEL-OCESA-cortesia-4.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-27T01:08:13.408612+00:00",
-   "topics": []
-  },
-  {
-   "title": "Starbucks prepares 1,200 new coffee shops by 2027—nearly 3 international openings per day",
-   "link": "https://www.merca20.com/starbucks-prepares-1200-new-coffee-shops-by-2027-nearly-3-international-openings-per-day/?utm_source=rss&utm_medium=rss&utm_campaign=starbucks-prepares-1200-new-coffee-shops-by-2027-nearly-3-international-openings-per-day",
-   "date": "2026-11-26T23:59:31+00:00",
-   "summary": "Starbucks aims to combine global expansion, profitability, and brand strengthening, with a network that could exceed 42,800 coffee shops by the end of 2027",
-   "image": "https://files.merca20.com/uploads/2026/09/brian-niccol-ceo-starbucks_-2026-1.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T23:52:43.532474+00:00",
-   "topics": []
-  },
-  {
-   "title": "Mexico’s First Winter Storm of the Season, Where Snow and Heavy Rain Are Expected in November 2026",
-   "link": "https://www.merca20.com/mexicos-first-winter-storm-of-the-season-where-snow-and-heavy-rain-are-expected-in-november-2026/?utm_source=rss&utm_medium=rss&utm_campaign=mexicos-first-winter-storm-of-the-season-where-snow-and-heavy-rain-are-expected-in-november-2026",
-   "date": "2026-11-26T23:52:28+00:00",
-   "summary": "Conagua issues Weather Advisory No. 659 for the first winter storm of the season, forecasting possible overnight snow or sleet and heavy rainfall on November 26, 2026.",
-   "image": "https://files.merca20.com/uploads/2026/11/Mexicos-First-Winter-Storm-Which-States-Could-See-Snow-in-November-2026-and-Where-Heavy-Rain-Is-Expected.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T23:52:43.532474+00:00",
-   "topics": []
-  },
-  {
-   "title": "Primera tormenta invernal en México, en qué estados va a nevar en noviembre de 2026 y dónde hay alertas por lluvias",
-   "link": "https://www.merca20.com/primera-tormenta-invernal-en-mexico-en-que-estados-va-a-nevar-en-noviembre-de-2026-y-donde-hay-alertas-por-lluvias/?utm_source=rss&utm_medium=rss&utm_campaign=primera-tormenta-invernal-en-mexico-en-que-estados-va-a-nevar-en-noviembre-de-2026-y-donde-hay-alertas-por-lluvias",
-   "date": "2026-11-26T23:34:21+00:00",
-   "summary": "Conagua emite el Aviso No. 659 por la primera tormenta invernal: prevé posible nieve o aguanieve nocturna y lluvias intensas este 26 de noviembre de 2026.",
-   "image": "https://files.merca20.com/uploads/2026/11/Primera-tormenta-invernal-en-Mexico-en-que-estados-va-a-nevar-en-noviembre-de-2026-y-donde-hay-alertas-por-lluvias-.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T23:52:43.532474+00:00",
-   "topics": []
-  },
-  {
-   "title": "Cuando las marcas convierten sus archivos publicitarios en activos creativos",
-   "link": "https://www.merca20.com/cuando-las-marcas-convierten-sus-archivos-publicitarios-en-activos-creativos/?utm_source=rss&utm_medium=rss&utm_campaign=cuando-las-marcas-convierten-sus-archivos-publicitarios-en-activos-creativos",
-   "date": "2026-11-26T23:28:30+00:00",
-   "summary": "La reutilización de archivos también tiene una dimensión económica, donde cada nueva producción implica presupuestos, tiempos de planeación, equipos y procesos de aprobación.",
-   "image": "https://files.merca20.com/uploads/2026/11/Creatividad-foto-de-bigstock-166565033.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T23:52:43.532474+00:00",
-   "topics": []
-  },
-  {
-   "title": "Cofepris alerta a los mexicanos por venta de Duvalín falsificado: pide no comprar ni consumir esta presentación del producto",
-   "link": "https://www.merca20.com/cofepris-alerta-a-los-mexicanos-por-venta-de-duvalin-falsificado-pide-no-comprar-ni-consumir-esta-presentacion-del-producto/?utm_source=rss&utm_medium=rss&utm_campaign=cofepris-alerta-a-los-mexicanos-por-venta-de-duvalin-falsificado-pide-no-comprar-ni-consumir-esta-presentacion-del-producto",
-   "date": "2026-11-26T23:19:12+00:00",
-   "summary": "De acuerdo con la Cofepris, Mondeléz México dejó de fabricar Duvalín Untable en presentación de 900 gramos desde septiembre de 2021",
-   "image": "https://files.merca20.com/uploads/2026/11/duvalin-adulterado-cofepris-cortesia-4.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-27T02:35:51.996694+00:00",
-   "topics": []
-  },
-  {
-   "title": "Black Friday en McDonald’s: cómo conseguir una hamburguesa por 29 pesos y qué necesitas para aprovechar la oferta",
-   "link": "https://www.merca20.com/black-friday-en-mcdonalds-como-conseguir-una-hamburguesa-por-29-pesos-y-que-necesitas-para-aprovechar-la-oferta/?utm_source=rss&utm_medium=rss&utm_campaign=black-friday-en-mcdonalds-como-conseguir-una-hamburguesa-por-29-pesos-y-que-necesitas-para-aprovechar-la-oferta",
-   "date": "2026-11-26T22:59:48+00:00",
-   "summary": "El Black Friday llega a McDonald’s con una promoción que reduce el precio de uno de sus productos más conocidos",
-   "image": "https://files.merca20.com/uploads/2026/11/mcdonalds-black-friday-foto-mcdonads.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T23:52:43.532474+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "KFC Avengers Doomsday: códigos para conseguir las 5 figuras sin repetir",
-   "link": "https://www.merca20.com/kfc-avengers-doomsday-codigos-para-conseguir-las-5-figuras-sin-repetir/?utm_source=rss&utm_medium=rss&utm_campaign=kfc-avengers-doomsday-codigos-para-conseguir-las-5-figuras-sin-repetir",
-   "date": "2026-11-26T22:45:35+00:00",
-   "summary": "Los coleccionables de KFC inspirados en Avengers: Doomsday tienen códigos para identificar cada figura, conoce cuál corresponde a Doctor Doom, Thor y los demás personajes.",
-   "image": "https://files.merca20.com/uploads/2026/11/Avengers-Doomsday-juguetes-Cesar-Eduardo-Torres-Vargas-Revista-Merca2.0.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T22:53:04.518135+00:00",
-   "topics": []
-  },
-  {
-   "title": "Feliz Día de Reyes, Sam’s Club ya vende rosca gourmet Member’s Mark de 2 kilos con queso crema y La Lechera por 419 pesos",
-   "link": "https://www.merca20.com/feliz-dia-de-reyes-sams-club-ya-vende-rosca-gourmet-members-mark-de-2-kilos-con-queso-crema-y-la-lechera-por-419-pesos/?utm_source=rss&utm_medium=rss&utm_campaign=feliz-dia-de-reyes-sams-club-ya-vende-rosca-gourmet-members-mark-de-2-kilos-con-queso-crema-y-la-lechera-por-419-pesos",
-   "date": "2026-11-26T22:32:05+00:00",
-   "summary": "La rosca gourmet de Sam’s Club con queso crema y La Lechera pesa 2 kilos y cuesta 419 pesos. Consulta la vigencia y las formas de pago.",
-   "image": "https://files.merca20.com/uploads/2026/11/Feliz-Dia-de-Reyes-Sams-Club-ya-vende-rosca-gourmet-de-2-kilos-con-queso-crema-y-La-Lechera-por-419-pesos-hasta-el-2-de-diciembre-.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T22:53:04.518135+00:00",
-   "topics": []
-  },
-  {
-   "title": "Qué pueden aprender las marcas de diez años de análisis del consumidor en plena era de la IA",
-   "link": "https://www.merca20.com/que-pueden-aprender-las-marcas-de-diez-anos-de-analisis-del-consumidor-en-plena-era-de-la-ia/?utm_source=rss&utm_medium=rss&utm_campaign=que-pueden-aprender-las-marcas-de-diez-anos-de-analisis-del-consumidor-en-plena-era-de-la-ia",
-   "date": "2026-11-26T22:27:15+00:00",
-   "summary": "La reputación digital, las reseñas, los precios y la disponibilidad adquieren mayor importancia porque pueden influir en las recomendaciones que recibe un consumidor.",
-   "image": "https://files.merca20.com/uploads/2026/11/Aprender-foto-de-bigstock-77299412-2.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T22:53:04.518135+00:00",
-   "topics": []
-  },
-  {
-   "title": "Pachuca vs. Chivas, horario, dónde ver EN VIVO y alineaciones de la Liguilla 2026",
-   "link": "https://www.merca20.com/pachuca-vs-chivas-horario-donde-ver-en-vivo-y-alineaciones-de-la-liguilla-2026/?utm_source=rss&utm_medium=rss&utm_campaign=pachuca-vs-chivas-horario-donde-ver-en-vivo-y-alineaciones-de-la-liguilla-2026",
-   "date": "2026-11-26T22:12:53+00:00",
-   "summary": "Pachuca recibe a Chivas en la ida de los cuartos de final del Apertura 2026, conoce el horario, transmisión, alineaciones y pronóstico del partido",
-   "image": "https://files.merca20.com/uploads/2026/11/Pachuca-vs-Chivas-Generada-por-Gemini-IA.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T22:53:04.518135+00:00",
-   "topics": []
-  },
-  {
-   "title": "FRIENDS arrives at PANAM with new sneakers in a special edition for fans of the series",
-   "link": "https://www.merca20.com/friends-arrives-at-panam-with-new-sneakers-in-a-special-edition-for-fans-of-the-series/?utm_source=rss&utm_medium=rss&utm_campaign=friends-arrives-at-panam-with-new-sneakers-in-a-special-edition-for-fans-of-the-series",
-   "date": "2026-11-26T21:52:20+00:00",
-   "summary": "Nostalgia for FRIENDS has found a new way to enter the wardrobe, as PANAM launched a pair of sneakers inspired by the popular American serie",
-   "image": "https://files.merca20.com/uploads/2026/11/special-panam-friends-photo-panamFB.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T22:53:04.518135+00:00",
-   "topics": []
-  },
-  {
-   "title": "Los fanáticos de Marvel esperan las tarjetas Panini de Avengers: Doomsday; cuándo salen y cuánto costarán",
-   "link": "https://www.merca20.com/los-fanaticos-de-marvel-esperan-las-tarjetas-panini-de-avengers-doomsday-cuando-salen-y-cuanto-costaran/?utm_source=rss&utm_medium=rss&utm_campaign=los-fanaticos-de-marvel-esperan-las-tarjetas-panini-de-avengers-doomsday-cuando-salen-y-cuanto-costaran",
-   "date": "2026-11-26T21:42:20+00:00",
-   "summary": "Los fanáticos de Marvel ya pueden apartar la nueva colección de Panini Avengers: Doomsday, un producto que reúne stickers, tarjetas coleccionables y artículos especiales",
-   "image": "https://files.merca20.com/uploads/2026/11/panini-doomsday-avengers-foto-paniniFB.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T21:50:29.300862+00:00",
-   "topics": []
-  },
-  {
-   "title": "Países Bajos se planta ante EEUU por las restricciones a las máquinas de ASML",
-   "link": "https://www.xataka.com/empresas-y-economia/paises-bajos-se-planta-eeuu-restricciones-a-maquinas-asml",
-   "date": "2026-11-26T21:30:26+00:00",
-   "summary": "Durante los últimos años hemos visto cómo Estados Unidos ha intentado limitar el acceso de China a determinadas tecnologías de fabricación de semiconductores. Es una estrategia en la que ha necesitado la colaboración de otros países, porque no todo el conocimiento ni todos los…",
-   "image": "https://i.blogs.es/b28925/asml_euv_nxe3800e_source_main_module_floor_subfab_0286/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T21:50:29.300862+00:00",
-   "topics": []
-  },
-  {
-   "title": "Unilever anticipates further price increases toward the end of 2026 and warns that inflation will continue to put pressure on its costs",
-   "link": "https://www.merca20.com/unilever-anticipates-further-price-increases-toward-the-end-of-2026-and-warns-that-inflation-will-continue-to-put-pressure-on-its-costs/?utm_source=rss&utm_medium=rss&utm_campaign=unilever-anticipates-further-price-increases-toward-the-end-of-2026-and-warns-that-inflation-will-continue-to-put-pressure-on-its-costs",
-   "date": "2026-11-26T21:27:31+00:00",
-   "summary": "Unilever explained that it is facing pressures related to the prices of oil, raw materials, transport, and energy, as well as currency fluctuations",
-   "image": "https://files.merca20.com/uploads/2026/06/UNILEVER-DETERGENTES_.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T21:50:29.300862+00:00",
-   "topics": []
-  },
-  {
-   "title": "Qué necesitan las empresas de IA para competir más allá de la innovación",
-   "link": "https://www.merca20.com/que-necesitan-las-empresas-de-ia-para-competir-mas-alla-de-la-innovacion/?utm_source=rss&utm_medium=rss&utm_campaign=que-necesitan-las-empresas-de-ia-para-competir-mas-alla-de-la-innovacion",
-   "date": "2026-11-26T21:27:10+00:00",
-   "summary": "Las organizaciones necesitan encontrar modelos de negocio que permitan monetizar sus desarrollos sin depender exclusivamente de grandes rondas de financiamiento o de una expansión permanente de infraestructura.",
-   "image": "https://files.merca20.com/uploads/2026/11/Competencia-Foto-bigstock-93583814.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T21:50:29.300862+00:00",
-   "topics": []
-  },
-  {
-   "title": "PepsiCo is taking Doritos beyond the snack aisle, partnering with KFC and Subway to transform the brand into new meal options",
-   "link": "https://www.merca20.com/pepsico-is-taking-doritos-beyond-the-snack-aisle-partnering-with-kfc-and-subway-to-transform-the-brand-into-new-meal-options/?utm_source=rss&utm_medium=rss&utm_campaign=pepsico-is-taking-doritos-beyond-the-snack-aisle-partnering-with-kfc-and-subway-to-transform-the-brand-into-new-meal-options",
-   "date": "2026-11-26T21:25:09+00:00",
-   "summary": "For PepsiCo, these collaborations make it possible to expand consumption occasions for its brands and reach consumers who typically interact with them in supermarkets or convenience stores",
-   "image": "https://files.merca20.com/uploads/2026/07/pepsico-newsroom-pepsico-kfc-cortesia-3.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T21:50:29.300862+00:00",
-   "topics": []
-  },
-  {
-   "title": "\"Tenemos que prepararnos para los próximos meses\": el presidente de Microsoft alerta del riesgo de más caídas ligado a la IA",
-   "link": "https://www.xataka.com/seguridad/tenemos-que-prepararnos-para-proximos-meses-presidente-microsoft-alerta-riesgo-caidas-ligado-a-ia",
-   "date": "2026-11-26T21:00:29+00:00",
-   "summary": "Mantener en funcionamiento los servicios digitales que utilizamos a diario exige encontrar un equilibrio entre dos necesidades: proteger los sistemas frente a posibles ataques y garantizar que las intervenciones destinadas a mejorar su seguridad no comprometan su funcionamiento.…",
-   "image": "https://i.blogs.es/5dca5f/brad-smith-president-microsoft-/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T21:50:29.300862+00:00",
-   "topics": []
-  },
-  {
-   "title": "Panam lanza tenis de FRIENDS para conquistar a los fanáticos nostálgicos de la serie",
-   "link": "https://www.merca20.com/panam-lanza-tenis-de-friends-para-conquistar-a-los-fanaticos-nostalgicos-de-la-serie/?utm_source=rss&utm_medium=rss&utm_campaign=panam-lanza-tenis-de-friends-para-conquistar-a-los-fanaticos-nostalgicos-de-la-serie",
-   "date": "2026-11-26T20:59:27+00:00",
-   "summary": "La nostalgia por FRIENDS encontró una nueva forma de llegar al guardarropa, ya que Panam lanzó un par de tenis inspirado en la popular serie estadounidense",
-   "image": "https://files.merca20.com/uploads/2026/11/panam-tenis-friends-foto-panam-Fb.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T21:50:29.300862+00:00",
-   "topics": []
-  },
-  {
-   "title": "Snoopy stars in Google’s Thanksgiving 2026 Doodle, The intergenerational appeal of a beloved character",
-   "link": "https://www.merca20.com/snoopy-stars-in-googles-thanksgiving-2026-doodle-the-intergenerational-appeal-of-a-beloved-character/?utm_source=rss&utm_medium=rss&utm_campaign=snoopy-stars-in-googles-thanksgiving-2026-doodle-the-intergenerational-appeal-of-a-beloved-character",
-   "date": "2026-11-26T20:45:54+00:00",
-   "summary": "Google celebrates Thanksgiving 2026 with Snoopy and Woodstock, characters who also star in campaigns for Burger King and other brands.",
-   "image": "https://files.merca20.com/uploads/2026/11/Snoopy-stars-in-Googles-Thanksgiving-2026-Doodle-The-intergenerational-appeal-of-a-beloved-character-.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T20:50:54.338062+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "El comercio conversacional redefine el futuro de las compras con inteligencia artificial",
-   "link": "https://www.merca20.com/el-comercio-conversacional-redefine-el-futuro-de-las-compras-con-inteligencia-artificial/?utm_source=rss&utm_medium=rss&utm_campaign=el-comercio-conversacional-redefine-el-futuro-de-las-compras-con-inteligencia-artificial",
-   "date": "2026-11-26T20:26:14+00:00",
-   "summary": "La inteligencia artificial comienza a intervenir antes de que el consumidor llegue a una tienda digital, pues participa en la identificación de necesidades, la evaluación de alternativas y la selección de productos.",
-   "image": "https://files.merca20.com/uploads/2026/11/Comercio-foto-de-bigstock-167175914.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T20:50:54.338062+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "While the Adidas Samba and Superstar continue to attract consumer interest, the brand is betting on new versions of its classic sneakers",
-   "link": "https://www.merca20.com/while-the-adidas-samba-and-superstar-continue-to-attract-consumer-interest-the-brand-is-betting-on-new-versions-of-its-classic-sneakers/?utm_source=rss&utm_medium=rss&utm_campaign=while-the-adidas-samba-and-superstar-continue-to-attract-consumer-interest-the-brand-is-betting-on-new-versions-of-its-classic-sneakers",
-   "date": "2026-11-26T20:25:15+00:00",
-   "summary": "Bjørn Gulden, CEO of Adidas, acknowledged that the lifestyle footwear market is facing challenges related to excess inventory and the prevalence of discounts",
-   "image": "https://files.merca20.com/uploads/2026/08/ADIDAS-SAMBA-cortesia-5.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T20:50:54.338062+00:00",
-   "topics": []
-  },
-  {
-   "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-   "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-   "date": "2026-11-26T20:03:54+00:00",
-   "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/Taiwan-Nvidia.jpg?w=1024",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-26T20:50:54.338062+00:00",
-   "topics": []
-  },
-  {
-   "title": "Menú DOOM KFC por Avengers: Doomsday: qué contiene la hamburguesa negra y cuánto cuesta sola o en paquete en México",
-   "link": "https://www.merca20.com/menu-doom-kfc-por-avengers-doomsday-que-contiene-la-hamburguesa-negra-y-cuanto-cuesta-sola-o-en-paquete-en-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=menu-doom-kfc-por-avengers-doomsday-que-contiene-la-hamburguesa-negra-y-cuanto-cuesta-sola-o-en-paquete-en-mexico",
-   "date": "2026-11-26T19:55:51+00:00",
-   "summary": "KFC arma una colección que combina alimentos y productos promocionales alrededor de Avengers: Doomsday",
-   "image": "https://files.merca20.com/uploads/2026/11/KFC-hamburguesa-doom-menu-FOTO-KFC.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T20:50:54.338062+00:00",
    "topics": []
   }
  ]
