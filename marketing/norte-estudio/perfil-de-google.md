@@ -6,20 +6,20 @@ Se crea en **business.google.com** con la cuenta norteestudiomkt@gmail.com. Llev
 
 | Campo | Qué poner |
 | --- | --- |
-| Nombre de la empresa | **Norte Estudio** (solo el nombre: Google penaliza agregar palabras clave como "Norte Estudio Marketing Cipolletti") |
+| Nombre de la empresa | **Norte Estudio** (solo el nombre: Google penaliza agregar palabras clave como "Norte Estudio Marketing Alto Valle") |
 | Categoría principal | **Agencia de marketing** |
 | Categorías adicionales | Consultor de marketing · Agencia de publicidad · Diseñador de sitios web · Agencia de marketing en Internet (elegí las que aparezcan con ese nombre o el más parecido) |
-| ¿Tiene un local que los clientes pueden visitar? | **No**, si atendés en reuniones, cafés o por videollamada. Así Google no muestra tu dirección. |
+| ¿Tiene un local que los clientes pueden visitar? | **No**, si atendés en reuniones, cafés o por videollamada. Así Google no muestra tu dirección. Igual te pide la dirección real donde trabajás para verificar: tiene que ser verdadera, o puede suspender el perfil. |
 | Zonas de servicio | Cipolletti · Neuquén · General Roca · Allen · Fernández Oro · Cinco Saltos · Plottier · Centenario |
 | Sitio web | https://norteestudiomkt.com |
 | Teléfono | Opcional. Si no querés publicar uno, dejalo vacío. |
 | Horario | El que puedas cumplir, por ejemplo lunes a viernes de 9 a 18 (definilo vos). |
 
-## 2. Descripción (739 de 750 caracteres)
+## 2. Descripción (732 de 750 caracteres)
 
-> Norte Estudio es un estudio de marketing de Neuquén para emprendimientos, comercios, marcas y eventos. Unimos lo digital (redes, anuncios, email y sitios web) con lo presencial (activaciones, stands y experiencias) en un mismo plan, y medimos qué trae cada canal: consultas, ventas o inscripciones. Hacemos diagnósticos de rumbo, planes de crecimiento a 90 días, campañas mixtas y lanzamientos de locales. Para eventos, armamos la convocatoria completa y el informe posterior, clave para conseguir sponsors. Y algo que pocos ofrecen: herramientas internas a medida para ordenar stock, pedidos o turnos. Cada propuesta te dice qué podés delegar, cuánto tiempo te va a llevar y cómo vamos a medir. Pedinos hoy tu propuesta desde nuestra web.
+> Norte Estudio es un estudio de marketing del Alto Valle para emprendimientos, comercios, marcas y eventos. Lo que nos diferencia: no elegimos entre digital y presencial, los unimos en un mismo plan (redes, anuncios y web junto con activaciones, stands y experiencias). Antes de publicar nada, definimos a quién llegar, y desde el primer día medimos qué trae cada canal: consultas, ventas o inscripciones. Cada propuesta te dice qué podés delegar, cuánto tiempo te va a llevar y cómo vamos a medir. Y hacemos lo que pocos hacen: herramientas internas a medida para ordenar stock o pedidos, planes de crecimiento a 90 días e informes posteriores para eventos, clave para conseguir sponsors. Pedinos hoy tu propuesta desde nuestra web.
 
-Sin links ni precios: Google no acepta URLs en la descripción, y los precios van en la propuesta.
+Sin links ni precios: Google no acepta URLs en la descripción, y los precios van en la propuesta. La diferencia se cuenta en positivo, sin nombrar ni criticar a otras agencias (regla del perfil de marca).
 
 ## 3. Servicios (sección "Servicios", sin precio)
 
@@ -42,7 +42,7 @@ Sin links ni precios: Google no acepta URLs en la descripción, y los precios va
 
 ## 5. Primera publicación (sección "Novedades")
 
-> Abrimos nuestro perfil en Google. 🧭 Somos Norte Estudio, un estudio de marketing de Cipolletti: estrategia y campañas para marcas, negocios y eventos, combinando lo digital y lo presencial. Si tenés un proyecto en marcha, contanos y te armamos una propuesta.
+> Abrimos nuestro perfil en Google. 🧭 Somos Norte Estudio, un estudio de marketing del Alto Valle: estrategia y campañas para marcas, negocios y eventos, combinando lo digital y lo presencial. Si tenés un proyecto en marcha, contanos y te armamos una propuesta.
 
 Botón: **Más información** → https://norteestudiomkt.com
 

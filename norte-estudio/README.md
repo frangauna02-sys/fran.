@@ -1,6 +1,6 @@
 # Norte Estudio · página comercial (prototipo)
 
-Página comercial de Norte Estudio: estrategia y campañas para marcas, negocios y eventos, en digital y en presencial, en Cipolletti, Neuquén y el Alto Valle. Los eventos siguen siendo la especialidad (Event Business 360°).
+Página comercial de Norte Estudio: estrategia y campañas para marcas, negocios y eventos, en digital y en presencial, en el Alto Valle de Río Negro y Neuquén (la marca se presenta sin ciudad). Los eventos siguen siendo la especialidad (Event Business 360°).
 
 Es un sitio estático de tres archivos (`index.html`, `estilos.css`, `app.js`), sin dependencias ni paso de compilación.
 

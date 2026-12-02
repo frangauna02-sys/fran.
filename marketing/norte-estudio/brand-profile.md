@@ -3,10 +3,10 @@
      · tipo: services (estudio de marketing local, con clientes en otras provincias) -->
 
 ## Identidad
-- **Qué es (una frase):** Un estudio de marketing de Cipolletti que arma la marca, la presencia digital y las campañas de emprendedores, comercios y eventos, en digital y en presencial.
+- **Qué es (una frase):** Un estudio de marketing del Alto Valle que arma la marca, la presencia digital y las campañas de emprendedores, comercios y eventos, en digital y en presencial.
 - **Categoría:** Estudio / agencia de marketing para negocios chicos y eventos.
 - **Quién está detrás:** Fran (fundador). La marca habla como "nosotros"; los mensajes directos a clientes y prospectos los firma Fran ("Soy Fran, de Norte Estudio").
-- **Ubicación:** Cipolletti, Río Negro (Alto Valle). Trabajos en Río Negro, Buenos Aires y Chubut.
+- **Ubicación:** Alto Valle de Río Negro y Neuquén. La marca se presenta **sin ciudad** ("del Alto Valle"), para no quedar atada a Cipolletti ni a Neuquén. Solo en el perfil de Google va la ciudad real donde trabaja Fran. Trabajos en Río Negro, Buenos Aires y Chubut.
 - **Web:** https://norteestudiomkt.com · contacto: norteestudiomkt@gmail.com
 
 ## Posicionamiento
