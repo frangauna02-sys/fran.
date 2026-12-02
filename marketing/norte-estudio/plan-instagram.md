@@ -34,7 +34,7 @@
 **Mezcla de formatos (adaptación del 60/30/10):**
 - **60% para guardar:** carruseles útiles de los pilares 1 y 2. Son los que más se comparten entre dueños de negocio y los que Instagram muestra en búsquedas.
 - **30% para compartir y generar confianza:** casos, opinión, agenda local.
-- **10% para probar:** reels con Fran a cámara, encuestas en historias, formatos nuevos.
+- **10% para probar:** reels sin cara (texto animado o detrás de escena de pantallas y lugares), encuestas en historias, formatos nuevos. Fran no aparece a cámara.
 
 ---
 
@@ -53,20 +53,20 @@ Puntaje del 1 al 10: impacto en el cliente (40%), relación con lo que vende Nor
 | 7 | "Tu evento tiene fecha: el calendario de convocatoria de 6 semanas" | 2 | Carrusel | 7,7 |
 | 8 | Caso RUTRAC: una estrategia de 90 días por etapas | 3 | Carrusel | 7,4 |
 | 9 | Agenda del mes en el Alto Valle para emprendedores | 4 | Carrusel o historia | 7,0 |
-| 10 | Fran a cámara: "Por qué se llama Norte Estudio" | 3 | Reel de 30 s | 6,8 |
+| 10 | "Por qué se llama Norte Estudio" (sin aparecer a cámara) | 3 | Carrusel | 6,8 |
 
 ---
 
 ## 4. Calendario del primer mes
 
-**Lanzamiento:** antes de anunciar la cuenta, publicar los posteos 1 a 6 en dos días, así quien entra ve un perfil completo (dos filas).
+**Lanzamiento:** antes de anunciar la cuenta, publicar los posteos 1 a 6 en dos días, así quien entra ve un perfil completo (dos filas). Ya están diseñados, con textos: `kit-de-marca/imagenes/posteos-lanzamiento/`.
 
 | Semana | Lunes · Primero el rumbo | Miércoles · Trabajos / Digital + presencial | Viernes · Alto Valle / Opinión |
 | --- | --- | --- | --- |
 | **Lanzamiento** | Posteo del eslogan del kit ("Marketing con rumbo.") | Posteo del concepto (presencial / digital) del kit | Idea 5: "Digital y presencial: por qué no hay que elegir" |
 | | Idea 1: "Antes de pagar publicidad…" | Idea 3: Caso Fanny Ferrere Eventos | Idea 6: Cómo armamos una propuesta |
 | **Semana 2** | Idea 4: Ficha de Google | Idea 2: Abrís un local | Idea 9: Agenda del Alto Valle |
-| **Semana 3** | "Qué medir en redes (y qué no)" | Idea 8: Caso RUTRAC | Idea 10: Reel "Por qué Norte Estudio" |
+| **Semana 3** | "Qué medir en redes (y qué no)" | Idea 8: Caso RUTRAC | Idea 10: Carrusel "Por qué Norte Estudio" |
 | **Semana 4** | "El error más caro al anunciar en Instagram" | Idea 7: Calendario de convocatoria para eventos | Caso Samsara + encuesta en historias |
 
 **Historias (3 a 5 por semana):** detrás de escena de un trabajo, compartir el posteo del día, encuesta ("¿Qué te cuesta más: redes o vender?"), recordatorio de "Pedí tu propuesta" con el link.
