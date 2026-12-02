@@ -23,15 +23,18 @@ Sin links ni precios: Google no acepta URLs en la descripción, y los precios va
 
 ## 3. Servicios (sección "Servicios", sin precio)
 
+Los 3 principales y los 5 que diferencian a Norte Estudio. Cada descripción tiene menos de 300 caracteres.
+
 | Servicio | Descripción |
 | --- | --- |
-| Diagnóstico y estrategia | Definimos a quién llegar, con qué mensaje y dónde invertir. Recibís un plan con públicos, canales, calendario e indicadores. |
-| Campañas y convocatoria | Generamos consultas, ventas, inscripciones o entradas vendidas, en digital y en presencial, con seguimiento por canal. |
-| Event Business 360° | Acompañamiento completo de la convocatoria de tu evento, desde la planificación hasta el informe final. |
-| Gestión de redes sociales | Contenidos, publicaciones y seguimiento para Instagram, Facebook y LinkedIn. |
-| Branding e identidad visual | Logo, colores y piezas para que tu marca se vea coherente en todos lados. |
-| Diseño de sitios web | Sitios y páginas de inscripción o venta, pensados para que te consulten. |
-| Activaciones y stands | Acciones presenciales en ferias, eventos y en la calle, con registro de contactos. |
+| Diagnóstico y estrategia | Definimos a quién llegar, con qué mensaje y dónde invertir. Recibís un plan con públicos, canales digitales y presenciales, calendario e indicadores. |
+| Campañas y convocatoria | Planificamos contenidos, anuncios y acciones presenciales para generar consultas, ventas, inscripciones o entradas, con seguimiento por canal y ajustes durante la difusión. |
+| Event Business 360° | Acompañamiento completo de la convocatoria de tu evento: estrategia, página de inscripción, contenidos, campañas e informe final. Vos validás las decisiones clave. |
+| Herramientas internas a medida | Plataformas privadas para ordenar stock, depósito, pedidos o turnos, pensadas para cómo trabaja tu negocio. |
+| Lanzamiento de locales | Todo lo de una apertura: ficha de Google, redes listas, campaña en el barrio y la acción del día de la inauguración. |
+| Campañas mixtas: digital y presencial | Una activación en la calle que alimenta tus redes, o anuncios que llenan una experiencia presencial. Un solo plan en vez de dos proveedores. |
+| Informe posterior al evento | Resultados por canal, comparación con los objetivos y aprendizajes para la próxima edición. Útil para presentar a sponsors. |
+| Tablero de medición | Un informe mensual simple con las consultas, ventas o inscripciones que trajo cada canal. |
 
 ## 4. Fotos (en este orden)
 
