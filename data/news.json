@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:52:42.637309+00:00",
+ "updated": "2026-12-02T21:00:19.091996+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,8 +7,8 @@
  "trends": [
   {
    "term": "google",
-   "count": 63,
-   "growth": 23.6
+   "count": 65,
+   "growth": 28.9
   },
   {
    "term": "líderes",
@@ -17,16 +17,26 @@
   },
   {
    "term": "search",
-   "count": 27,
-   "growth": 15.1
+   "count": 26,
+   "growth": 11.8
   },
   {
-   "term": "españa",
-   "count": 20,
-   "growth": 5.9
+   "term": "navidad",
+   "count": 19,
+   "growth": 8.8
   },
   {
    "term": "euros",
+   "count": 19,
+   "growth": 10.8
+  },
+  {
+   "term": "españa",
+   "count": 19,
+   "growth": 5.0
+  },
+  {
+   "term": "china",
    "count": 19,
    "growth": 6.4
   },
@@ -36,24 +46,14 @@
    "growth": 6.0
   },
   {
-   "term": "navidad",
-   "count": 17,
-   "growth": 5.7
-  },
-  {
-   "term": "china",
-   "count": 17,
-   "growth": 5.0
-  },
-  {
    "term": "amazon",
    "count": 17,
-   "growth": 6.6
+   "growth": 9.7
   },
   {
    "term": "cyber monday",
-   "count": 12,
-   "growth": 9.1
+   "count": 13,
+   "growth": 9.8
   },
   {
    "term": "openai",
@@ -61,17 +61,22 @@
    "growth": 11.2
   },
   {
+   "term": "está",
+   "count": 15,
+   "growth": 4.0
+  },
+  {
    "term": "anthropic",
    "count": 15,
    "growth": 11.2
   },
   {
-   "term": "marca",
-   "count": 13,
-   "growth": 9.8
+   "term": "black friday",
+   "count": 14,
+   "growth": 3.1
   },
   {
-   "term": "hoy",
+   "term": "marca",
    "count": 13,
    "growth": 9.8
   },
@@ -83,20 +88,314 @@
   {
    "term": "precio",
    "count": 12,
-   "growth": 4.8
+   "growth": 9.1
   },
   {
-   "term": "data",
+   "term": "hoy",
    "count": 12,
-   "growth": 13.0
-  },
-  {
-   "term": "jensen huang",
-   "count": 9,
-   "growth": 10.0
+   "growth": 7.0
   }
  ],
  "items": [
+  {
+   "title": "Cyber Monday AI Visits Converted 72% Better Than Other Traffic via @sejournal, @MattGSouthern",
+   "link": "https://www.searchenginejournal.com/cyber-monday-ai-visits-converted-better-than-other-traffic/599983/",
+   "date": "2026-12-02T20:47:52+00:00",
+   "summary": "Visits from AI tools brought retailers more revenue per visit than other traffic on Cyber Monday, and the gap widened from a year earlier.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/cyber-monday-ai-shopping.jpg",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-02T21:00:19.091996+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Mientras Suburbia y Liverpool preparan últimas ventas especiales de 2026, El Palacio de Hierro ofrecerá puntos triples y obsequios hasta Navidad",
+   "link": "https://www.merca20.com/mientras-suburbia-y-liverpool-preparan-ultimas-ventas-especiales-de-2026-el-palacio-de-hierro-ofrecera-puntos-triples-y-obsequios-hasta-navidad/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-suburbia-y-liverpool-preparan-ultimas-ventas-especiales-de-2026-el-palacio-de-hierro-ofrecera-puntos-triples-y-obsequios-hasta-navidad",
+   "date": "2026-12-02T20:47:13+00:00",
+   "summary": "Conoce las promociones de El Palacio de Hierro en diciembre de 2026: puntos triples, hasta 15 meses sin intereses y obsequios antes de Navidad.",
+   "image": "https://files.merca20.com/uploads/2026/11/PALACIO-DE-HIERRO-.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T21:00:19.091996+00:00",
+   "topics": []
+  },
+  {
+   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+   "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+   "date": "2026-12-02T20:46:53+00:00",
+   "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2304067595.jpg?resize=1200,800",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-02T21:00:19.091996+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "China acaba de transmitir datos a 125 GB por segundo mediante un láser: el objetivo está mucho más allá de la Tierra",
+   "link": "https://www.xataka.com/espacio/china-acaba-transmitir-datos-a-125-gb-segundo-mediante-laser-objetivo-esta-mucho-alla-tierra",
+   "date": "2026-12-02T20:30:21+00:00",
+   "summary": "Cuando pensamos en los avances que hemos conseguido en la observación de la Tierra desde el espacio, solemos fijarnos en los instrumentos que llevan los satélites a bordo. Hemos desarrollado sistemas capaces de estudiar la superficie de nuestro planeta, seguir la evolución de…",
+   "image": "https://i.blogs.es/dde363/aircas2/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T21:00:19.091996+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mientras los mexicanos esperan la Navidad con posadas, piñatas y ponche, en Alemania las casas de galletas de jengibre se convierten en un negocio para panaderías y marcas",
+   "link": "https://www.merca20.com/mientras-los-mexicanos-esperan-la-navidad-con-posadas-pinatas-y-ponche-en-alemania-las-casas-de-galletas-de-jengibre-se-convierten-en-un-negocio-para-panaderias-y-marcas/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-esperan-la-navidad-con-posadas-pinatas-y-ponche-en-alemania-las-casas-de-galletas-de-jengibre-se-convierten-en-un-negocio-para-panaderias-y-marcas",
+   "date": "2026-12-02T20:21:27+00:00",
+   "summary": "Las casas de galletas de jengibre surgieron en la tradición alemana y hoy también atraen a mexicanos. Conoce su historia y el negocio navideño que generan",
+   "image": "https://files.merca20.com/uploads/2026/12/posadas-en-mexico-y-casas-de-jengibre-en-alemania-ipm33b499576f924c239ce6b03463c1e46b.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T21:00:19.091996+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mientras Liverpool realizará su Venta Nocturna del 11 al 13 de diciembre, Suburbia informa sobre horarios especiales para sus Noches Moradas",
+   "link": "https://www.merca20.com/mientras-liverpool-realizara-su-venta-nocturna-del-11-al-13-de-diciembre-suburbia-informa-sobre-horarios-especiales-para-sus-noches-moradas/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-liverpool-realizara-su-venta-nocturna-del-11-al-13-de-diciembre-suburbia-informa-sobre-horarios-especiales-para-sus-noches-moradas",
+   "date": "2026-12-02T20:09:16+00:00",
+   "summary": "Liverpool prepara su Venta Nocturna del 11 al 13 de diciembre, mientras que Suburbia mantiene su campaña Noches Moradas del 3 al 6 de diciembre",
+   "image": "https://files.merca20.com/uploads/2026/11/promo-buen-fin-liverpool-suburbia.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T21:00:19.091996+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Rayman Legends Retold el remake que reta a Silksong y Mario Bros: Las nuevas mejoras que contiene y cuándo sale",
+   "link": "https://www.merca20.com/rayman-legends-retold-el-remake-que-reta-a-silksong-y-mario-bros-las-nuevas-mejoras-que-contiene-y-cuando-sale/?utm_source=rss&utm_medium=rss&utm_campaign=rayman-legends-retold-el-remake-que-reta-a-silksong-y-mario-bros-las-nuevas-mejoras-que-contiene-y-cuando-sale",
+   "date": "2026-12-02T20:08:59+00:00",
+   "summary": "Ubisoft renueva la aventura de Rayman con cambios visuales, nuevos niveles y contenido adicional, además de incluir una versión mejorada de Rayman Origins.",
+   "image": "https://files.merca20.com/uploads/2026/06/Rayman1.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T21:00:19.091996+00:00",
+   "topics": []
+  },
+  {
+   "title": "How Much Should You Spend Defending Your Brand In Google Ads? via @sejournal, @LisaRocksSEM",
+   "link": "https://www.searchenginejournal.com/how-much-should-you-spend-defending-your-brand-in-google-ads/595868/",
+   "date": "2026-12-02T20:00:47+00:00",
+   "summary": "Set your Google Ads brand budget around sales your ads actually add, using lift tests, competitive pressure, and margins to guide spending.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/google-ads-spend-126.png",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-02T21:00:19.091996+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo",
+    "publicidad"
+   ]
+  },
+  {
+   "title": "El primer satélite lanzado por Canarias ha finalizado su misión con éxito: ahora sentará las bases de una constelación",
+   "link": "https://www.xataka.com/espacio/primer-satelite-canario-ha-finalizado-su-mision-canarias-va-a-usar-aprendido-para-lanzar-constelacion-grande",
+   "date": "2026-12-02T20:00:22+00:00",
+   "summary": "La tecnología espacial canaria está de enhorabuena. ALISIO-1, el primer satélite del Instituto de Astrofísica de Canarias (IAC), acaba de cumplir 3 años en órbita, justo los que tenía proyectados para su misión. Ha cumplido con sus principales objetivos, pero aún sigue…",
+   "image": "https://i.blogs.es/c6e933/alisio-1-1-/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T21:00:19.091996+00:00",
+   "topics": []
+  },
+  {
+   "title": "The demand for frontier intelligence",
+   "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "date": "2026-12-02T20:00:00+00:00",
+   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-02T21:00:19.091996+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "How CPG brands use AI to produce campaign-ready assets at scale",
+   "link": "https://digiday.com/sponsored/how-cpg-brands-use-ai-to-produce-campaign-ready-assets-at-scale/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-02T19:44:50+00:00",
+   "summary": "Partner insights from Rocketium Before MegaFood changed its creative production process, making paid-media variations for just 15 products took more than 80 hours. The whole-food supplement brand still needed product detail pages, Amazon content and retailer-specific creative.…",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/12/rmn-creators-digiday.png",
+   "source": "Digiday",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-02T21:00:19.091996+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "One-Punch Man temporada 3 parte 2: Fecha de estreno oficial en Crunchyroll",
+   "link": "https://www.merca20.com/one-punch-man-temporada-3-parte-2-fecha-de-estreno-oficial-en-crunchyroll/?utm_source=rss&utm_medium=rss&utm_campaign=one-punch-man-temporada-3-parte-2-fecha-de-estreno-oficial-en-crunchyroll",
+   "date": "2026-12-02T19:41:34+00:00",
+   "summary": "La espera por el regreso de Saitama ya tiene fecha. One-Punch Man estrenará la segunda parte de su tercera temporada el próximo 9 de enero de 2027 en Japón, de acuerdo con el anuncio acompañado por un nuevo tráiler. El avance también confirmó la incorporación de dos actores de…",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T21:00:19.091996+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+   "link": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+   "date": "2026-12-02T19:38:13+00:00",
+   "summary": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models",
+   "image": "https://media.wired.com/photos/6b0f408a3c014997828470dd/master/pass/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg",
+   "source": "Wired IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-02T21:00:19.091996+00:00",
+   "topics": []
+  },
+  {
+   "title": "AICM aumenta 3.7% la TUA en 2027; viajar desde CDMX tendrá un nuevo costo para pasajeros nacionales e internacionales",
+   "link": "https://www.merca20.com/aicm-aumenta-3-7-la-tua-en-2027-viajar-desde-cdmx-tendra-un-nuevo-costo-para-pasajeros-nacionales-e-internacionales/?utm_source=rss&utm_medium=rss&utm_campaign=aicm-aumenta-3-7-la-tua-en-2027-viajar-desde-cdmx-tendra-un-nuevo-costo-para-pasajeros-nacionales-e-internacionales",
+   "date": "2026-12-02T19:36:16+00:00",
+   "summary": "Viajar desde el Aeropuerto Internacional Benito Juárez de la Ciudad de México tendrá un nuevo costo a partir del 1 de enero de 2027",
+   "image": "https://files.merca20.com/uploads/2026/05/AICM-NUEVO-MOVIMIENTO.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T21:00:19.091996+00:00",
+   "topics": []
+  },
+  {
+   "title": "Alerta sísmica ya no será la única, Gobierno MX anuncia lista de avisos de fenómenos naturales y así debes actualizar tu celular Android, iOS o HarmonyOS",
+   "link": "https://www.merca20.com/alerta-sismica-ya-no-sera-la-unica-gobierno-mx-anuncia-lista-de-avisos-de-fenomenos-naturales-y-asi-debes-actualizar-tu-celular-android-ios-o-harmonyos/?utm_source=rss&utm_medium=rss&utm_campaign=alerta-sismica-ya-no-sera-la-unica-gobierno-mx-anuncia-lista-de-avisos-de-fenomenos-naturales-y-asi-debes-actualizar-tu-celular-android-ios-o-harmonyos",
+   "date": "2026-12-02T19:35:52+00:00",
+   "summary": "México ampliará su sistema de alertas por fenómenos naturales. Conoce cómo actualizar tu celular Android, iOS o HarmonyOS para recibirlas.",
+   "image": "https://files.merca20.com/uploads/2026/04/alerta-sismica-simulacro-sismo-sismos.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T21:00:19.091996+00:00",
+   "topics": []
+  },
+  {
+   "title": "Ford anuncia el retiro de casi 800 mil camionetas Escape y Bronco Sport tras detectar una falla que puede ser mortal",
+   "link": "https://www.merca20.com/ford-anuncia-el-retiro-de-casi-800-mil-camionetas-escape-y-bronco-sport-tras-detectar-una-falla-que-puede-ser-mortal/?utm_source=rss&utm_medium=rss&utm_campaign=ford-anuncia-el-retiro-de-casi-800-mil-camionetas-escape-y-bronco-sport-tras-detectar-una-falla-que-puede-ser-mortal",
+   "date": "2026-12-02T19:33:50+00:00",
+   "summary": "Ford estima que aproximadamente el 18% de las camionetas incluidas en la campaña de revisión presentan el defecto",
+   "image": "https://files.merca20.com/uploads/2026/10/ford-newsroom.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T21:00:19.091996+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Luz Ma, CEO de Chint Energy: \"España está en una fase que recuerda a China hace 15 años\"",
+   "link": "https://www.xataka.com/energia/luz-ma-ceo-chint-energy-espana-esta-fase-que-recuerda-a-china-hace-15-anos",
+   "date": "2026-12-02T19:32:26+00:00",
+   "summary": "España tiene uno de los mayores potenciales solares de Europa, pero eso no significa que toda la energía que generamos termine aprovechándose. Y es que parte de la electricidad que se produce debe reducirse o acaba por no integrarse en la red: a mediados de octubre de este año,…",
+   "image": "https://i.blogs.es/872a23/foto_1200x900/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T21:00:19.091996+00:00",
+   "topics": []
+  },
+  {
+   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+   "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+   "date": "2026-12-02T19:29:16+00:00",
+   "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg?resize=1200,801",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-02T21:00:19.091996+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+   "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+   "date": "2026-12-02T19:21:36+00:00",
+   "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
+   "source": "Ars Technica IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-02T21:00:19.091996+00:00",
+   "topics": []
+  },
+  {
+   "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+   "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+   "date": "2026-12-02T19:01:43+00:00",
+   "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "source": "The Verge IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-02T21:00:19.091996+00:00",
+   "topics": []
+  },
+  {
+   "title": "Spotify Wrapped 2026: álbum del año y artistas mas populares en todo el mundo y México",
+   "link": "https://www.merca20.com/spotify-wrapped-2026-album-del-ano-y-artistas-mas-populares-en-todo-el-mundo-y-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=spotify-wrapped-2026-album-del-ano-y-artistas-mas-populares-en-todo-el-mundo-y-mexico",
+   "date": "2026-12-02T18:52:52+00:00",
+   "summary": "El cantante puertorriqueño encabezó las listas globales y mexicanas de Spotify, mientras Djo y su canción “End of Beginning” lideraron otro de los rankings",
+   "image": "https://files.merca20.com/uploads/2026/11/spotify-wrapped-2026-newsroom-spotify.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T21:00:19.091996+00:00",
+   "topics": [
+    "seo"
+   ]
+  },
   {
    "title": "Panasonic lanza un microondas sin ventana ni plato giratorio que mide la temperatura en 64 puntos",
    "link": "https://www.xataka.com/seleccion/panasonic-lanza-microondas-ventana-plato-giratorio-que-mide-temperatura-64-puntos",
@@ -139,6 +438,19 @@
    ]
   },
   {
+   "title": "Maceo Parker died at 83: biography, cause of death and net worth of the brilliant saxophonist",
+   "link": "https://www.merca20.com/maceo-parker-died-at-83-biography-cause-of-death-and-net-worth-of-the-brilliant-saxophonist/?utm_source=rss&utm_medium=rss&utm_campaign=maceo-parker-died-at-83-biography-cause-of-death-and-net-worth-of-the-brilliant-saxophonist",
+   "date": "2026-12-02T18:21:27+00:00",
+   "summary": "Maceo Parker died at 83. Learn about the legendary saxophonist's cause of death, biography, estimated net worth and career with James Brown and Prince",
+   "image": "https://files.merca20.com/uploads/2025/12/LUTO-MUERTE-_2026.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-02T21:00:19.091996+00:00",
+   "topics": []
+  },
+  {
    "title": "Javier Gómez Mancera, Known as “El Conejo” on Mexico City’s La Mejor FM, Dies at 29",
    "link": "https://www.merca20.com/javier-gomez-mancera-known-as-el-conejo-on-mexico-citys-la-mejor-fm-dies-at-29/?utm_source=rss&utm_medium=rss&utm_campaign=javier-gomez-mancera-known-as-el-conejo-on-mexico-citys-la-mejor-fm-dies-at-29",
    "date": "2026-12-02T18:11:39+00:00",
@@ -178,8 +490,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-02T18:52:42.637309+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-02T18:52:42.637309+00:00",
    "topics": [
     "seo"
    ]
@@ -194,8 +506,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-02T18:52:42.637309+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-02T18:52:42.637309+00:00",
    "topics": [
     "seo"
    ]
@@ -251,8 +563,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-02T18:52:42.637309+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-02T18:52:42.637309+00:00",
    "topics": [
     "seo"
    ]
@@ -267,8 +579,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-02T18:52:42.637309+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-02T18:52:42.637309+00:00",
    "topics": []
   },
   {
@@ -296,8 +608,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-02T18:52:42.637309+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-02T18:52:42.637309+00:00",
    "topics": []
   },
   {
@@ -323,8 +635,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-02T18:52:42.637309+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-02T18:52:42.637309+00:00",
    "topics": [
     "publicidad"
    ]
@@ -333,14 +645,14 @@
    "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
    "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
    "date": "2026-12-02T16:55:23+00:00",
-   "summary": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+   "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294936867.jpg?resize=1200,800",
    "source": "TechCrunch IA",
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-02T18:52:42.637309+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-02T18:52:42.637309+00:00",
    "topics": []
   },
   {
@@ -786,8 +1098,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-02T18:52:42.637309+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-02T18:52:42.637309+00:00",
    "topics": [
     "seo"
    ]
@@ -825,7 +1137,7 @@
    "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
    "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
    "date": "2026-12-02T14:35:00+00:00",
-   "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+   "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Family-scheduling.jpeg?resize=1200,675",
    "source": "TechCrunch IA",
    "category": "ia",
@@ -934,7 +1246,7 @@
    "title": "AWS is making Anthropic Claude available on-premises for the first time",
    "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
    "date": "2026-12-02T14:00:00+00:00",
-   "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+   "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
    "source": "TechCrunch IA",
    "category": "ia",
@@ -983,8 +1295,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-02T18:52:42.637309+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-02T18:52:42.637309+00:00",
    "topics": [
     "publicidad"
    ]
@@ -1049,7 +1361,7 @@
    ]
   },
   {
-   "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+   "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
    "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
    "date": "2026-12-02T13:01:50+00:00",
    "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
@@ -2073,7 +2385,7 @@
    ]
   },
   {
-   "title": "Adweek Commerce Advantage: Holiday Shopping Starts Strong, Even if Shoppers are Cash-Strapped",
+   "title": "ADWEEK Commerce Advantage: Holiday Shopping Starts Strong, Even if Shoppers are Cash-Strapped",
    "link": "https://www.adweek.com/commerce/adweek-commerce-advantage-holiday-shopping-starts-strong-even-if-shoppers-are-cash-strapped/",
    "date": "2026-12-02T08:53:20+00:00",
    "summary": "It's also getting more expensive to find customers.",
@@ -12526,315 +12838,6 @@
    "type": "article",
    "first_seen": "2026-11-26T05:02:09.256336+00:00",
    "topics": []
-  },
-  {
-   "title": "Google Says Promotion Mode Now Supports Shopping Campaigns via @sejournal, @MattGSouthern",
-   "link": "https://www.searchenginejournal.com/google-adds-shopping-campaigns-to-promotion-mode-eligibility/599279/",
-   "date": "2026-11-27T19:57:15+00:00",
-   "summary": "Standard Shopping campaigns can use Promotion Mode to lower Target ROAS for short sales, with an optional extra daily budget, an updated help page says.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/google-shopping-promotion-mode-featured.jpg",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-27T20:52:27.616618+00:00",
-   "topics": [
-    "seo",
-    "publicidad",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Domino’s regala chamarras para perros inspiradas en sus bolsas de pizza; dónde y cómo conseguirlas gratis",
-   "link": "https://www.merca20.com/dominos-regala-chamarras-para-perros-inspiradas-en-sus-bolsas-de-pizza-donde-y-como-conseguirlas-gratis/?utm_source=rss&utm_medium=rss&utm_campaign=dominos-regala-chamarras-para-perros-inspiradas-en-sus-bolsas-de-pizza-donde-y-como-conseguirlas-gratis",
-   "date": "2026-11-27T19:54:04+00:00",
-   "summary": "Domino’s encontró una nueva forma de llevar su identidad de marca al mundo de las mascotas",
-   "image": "https://files.merca20.com/uploads/2026/11/dominos-chamarras-perro-newsroom-dominos.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-27T19:55:32.460986+00:00",
-   "topics": []
-  },
-  {
-   "title": "Digimon lleva su juego de cartas a los celulares, es gratis y además regalará recompensas a todos los jugadores",
-   "link": "https://www.merca20.com/digimon-lleva-su-juego-de-cartas-a-los-celulares-es-gratis-y-ademas-regalara-recompensas-a-todos-los-jugadores/?utm_source=rss&utm_medium=rss&utm_campaign=digimon-lleva-su-juego-de-cartas-a-los-celulares-es-gratis-y-ademas-regalara-recompensas-a-todos-los-jugadores",
-   "date": "2026-11-27T19:51:52+00:00",
-   "summary": "Digimon Alysion llega gratis a iOS y Android tras superar los 450 mil prerregistros. Conoce sus cartas, recompensas y cómo funciona el videojuego.",
-   "image": "https://files.merca20.com/uploads/2026/11/Digimon-lleva-su-juego-de-cartas-a-los-telefonos-celulares-con-Alysion-una-aplicacion-gratuita-que-supero-los-450-mil-prerregistros-.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-27T19:55:32.460986+00:00",
-   "topics": []
-  },
-  {
-   "title": "El Black Friday de OPPO derriba el precio de su serie Find X10 y el nuevo Watch 5 con cupones exclusivos",
-   "link": "https://www.xataka.com/seleccion/black-friday-oppo-derriba-precio-su-serie-find-x10-nuevo-watch-5-cupones-exclusivos",
-   "date": "2026-11-27T19:46:19+00:00",
-   "summary": "En más de una ocasión hemos dicho que el Black Friday es el momento perfecto del año para renovar dispositivos electrónicos como nuestro móvil o smartwatch. OPPO nos ha dado la razón, ya que durante sus ofertas del Black Friday ahora mismo está ofreciendo descuentos realmente…",
-   "image": "https://i.blogs.es/9af014/1920_1080-watch5-/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-27T19:55:32.460986+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "¿Las marcas están confundiendo velocidad con relevancia en redes sociales?",
-   "link": "https://www.merca20.com/las-marcas-estan-confundiendo-velocidad-con-relevancia-en-redes-sociales/?utm_source=rss&utm_medium=rss&utm_campaign=las-marcas-estan-confundiendo-velocidad-con-relevancia-en-redes-sociales",
-   "date": "2026-11-27T19:36:08+00:00",
-   "summary": "El problema de reaccionar ante cada tendencia es que puede convertir a las marcas en participantes intercambiables de la misma conversación.",
-   "image": "https://files.merca20.com/uploads/2026/11/Redes-Sociales-bigstock-i-25559081.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-28T01:02:25.801804+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Doble cesta, 9,5 litros y 2.470 W: la freidora de aire gigante de Ninja se desploma en el Black Friday de Amazon",
-   "link": "https://www.xataka.com/seleccion/doble-cesta-9-5-litros-2-470-w-freidora-aire-gigante-ninja-se-desploma-black-friday-amazon",
-   "date": "2026-11-27T19:30:22+00:00",
-   "summary": "Cuando una freidora de aire de una sola cesta se queda corta para preparar guarniciones y platos principales a la vez, los modelos de doble compartimento se convierten en la opción a considerar. En este Black Friday (el cual estamos siguiendo en directo desde Xataka ), hemos…",
-   "image": "https://i.blogs.es/3d6156/freidora-de-aire-ninja-max-2-/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-27T19:55:32.460986+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Un cuartel en Pozuelo, una estación en Torrejón y un satélite: así ha sido el primer ensayo militar de España con la red satelital de la UE",
-   "link": "https://www.xataka.com/espacio/cuartel-pozuelo-estacion-torrejon-satelite-espanol-asi-ha-sido-primer-ensayo-militar-espana-red-satelital-ue",
-   "date": "2026-11-27T19:30:22+00:00",
-   "summary": "España ha hecho su primera conexión a través de Govsatcom, el programa de la Unión Europea (UE) que da acceso a comunicaciones seguras por satélite a organismos públicos. En este caso, se ha hecho una simulación con fines militares, por lo que ha estado coordinado tanto por el…",
-   "image": "https://i.blogs.es/badffa/spainsat/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-27T19:55:32.460986+00:00",
-   "topics": []
-  },
-  {
-   "title": "Costco tiene juguetes de Navidad 2026 desde 549 pesos, hay LEGO, Hot Wheels, princesas Disney y descuentos de hasta 500 pesos",
-   "link": "https://www.merca20.com/costco-tiene-juguetes-de-navidad-2026-desde-549-pesos-hay-lego-hot-wheels-princesas-disney-y-descuentos-de-hasta-500-pesos/?utm_source=rss&utm_medium=rss&utm_campaign=costco-tiene-juguetes-de-navidad-2026-desde-549-pesos-hay-lego-hot-wheels-princesas-disney-y-descuentos-de-hasta-500-pesos",
-   "date": "2026-11-27T19:07:57+00:00",
-   "summary": "Costco México presenta su catálogo de juguetes para Navidad 2026 con precios desde 549 pesos, descuentos de hasta 500 pesos y envío incluido.",
-   "image": "https://files.merca20.com/uploads/2026/11/Costco-tiene-juguetes-de-Navidad-2026-desde-549-pesos-hay-LEGO-Hot-Wheels-princesas-Disney-y-descuentos-de-hasta-500-pesos-.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-27T19:55:32.460986+00:00",
-   "topics": []
-  },
-  {
-   "title": "Los AirPods 5 no se pierden las últimas horas del Black Friday con una nueva oferta histórica",
-   "link": "https://www.xataka.com/seleccion/airpods-5-no-se-pierden-ultimas-horas-black-friday-nueva-oferta-historica",
-   "date": "2026-11-27T19:00:30+00:00",
-   "summary": "El último día del Black Friday ha traído nuevas ofertas en dispositivos que habían bajado de precio estos días, como es el caso de los AirPods 5. Los recientes auriculares de Apple han vuelto a bajar de precio con la última oleada de ofertas de MediaMarkt, y lo bueno es que es…",
-   "image": "https://i.blogs.es/45ffce/airpods-5/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-27T19:55:32.460986+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "En Madrid la crisis de la vivienda se está cobrando una nueva víctima: 370.000 metros cuadrados de oficinas",
-   "link": "https://www.xataka.com/magnet/madrid-crisis-vivienda-se-esta-cobrando-nueva-victima-370-000-metros-cuadrados-oficinas",
-   "date": "2026-11-27T19:00:30+00:00",
-   "summary": "En Madrid cada vez más propietarios de oficinas están convencidos de tener un tesoro. Y no porque se imaginen a grandes multinacionales de inquilinas. Sus planes están lejos del ámbito empresarial y corporativo y apuntan a un sector mucho más rentable: el residencial. Desde…",
-   "image": "https://i.blogs.es/50b314/joel-filipe-h05lu60yzam-unsplash/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-27T19:55:32.460986+00:00",
-   "topics": []
-  },
-  {
-   "title": "Lefant nos deja sin excusas en su Black Friday: su robot aspirador compacto M210 Omni baja de 599 euros a menos de 180 euros",
-   "link": "https://www.xataka.com/seleccion/lefant-nos-deja-excusas-su-black-friday-su-robot-aspirador-compacto-m210-omni-baja-599-euros-a-180-euros",
-   "date": "2026-11-27T18:46:20+00:00",
-   "summary": "El Black Friday siempre es una opción perfecta para comprar cualquier tipo de producto. No solo nos sirve para ahorrarnos dinero de cara a Navidad, sino que también puede servirnos de ayuda para cambiar algún imprescindible en casa, como los robots aspiradores. Lefant es un…",
-   "image": "https://i.blogs.es/fafcd1/lefant-m210-omni-pro/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-27T18:53:41.686701+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Beca Sor Juana Inés de la Cruz Edomex 2026: fecha de registro, documentos y resultados para saber si recibirás los 8 mil pesos",
-   "link": "https://www.merca20.com/beca-sor-juana-ines-de-la-cruz-edomex-2026-fecha-de-registro-documentos-y-resultados-para-saber-si-recibiras-los-8-mil-pesos/?utm_source=rss&utm_medium=rss&utm_campaign=beca-sor-juana-ines-de-la-cruz-edomex-2026-fecha-de-registro-documentos-y-resultados-para-saber-si-recibiras-los-8-mil-pesos",
-   "date": "2026-11-27T18:43:50+00:00",
-   "summary": "La Beca Sor Juana Inés de la Cruz Edomex 2026 ya tiene fechas para el registro de estudiantes que buscan recibir un apoyo económico de 8 mil pesos",
-   "image": "https://files.merca20.com/uploads/2026/11/BECA-SOR-JUANA-INES-FOTO-EDOMEX-CHATGPT.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-27T18:53:41.686701+00:00",
-   "topics": []
-  },
-  {
-   "title": "WWE Survivor Series 2026: horario, cartelera y dónde ver EN VIVO en México",
-   "link": "https://www.merca20.com/wwe-survivor-series-2026-horario-cartelera-y-donde-ver-en-vivo-en-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=wwe-survivor-series-2026-horario-cartelera-y-donde-ver-en-vivo-en-mexico",
-   "date": "2026-11-27T18:39:51+00:00",
-   "summary": "Survivor Series WarGames se celebra este sábado con combates en jaula, Team México contra Team USA y el regreso de The Rock, conoce dónde verlo.",
-   "image": "https://files.merca20.com/uploads/2026/11/WWE-Survivor-series-2026-Cortesia-WWE.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-27T18:53:41.686701+00:00",
-   "topics": []
-  },
-  {
-   "title": "Más barata que comprar los recambios solos: esta afeitadora Philips para cara y cuerpo cuesta menos de 33 euros",
-   "link": "https://www.xataka.com/seleccion/barata-que-comprar-recambios-solos-esta-afeitadora-philips-para-cara-cuerpo-cuesta-33-euros",
-   "date": "2026-11-27T18:32:22+00:00",
-   "summary": "Soy usuario de una afeitadora OneBlade desde hace tiempo y uno de sus puntos débiles lo he encontrado no en sus características, sino en el precio de sus recambios sueltos. Es por ello por lo que en el Black Friday (evento que desde Xataka estamos siguiendo en directo…",
-   "image": "https://i.blogs.es/6e515b/afeitadora-philips-oneblade-360-1-/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-27T18:53:41.686701+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "EEUU se va a poner dura para evitar que las GPU de Nvidia lleguen a China. Y esta vez parece que van en serio",
-   "link": "https://www.xataka.com/robotica-e-ia/eeuu-se-va-a-poner-dura-para-evitar-que-gpu-nvidia-lleguen-a-china-esta-vez-parece-que-van-serio",
-   "date": "2026-11-27T18:32:22+00:00",
-   "summary": "Estados Unidos lleva varios años de guerra comercial y tecnológica con China, y los chips de Nvidia estaban en el ojo del conflicto. No podían vender sus chips más avanzados para inteligencia artificial a empresas chinas y, aunque se levantó algo la mano a finales del año…",
-   "image": "https://i.blogs.es/7706d9/original/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-27T18:53:41.686701+00:00",
-   "topics": []
-  },
-  {
-   "title": "Claudia Sheinbaum alerta por caída de nieve en Jalisco, Colima y Michoacán y por la noche en EDOMEX y CDMX",
-   "link": "https://www.merca20.com/claudia-sheinbaum-alerta-por-caida-de-nieve-en-jalisco-colima-y-michoacan-y-por-la-noche-en-edomex-y-cdmx/?utm_source=rss&utm_medium=rss&utm_campaign=claudia-sheinbaum-alerta-por-caida-de-nieve-en-jalisco-colima-y-michoacan-y-por-la-noche-en-edomex-y-cdmx",
-   "date": "2026-11-27T18:22:52+00:00",
-   "summary": "La primera tormenta invernal provocará lluvias intensas, posible caída de nieve y aguanieve, fuertes vientos y heladas en distintas regiones del país.",
-   "image": "https://files.merca20.com/uploads/2026/11/Claudia-Sheinbaum-cortesia-Gobierno-de-Mexico.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-27T18:53:41.686701+00:00",
-   "topics": []
-  },
-  {
-   "title": "Oferta en Black Friday: Samsung remata el Galaxy S26 Ultra azul claro de 512 GB a precio mínimo; el regalo ideal para Navidad",
-   "link": "https://www.merca20.com/oferta-en-black-friday-samsung-remata-el-galaxy-s26-ultra-azul-claro-de-512-gb-a-precio-minimo-el-regalo-ideal-para-navidad/?utm_source=rss&utm_medium=rss&utm_campaign=oferta-en-black-friday-samsung-remata-el-galaxy-s26-ultra-azul-claro-de-512-gb-a-precio-minimo-el-regalo-ideal-para-navidad",
-   "date": "2026-11-27T18:19:12+00:00",
-   "summary": "Una de las ofertas que destacan en Amazon durante este Black Friday es el Samsung Galaxy S26 Ultra",
-   "image": "https://files.merca20.com/uploads/2026/11/AMAZON-SAMSUNG-BLACK-FOTO-AMAZON.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-27T18:53:41.686701+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Un móvil de gama alta de Samsung por menos de 475 euros: es una de las mejores ofertas de este Black Friday",
-   "link": "https://www.xataka.com/seleccion/movil-gama-alta-samsung-475-euros-mejores-ofertas-este-black-friday",
-   "date": "2026-11-27T18:16:20+00:00",
-   "summary": "Cuando se trata de ahorrar al comprar un móvil, mirar hacia una generación anterior es una buena idea. Si a eso le sumamos que estamos en pleno Black Friday y que hay tiendas lanzando los mejores descuentos del año, mejor que mejor. Esas dos cosas se han unido con este Galaxy…",
-   "image": "https://i.blogs.es/f5bdcf/s25-portada/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-27T18:53:41.686701+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Aragón pierde otro centro de datos: Capital Energy se retira de Épila y vende su conexión eléctrica a Blackstone",
-   "link": "https://www.xataka.com/energia/capital-energy-abandona-su-tercer-centro-datos-aragon-vende-150-mw-a-blackstone-para-su-proyecto-rhodes",
-   "date": "2026-11-27T18:02:20+00:00",
-   "summary": "Aragón se ha convertido en uno de los territorios más atractivos para la industria de los centros de datos. Pero no todos los proyectos anunciados llegan a construirse. De hecho, la región ha perdido recientemente otro megacampus de centros de datos. En este caso, se trataba de…",
-   "image": "https://i.blogs.es/4f336b/box2bit_dc_1200x900_filled/1024_2000.png",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-27T18:53:41.686701+00:00",
-   "topics": []
-  },
-  {
-   "title": "Razer y OpTic Gaming lanzan audífonos de aniversario para esports",
-   "link": "https://www.merca20.com/razer-y-optic-gaming-lanzan-audifonos-de-aniversario-para-esports/?utm_source=rss&utm_medium=rss&utm_campaign=razer-y-optic-gaming-lanzan-audifonos-de-aniversario-para-esports",
-   "date": "2026-11-27T17:52:06+00:00",
-   "summary": "Razer presenta una edición limitada de los BlackShark V3 Pro para celebrar los 20 años de OpTic Gaming, con diseño exclusivo y funciones para gaming competitivo.",
-   "image": "https://files.merca20.com/uploads/2026/11/Blackshark-v3-PRO-Cortesia-Razer.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-27T18:53:41.686701+00:00",
-   "topics": []
-  },
-  {
-   "title": "Después de agotar su colección navideña en 2025, Milk Bar vuelve con una lata coleccionable de Snoopy y cuatro nuevos sabores de galletas",
-   "link": "https://www.merca20.com/despues-de-agotar-su-coleccion-navidena-en-2025-milk-bar-vuelve-con-una-lata-coleccionable-de-snoopy-y-cuatro-nuevos-sabores-de-galletas/?utm_source=rss&utm_medium=rss&utm_campaign=despues-de-agotar-su-coleccion-navidena-en-2025-milk-bar-vuelve-con-una-lata-coleccionable-de-snoopy-y-cuatro-nuevos-sabores-de-galletas",
-   "date": "2026-11-27T17:50:21+00:00",
-   "summary": "Milk Bar y Peanuts celebran la Navidad 2026 con una nueva lata coleccionable de Snoopy, cuatro sabores de galletas, chocolates y otros postres.",
-   "image": "https://files.merca20.com/uploads/2026/11/Milk-Bar-vuelve-a-colaborar-con-Snoopy-y-lanza-cuatro-nuevos-sabores-de-galletas-despues-de-agotar-su-coleccion-navidena-en-2025-.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-27T17:51:55.789595+00:00",
-   "topics": []
-  },
-  {
-   "title": "Se está agotando: Amazon revienta el precio del Google Pixel 11 a unas horas de que termine el Black Friday (y con 512 GB)",
-   "link": "https://www.xataka.com/seleccion/amazon-revienta-precio-google-pixel-11-a-unas-horas-que-termine-black-friday-512-gb-almacenamiento",
-   "date": "2026-11-27T17:46:20+00:00",
-   "summary": "¿Merece la pena esperar a última hora de Black Friday para renovar móvil? Normalmente, te diríamos que las mejores ofertas no suelen durar hasta los últimos días de noviembre, pero de vez en cuando encontramos algún chollo flash el último viernes del mes. Y en esta ocasión,…",
-   "image": "https://i.blogs.es/528cc3/pixel_02/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-27T17:51:55.789595+00:00",
-   "topics": [
-    "ecommerce"
-   ]
   }
  ]
 }
