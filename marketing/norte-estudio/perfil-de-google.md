@@ -1,0 +1,63 @@
+# Perfil de Google de Norte Estudio — todo para cargar
+
+Se crea en **business.google.com** con la cuenta norteestudiomkt@gmail.com. Lleva unos 20 minutos, más la verificación (Google suele pedir un video corto o un código).
+
+## 1. Datos básicos
+
+| Campo | Qué poner |
+| --- | --- |
+| Nombre de la empresa | **Norte Estudio** (solo el nombre: Google penaliza agregar palabras clave como "Norte Estudio Marketing Cipolletti") |
+| Categoría principal | **Agencia de marketing** |
+| Categorías adicionales | Consultor de marketing · Agencia de publicidad · Diseñador de sitios web · Agencia de marketing en Internet (elegí las que aparezcan con ese nombre o el más parecido) |
+| ¿Tiene un local que los clientes pueden visitar? | **No**, si atendés en reuniones, cafés o por videollamada. Así Google no muestra tu dirección. |
+| Zonas de servicio | Cipolletti · Neuquén · General Roca · Allen · Fernández Oro · Cinco Saltos · Plottier · Centenario |
+| Sitio web | https://norteestudiomkt.com |
+| Teléfono | Opcional. Si no querés publicar uno, dejalo vacío. |
+| Horario | El que puedas cumplir, por ejemplo lunes a viernes de 9 a 18 (definilo vos). |
+
+## 2. Descripción (745 de 750 caracteres)
+
+> Norte Estudio es un estudio de marketing de Cipolletti que arma estrategias y campañas para marcas, negocios, emprendimientos y eventos del Alto Valle de Río Negro y Neuquén. Combinamos lo digital (redes sociales, anuncios, email y sitios web) con lo presencial (activaciones, stands y experiencias de marca) en un mismo plan, y desde el inicio definimos cómo medir los resultados: consultas, ventas, inscripciones o entradas vendidas. Trabajamos en tres formatos: Diagnóstico y estrategia, Campañas y convocatoria, y Event Business 360° para eventos. También acompañamos proyectos a distancia en otras provincias. Pedinos una propuesta desde nuestra web: te contamos qué trabajo podés delegar, cuánto tiempo te va a llevar y cómo vamos a medir.
+
+Sin links ni precios: Google no acepta URLs en la descripción, y los precios van en la propuesta.
+
+## 3. Servicios (sección "Servicios", sin precio)
+
+| Servicio | Descripción |
+| --- | --- |
+| Diagnóstico y estrategia | Definimos a quién llegar, con qué mensaje y dónde invertir. Recibís un plan con públicos, canales, calendario e indicadores. |
+| Campañas y convocatoria | Generamos consultas, ventas, inscripciones o entradas vendidas, en digital y en presencial, con seguimiento por canal. |
+| Event Business 360° | Acompañamiento completo de la convocatoria de tu evento, desde la planificación hasta el informe final. |
+| Gestión de redes sociales | Contenidos, publicaciones y seguimiento para Instagram, Facebook y LinkedIn. |
+| Branding e identidad visual | Logo, colores y piezas para que tu marca se vea coherente en todos lados. |
+| Diseño de sitios web | Sitios y páginas de inscripción o venta, pensados para que te consulten. |
+| Activaciones y stands | Acciones presenciales en ferias, eventos y en la calle, con registro de contactos. |
+
+## 4. Fotos (en este orden)
+
+1. **Logo:** `kit-de-marca/imagenes/google/google-logo.png` (720 × 720).
+2. **Portada:** `kit-de-marca/imagenes/google/google-portada.png` (16:9). Todo lo importante va al centro porque Google la recorta distinto en el celular y en la compu.
+3. **Más fotos:** la lámina de marca y los dos posteos de Instagram del kit.
+4. **Lo que más suma (cuando las tengas):** fotos reales tuyas trabajando, de un stand o de una reunión con un cliente. Google muestra primero los perfiles con fotos reales y recientes.
+
+## 5. Primera publicación (sección "Novedades")
+
+> Abrimos nuestro perfil en Google. 🧭 Somos Norte Estudio, un estudio de marketing de Cipolletti: estrategia y campañas para marcas, negocios y eventos, combinando lo digital y lo presencial. Si tenés un proyecto en marcha, contanos y te armamos una propuesta.
+
+Botón: **Más información** → https://norteestudiomkt.com
+
+## 6. Reseñas (lo más importante para aparecer arriba)
+
+Cuando el perfil esté verificado, en el panel tocá **"Pedir reseñas"** y copiá el link. Mandáselo a Fanny Ferrere Eventos, RUTRAC y Samsara:
+
+> Hola [nombre], ¿cómo estás? Te escribo porque Norte Estudio ya tiene su perfil en Google, y una reseña tuya nos ayudaría muchísimo a que otros nos encuentren. Te lleva 1 minuto: [link]. ¡Gracias por la confianza!
+
+- **Pediles que cuenten qué hicimos juntos.** Una reseña que dice "nos armaron la web y la marca" ayuda más que un "excelente".
+- **Respondé cada reseña** en uno o dos días, con tu nombre.
+- **Nunca pidas reseñas a cambio de algo** (descuentos, sorteos): Google lo prohíbe y puede borrarlas.
+
+## Después de verificarlo
+
+- **Cada 1 o 2 semanas:** una publicación en "Novedades", por ejemplo un trabajo nuevo, un consejo o un evento.
+- **Link en la web:** sumar el link del perfil en norteestudiomkt.com (yo lo agrego).
+- **QR de reseñas:** pasame el link de "Pedir reseñas" y te armo un QR con la marca, para tener en reuniones y stands.
