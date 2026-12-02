@@ -15,11 +15,11 @@ Se crea en **business.google.com** con la cuenta norteestudiomkt@gmail.com. Llev
 | Teléfono | Opcional. Si no querés publicar uno, dejalo vacío. |
 | Horario | El que puedas cumplir, por ejemplo lunes a viernes de 9 a 18 (definilo vos). |
 
-## 2. Descripción (732 de 750 caracteres)
+## 2. Descripción (747 de 750 caracteres)
 
-> Norte Estudio es un estudio de marketing del Alto Valle para emprendimientos, comercios, marcas y eventos. Lo que nos diferencia: no elegimos entre digital y presencial, los unimos en un mismo plan (redes, anuncios y web junto con activaciones, stands y experiencias). Antes de publicar nada, definimos a quién llegar, y desde el primer día medimos qué trae cada canal: consultas, ventas o inscripciones. Cada propuesta te dice qué podés delegar, cuánto tiempo te va a llevar y cómo vamos a medir. Y hacemos lo que pocos hacen: herramientas internas a medida para ordenar stock o pedidos, planes de crecimiento a 90 días e informes posteriores para eventos, clave para conseguir sponsors. Pedinos hoy tu propuesta desde nuestra web.
+> Norte Estudio es un estudio de marketing del Alto Valle que trabaja con emprendimientos, comercios, marcas y eventos. Combinamos lo digital (redes sociales, anuncios, email y sitios web) con lo presencial (activaciones, stands y experiencias de marca) en un mismo plan. Empezamos por definir a quién querés llegar y con qué mensaje, y acordamos desde el inicio qué indicadores vamos a seguir en cada canal: consultas, ventas, inscripciones o entradas. Ofrecemos diagnóstico y estrategia, campañas y convocatoria, acompañamiento completo para eventos con informe final, lanzamientos de locales y herramientas internas a medida. Cada propuesta detalla qué podés delegar, cuánto tiempo te va a requerir y cómo vamos a medir. Pedila desde nuestra web.
 
-Sin links ni precios: Google no acepta URLs en la descripción, y los precios van en la propuesta. La diferencia se cuenta en positivo, sin nombrar ni criticar a otras agencias (regla del perfil de marca).
+Sin links ni precios: Google no acepta URLs en la descripción, y los precios van en la propuesta. Describe lo que hacemos y cómo, sin prometer resultados ni nombrar a otras agencias (reglas del perfil de marca).
 
 ## 3. Servicios (sección "Servicios", sin precio)
 
