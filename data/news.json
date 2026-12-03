@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:03:24.290323+00:00",
+ "updated": "2026-12-03T23:11:49.059245+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,18 +7,18 @@
  "trends": [
   {
    "term": "google",
-   "count": 59,
-   "growth": 9.8
+   "count": 60,
+   "growth": 13.8
+  },
+  {
+   "term": "navidad",
+   "count": 28,
+   "growth": 20.3
   },
   {
    "term": "líderes",
    "count": 28,
    "growth": 29.0
-  },
-  {
-   "term": "navidad",
-   "count": 27,
-   "growth": 19.6
   },
   {
    "term": "search",
@@ -27,33 +27,43 @@
   },
   {
    "term": "marketing",
-   "count": 22,
-   "growth": 10.1
-  },
-  {
-   "term": "marcas",
    "count": 21,
-   "growth": 11.8
+   "growth": 9.6
   },
   {
    "term": "openai",
+   "count": 19,
+   "growth": 6.4
+  },
+  {
+   "term": "marcas",
    "count": 19,
    "growth": 7.4
   },
   {
    "term": "españa",
    "count": 18,
-   "growth": 10.2
+   "growth": 13.3
   },
   {
    "term": "china",
-   "count": 18,
-   "growth": 10.2
+   "count": 16,
+   "growth": 6.3
+  },
+  {
+   "term": "jensen huang",
+   "count": 12,
+   "growth": 9.1
+  },
+  {
+   "term": "black friday",
+   "count": 12,
+   "growth": 4.1
   },
   {
    "term": "está",
    "count": 15,
-   "growth": 7.0
+   "growth": 8.6
   },
   {
    "term": "apple",
@@ -61,19 +71,9 @@
    "growth": 5.1
   },
   {
-   "term": "anthropic",
-   "count": 15,
-   "growth": 5.9
-  },
-  {
-   "term": "black friday",
-   "count": 12,
-   "growth": 3.6
-  },
-  {
    "term": "euros",
    "count": 14,
-   "growth": 4.8
+   "growth": 5.5
   },
   {
    "term": "wrapped",
@@ -86,17 +86,180 @@
    "growth": 6.1
   },
   {
-   "term": "jensen huang",
-   "count": 10,
-   "growth": 7.7
+   "term": "campaña",
+   "count": 13,
+   "growth": 14.0
   },
   {
-   "term": "instagram",
+   "term": "anthropic",
    "count": 13,
-   "growth": 9.8
+   "growth": 3.9
   }
  ],
  "items": [
+  {
+   "title": "Rumors of the encryption AI apocalypse keep coming",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+   "date": "2026-12-03T22:59:14+00:00",
+   "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "source": "The Verge IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-03T23:11:49.059245+00:00",
+   "topics": []
+  },
+  {
+   "title": "Conseguir un vuelo con Falcon 9 se ha vuelto más difícil. Planet ha sumado una alternativa con un cohete japonés",
+   "link": "https://www.xataka.com/espacio/conseguir-vuelo-falcon-9-se-ha-vuelto-dificil-planet-ha-sumado-alternativa-cohete-japones",
+   "date": "2026-12-03T22:28:32+00:00",
+   "summary": "Nos hemos acostumbrado tanto a ver despegar un Falcon 9 cargado de satélites Starlink que lo verdaderamente llamativo empieza a ser que esto no ocurra. Como nos explicaba ayer nuestra compañera Azucena Martín, SpaceX ha cerrado noviembre sin realizar un solo lanzamiento de…",
+   "image": "https://i.blogs.es/1d9c1d/jaxa/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-03T23:11:49.059245+00:00",
+   "topics": []
+  },
+  {
+   "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+   "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+   "date": "2026-12-03T22:22:38+00:00",
+   "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/SPAM.jpg?resize=1200,800",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-03T23:11:49.059245+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Podcast: Coca-Cola revela cómo construir una marca global con identidad local",
+   "link": "https://www.merca20.com/podcast-coca-cola-revela-como-construir-una-marca-global-con-identidad-local/?utm_source=rss&utm_medium=rss&utm_campaign=podcast-coca-cola-revela-como-construir-una-marca-global-con-identidad-local",
+   "date": "2026-12-03T22:17:52+00:00",
+   "summary": "En el nuevo episodio del podcast de Merca2.0, Álvaro Rattinger conversó con Guido Zas, Head of Brand de Coca-Cola en México, sobre las decisiones que sostienen la estrategia de una de las marcas más reconocidas del mundo.",
+   "image": "https://files.merca20.com/uploads/2026/12/podcast-merca2-0-ipm5fa1552dcab2433aa602f0aca905a699.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-03T23:11:49.059245+00:00",
+   "topics": []
+  },
+  {
+   "title": "Jensen Huang’s Story Keeps Changing",
+   "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+   "date": "2026-12-03T22:13:08+00:00",
+   "summary": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
+   "image": "https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/master/pass/Model-Behavior-Jensen-Testifies-Business.jpg",
+   "source": "Wired IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-03T23:11:49.059245+00:00",
+   "topics": []
+  },
+  {
+   "title": "Proponen aguinaldo de 30 días y adelantar su pago al 15 de diciembre en México, estos son los cambios que buscan aprobar",
+   "link": "https://www.merca20.com/proponen-aguinaldo-de-30-dias-y-adelantar-su-pago-al-15-de-diciembre-en-mexico-estos-son-los-cambios-que-buscan-aprobar/?utm_source=rss&utm_medium=rss&utm_campaign=proponen-aguinaldo-de-30-dias-y-adelantar-su-pago-al-15-de-diciembre-en-mexico-estos-son-los-cambios-que-buscan-aprobar",
+   "date": "2026-12-03T21:43:13+00:00",
+   "summary": "Una iniciativa busca duplicar el aguinaldo en México, adelantar su pago al 15 de diciembre y establecer nuevas obligaciones para los empleadores.",
+   "image": "https://files.merca20.com/uploads/2026/11/Aguinaldo-2026-como-calcular-cuanto-dinero-te-toca-de-forma-facil-y-rapida-si-llevas-menos-de-un-ano-trabajando-o-tienes-mas-antiguedad-.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-03T23:11:49.059245+00:00",
+   "topics": []
+  },
+  {
+   "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+   "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+   "date": "2026-12-03T21:38:30+00:00",
+   "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp",
+   "source": "Ars Technica IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-03T23:11:49.059245+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Cómo están reorganizando sus equipos las empresas que quieren crecer",
+   "link": "https://www.merca20.com/como-estan-reorganizando-sus-equipos-las-empresas-que-quieren-crecer/?utm_source=rss&utm_medium=rss&utm_campaign=como-estan-reorganizando-sus-equipos-las-empresas-que-quieren-crecer",
+   "date": "2026-12-03T21:33:34+00:00",
+   "summary": "Una de las principales modificaciones es la integración de profesionales de distintas áreas en equipos que comparten objetivos y responsabilidades.",
+   "image": "https://files.merca20.com/uploads/2015/09/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-03T23:11:49.059245+00:00",
+   "topics": []
+  },
+  {
+   "title": "Toluca deja New Balance y New Era será su nueva marca de uniformes",
+   "link": "https://www.merca20.com/toluca-deja-new-balance-y-new-era-sera-su-nueva-marca-de-uniformes/?utm_source=rss&utm_medium=rss&utm_campaign=toluca-deja-new-balance-y-new-era-sera-su-nueva-marca-de-uniformes",
+   "date": "2026-12-03T21:27:12+00:00",
+   "summary": "El Toluca prepara un cambio importante fuera de las canchas. Los Diablos Rojos dejarán de vestir uniformes de New Balance para iniciar una nueva etapa comercial con New Era, marca reconocida internacionalmente por sus gorras deportivas y que ahora incursionará como proveedor de…",
+   "image": "https://files.merca20.com/uploads/2026/10/Toluca-y-New-Balance-transforman-el-Cosmovitral-en-una-camiseta-de-futbol-asi-es-el-uniforme-inspirado-en-El-Hombre-Sol-2.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-03T23:11:49.059245+00:00",
+   "topics": []
+  },
+  {
+   "title": "Practical gifts are taking center stage at Christmas: money and gift cards are competing with toys, perfumes, and tech products",
+   "link": "https://www.merca20.com/practical-gifts-are-taking-center-stage-at-christmas-money-and-gift-cards-are-competing-with-toys-perfumes-and-tech-products/?utm_source=rss&utm_medium=rss&utm_campaign=practical-gifts-are-taking-center-stage-at-christmas-money-and-gift-cards-are-competing-with-toys-perfumes-and-tech-products",
+   "date": "2026-12-03T21:21:28+00:00",
+   "summary": "Cash and gift cards rank among the most desired gifts for Christmas 2026, ahead of perfumes and tech products",
+   "image": "https://files.merca20.com/uploads/2026/10/regalos-navidad-gemini-1.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-03T23:11:49.059245+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mientras los mexicanos decoran sus casas con flores de Nochebuena en Navidad, en Inglaterra una antigua tradición invita a las parejas a besarse debajo del muérdago",
+   "link": "https://www.merca20.com/mientras-los-mexicanos-decoran-sus-casas-con-flores-de-nochebuena-en-navidad-en-inglaterra-una-antigua-tradicion-invita-a-las-parejas-a-besarse-debajo-del-muerdago/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-decoran-sus-casas-con-flores-de-nochebuena-en-navidad-en-inglaterra-una-antigua-tradicion-invita-a-las-parejas-a-besarse-debajo-del-muerdago",
+   "date": "2026-12-03T21:17:49+00:00",
+   "summary": "Actualmente, el beso debajo del muérdago es una costumbre voluntaria que aparece frecuentemente en películas, series, campañas publicitarias y decoraciones de temporada",
+   "image": "https://files.merca20.com/uploads/2026/12/regalos-de-navidad-ipm66cffe1f95844c71b1bcd702b769a08d.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-03T23:11:49.059245+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Europa lleva años hablando de su dependencia tecnológica: Airbus, ASML y BMW quieren empezar a resolverla juntos",
+   "link": "https://www.xataka.com/empresas-y-economia/europa-lleva-anos-hablando-su-dependencia-tecnologica-airbus-asml-bmw-quieren-empezar-a-resolverla-juntos",
+   "date": "2026-12-03T21:00:26+00:00",
+   "summary": "Si algo nos ha enseñado la evolución de la industria automovilística en los últimos años es que décadas de liderazgo no garantizan otras tantas de éxito. Europa, Japón y Estados Unidos han sido durante mucho tiempo referentes del sector, pero la irrupción de los fabricantes…",
+   "image": "https://i.blogs.es/234207/bmw/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-03T23:11:49.059245+00:00",
+   "topics": []
+  },
   {
    "title": "Gaia descubre 23 agujeros negros ocultos en la Vía Láctea",
    "link": "https://www.merca20.com/gaia-descubre-23-agujeros-negros-ocultos-en-la-via-lactea/?utm_source=rss&utm_medium=rss&utm_campaign=gaia-descubre-23-agujeros-negros-ocultos-en-la-via-lactea",
@@ -122,8 +285,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-03T21:03:24.290323+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-03T21:03:24.290323+00:00",
    "topics": []
   },
   {
@@ -136,8 +299,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-03T21:03:24.290323+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-03T21:03:24.290323+00:00",
    "topics": [
     "redes"
    ]
@@ -152,8 +315,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-03T21:03:24.290323+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-03T21:03:24.290323+00:00",
    "topics": []
   },
   {
@@ -166,8 +329,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-03T21:03:24.290323+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-03T21:03:24.290323+00:00",
    "topics": [
     "redes",
     "ecommerce"
@@ -183,8 +346,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-03T21:03:24.290323+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-03T21:03:24.290323+00:00",
    "topics": []
   },
   {
@@ -197,8 +360,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-03T21:03:24.290323+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-03T21:03:24.290323+00:00",
    "topics": [
     "redes"
    ]
@@ -213,8 +376,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-03T21:03:24.290323+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-03T21:03:24.290323+00:00",
    "topics": []
   },
   {
@@ -227,8 +390,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-03T21:03:24.290323+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-03T21:03:24.290323+00:00",
    "topics": []
   },
   {
@@ -259,6 +422,19 @@
    "type": "article",
    "first_seen": "2026-12-03T21:03:24.290323+00:00",
    "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+   "date": "2026-12-03T20:22:46+00:00",
+   "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "source": "The Verge IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-03T23:11:49.059245+00:00",
    "topics": []
   },
   {
@@ -297,8 +473,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-03T21:03:24.290323+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-03T21:03:24.290323+00:00",
    "topics": [
     "seo",
     "publicidad",
@@ -328,8 +504,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-03T21:03:24.290323+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-03T21:03:24.290323+00:00",
    "topics": []
   },
   {
@@ -342,8 +518,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-03T21:03:24.290323+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-03T21:03:24.290323+00:00",
    "topics": []
   },
   {
@@ -440,6 +616,24 @@
    "first_seen": "2026-12-03T18:57:40.738517+00:00",
    "topics": [
     "redes"
+   ]
+  },
+  {
+   "title": "Comparison Shopping Service (CSS) To Control Google Shopping Ads Carousel",
+   "link": "https://www.seroundtable.com/css-google-shopping-carousel-changes-42679.html",
+   "date": "2026-12-03T18:45:00+00:00",
+   "summary": "I am hearing rumors of really big changes coming to the Google Shopping carousel within most of the European regions where instead of competing for individual ad positions within a Google Shopping Ads carousel, Comparison Shopping Services (CSSs) will now compete to display…",
+   "image": "https://images.seroundtable.com/shoparize-mockup-RtnO0tBw.jpg",
+   "source": "Search Engine Roundtable",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-03T23:11:49.059245+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo",
+    "publicidad",
+    "ecommerce"
    ]
   },
   {
@@ -752,6 +946,22 @@
    "topics": []
   },
   {
+   "title": "Snapshot: Networks Cover Jensen Huang Senate Testimony",
+   "link": "https://www.adweek.com/tvnewser/snapshot-networks-cover-jensen-huang-senate-testimony/",
+   "date": "2026-12-03T17:09:21+00:00",
+   "summary": "Huang faced grilling from the Senate Banking Committee on Capitol Hill.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/Jensen-Huang-hearing-C-SPAN.jpg-e1796334213962.jpeg?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-03T23:11:49.059245+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
    "title": "New Updates to Messenger Kids: A Simpler Experience for Parents, With More Controls",
    "link": "https://about.fb.com/news/2026/12/new-updates-to-messenger-kids-more-control-for-parents/",
    "date": "2026-12-03T17:00:21+00:00",
@@ -765,6 +975,19 @@
    "topics": [
     "redes"
    ]
+  },
+  {
+   "title": "The latest AI news we announced in November 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+   "date": "2026-12-03T17:00:00+00:00",
+   "summary": "Here are Google’s latest AI updates from November 2026",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
+   "source": "Google DeepMind",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-03T23:11:49.059245+00:00",
+   "topics": []
   },
   {
    "title": "Hoy en Action los auriculares Philips buenos, bonitos y muy baratos. Están de oferta por menos de 15 euros y tienen cancelación de ruido",
@@ -808,6 +1031,22 @@
    "type": "article",
    "first_seen": "2026-12-03T16:56:57.968747+00:00",
    "topics": []
+  },
+  {
+   "title": "Wednesday, Nov. 25 Daily Cable News Ratings: Viewership Declines as Holiday Approaches",
+   "link": "https://www.adweek.com/tvnewser/wednesday-nov-25-2026-daily-cable-news-ratings/",
+   "date": "2026-12-03T16:52:21+00:00",
+   "summary": "MS NOW finished in second place in total viewers and the demo.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/09/Overnight-Ratings-Wed-e1791240825669.jpg?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-03T23:11:49.059245+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
   },
   {
    "title": "Europa no quiere dejarle la órbita a SpaceX: Thales Alenia y Cisco preparan sus propios centros de datos en el espacio",
@@ -907,6 +1146,22 @@
    "topics": []
   },
   {
+   "title": "Thursday, Nov. 26 Daily Cable News Ratings: Thanksgiving Holiday Brings Down Viewership",
+   "link": "https://www.adweek.com/tvnewser/thursday-nov-26-daily-cable-news-ratings/",
+   "date": "2026-12-03T16:30:42+00:00",
+   "summary": "CNN took first place in the demo during primetime.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/09/Overnight-Ratings-Thu-e1791240925890.jpg?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-03T23:11:49.059245+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
    "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
    "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
    "date": "2026-12-03T16:27:49+00:00",
@@ -998,7 +1253,7 @@
    "title": "Sally Beauty teams with Uber for value-focused holiday campaign",
    "link": "https://www.marketingdive.com/news/sally-beauty-teams-with-uber-for-value-focused-holiday-campaign/876209/",
    "date": "2026-12-03T16:00:00+00:00",
-   "summary": "The effort includes co-branded vehicles that will drive the streets of Los Angeles and a promotion offering $10 off a ride to one of the retailer’s stores.",
+   "summary": "The effort includes co-branded vehicles that will drive the streets of Los Angeles and a promotion code offering $10 off a ride to a Sally Beauty store.",
    "image": "https://imgproxy.divecdn.com/0LMW5DkXKccquB-OAHBvhkCOwWXNczFtDEMcx3qxVtc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TYWxseS1CZWF1dHktUGhvdG8uanBn.webp",
    "source": "Marketing Dive",
    "category": "marketing",
@@ -1006,8 +1261,7 @@
    "type": "article",
    "first_seen": "2026-12-03T16:56:57.968747+00:00",
    "topics": [
-    "publicidad",
-    "ecommerce"
+    "publicidad"
    ]
   },
   {
@@ -1059,7 +1313,7 @@
    "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
    "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
    "date": "2026-12-03T15:48:02+00:00",
-   "summary": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+   "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-senate-banking-committee.png?resize=1200,672",
    "source": "TechCrunch IA",
    "category": "ia",
@@ -1420,8 +1674,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-03T21:03:24.290323+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-03T21:03:24.290323+00:00",
    "topics": [
     "publicidad"
    ]
@@ -2985,8 +3239,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-03T21:03:24.290323+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-03T21:03:24.290323+00:00",
    "topics": []
   },
   {
@@ -3341,7 +3595,7 @@
    "title": "Meta announces AI upgrades to Facebook Dating",
    "link": "https://www.socialmediatoday.com/news/meta-announces-ai-upgrades-to-facebook-dating/876235/",
    "date": "2026-12-02T23:52:20+00:00",
-   "summary": "New AI matching, along with Instagram profile integration, will provide more context for the system to find potential partners.",
+   "summary": "New AI matching, along with Instagram profile integrations, will provide more context for the system to find potential partners.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3402,7 +3656,7 @@
    "title": "Facebook expands AI disclosures",
    "link": "https://www.socialmediatoday.com/news/facebook-expands-ai-disclosures/876232/",
    "date": "2026-12-02T22:58:11+00:00",
-   "summary": "The platform is updating its rules to limit the reach of unlabeled artificial intelligence-generated content.",
+   "summary": "Updated rules are meant to limit the reach of unlabeled AI-generated content.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3884,10 +4138,10 @@
    "topics": []
   },
   {
-   "title": "Instagram expands enforcement of AI content labels",
+   "title": "Instagram ups enforcement of AI content labeling",
    "link": "https://www.socialmediatoday.com/news/instagram-expands-enforcement-of-ai-content-labels/876230/",
    "date": "2026-12-02T19:20:25+00:00",
-   "summary": "The platform is putting more onus on creators to label their AI-generated images and videos in the app.",
+   "summary": "The platform is putting more pressure on creators to label their AI-generated images and videos in the app.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -4985,7 +5239,7 @@
    "title": "Ally’s CMO on women’s sports and marketing that moves at the speed of bots",
    "link": "https://www.marketingdive.com/news/allys-cmo-on-womens-sports-and-marketing-that-moves-at-the-speed-of-bots/875638/",
    "date": "2026-12-02T13:00:00+00:00",
-   "summary": "A recent activation around the NWSL championship shows hows experiential can drive content for both social and AI-powered channels.",
+   "summary": "A recent activation around the NWSL championship shows how the digital-only bank is engaging with customers around women’s sports.",
    "image": "https://imgproxy.divecdn.com/15rbRaL1QHE6FB6gBXMStwrzyxcOYkf05HJKdl_lKBo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yNjExMjBfVE1MX1RNTF9OV1NMQUxMWUhPVVNFXzA0MjFfTE8uanBn.webp",
    "source": "Marketing Dive",
    "category": "marketing",
@@ -12692,274 +12946,6 @@
    "first_seen": "2026-11-30T14:45:06.626086+00:00",
    "topics": [
     "ecommerce"
-   ]
-  },
-  {
-   "title": "KFC transforma al Coronel Sanders en uno de los Vengadores del universo Marvel",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/kfc-transforma-coronel-sanders-vengadores-universo-marvel",
-   "date": "2026-11-30T13:21:10+00:00",
-   "summary": "El Coronel Sanders cambia el pollo frito por los superpoderes de Marvel en una colaboración de KFC que incluye figuras coleccionables.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/Marvel-KFC.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-30T14:45:06.626086+00:00",
-   "topics": []
-  },
-  {
-   "title": "Mientras termina el Black Friday, Walmart activa una nueva ofensiva de descuentos que se extenderá hasta diciembre",
-   "link": "https://www.merca20.com/cyber-monday-walmart-2026-descuentos-navidenos/?utm_source=rss&utm_medium=rss&utm_campaign=cyber-monday-walmart-2026-descuentos-navidenos",
-   "date": "2026-11-30T13:16:23+00:00",
-   "summary": "Walmart triplicó la duración de su Cyber Monday respecto de 2025, como parte de una estrategia comercial que combina descuentos, comercio electrónico y programas de fidelización.",
-   "image": "https://files.merca20.com/uploads/2026/11/Compras-navidenas-junto-al-arbol.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T14:45:06.626086+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Amazon tiene (por 19,90 euros en su Cyber Monday) la solución a un problema muy común en muchas casas con la llegada de las lluvias y el frío",
-   "link": "https://www.xataka.com/seleccion/amazon-tiene-19-90-euros-su-cyber-monday-solucion-a-problema-muy-comun-muchas-casas-llegada-lluvias-frio",
-   "date": "2026-11-30T13:16:20+00:00",
-   "summary": "El frío ha llegado, al parecer, para quedarse, y buena parte del territorio nacional registra temperaturas mucho más bajas que hace apenas unos días. Lo que, sumado a esta época en la que llueve a menudo y no se ventila con la misma frecuencia que en verano (para evitar, entre…",
-   "image": "https://i.blogs.es/506195/humedad-invierno/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T14:45:06.626086+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "El Hubble se está viniendo literalmente abajo: la NASA pide ayuda a las empresas para salvarlo antes de 2032",
-   "link": "https://www.xataka.com/espacio/hubble-se-esta-viniendo-literalmente-abajo-nasa-pide-ayuda-a-empresas-para-salvarlo-antes-2032",
-   "date": "2026-11-30T13:14:44+00:00",
-   "summary": "El pasado 3 de julio se lanzó LINK, una nave fabricada en tiempo récord para intentar salvar al telescopio espacial Neil Gehrels Swift de su caída inminente. Desgraciadamente, la misión fracasó y el Swift se precipitó sobre Indonesia a principios de noviembre. A pesar de este…",
-   "image": "https://i.blogs.es/1d2cb7/hubble/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T14:45:06.626086+00:00",
-   "topics": []
-  },
-  {
-   "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-   "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-   "date": "2026-11-30T13:14:30+00:00",
-   "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STKB371_AMAZON_WEB_SERVICES_A.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "source": "The Verge IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-11-30T13:16:20.710151+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Google Ads y Analytics: EDEM abre programa directivo para mejorar las estrategias de marketing digital",
-   "link": "https://www.merca20.com/google-ads-y-analytics-edem-abre-programa-directivo-para-mejorar-las-estrategias-de-marketing-digital/?utm_source=rss&utm_medium=rss&utm_campaign=google-ads-y-analytics-edem-abre-programa-directivo-para-mejorar-las-estrategias-de-marketing-digital",
-   "date": "2026-11-30T13:10:51+00:00",
-   "summary": "La Escuela de Mercadotecnia (EDEM) abrirá este viernes 4 de diciembre su Programa Directivo en Google Ads y Analytics",
-   "image": "https://files.merca20.com/uploads/2026/11/EDEM-GOOGLE-IMAGEN-CHATGPT.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T13:16:20.710151+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "España pierde fuelle en Eurobest 2026 con apenas 9 nominaciones (por ahora)",
-   "link": "https://www.marketingdirecto.com/marketing-general/eventos-y-formacion/espana-pierde-fuelle-eurobest-2026-apenas-nominaciones-por-ahora",
-   "date": "2026-11-30T13:09:50+00:00",
-   "summary": "España ha logrado emplazar 9 piezas finalistas en las listas cortas reveladas hasta la fecha por Eurobest 2026.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/delonghi-tiny-coffee-shops.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-30T14:45:06.626086+00:00",
-   "topics": []
-  },
-  {
-   "title": "Así cambia la relación entre las agencias y los clientes cuando la IA es la tercera en discordia",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/asi-cambia-relacion-agencias-clientes-cuando-ia-es-tercera-discordia",
-   "date": "2026-11-30T13:09:24+00:00",
-   "summary": "En un lapso de apenas un año la proporción de agencias donde los proyectos de IA constituyen al menos el 10% de su porfolio de clientes ha subido del 38% al 62%.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/agencias-clientes-ia.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-30T14:45:06.626086+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
-   "link": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
-   "date": "2026-11-30T13:04:13+00:00",
-   "summary": "Listen now | 🎙️ Turning recordings into shorts, changelogs into pop-punk product videos, and blog posts into animated podcasts with Claude, Gemini 4 Neon, Suno, and HyperFrames",
-   "image": "https://substackcdn.com/image/fetch/$s_!d7PG!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6e82dcae-9ad4-4271-9208-62c5f3a23dc2_1600x114.png",
-   "source": "Lenny's Newsletter",
-   "category": "marketing",
-   "lang": "en",
-   "type": "newsletter",
-   "first_seen": "2026-11-30T13:16:20.710151+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "AI Shopping Agents Are Starting To Buy – 7 Website Fixes For 2027",
-   "link": "https://www.searchenginejournal.com/ai-shopping-agents-are-starting-to-buy-what-websites-need/598647/",
-   "date": "2026-11-30T13:00:48+00:00",
-   "summary": "AI shopping agents research, compare and shortlist products, and are starting to buy. Seven steps prepare your website for agent traffic and purchases in 2027.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/ai-shopping-cart-featured-598647-1600x840-1.webp",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-30T13:16:20.710151+00:00",
-   "topics": [
-    "seo",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Autonomía sobresaliente y pantalla de gama alta en este smartwatch Huawei, ahora a precio mínimo en el Cyber Monday",
-   "link": "https://www.xataka.com/seleccion/autonomia-sobresaliente-pantalla-gama-alta-este-smartwatch-huawei-ahora-a-precio-minimo-cyber-monday",
-   "date": "2026-11-30T13:00:28+00:00",
-   "summary": "El Cyber Monday es uno de los mejores momentos para aprovechar ofertas en dispositivos antes de que finalice el año. Si buscamos un buen smartwatch, ahora mismo tenemos a muy buen precio el Huawei Watch GT 7 Pro. Se encuentra rebajado en Amazon por 349 euros. Huawei Watch GT 7…",
-   "image": "https://i.blogs.es/88ba73/huawei-watch-gt-7-pro/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T13:16:20.710151+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "La mitad de las personas con despistes leves desarrollará demencia y la otra mitad no. Una nueva IA europea quiere distinguirlas a tiempo",
-   "link": "https://www.xataka.com/medicina-y-salud/mitad-personas-despistes-leves-desarrollara-demencia-otra-mitad-no-nueva-ia-europea-quiere-distinguirlas-a-tiempo",
-   "date": "2026-11-30T13:00:28+00:00",
-   "summary": "En las consultas de neurología existe una zona gris que trae de cabeza tanto a médicos como a pacientes, y este es el deterioro cognitivo leve. Como su propio nombre indica, este es un estado que está entre el envejecimiento normal del cerebro y la demencia, en el que empiezan a…",
-   "image": "https://i.blogs.es/4bfc56/neurologia/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T13:16:20.710151+00:00",
-   "topics": []
-  },
-  {
-   "title": "Walmart eleva sus previsiones de ventas para 2027 y anticipa una temporada navideña favorable",
-   "link": "https://www.merca20.com/walmart-eleva-sus-previsiones-de-ventas-para-2027-y-anticipa-una-temporada-navidena-favorable/?utm_source=rss&utm_medium=rss&utm_campaign=walmart-eleva-sus-previsiones-de-ventas-para-2027-y-anticipa-una-temporada-navidena-favorable",
-   "date": "2026-11-30T13:00:08+00:00",
-   "summary": "Walmart considera que su estrategia de precios competitivos y comercio electrónico será fundamental durante la temporada navideña",
-   "image": "https://files.merca20.com/uploads/2026/10/walmart-newsroom-cortesia-3.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T13:16:20.710151+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Greater Zurich: A frontier lab for physical AI",
-   "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-   "date": "2026-11-30T13:00:00+00:00",
-   "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a…",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Greater-Zurich-The-frontier-lab-for-physical-AI-Faces.png",
-   "source": "MIT Technology Review",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-11-30T14:45:06.626086+00:00",
-   "topics": []
-  },
-  {
-   "title": "Reddit Continues To Decline In Google & Stock Price",
-   "link": "https://www.seroundtable.com/reddit-continues-to-decline-42637.html",
-   "date": "2026-11-30T12:51:00+00:00",
-   "summary": "Reddit continues to decline in Google Search results, ranking for fewer and fewer queries and receiving fewer visits from Google Search. As a reminder, Reddit's CEO, Steve Huffman, admitted this in its earnings call earlier this month and is adapting to other means to drive…",
-   "image": "https://images.seroundtable.com/reddit-sistrix-chart-nB7zhxQ4.png",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-30T14:45:06.626086+00:00",
-   "topics": [
-    "redes",
-    "seo"
-   ]
-  },
-  {
-   "title": "El Cyber Monday de Internxt no quiere que te quedes sin un servicio en la nube seguro con su 90% de descuento",
-   "link": "https://www.xataka.com/seleccion/cyber-monday-internxt-no-quiere-que-te-quedes-servicio-nube-seguro-su-90-descuento",
-   "date": "2026-11-30T12:46:20+00:00",
-   "summary": "El Black Friday ya ha llegado a su fin. Sin embargo, esto solo significa que el Cyber Monday ha comenzado, y en Internxt lo han tenido muy claro. Desde hoy y hasta el próximo 4 de diciembre, el servicio sigue apostando por el mismo descuento que podíamos encontrar en el Black…",
-   "image": "https://i.blogs.es/af3a89/luke-southern-9ycyggpe5kg-unsplash/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T13:16:20.710151+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "FEMSA cierra 26 gasolineras en un año y cuenta con 772 estaciones en México y Estados Unidos",
-   "link": "https://www.merca20.com/femsa-cierra-26-gasolineras-en-un-ano-y-cuenta-con-772-estaciones-en-mexico-y-estados-unidos/?utm_source=rss&utm_medium=rss&utm_campaign=femsa-cierra-26-gasolineras-en-un-ano-y-cuenta-con-772-estaciones-en-mexico-y-estados-unidos",
-   "date": "2026-11-30T12:41:33+00:00",
-   "summary": "Las operaciones de combustibles forman parte del segmento Américas y Movilidad, que también incluye las tiendas OXXO fuera de México",
-   "image": "https://files.merca20.com/uploads/2026/08/femsa-oxxo-gas-cortesia-3.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T13:16:20.710151+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Google AI Mode Questionnaire Style Follow-Up Responses",
-   "link": "https://www.seroundtable.com/google-ai-mode-follow-up-questionnaire-42640.html",
-   "date": "2026-11-30T12:41:00+00:00",
-   "summary": "Google has been placing follow-up questions in AI Mode for a long time and has even tested the ability to select responses from predefined answers. Now, Google is testing the ability to select responses to questions, like a multiple-choice questionnaire.",
-   "image": "https://images.seroundtable.com/google-ai-mode-questionnaire-style2-dFBz7SDm.png",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-30T13:16:20.710151+00:00",
-   "topics": [
-    "seo"
    ]
   }
  ]
