@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T01:27:48.185645+00:00",
+ "updated": "2026-12-03T04:08:43.978406+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,8 +7,8 @@
  "trends": [
   {
    "term": "google",
-   "count": 65,
-   "growth": 35.5
+   "count": 64,
+   "growth": 28.4
   },
   {
    "term": "líderes",
@@ -17,8 +17,13 @@
   },
   {
    "term": "search",
-   "count": 26,
-   "growth": 14.5
+   "count": 25,
+   "growth": 11.4
+  },
+  {
+   "term": "openai",
+   "count": 19,
+   "growth": 14.0
   },
   {
    "term": "marketing",
@@ -49,11 +54,6 @@
    "term": "navidad",
    "count": 18,
    "growth": 8.3
-  },
-  {
-   "term": "openai",
-   "count": 17,
-   "growth": 12.6
   },
   {
    "term": "está",
@@ -88,7 +88,7 @@
   {
    "term": "hoy",
    "count": 12,
-   "growth": 7.0
+   "growth": 9.1
   },
   {
    "term": "wrapped",
@@ -97,6 +97,20 @@
   }
  ],
  "items": [
+  {
+   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+   "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+   "date": "2026-12-03T02:10:36+00:00",
+   "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/12/GettyImages-2188228027_e26224.jpg?resize=1200,917",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-03T04:08:43.978406+00:00",
+   "og_tried": true,
+   "topics": []
+  },
   {
    "title": "El Palacio de Hierro regala botellas de champagne Moët & Chandon Impérial, tequila Volcán X.A o Dom Pérignon Vintage 2017, del 3 al 24 de diciembre 2026",
    "link": "https://www.merca20.com/el-palacio-de-hierro-regala-botellas-de-champagne-moet-chandon-imperial-tequila-volcan-x-a-o-dom-perignon-vintage-2017-del-3-al-24-de-diciembre-2026/?utm_source=rss&utm_medium=rss&utm_campaign=el-palacio-de-hierro-regala-botellas-de-champagne-moet-chandon-imperial-tequila-volcan-x-a-o-dom-perignon-vintage-2017-del-3-al-24-de-diciembre-2026",
@@ -146,8 +160,8 @@
    "category": "ia",
    "lang": "en",
    "type": "newsletter",
-   "first_seen": "2026-12-03T01:27:48.185645+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-03T01:27:48.185645+00:00",
    "topics": []
   },
   {
@@ -173,8 +187,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-03T01:27:48.185645+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-03T01:27:48.185645+00:00",
    "topics": [
     "publicidad"
    ]
@@ -413,8 +427,8 @@
    "category": "ia",
    "lang": "en",
    "type": "newsletter",
-   "first_seen": "2026-12-03T01:27:48.185645+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-03T01:27:48.185645+00:00",
    "topics": []
   },
   {
@@ -484,8 +498,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-03T01:27:48.185645+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-03T01:27:48.185645+00:00",
    "topics": []
   },
   {
@@ -3192,6 +3206,48 @@
    "topics": []
   },
   {
+   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+   "link": "https://openai.com/business/customer-stories/godaddy",
+   "date": "2026-12-02T00:00:00+00:00",
+   "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/49alAjopOl34PzTn0GIOM5/971425960e00216d7f99e56ed24f5c2c/GoDaddy-SEO-1920x1080.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-03T04:08:43.978406+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Momentic builds software tests that adapt as products change",
+   "link": "https://openai.com/business/customer-stories/momentic",
+   "date": "2026-12-02T00:00:00+00:00",
+   "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/3ksS0jxpSfU2GlhRNkymbX/7a6b25716dd2ad69bacd76ec317856ea/momentic-quiet-repeat-seo.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-03T04:08:43.978406+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "link": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+   "date": "2026-12-02T00:00:00+00:00",
+   "summary": "Joint statement on transition to post-quantum cryptography",
+   "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+   "source": "Anthropic",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-03T04:08:43.978406+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
    "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
    "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
    "date": "2026-12-01T23:59:01+00:00",
@@ -3288,8 +3344,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-02T16:40:24.491829+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-02T16:40:24.491829+00:00",
    "topics": [
     "redes"
    ]
@@ -3739,7 +3795,7 @@
    "title": "Threads expands communities features",
    "link": "https://www.socialmediatoday.com/news/threads-expands-communities-features/876079/",
    "date": "2026-12-01T20:05:45+00:00",
-   "summary": "Threads users can now nominate new topics to become communities, while there are also new discovery elements.",
+   "summary": "Threads users can now nominate new topics to become communities, and there are also new discovery elements.",
    "image": "https://imgproxy.divecdn.com/sVEpyyaPzd5xvZyVuILhEt-EQT8588BBz74dCgTuKHI/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS90aHJlYWRzX2NvbW11bml0aWVzX3VwZGF0ZTUucG5n.webp",
    "source": "Social Media Today",
    "category": "marketing",
@@ -8370,7 +8426,7 @@
    "date": "2026-11-30T17:00:00+00:00",
    "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12784,59 +12840,6 @@
    "topics": [
     "publicidad"
    ]
-  },
-  {
-   "title": "Digimon Alysion brings the trading card game to mobile for free, with rewards for all players",
-   "link": "https://www.merca20.com/digimon-alysion-brings-the-trading-card-game-to-mobile-for-free-with-rewards-for-all-players/?utm_source=rss&utm_medium=rss&utm_campaign=digimon-alysion-brings-the-trading-card-game-to-mobile-for-free-with-rewards-for-all-players",
-   "date": "2026-11-28T04:43:40+00:00",
-   "summary": "Digimon Alysion launches for free on iOS and Android after surpassing 450,000 preregistrations. Discover its cards, rewards, and how the game works.",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-28T04:55:55.905397+00:00",
-   "topics": []
-  },
-  {
-   "title": "Hoy No Circula sabatino: qué autos pueden circular y cuáles descansan el 28 de noviembre",
-   "link": "https://www.xataka.com/mexico/hoy-no-circula-sabatino-que-autos-pueden-circular-cuales-descansan-28-noviembre",
-   "date": "2026-11-28T04:00:27+00:00",
-   "summary": "Una semana más entra en vigor el operativo del Hoy No Circula sabatino, la estrategia ambiental con la que la Secretaría de Medio Ambiente de la Ciudad de México ( SEDEMA ) regula el tránsito de determinados automóviles para contener los índices de polución en el Valle de…",
-   "image": "https://i.blogs.es/74b47a/jakob-owens-uz8w3wxrgie-unsplash/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-28T04:55:55.905397+00:00",
-   "topics": []
-  },
-  {
-   "title": "Milk Bar Brings Back Snoopy for Christmas 2026 With a Collectible Tin and Four New Cookie Flavors After Selling Out in 2025",
-   "link": "https://www.merca20.com/milk-bar-brings-back-snoopy-for-christmas-2026-with-a-collectible-tin-and-four-new-cookie-flavors-after-selling-out-in-2025/?utm_source=rss&utm_medium=rss&utm_campaign=milk-bar-brings-back-snoopy-for-christmas-2026-with-a-collectible-tin-and-four-new-cookie-flavors-after-selling-out-in-2025",
-   "date": "2026-11-28T03:46:13+00:00",
-   "summary": "Milk Bar and Peanuts celebrate Christmas 2026 with a new collectible Snoopy tin, four cookie flavors, chocolates, and other desserts.",
-   "image": "https://files.merca20.com/uploads/2026/11/Milk-Bar-Brings-Back-Snoopy-for-Christmas-2026-With-a-Collectible-Tin-and-Four-New-Cookie-Flavors-After-Selling-Out-in-2025-.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-28T03:52:05.328163+00:00",
-   "topics": []
-  },
-  {
-   "title": "datasette-charts 0.5a0",
-   "link": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
-   "date": "2026-11-28T02:50:55+00:00",
-   "summary": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps, where density of dates over a year is represented as a heatmap calendar. Box plots, capturing the variance of a numeric value by representing…",
-   "image": "https://static.simonwillison.net/static/cors-allow/2026/calendar-heatmap-demo.webp",
-   "source": "Simon Willison",
-   "category": "ia",
-   "lang": "en",
-   "type": "newsletter",
-   "first_seen": "2026-11-29T23:41:57.757551+00:00",
-   "topics": []
   }
  ]
 }
