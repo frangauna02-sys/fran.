@@ -1,102 +1,383 @@
 {
- "updated": "2026-12-03T06:59:23.099091+00:00",
- "sources_ok": 32,
+ "updated": "2026-12-03T09:46:32.534390+00:00",
+ "sources_ok": 31,
  "sources_total": 32,
- "sources_failed": [],
+ "sources_failed": [
+  "Marketing4eCommerce"
+ ],
  "count": 900,
  "trends": [
   {
    "term": "google",
-   "count": 64,
-   "growth": 23.9
+   "count": 62,
+   "growth": 17.6
   },
   {
    "term": "líderes",
-   "count": 29,
-   "growth": 30.0
+   "count": 28,
+   "growth": 20.3
   },
   {
    "term": "search",
-   "count": 25,
-   "growth": 11.4
+   "count": 24,
+   "growth": 9.2
   },
   {
    "term": "openai",
-   "count": 19,
-   "growth": 14.0
+   "count": 21,
+   "growth": 15.4
+  },
+  {
+   "term": "marketing",
+   "count": 20,
+   "growth": 11.3
   },
   {
    "term": "euros",
-   "count": 19,
-   "growth": 10.8
-  },
-  {
-   "term": "españa",
-   "count": 19,
-   "growth": 5.6
+   "count": 20,
+   "growth": 21.0
   },
   {
    "term": "china",
-   "count": 19,
-   "growth": 7.4
+   "count": 20,
+   "growth": 11.3
   },
   {
    "term": "black friday",
    "count": 14,
-   "growth": 6.6
+   "growth": 8.1
   },
   {
    "term": "navidad",
    "count": 18,
-   "growth": 8.3
+   "growth": 10.2
   },
   {
-   "term": "marketing",
+   "term": "españa",
    "count": 18,
-   "growth": 13.3
+   "growth": 6.0
   },
   {
    "term": "está",
    "count": 17,
-   "growth": 9.7
-  },
-  {
-   "term": "cyber monday",
-   "count": 13,
-   "growth": 9.8
+   "growth": 18.0
   },
   {
    "term": "amazon",
+   "count": 17,
+   "growth": 12.6
+  },
+  {
+   "term": "anthropic",
    "count": 16,
    "growth": 11.9
   },
   {
-   "term": "anthropic",
-   "count": 15,
-   "growth": 11.2
+   "term": "cyber monday",
+   "count": 12,
+   "growth": 7.0
   },
   {
    "term": "apple",
-   "count": 13,
-   "growth": 9.8
-  },
-  {
-   "term": "marca",
-   "count": 12,
-   "growth": 9.1
-  },
-  {
-   "term": "hoy",
-   "count": 12,
-   "growth": 9.1
+   "count": 15,
+   "growth": 8.6
   },
   {
    "term": "warren buffett",
    "count": 9,
    "growth": 10.0
+  },
+  {
+   "term": "wrapped",
+   "count": 11,
+   "growth": 12.0
+  },
+  {
+   "term": "spotify",
+   "count": 11,
+   "growth": 12.0
   }
  ],
  "items": [
+  {
+   "title": "Borja de Nicolás, Movistar: \"Vamos a empezar a pasar de 1 a 2 Gbps a nuestros clientes\"",
+   "link": "https://www.xataka.com/entrevistas/borja-nicolas-movistar-vamos-a-empezar-a-pasar-1-a-2-gbps-a-nuestros-clientes",
+   "date": "2026-12-03T09:30:00+00:00",
+   "summary": "Pocas veces se tiene la oportunidad de hablar largo y tendido con una figura como Borja de Nicolás, un hombre que, además de ser lector asiduo de Xataka, lleva más de 25 años en Telefónica desempeñando cargos de dirección en áreas tan relevantes como estrategia, atención al…",
+   "image": "https://i.blogs.es/df222b/telefonica-borja-de-nicolas/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-03T09:46:32.534390+00:00",
+   "topics": []
+  },
+  {
+   "title": "La NSA pide migrar \"inmediatamente\" a una criptografía poscuántica. Apple, OpenAI, Anthropic y otras tecnológicas están de acuerdo",
+   "link": "https://www.xataka.com/seguridad/nsa-pide-migrar-inmediatamente-a-criptografia-poscuantica-apple-openai-anthropic-otras-tecnologicas-estan-acuerdo",
+   "date": "2026-12-03T09:20:12+00:00",
+   "summary": "Establecer un estándar de cifrado no es algo que se consiga de la noche a la mañana. Sin embargo, la IA está imponiendo su ritmo frenético y, ahora, ha puesto el foco en la criptografía y está haciendo tambalear los cimientos sobre los que se asienta todo el cifrado de internet:…",
+   "image": "https://i.blogs.es/714cc3/criptografia/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-03T09:46:32.534390+00:00",
+   "topics": []
+  },
+  {
+   "title": "Descubren 80 personas hacinadas en un inmueble en Cartagena. El problema es que los inquilinos hablan de más de 200",
+   "link": "https://www.xataka.com/magnet/descubren-80-personas-hacinadas-inmueble-cartagena-problema-que-inquilinos-hablan-200",
+   "date": "2026-12-03T09:00:22+00:00",
+   "summary": "El número 5 de la calle San Martín de Porres, en el Ensanche de Cartagena, era un antiguo gimnasio. Desde hace años funcionaba como edificio de habitaciones, literalmente junto a los juzgados. El pasado martes entraron técnicos de Urbanismo, Servicios Sociales y agentes de la…",
+   "image": "https://i.blogs.es/0318b3/edificio/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-03T09:46:32.534390+00:00",
+   "topics": []
+  },
+  {
+   "title": "Heinz desafía los códigos estéticos de las mesas navideñas para reivindicar el sabor",
+   "link": "https://www.reasonwhy.es/actualidad/heinz-campana-navidad-mayonesa-mesas-josie-the-kitchen",
+   "date": "2026-12-03T08:59:00+00:00",
+   "summary": "“No mejora tu mesa, mejora tu comida” es el concepto creativo de su primera campaña navideña en España y Francia.",
+   "image": "https://www.reasonwhy.es/media/library/anuncio-navidad-heinz-2026.jpg",
+   "source": "Reason Why",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-03T09:46:32.534390+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "AVANTE y APD cierran una gira por seis ciudades para impulsar el conocimiento del marketing local",
+   "link": "https://www.marketingdirecto.com/marketing-general/agencias/avante-apd-cierran-gira-seis-ciudades-impulsar-conocimiento-marketing-local",
+   "date": "2026-12-03T08:51:46+00:00",
+   "summary": "La iniciativa ha contado con cerca de 40 ponentes y representantes de 28 empresas y entidades de referencia para analizar cómo la IA, los datos y los nuevos modelos de planificación de medios están transformando la publicidad",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/AVANTE-APD-Valladolid.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-03T09:46:32.534390+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Trasladaron en un camión un árbol de 37 toneladas durante más de 3.200 kilómetros para replantarlo en un parque de Australia",
+   "link": "https://www.xataka.com/ecologia-y-naturaleza/trasladaron-camion-arbol-37-toneladas-durante-3-200-kilometros-para-replantarlo-parque-australia",
+   "date": "2026-12-03T08:43:42+00:00",
+   "summary": "Cuando queremos hacer una nueva obra, hay algunos obstáculos que pueden terminar frenando, como ocurre con los árboles que, a priori, los queremos mucho por el gran trabajo que hacen, pero cuando estorban, no dudamos a la hora de retirarlos. Pero esto no ocurrió en Australia,…",
+   "image": "https://i.blogs.es/e639e6/giant-boab-gija-jumulu-wa-botanic-garden-briar-turner/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-03T09:46:32.534390+00:00",
+   "topics": []
+  },
+  {
+   "title": "Unibail-Rodamco-Westfield se convierte en Westfield Group",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/unibail-rodamco-westfield-convierte-westfield-group",
+   "date": "2026-12-03T08:40:05+00:00",
+   "summary": "En el marco de su plan A Platform for Growth, el grupo consolida cada vez más su Ecosistema de Rendimiento para lograr un desempeño superior y duradero",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/WESTFIELD_GROUP_LOGOTYPE_RED_BLACK_RGB.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-03T09:46:32.534390+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Apple explora el caótico (y también jubiloso) día a día de las madres y los padres con discapacidad",
+   "link": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/apple-explora-caotico-jubiloso-dia-dia-madres-padres-discapacidad",
+   "date": "2026-12-03T08:37:51+00:00",
+   "summary": "El spot de Apple evidencia que los desafíos de las madres y los padres con discapacidad no difieren en realidad demasiado de los que afrontan otros padres y madres",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/apple-all-day-long.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-03T09:46:32.534390+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Las gangas del día hoy (jueves 3 de diciembre) con descuentazos de Lidl, Amazon y más",
+   "link": "https://www.xataka.com/seleccion/gangas-dia-hoy-jueves-3-diciembre-descuentazos-lidl-amazon",
+   "date": "2026-12-03T08:30:24+00:00",
+   "summary": "Las gangas más potentes que encontramos hoy, 3 de diciembre: Freidora de aire Cosori Dual Blaze Twinfry 299,00 € -40% 179,00 € PcComponentes whatsapp facebook twitter 10 litros con revestimiento cerámico libre de PFAS, 6 en 1 TV Philips OLED 55OLED801/12 55\" 1.799,00 € -50%…",
+   "image": "https://i.blogs.es/7d7072/gangas-de-hoy-3-diciembre/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-03T09:46:32.534390+00:00",
+   "topics": [
+    "redes",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "El PSOE lanza tres días después de perder las elecciones 'Kill Democracy', un videojuego para aprender a destruir la democracia",
+   "link": "https://www.xataka.com/videojuegos/psoe-lanza-tres-dias-despues-perder-elecciones-kill-democracy-videojuego-para-aprender-a-destruir-democracia",
+   "date": "2026-12-03T08:28:45+00:00",
+   "summary": "El PSOE, aún presidiendo en funciones el Gobierno, ha publicado un videojuego para que los jóvenes aprendan a reconocer cómo se desmonta una democracia. Ha llegado tres días después de unas elecciones que mandarán al Congreso a PP y Vox, y eso que estaba listo desde mayo. Sin…",
+   "image": "https://i.blogs.es/0ce678/02spain-game-01-clph-videosixteenbyninejumbo1600/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-03T09:46:32.534390+00:00",
+   "topics": []
+  },
+  {
+   "title": "Apple rinde homenaje a padres y madres con discapacidad en su nuevo anuncio de accesibilidad",
+   "link": "https://www.reasonwhy.es/actualidad/apple-padres-madres-discapacidad-anuncio-accesibilidad",
+   "date": "2026-12-03T08:01:00+00:00",
+   "summary": "\"All day long” destaca cómo las funcionalidades de los dispositivos de la compañía arropan a madres y padres con discapacidad.",
+   "image": "https://www.reasonwhy.es/media/library/apple-accesibilidad-all-day-long.jpg",
+   "source": "Reason Why",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-03T09:46:32.534390+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Liverpool alcanza casi 9 millones de tarjetas de crédito, pero reconoce un aumento en los clientes que dejan de pagar",
+   "link": "https://www.merca20.com/liverpool-alcanza-casi-9-millones-de-tarjetas-de-credito-pero-reconoce-un-aumento-en-los-clientes-que-dejan-de-pagar/?utm_source=rss&utm_medium=rss&utm_campaign=liverpool-alcanza-casi-9-millones-de-tarjetas-de-credito-pero-reconoce-un-aumento-en-los-clientes-que-dejan-de-pagar",
+   "date": "2026-12-03T08:00:53+00:00",
+   "summary": "El aumento de la morosidad llevó a Liverpool a adoptar una postura más prudente en la autorización de financiamiento, particularmente en productos crediticios considerados de mayor riesgo",
+   "image": "https://files.merca20.com/uploads/2026/10/cortesia-liverpool.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-03T09:46:32.534390+00:00",
+   "topics": []
+  },
+  {
+   "title": "Ya es oficial: el Ministerio de Defensa acaba de enviar tropas y vehículos militares españoles a Mauritania para realizar ejercicios con fuego",
+   "link": "https://www.xataka.com/magnet/oficial-ministerio-defensa-acaba-enviar-tropas-vehiculos-militares-espanoles-a-mauritania-para-realizar-ejercicios-fuego",
+   "date": "2026-12-03T07:54:00+00:00",
+   "summary": "La cooperación militar entre España y Mauritania está ganando mucho protagonismo. Apenas unas semanas después de que Defensa confirmara el adiestramiento de fuerzas especiales mauritanas en el manejo de drones, el Ejército español ha vuelto a desplegar efectivos en un país cuya…",
+   "image": "https://i.blogs.es/eb5fc9/261130-asc-mauritania_x1x/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-03T09:46:32.534390+00:00",
+   "topics": []
+  },
+  {
+   "title": "Gráfica del día: Los actores más atractivos que han interpretado a James Bond",
+   "link": "https://www.merca20.com/grafica-del-dia-los-actores-mas-atractivos-que-han-interpretado-a-james-bond/?utm_source=rss&utm_medium=rss&utm_campaign=grafica-del-dia-los-actores-mas-atractivos-que-han-interpretado-a-james-bond",
+   "date": "2026-12-03T07:50:19+00:00",
+   "summary": "Robert Pattinson, el próximo agente 007, quedó fuera del top 5",
+   "image": "https://files.merca20.com/uploads/2026/11/Grafica-del-dia-Los-actores-mas-atractivos-que-han-interpretado-a-James-Bond.jpeg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-03T09:46:32.534390+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mamás en Acción reinterpreta “Solo en casa” para concienciar sobre la soledad de los niños hospitalizados",
+   "link": "https://www.reasonwhy.es/actualidad/mamas-en-accion-campana-navidad-solo-hospital-agencia-kids",
+   "date": "2026-12-03T07:50:00+00:00",
+   "summary": "La ONG recurre a un referente cinematográfico de la Navidad para concienciar sobre la soledad de los niños hospitalizados.",
+   "image": "https://www.reasonwhy.es/media/library/anuncio-navidad-mamas-en-accion.jpg",
+   "source": "Reason Why",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-03T09:46:32.534390+00:00",
+   "topics": []
+  },
+  {
+   "title": "ChatGPT podrá hacer compras por ti; OpenAI amplía las funciones de su asistente personal",
+   "link": "https://www.merca20.com/chatgpt-podra-hacer-compras-por-ti-openai-amplia-las-funciones-de-su-asistente-personal/?utm_source=rss&utm_medium=rss&utm_campaign=chatgpt-podra-hacer-compras-por-ti-openai-amplia-las-funciones-de-su-asistente-personal",
+   "date": "2026-12-03T07:40:34+00:00",
+   "summary": "OpenAI busca que ChatGPT deje de ser una herramienta que únicamente responde preguntas y se convierta en un asistente capaz de realizar actividades por sus usuarios",
+   "image": "https://files.merca20.com/uploads/2025/11/openai-chatgpt.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-03T09:46:32.534390+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Del B2C al B2A: Los agentes personales de IA abren un nuevo frente para el marketing",
+   "link": "https://www.reasonwhy.es/actualidad/agentes-personales-inteligencia-artificial-relacion-marcas-consumidores-marketing",
+   "date": "2026-12-03T07:10:00+00:00",
+   "summary": "La capacidad de delegar compras y gestiones en agentes de IA cuestiona las formas de influencia de las marcas.",
+   "image": "https://www.reasonwhy.es/media/library/robot-bolsas-compra.jpg",
+   "source": "Reason Why",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-03T09:46:32.534390+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Marketing de entretenimiento 2027: conectar con audiencias más allá de las plataformas sociales",
+   "link": "https://www.merca20.com/marketing-de-entretenimiento-2027-conectar-con-audiencias-mas-alla-de-las-plataformas-sociales/?utm_source=rss&utm_medium=rss&utm_campaign=marketing-de-entretenimiento-2027-conectar-con-audiencias-mas-alla-de-las-plataformas-sociales",
+   "date": "2026-12-03T07:00:41+00:00",
+   "summary": "La participación, la afinidad y la capacidad de mantener conversaciones alrededor de un contenido representan oportunidades para desarrollar relaciones más estables.",
+   "image": "https://files.merca20.com/uploads/2026/12/el-consumidor-digital-2027-ipmcd5ec1e09e60440fa9e37100bd99f93b.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-03T09:46:32.534390+00:00",
+   "topics": []
+  },
+  {
+   "title": "Audi ha reducido la producción en su nueva fábrica china. Todo apunta a pérdidas de unos 500 millones de euros",
+   "link": "https://www.xataka.com/movilidad/audi-ha-reducido-produccion-su-nueva-fabrica-china-todo-apunta-a-perdidas-unos-500-millones-euros",
+   "date": "2026-12-03T07:00:21+00:00",
+   "summary": "Una de las grandes dificultades a las que se enfrenta la industria del automóvil es que las decisiones que toma hoy condicionan su actividad durante muchos años. Entre el momento en el que un fabricante proyecta una nueva fábrica y aquel en el que los primeros coches salen de su…",
+   "image": "https://i.blogs.es/a06dd8/audi-fabrica-china-2/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-03T09:46:32.534390+00:00",
+   "topics": []
+  },
+  {
+   "title": "La IA pone la zancadilla al talento junior a la hora de abrirse paso en la industria creativa",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/ia-pone-zancadilla-talento-junior-hora-abrirse-paso-industria-creativa",
+   "date": "2026-12-03T06:30:00+00:00",
+   "summary": "La IA se está interponiendo entre los más jóvenes y la industria creativa, pues está propiciando conspicuos cambios en los roles \"entry-level\".",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/talento-junio-industria-creativa.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-03T09:46:32.534390+00:00",
+   "og_tried": true,
+   "topics": []
+  },
   {
    "title": "Warren Buffett y el arte de invertir en reputación",
    "link": "https://www.merca20.com/warren-buffett-y-el-arte-de-invertir-en-reputacion/?utm_source=rss&utm_medium=rss&utm_campaign=warren-buffett-y-el-arte-de-invertir-en-reputacion",
@@ -133,8 +414,8 @@
    "category": "ia",
    "lang": "en",
    "type": "newsletter",
-   "first_seen": "2026-12-03T06:59:23.099091+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-03T06:59:23.099091+00:00",
    "topics": []
   },
   {
@@ -147,8 +428,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-03T06:59:23.099091+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-03T06:59:23.099091+00:00",
    "topics": [
     "publicidad"
    ]
@@ -163,8 +444,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-03T06:59:23.099091+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-03T06:59:23.099091+00:00",
    "topics": [
     "redes",
     "publicidad",
@@ -181,8 +462,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-03T06:59:23.099091+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-03T06:59:23.099091+00:00",
    "topics": [
     "redes",
     "seo",
@@ -199,8 +480,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-03T06:59:23.099091+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-03T06:59:23.099091+00:00",
    "topics": [
     "seo",
     "publicidad"
@@ -216,8 +497,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-03T06:59:23.099091+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-03T06:59:23.099091+00:00",
    "topics": [
     "publicidad"
    ]
@@ -299,8 +580,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-03T06:59:23.099091+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-03T06:59:23.099091+00:00",
    "topics": [
     "redes"
    ]
@@ -343,8 +624,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-03T06:59:23.099091+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-03T06:59:23.099091+00:00",
    "topics": [
     "redes",
     "publicidad"
@@ -360,8 +641,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-03T06:59:23.099091+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-03T06:59:23.099091+00:00",
    "topics": [
     "redes"
    ]
@@ -845,8 +1126,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-03T06:59:23.099091+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-03T06:59:23.099091+00:00",
    "topics": [
     "redes"
    ]
@@ -2998,8 +3279,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-03T06:59:23.099091+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-03T06:59:23.099091+00:00",
    "topics": [
     "ecommerce"
    ]
@@ -8633,7 +8914,7 @@
    "date": "2026-11-30T17:00:00+00:00",
    "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12594,279 +12875,6 @@
    "topics": [
     "redes"
    ]
-  },
-  {
-   "title": "Todos conocemos a alguien que predice las borrascas con un pinchazo en la rodilla. La ciencia ha tenido que puntualizarlo",
-   "link": "https://www.xataka.com/medicina-y-salud/todos-conocemos-a-alguien-que-predice-borrascas-pinchazo-rodilla-ciencia-ha-tenido-que-puntualizarlo",
-   "date": "2026-11-28T15:00:25+00:00",
-   "summary": "Casi todos conocemos a alguien que es capaz de anunciar la llegada de una borrasca con más convicción que la propia AEMET en sus partes diarios. Ya sea con un pinchazo en la rodilla operada, una rigidez en los dedos al despertar o una molestia sorda en las lumbares, parece que…",
-   "image": "https://i.blogs.es/004d8e/dolor-articulacion/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-28T15:43:21.707220+00:00",
-   "topics": []
-  },
-  {
-   "title": "Cosori Iconic Dual, análisis: el \"no sabía que necesitaba una hasta que la tuve\" de las freidoras de aire",
-   "link": "https://www.xataka.com/analisis/cosori-iconic-dual-analisis-caracteristicas-precio-especificaciones",
-   "date": "2026-11-28T14:30:21+00:00",
-   "summary": "No soy un hater de las freidoras de aire, pero conozco a muchos. Que si para eso, mejor un horno, que si las cosas no salen bien, que si reseca la comida, que si no ayudan... Entiendo los puntos, pero luego me compré la de Xiaomi. La más básica, la primera que sacaron y, aunque…",
-   "image": "https://i.blogs.es/9916d8/analisis-cosori-iconic-dual-2/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-28T14:45:10.988147+00:00",
-   "topics": []
-  },
-  {
-   "title": "El paso de los cuadernos tradicionales a los digitales. Un cuaderno perfecto para leer o tomar notas que tiene un preciazo en Back Market",
-   "link": "https://www.xataka.com/seleccion/paso-cuadernos-tradicionales-a-digitales-cuaderno-perfecto-para-leer-tomar-notas-que-tiene-preciazo-back-market",
-   "date": "2026-11-28T14:16:22+00:00",
-   "summary": "Los dispositivos de tinta electrónica son ideales para tomar notas, para leer o para dibujar o esquematizar. Hay muchos dispositivos con esta tecnología, y el ReMarkable 2, aunque no es el más actual de la marca, es ideal por el precio que tiene en Back Market, ya que se…",
-   "image": "https://i.blogs.es/ea4e21/remarkable-2/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-28T14:45:10.988147+00:00",
-   "topics": []
-  },
-  {
-   "title": "China, Japón y la India quieren convertir el agua de la Luna en gasolina para cohetes. Empieza la carrera para ver quién llega antes",
-   "link": "https://www.xataka.com/espacio/china-japon-india-quieren-convertir-agua-luna-gasolina-para-cohetes-empieza-carrera-para-ver-quien-llega-antes",
-   "date": "2026-11-28T14:00:27+00:00",
-   "summary": "La agencia espacial japonesa (JAXA) presentó este miércoles en Tokio un modelo del rover que viajará en 2028 a la Luna para analizar el agua de sus regiones sombreadas. Este prototipo forma parte de la misión LUPEX, en la que Japón ha colaborado con la ISRO, su homóloga de la…",
-   "image": "https://i.blogs.es/a64ef7/lupex-1-/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-28T14:45:10.988147+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-   "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-   "date": "2026-11-28T14:00:00+00:00",
-   "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/david-ha-Sakana-AI-.jpg?resize=1200,1200",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-28T14:45:10.988147+00:00",
-   "topics": []
-  },
-  {
-   "title": "Muchos de los proyectos solares en España se quedan en un cajón y no llegan a ver la luz",
-   "link": "https://www.xataka.com/energia/muchos-proyectos-solares-espana-se-quedan-cajon-no-llegan-a-ver-luz",
-   "date": "2026-11-28T13:30:24+00:00",
-   "summary": "La solar vive uno de sus mejores momentos, pero también una paradoja: aunque cada vez hay más cartera sobre la mesa y las previsiones a futuro son realmente positivas, muchos de esos proyectos se quedan por el camino y no llegan nunca a construirse. Es lo que expone el informe…",
-   "image": "https://i.blogs.es/2d46fb/michael-wilson-wp7wotwlbbk-unsplash/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-28T13:36:43.851004+00:00",
-   "topics": []
-  },
-  {
-   "title": "Amancio Ortega está tan seguro de que en 2026 el negocio está en el ladrillo que se ha comprado un rascacielos de 500 millones de euros",
-   "link": "https://www.xataka.com/empresas-y-economia/amancio-ortega-acaba-colarse-top-10-grandes-inversiones-mundiales-para-sorpresa-nadie-incluye-rascacielos",
-   "date": "2026-11-28T13:00:00+00:00",
-   "summary": "Amancio Ortega cimentó su fortuna sobre el negocio de la moda, pero desde hace tiempo parte de su atención (y sus millones) se dirigen a otro sector: el del ladrillo. Las ganancias obtenidas a través de Inditex han permitido al gallego adquirir decenas y decenas de propiedades…",
-   "image": "https://i.blogs.es/034f45/00be94b7-57f2-4c31-8ebb-cf54faa469f2_photo_1_large/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-28T13:36:43.851004+00:00",
-   "topics": []
-  },
-  {
-   "title": "One Core Update Ends, Another’s Due & A ‘Goodbye SEO’ Post – SEO Pulse via @sejournal, @MattGSouthern",
-   "link": "https://www.searchenginejournal.com/seo-pulse-core-updates-ranking-feedback-google-agent-wordpress/599171/",
-   "date": "2026-11-28T13:00:00+00:00",
-   "summary": "This week’s SEO Pulse covers Google’s core updates and ranking feedback, Google-Agent access, WordPress’s shrinking share, and Salesforce’s take on SEO.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/seo-pulse-core-updates-featured-1600x840-1.jpg",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-28T13:36:43.851004+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "En 2019 España prohibió su venta, pero ya era tarde: el cerdo vietnamita solo ha necesitado una década para cambiar el monte",
-   "link": "https://www.xataka.com/ecologia-y-naturaleza/2019-espana-prohibio-su-venta-era-tarde-cerdo-vietnamita-solo-ha-necesitado-decada-para-cambiar-monte",
-   "date": "2026-11-28T12:30:25+00:00",
-   "summary": "Que las especies invasoras suelen ser un problema no es un secreto, pero es que los híbridos resultantes también. Y aquí es cuando enseña la pezuñita el cerdolí, el nombre popular con el que se conoce a la mezcla entre jabalí y el cerdo doméstico, más concretamente (y…",
-   "image": "https://i.blogs.es/9549bc/qingqing-cai-qe9b_pezl4a-unsplash/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-28T13:36:43.851004+00:00",
-   "topics": []
-  },
-  {
-   "title": "Dos meses de fútbol por 2 euros o un año a mitad de precio: se terminan las promos de Black Friday de Movistar Plus y DAZN",
-   "link": "https://www.xataka.com/seleccion/dos-meses-futbol-2-euros-ano-a-mitad-precio-se-terminan-promos-black-friday-movistar-plus-dazn",
-   "date": "2026-11-28T12:16:20+00:00",
-   "summary": "El Black Friday ya ha pasado, pero todavía quedan algunas ofertas disponibles que podemos aprovechar. Donde hay más es en el terreno de las plataformas de streaming y ahí, si te gusta el fútbol, tienes dos vías para elegir muy diferentes. Tanto Movistar Plus como DAZN tienen…",
-   "image": "https://i.blogs.es/913f31/dazn-movistar-black-friday/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-28T12:18:23.086935+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Mientras las grandes marcas experimentan con inteligencia artificial, un supermercado suizo crea su campaña publicitaria de Navidad con dos ojos de plástico",
-   "link": "https://www.merca20.com/campana-publicitaria-de-navidad-coop-suiza-ojos-plastico/?utm_source=rss&utm_medium=rss&utm_campaign=campana-publicitaria-de-navidad-coop-suiza-ojos-plastico",
-   "date": "2026-11-28T12:08:00+00:00",
-   "summary": "Una mandarina y un cacahuate protagonizan la campaña navideña de Coop, una cadena suiza de supermercados que convirtió dos pequeños ojos de plástico en una plataforma creativa internacionalmente reconocible.",
-   "image": "https://files.merca20.com/uploads/2026/11/comercial-de-navidad.jpeg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-28T12:18:23.086935+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Todos querrán vivir en Madrid, nadie querrá vivir en Madrid",
-   "link": "https://www.xataka.com/opinion/todos-querran-vivir-madrid-nadie-querra-vivir-madrid",
-   "date": "2026-11-28T12:02:20+00:00",
-   "summary": "Madrid es invivible. Hemos tratado el tema en reiteradas ocasiones en Xataka. Dejando a un lado que la ciudad se ha convertido en una suerte de megaestadio para cobijar megaconciertos, megafestivales, megacarreras de Fórmula 1 y megaencendidos de luces navideños, Madrid es hoy…",
-   "image": "https://i.blogs.es/9ca7f0/xataka-opinion-madrid-agujero-negro/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-28T12:18:23.086935+00:00",
-   "topics": []
-  },
-  {
-   "title": "Juanjilandia, el 'Cortylandia' de Getafe que un padre y un hijo organizan con fines benéficos, ya reúne a cientos de visitantes",
-   "link": "https://www.xataka.com/magnet/juanjilandia-cortylandia-getafe-que-padre-hijo-organizan-fines-beneficos-reune-a-cientos-visitantes",
-   "date": "2026-11-28T11:30:23+00:00",
-   "summary": "¿Y si se pudiera “plantar cara” a la maquinaria de Cortylandia? Son muchos años, vale la pena intentar lo que han logrado un padre y un hijo: que la música a la Navidad de Madrid la pongan ellos, no un patrocinio millonario. Juanjilandia es el curioso nombre que han elegido y…",
-   "image": "https://i.blogs.es/6e950a/cartel/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-28T12:18:23.086935+00:00",
-   "topics": []
-  },
-  {
-   "title": "La norma Euro 7 entra en vigor el 29 de noviembre: qué cambia en los coches nuevos y qué pasa con tu vehículo actual",
-   "link": "https://www.xataka.com/movilidad/norma-euro-7-entra-vigor-29-noviembre-que-cambia-coches-nuevos-que-pasa-tu-vehiculo-actual",
-   "date": "2026-11-28T11:07:34+00:00",
-   "summary": "Desde mañana empieza a aplicarse la Euro 7, la nueva referencia europea de emisiones que tiene como base el Reglamento de la UE 2024/1257 del Parlamento Europeo y del Consejo y tenemos malas y buenas noticias. La mala es que las visitas al taller van a ser más exigentes,…",
-   "image": "https://i.blogs.es/dc1ee8/hiki-liu-xya28ovkxiu-unsplash/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-28T11:19:23.943105+00:00",
-   "topics": []
-  },
-  {
-   "title": "China ya fabrica casi una de cada once memorias DRAM del mundo y la IA le está pagando la fábrica",
-   "link": "https://www.xataka.com/componentes/china-fabrica-casi-cada-once-memorias-dram-mundo-ia-le-esta-pagando-fabrica",
-   "date": "2026-11-28T11:00:26+00:00",
-   "summary": "Es la época dorada para las memorias... para fabricarlas, quiero decir. Si te dedicas a la manufactura de componentes, gracias a la IA vas a vender todo lo que produzcas y más. Las gráficas de beneficios operativos de los fabricantes tienen forma de ascenso empinado a una…",
-   "image": "https://i.blogs.es/9c0646/chiiii/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-28T11:19:23.943105+00:00",
-   "topics": []
-  },
-  {
-   "title": "Canada Goose ha creado su propio copo de nieve para diseñar su nueva colección",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/canada-goose-creado-propio-copo-nieve-disenar-nueva-coleccion-otono-invierno-2026",
-   "date": "2026-11-28T11:00:00+00:00",
-   "summary": "La firma canadiense crea un copo de nieve junto a un físico de Caltech que inspira su colección otoño/invierno 2026.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/Canada-Goose.-Copo-de-nieve.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-28T12:18:23.086935+00:00",
-   "topics": []
-  },
-  {
-   "title": "A Europa no le faltan 50.000 millones para competir con EEUU. Le falta alguien que compre lo que fabrica",
-   "link": "https://www.xataka.com/empresas-y-economia/a-europa-no-le-faltan-50-000-millones-para-competir-eeuu-le-falta-alguien-que-compre-que-fabrica",
-   "date": "2026-11-28T10:30:21+00:00",
-   "summary": "La Comisión Europea ha propuesto un fondo de 50.000 millones de euros para entrar en el capital de sus tecnológicas y evitar que acaben en manos estadounidenses o chinas. Su diagnóstico es que a Europa le falta dinero para crecer. Pero Europa tiene otra palanca, mucho más…",
-   "image": "https://i.blogs.es/6baa09/ue2/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-28T11:19:23.943105+00:00",
-   "topics": []
-  },
-  {
-   "title": "Gobierno y OXXO firman un acuerdo y ahora sus tiendas funcionan como refugios para mujeres en riesgo en CDMX, Sonora, Colima y Edomex",
-   "link": "https://www.merca20.com/gobierno-y-oxxo-firman-un-acuerdo-y-ahora-sus-tiendas-funcionan-como-refugios-para-mujeres-en-riesgo-en-cdmx-edomex-sonora-colima/?utm_source=rss&utm_medium=rss&utm_campaign=gobierno-y-oxxo-firman-un-acuerdo-y-ahora-sus-tiendas-funcionan-como-refugios-para-mujeres-en-riesgo-en-cdmx-edomex-sonora-colima",
-   "date": "2026-11-28T10:21:07+00:00",
-   "summary": "Con estos convenios, OXXO contempla incorporar más de 4,600 establecimientos a diferentes estrategias de protección y atención a mujeres en México",
-   "image": "https://files.merca20.com/uploads/2026/11/oxxo-foto-laura-islas.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-26T18:16:50.581733+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Hay una iglesia en Alemania donde lleva sonando la misma pieza desde 2001: no terminará hasta 2640",
-   "link": "https://www.xataka.com/magnet/hay-iglesia-alemania-donde-lleva-sonando-pieza-2001-no-terminara-2640",
-   "date": "2026-11-28T10:00:27+00:00",
-   "summary": "Si las canciones de rock sinfónico de los 70 te parecían eternas, la pieza que lleva tocándose 25 años en una parroquia de Alemania te romperá todos los esquemas. La pieza de Se llama ' ORGAN²/ASLSP ', y es la versión para órgano de una obra que John Cage escribió originalmente…",
-   "image": "https://i.blogs.es/05daf9/halberstadt_st-burchardi-kirche/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-28T10:23:51.349067+00:00",
-   "topics": []
-  },
-  {
-   "title": "Tras arrasar en matemáticas y ciberseguridad, la IA tiene nuevo objetivo: liberar las funciones capadas de tu cámara de fotos",
-   "link": "https://www.xataka.com/robotica-e-ia/arrasar-matematicas-ciberseguridad-ia-tiene-nuevo-objetivo-liberar-funciones-capadas-tu-camara-fotos",
-   "date": "2026-11-28T09:30:31+00:00",
-   "summary": "El firmware es el software interno que decide lo que puedes y no puedes hacer con tu dispositivo. Es algo que los fabricantes siempre han controlado con celo, pero la inteligencia artificial está facilitando destriparlo. Ocurre en muchos terrenos, como el de la ciberseguridad…",
-   "image": "https://i.blogs.es/13b9b5/primer-plano-de-camara-mirrorless-negra/1024_2000.png",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-28T10:23:51.349067+00:00",
-   "topics": []
   }
  ]
 }
