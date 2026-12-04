@@ -1,14 +1,16 @@
 {
- "updated": "2026-12-04T22:24:53.534593+00:00",
- "sources_ok": 32,
+ "updated": "2026-12-04T23:27:36.455128+00:00",
+ "sources_ok": 31,
  "sources_total": 32,
- "sources_failed": [],
+ "sources_failed": [
+  "Marketing4eCommerce"
+ ],
  "count": 900,
  "trends": [
   {
    "term": "google",
-   "count": 52,
-   "growth": 4.9
+   "count": 51,
+   "growth": 4.6
   },
   {
    "term": "navidad",
@@ -41,14 +43,14 @@
    "growth": 7.5
   },
   {
-   "term": "apple",
-   "count": 16,
-   "growth": 9.2
-  },
-  {
    "term": "españa",
    "count": 15,
-   "growth": 4.5
+   "growth": 5.1
+  },
+  {
+   "term": "apple",
+   "count": 15,
+   "growth": 7.0
   },
   {
    "term": "spotify",
@@ -58,17 +60,12 @@
   {
    "term": "está",
    "count": 14,
-   "growth": 6.6
+   "growth": 8.1
   },
   {
    "term": "campaña",
    "count": 14,
    "growth": 10.5
-  },
-  {
-   "term": "warren buffett",
-   "count": 10,
-   "growth": 11.0
   },
   {
    "term": "holiday",
@@ -91,12 +88,43 @@
    "growth": 9.1
   },
   {
+   "term": "warren",
+   "count": 12,
+   "growth": 9.1
+  },
+  {
    "term": "instagram",
    "count": 12,
    "growth": 9.1
   }
  ],
  "items": [
+  {
+   "title": "El consumidor mexicano necesita crédito para comprar ¿Qué revela esto sobre el poder adquisitivo?",
+   "link": "https://www.merca20.com/el-consumidor-mexicano-necesita-credito-para-comprar-que-revela-esto-sobre-el-poder-adquisitivo/?utm_source=rss&utm_medium=rss&utm_campaign=el-consumidor-mexicano-necesita-credito-para-comprar-que-revela-esto-sobre-el-poder-adquisitivo",
+   "date": "2026-12-04T23:03:36+00:00",
+   "summary": "La capacidad de compra no depende exclusivamente del acceso al crédito, sino de la relación entre ingresos, precios y gastos recurrentes.",
+   "image": "https://files.merca20.com/uploads/2026/12/el-consumidor-digital-2027-ipmcd5ec1e09e60440fa9e37100bd99f93b.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T23:27:36.455128+00:00",
+   "topics": []
+  },
+  {
+   "title": "Cómo el conocimiento del consumidor transforma los negocios",
+   "link": "https://www.merca20.com/como-el-conocimiento-del-consumidor-transforma-los-negocios/?utm_source=rss&utm_medium=rss&utm_campaign=como-el-conocimiento-del-consumidor-transforma-los-negocios",
+   "date": "2026-12-04T22:35:41+00:00",
+   "summary": "La contradicción representa un desafío para las empresas, los consumidores esperan que las marcas comprendan sus preferencias, pero también quieren tener claridad sobre el uso de sus datos.",
+   "image": "https://files.merca20.com/uploads/2026/12/foto-laura-islas-consumidores-en-sams-1-ipm6fac042ac84c4007b4840a30020400e8.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T23:27:36.455128+00:00",
+   "topics": []
+  },
   {
    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
    "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
@@ -107,8 +135,21 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-04T22:24:53.534593+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T22:24:53.534593+00:00",
+   "topics": []
+  },
+  {
+   "title": "Cómo proteger la reputación cuando la conversación se sale de control",
+   "link": "https://www.merca20.com/como-proteger-la-reputacion-cuando-la-conversacion-se-sale-de-control/?utm_source=rss&utm_medium=rss&utm_campaign=como-proteger-la-reputacion-cuando-la-conversacion-se-sale-de-control",
+   "date": "2026-12-04T21:25:29+00:00",
+   "summary": "Cuando una conversación negativa comienza a crecer, la primera reacción de algunas empresas suele ser publicar un comunicado, responder a cada comentario o intentar detener la discusión.",
+   "image": "https://files.merca20.com/uploads/2026/12/industria-publicitaria-ipm44282c7c046f45fe9fb411f8284c1dfa.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T23:27:36.455128+00:00",
    "topics": []
   },
   {
@@ -130,7 +171,7 @@
    "link": "https://www.merca20.com/la-nueva-ecuacion-que-deben-de-saber-las-marcas-del-crecimiento-rentable/?utm_source=rss&utm_medium=rss&utm_campaign=la-nueva-ecuacion-que-deben-de-saber-las-marcas-del-crecimiento-rentable",
    "date": "2026-12-04T20:43:59+00:00",
    "summary": "Una de las variables menos reconocidas en las evaluaciones financieras del marketing es su capacidad para fortalecer el poder de fijación de precios.",
-   "image": "https://files.merca20.com/uploads/2015/09/logo_merca20_2x1_low.png",
+   "image": "https://files.merca20.com/uploads/2026/12/crecimiento-rentable-marcas-ipmc0f03e777554477f941ea53fa09b06cf.jpg",
    "source": "Merca2.0",
    "category": "marketing",
    "lang": "es",
@@ -362,7 +403,7 @@
    "title": "Amazon lanza su propio Office y busca competir con Microsoft y Google",
    "link": "https://www.merca20.com/amazon-lanza-su-propio-office-y-busca-competir-con-microsoft-y-google/?utm_source=rss&utm_medium=rss&utm_campaign=amazon-lanza-su-propio-office-y-busca-competir-con-microsoft-y-google",
    "date": "2026-12-04T18:32:13+00:00",
-   "summary": "Durante AWS re:Invent 2026, celebrado en Las Vegas, Amazon Web Services (AWS) presentó Quick Docs, Quick Sheets y Quick Slides, tres herramientas que forman parte de su entorno empresarial AWS Quick.",
+   "summary": "Durante AWS Invent 2026, celebrado en Las Vegas, Amazon Web Services (AWS) presentó Quick Docs, Quick Sheets y Quick Slides, tres herramientas que forman parte de su entorno empresarial AWS Quick.",
    "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
    "source": "Merca2.0",
    "category": "marketing",
@@ -2625,6 +2666,20 @@
    "type": "article",
    "og_tried": true,
    "first_seen": "2026-12-04T01:37:28.213137+00:00",
+   "topics": []
+  },
+  {
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "date": "2026-12-04T00:00:00+00:00",
+   "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-04T23:27:36.455128+00:00",
+   "og_tried": true,
    "topics": []
   },
   {
@@ -12957,60 +13012,6 @@
    "og_tried": true,
    "first_seen": "2026-12-01T12:45:26.887832+00:00",
    "topics": []
-  },
-  {
-   "title": "Sanidad aprueba financiar en toda España el primer fármaco para la Piel de Mariposa",
-   "link": "https://www.xataka.com/medicina-y-salud/sanidad-aprueba-financiar-toda-espana-primer-farmaco-para-piel-mariposa",
-   "date": "2026-12-01T09:20:47+00:00",
-   "summary": "En la actualidad hay muchas enfermedades que son categorizadas como \"raras\" por su baja prevalencia y que, por desgracia, son muy \"maltratadas\" por el escaso interés que hay en investigarlas y en financiar sus tratamientos por el poco rédito que se puede sacar. Uno de los…",
-   "image": "https://i.blogs.es/742f53/piel-mariposa/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T10:10:45.616157+00:00",
-   "topics": []
-  },
-  {
-   "title": "El Diccionario Oxford elige “Slopaganda” como Palabra del Año 2026",
-   "link": "https://www.reasonwhy.es/actualidad/slopaganda-diccionario-oxford-palabra-ano-2026",
-   "date": "2026-12-01T09:20:00+00:00",
-   "summary": "Se refiere a la propaganda de baja calidad, generada mediante inteligencia artificial y difundida masivamente online.",
-   "image": "https://www.reasonwhy.es/media/library/oxford-palabra-del-ano-2026-slopaganda.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T10:10:45.616157+00:00",
-   "topics": []
-  },
-  {
-   "title": "MediaMarkt está liquidando en su outlet este iPhone 17: cuesta casi como el iPhone 17e",
-   "link": "https://www.xataka.com/seleccion/mediamarkt-esta-liquidando-su-outlet-este-iphone-17-cuesta-casi-como-iphone-17e",
-   "date": "2026-12-01T09:16:21+00:00",
-   "summary": "Ya estamos en diciembre, lo que quiere decir que queda muy poco para que termine 2026. Puede que hayamos pasado ya uno de los mejores momentos del año para renovar dispositivos, pero las ofertas y los chollos no desaparecen por arte de magia en lo que queda del año. De hecho,…",
-   "image": "https://i.blogs.es/ff651d/mediamarkt-outlet-iphone-17/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T10:10:45.616157+00:00",
-   "topics": []
-  },
-  {
-   "title": "Tres ideas: Campañas que convierten lo cotidiano en una idea inesperada",
-   "link": "https://www.merca20.com/campanas-que-convierten-lo-cotidiano-en-una-idea-inesperada/?utm_source=rss&utm_medium=rss&utm_campaign=campanas-que-convierten-lo-cotidiano-en-una-idea-inesperada",
-   "date": "2026-12-01T09:15:23+00:00",
-   "summary": "Un regalo difícil de elegir, las sobras de una cena o una serie que no podemos dejar de ver se convierten en historias, demostraciones y nuevas formas de presentar un producto.",
-   "image": "https://files.merca20.com/uploads/2026/12/lbbonline.com-news.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T10:10:45.616157+00:00",
-   "topics": [
-    "publicidad"
-   ]
   }
  ]
 }
