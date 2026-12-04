@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:16:03.504722+00:00",
+ "updated": "2026-12-04T15:36:39.215561+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,43 +7,38 @@
  "trends": [
   {
    "term": "google",
-   "count": 53,
-   "growth": 5.9
+   "count": 54,
+   "growth": 6.0
   },
   {
    "term": "navidad",
-   "count": 30,
-   "growth": 9.9
+   "count": 31,
+   "growth": 10.2
   },
   {
    "term": "marketing",
-   "count": 21,
-   "growth": 5.5
+   "count": 22,
+   "growth": 7.3
   },
   {
    "term": "jensen huang",
-   "count": 15,
-   "growth": 16.0
+   "count": 14,
+   "growth": 10.5
   },
   {
    "term": "black friday",
-   "count": 15,
-   "growth": 11.2
+   "count": 14,
+   "growth": 8.1
   },
   {
    "term": "openai",
    "count": 18,
-   "growth": 7.0
-  },
-  {
-   "term": "search",
-   "count": 17,
-   "growth": 4.1
+   "growth": 13.3
   },
   {
    "term": "marcas",
    "count": 17,
-   "growth": 4.1
+   "growth": 5.0
   },
   {
    "term": "españa",
@@ -61,6 +56,11 @@
    "growth": 8.6
   },
   {
+   "term": "search",
+   "count": 17,
+   "growth": 3.4
+  },
+  {
    "term": "spotify",
    "count": 14,
    "growth": 15.0
@@ -76,27 +76,262 @@
    "growth": 11.0
   },
   {
-   "term": "euros",
-   "count": 13,
-   "growth": 5.2
-  },
-  {
    "term": "amazon",
    "count": 13,
-   "growth": 4.5
-  },
-  {
-   "term": "nvidia",
-   "count": 11,
-   "growth": 8.4
+   "growth": 7.5
   },
   {
    "term": "holiday",
-   "count": 11,
-   "growth": 8.4
+   "count": 12,
+   "growth": 9.1
+  },
+  {
+   "term": "euros",
+   "count": 12,
+   "growth": 4.1
+  },
+  {
+   "term": "data",
+   "count": 12,
+   "growth": 4.8
   }
  ],
  "items": [
+  {
+   "title": "La mayor rebaja del Galaxy Watch Ultra2 llega justo después del Cyber Monday: es uno de los mejores relojes con Android",
+   "link": "https://www.xataka.com/seleccion/mayor-rebaja-galaxy-watch-ultra2-llega-justo-despues-cyber-monday-uno-mejores-relojes-android",
+   "date": "2026-12-04T15:30:25+00:00",
+   "summary": "Si pensamos en un dispositivo con el apellido Ultra que haya salido hace poco, inevitablemente va a ser caro. Al menos de salida, porque a medida que pasa el tiempo es más probable encontrarlo con una buena oferta. Eso es justo lo que tenemos hoy con este Galaxy Watch Ultra2 de…",
+   "image": "https://i.blogs.es/cf6dac/galaxy-watch-ultra2/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T15:36:39.215561+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Soriana lanza su folleto EN MÉXICO OFERTA SE DICE con descuentos navideños del 50%, 60% y 70% en diversos artículos; estará vigente del 4 al 10 de diciembre",
+   "link": "https://www.merca20.com/soriana-lanza-su-folleto-en-mexico-oferta-se-dice-con-descuentos-navidenos-del-50-60-y-70-en-diversos-articulos-estara-vigente-del-4-al-10-de-diciembre/?utm_source=rss&utm_medium=rss&utm_campaign=soriana-lanza-su-folleto-en-mexico-oferta-se-dice-con-descuentos-navidenos-del-50-60-y-70-en-diversos-articulos-estara-vigente-del-4-al-10-de-diciembre",
+   "date": "2026-12-04T15:28:56+00:00",
+   "summary": "Soriana lanzó su folleto EN MÉXICO OFERTA SE DICE, una campaña comercial con descuentos para la temporada navideña que estará vigente del 4 al 10 de diciembre",
+   "image": "https://files.merca20.com/uploads/2026/09/soriana-folleto-martes.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T15:36:39.215561+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Google Brings Search’s AI Slop Signals To Discover via @sejournal, @MattGSouthern",
+   "link": "https://www.searchenginejournal.com/google-brings-search-ai-slop-signals-to-discover/600238/",
+   "date": "2026-12-04T15:20:38+00:00",
+   "summary": "Google's slides show Discover drawing on Search signals aimed at AI slop, plus an eligibility check that filters policy violations and low-quality content.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discover-ai-slop.jpg",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-04T15:36:39.215561+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "En mitad de la carrera por la IA, Mistral ha pasado 12 millones de horas estrellando coches contra un muro. Y tiene sentido",
+   "link": "https://www.xataka.com/investigacion/mitad-carrera-ia-mistral-ha-pasado-12-millones-horas-estrellando-coches-muro-tiene-sentido",
+   "date": "2026-12-04T15:15:12+00:00",
+   "summary": "Hablemos de un muro, de un coche a 56,3 kilómetros por hora y, como mucho, de 200 milisegundos. El choque, con ligerísimas variaciones, es siempre el mismo y ha ocurrido 55.049 veces, con diez coches distintos. Todas dentro de un ordenador. En cada una el coche cambiaba de…",
+   "image": "https://i.blogs.es/31cb1d/1280px-controlled_impact_demonstration_dummies/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T15:36:39.215561+00:00",
+   "topics": []
+  },
+  {
+   "title": "Tras la polémica, SKIMS de Kim Kardashian lanza un nuevo calendario de adviento",
+   "link": "https://www.merca20.com/tras-la-polemica-skims-de-kim-kardashian-lanza-un-nuevo-calendario-de-adviento/?utm_source=rss&utm_medium=rss&utm_campaign=tras-la-polemica-skims-de-kim-kardashian-lanza-un-nuevo-calendario-de-adviento",
+   "date": "2026-12-04T15:15:06+00:00",
+   "summary": "La marca de Kim Kardashian presentó una segunda versión de su calendario navideño por 148 dólares, luego de recibir quejas por vender accesorios para el cabello y pequeños artículos que decepcionaron a sus compradores.",
+   "image": "https://files.merca20.com/uploads/2026/12/regalos-de-navidad-ipm9a249b06125c4b73b68c79116877097d.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T15:36:39.215561+00:00",
+   "topics": []
+  },
+  {
+   "title": "New Google AI Mode Navigational Site Feature",
+   "link": "https://www.seroundtable.com/google-ai-mode-navigational-site-feature-42688.html",
+   "date": "2026-12-04T15:15:00+00:00",
+   "summary": "Google Search rolled out a new AI Mode navigational site feature that shows a website navigation card that looks like the first search result listing in web search, with site links. In some cases, this only shows the navigational site card and in other cases, it shows an AI…",
+   "image": "https://images.seroundtable.com/google-ai-mode-navigational-site-feature-5WzSfiR1.jpg",
+   "source": "Search Engine Roundtable",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-04T15:36:39.215561+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "Ulta deepens ties to sports culture as NFL’s first beauty retail partner",
+   "link": "https://www.marketingdive.com/news/ulta-deepens-ties-to-sports-culture-as-nfls-first-beauty-retail-partner/876400/",
+   "date": "2026-12-04T15:12:00+00:00",
+   "summary": "The beauty and wellness retailer will activate at Super Bowl 61 and other football events as it looks to build its positioning as a lifestyle brand.",
+   "image": "https://imgproxy.divecdn.com/uWEu69Gay2BnYOctJdvC_erAN8BP5ToYbu5p1lHCxjY/g:nowe:0:130/c:1280:723/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9mcnB0Xy1fNS5qcGVn.webp",
+   "source": "Marketing Dive",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-04T15:36:39.215561+00:00",
+   "topics": [
+    "publicidad",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Alguien ha calculado cuántos multimillonarios hay en el mundo y cuánto patrimonio manejan. Y se ha encontrado con cifras récord",
+   "link": "https://www.xataka.com/empresas-y-economia/alguien-ha-calculado-cuantos-multimillonarios-hay-mundo-cuanto-patrimonio-manejan-se-ha-encontrado-cifras-record",
+   "date": "2026-12-04T15:02:23+00:00",
+   "summary": "La Real Academia (RAE) define “multimillonario” como aquel que tiene “muchos millones”, una clase de persona con la que no es habitual cruzarse al caminar por la calle o ir a comprar pan al súper. Sin embargo, y a pesar de toda el aura de exclusividad que acompaña a la palabra,…",
+   "image": "https://i.blogs.es/980551/54348704457_ab73799054_k/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T15:36:39.215561+00:00",
+   "topics": []
+  },
+  {
+   "title": "Estos auriculares los puedes colgar en el llavero y cuentan con audio espacial y más de 25 horas de batería",
+   "link": "https://www.xataka.com/seleccion/estos-auriculares-puedes-colgar-llavero-cuentan-audio-espacial-25-horas-bateria",
+   "date": "2026-12-04T15:02:23+00:00",
+   "summary": "Si eres de los que le encanta llevarse la música a todas partes pero no llevas bolso o mochila y odias que el estuche de los auriculares no te quepa en el bolsillo del pantalón (o abulte demasiado) o temes perderlo, la firma JLab resuelve esta problemática con los JLab JBuds…",
+   "image": "https://i.blogs.es/a18f5a/jlab-jbuds-mini-anc-1-/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T15:36:39.215561+00:00",
+   "topics": []
+  },
+  {
+   "title": "Shoppers Let AI Shop But Want The Final Say, Data Shows – Where PPC Wins The Review Step via @sejournal, @gregjarboe",
+   "link": "https://www.searchenginejournal.com/shoppers-let-ai-shop-but-want-the-final-say-data-shows/599943/",
+   "date": "2026-12-04T15:00:45+00:00",
+   "summary": "PPC teams can win sales at the review step, where a Samsung Ads survey of 1,000 holiday shoppers suggests most want the final say.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ai-shoppers.webp",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-04T15:36:39.215561+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo",
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration",
+   "link": "https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration/",
+   "date": "2026-12-04T15:00:37+00:00",
+   "summary": "Meta worked with law enforcement to remove over 1.8 million suspected sextortion accounts from our platforms in the last three months.",
+   "image": "https://about.fb.com/wp-content/uploads/2026/12/Meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration_Header.jpg?fit=1920%2C1080",
+   "source": "Meta Newsroom",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-04T15:36:39.215561+00:00",
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "Daily Search Forum Recap: December 4, 2026",
+   "link": "https://www.seroundtable.com/recap-12-04-2026-42684.html",
+   "date": "2026-12-04T15:00:00+00:00",
+   "summary": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. Google Search Central Live was today in Zurich...",
+   "image": "https://www.seroundtable.com/images/ser-feature-graphic-recap.png",
+   "source": "Search Engine Roundtable",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-04T15:36:39.215561+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "Mientras Suburbia lanza su última Noche Morada de 2026, Sears tendrá su Gran Venta Nocturna del 4 al 7 de diciembre con descuentos de hasta 55%",
+   "link": "https://www.merca20.com/mientras-suburbia-lanza-su-ultima-noche-morada-de-2026-sears-tendra-su-gran-venta-nocturna-del-4-al-7-de-diciembre-con-descuentos-de-hasta-55/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-suburbia-lanza-su-ultima-noche-morada-de-2026-sears-tendra-su-gran-venta-nocturna-del-4-al-7-de-diciembre-con-descuentos-de-hasta-55",
+   "date": "2026-12-04T14:58:44+00:00",
+   "summary": "La coincidencia de ambas campañas coloca a Sears y Suburbia frente al mismo consumidor durante una temporada importante para el comercio minorista",
+   "image": "https://files.merca20.com/uploads/2026/10/suburbia-sears-noches-moradas.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T15:36:39.215561+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Lidl vende esta freidora de aire Cosori: con doble cesta, capacidad para toda la familia y apta para lavavajillas",
+   "link": "https://www.xataka.com/seleccion/lidl-vende-esta-freidora-aire-cosori-doble-cesta-capacidad-para-toda-familia-apta-para-lavavajillas",
+   "date": "2026-12-04T14:46:19+00:00",
+   "summary": "Quienes cocinan a diario para varias personas suelen encontrarse con el mismo límite en las freidoras de aire convencionales: hacer tandas seguidas o mezclar alimentos con tiempos muy diferentes en una sola cubeta. Pero esto tiene solución con una freidora de aire de doble cesta…",
+   "image": "https://i.blogs.es/ff8ce3/lidl-3-/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T15:36:39.215561+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mientras los mexicanos padecen el frío, llega el Café y Chocolate Fest 2026 a CDMX este fin de semana",
+   "link": "https://www.merca20.com/mientras-los-mexicanos-padecen-el-frio-llega-el-cafe-y-chocolate-fest-2026-a-cdmx-este-fin-de-semana/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-padecen-el-frio-llega-el-cafe-y-chocolate-fest-2026-a-cdmx-este-fin-de-semana",
+   "date": "2026-12-04T14:44:01+00:00",
+   "summary": "El Café y Chocolate Fest 2026 en CDMX se llevará a cabo este sábado 5 y domingo 6 de diciembre",
+   "image": "https://files.merca20.com/uploads/2026/12/foto-laura-islas-chocolate-1-ipm6e7103e1db49490ca138b5aa13983224.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T15:36:39.215561+00:00",
+   "topics": []
+  },
+  {
+   "title": "Influencers are changing holiday marketing: What advertisers need to know",
+   "link": "https://www.marketingdive.com/news/influencers-are-changing-holiday-marketing-what-advertisers-need-to-know/876409/",
+   "date": "2026-12-04T14:18:21+00:00",
+   "summary": "Unilever saw the number of influencers it works with globally jump from 20,000 to 500,000 in just two years.",
+   "image": "https://imgproxy.divecdn.com/aaB7RNcRVvAB1jbR2GP11YataKkcwE0yIovzf-PJx3o/g:nowe:0:13/c:1024:578/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA2NTU0MDM3LmpwZw==.webp",
+   "source": "Marketing Dive",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-04T15:36:39.215561+00:00",
+   "topics": [
+    "redes",
+    "publicidad"
+   ]
+  },
   {
    "title": "Aviso SEP, así quedan las últimas semanas de clases de diciembre en preescolar, primaria y secundaria, antes de los 19 días de descanso por vacaciones de invierno 2026",
    "link": "https://www.merca20.com/aviso-sep-asi-quedan-las-ultimas-semanas-de-clases-de-diciembre-en-preescolar-primaria-y-secundaria-antes-de-los-19-dias-de-descanso-por-vacaciones-de-invierno-2026/?utm_source=rss&utm_medium=rss&utm_campaign=aviso-sep-asi-quedan-las-ultimas-semanas-de-clases-de-diciembre-en-preescolar-primaria-y-secundaria-antes-de-los-19-dias-de-descanso-por-vacaciones-de-invierno-2026",
@@ -121,6 +356,19 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-04T14:16:03.504722+00:00",
+   "topics": []
+  },
+  {
+   "title": "DoorDash systems were hacked using ‘automated AI tools’",
+   "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+   "date": "2026-12-04T13:57:34+00:00",
+   "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "source": "The Verge IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-04T15:36:39.215561+00:00",
    "topics": []
   },
   {
@@ -174,8 +422,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-04T14:16:03.504722+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T14:16:03.504722+00:00",
    "topics": []
   },
   {
@@ -188,8 +436,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-04T14:16:03.504722+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T14:16:03.504722+00:00",
    "topics": [
     "seo"
    ]
@@ -245,8 +493,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-04T14:16:03.504722+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T14:16:03.504722+00:00",
    "topics": [
     "seo"
    ]
@@ -274,8 +522,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-04T14:16:03.504722+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T14:16:03.504722+00:00",
    "topics": []
   },
   {
@@ -288,11 +536,27 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-04T14:16:03.504722+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T14:16:03.504722+00:00",
    "topics": [
     "seo",
     "ecommerce"
+   ]
+  },
+  {
+   "title": "Mientras los mexicanos preparan sus regalos de Navidad, Coca-Cola lanza una herramienta gratuita en WhatsApp para personalizar el papel de regalo",
+   "link": "https://www.merca20.com/mientras-los-mexicanos-preparan-sus-regalos-de-navidad-coca-cola-lanza-una-herramienta-gratuita-en-whatsapp-para-personalizar-el-papel-de-regalo/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-preparan-sus-regalos-de-navidad-coca-cola-lanza-una-herramienta-gratuita-en-whatsapp-para-personalizar-el-papel-de-regalo",
+   "date": "2026-12-04T12:55:34+00:00",
+   "summary": "Además de los anuncios publicitarios, Coca-Cola incorporó una herramienta digital gratuita que permitirá a los consumidores crear su propio papel de regalo navideño",
+   "image": "https://files.merca20.com/uploads/2026/12/foto-laura-islas-coca-cola-1-ipm674d0fbf4b254344af1c70b95d2a9fb9.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T15:36:39.215561+00:00",
+   "topics": [
+    "redes",
+    "publicidad"
    ]
   },
   {
@@ -305,8 +569,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-04T14:16:03.504722+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T14:16:03.504722+00:00",
    "topics": [
     "seo",
     "publicidad"
@@ -350,8 +614,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-04T14:16:03.504722+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T14:16:03.504722+00:00",
    "topics": [
     "seo"
    ]
@@ -418,6 +682,21 @@
    ]
   },
   {
+   "title": "Mientras los mexicanos decoran sus casas con flores de Nochebuena en Navidad, en Inglaterra una antigua tradición invita a las parejas a besarse debajo del muérdago",
+   "link": "https://www.merca20.com/mientras-los-mexicanos-decoran-sus-casas-con-flores-de-nochebuena-en-navidad-en-inglaterra-una-antigua-tradicion-invita-a-las-parejas-a-besarse-debajo-del-muerdago/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-decoran-sus-casas-con-flores-de-nochebuena-en-navidad-en-inglaterra-una-antigua-tradicion-invita-a-las-parejas-a-besarse-debajo-del-muerdago",
+   "date": "2026-12-04T12:17:49+00:00",
+   "summary": "Actualmente, el beso debajo del muérdago es una costumbre voluntaria que aparece frecuentemente en películas, series, campañas publicitarias y decoraciones de temporada",
+   "image": "https://files.merca20.com/uploads/2026/12/regalos-de-navidad-ipm66cffe1f95844c71b1bcd702b769a08d.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-03T23:11:49.059245+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
    "title": "Ni Sony ni Apple: estos son los auriculares top en calidad-precio durante las ofertas de El Corte Inglés tras el Black Friday",
    "link": "https://www.xataka.com/seleccion/sony-apple-estos-auriculares-top-calidad-precio-durante-ofertas-corte-ingles-black-friday",
    "date": "2026-12-04T12:16:20+00:00",
@@ -459,8 +738,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-04T14:16:03.504722+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T14:16:03.504722+00:00",
    "topics": [
     "publicidad"
    ]
@@ -1807,21 +2086,6 @@
    ]
   },
   {
-   "title": "Mientras los mexicanos decoran sus casas con flores de Nochebuena en Navidad, en Inglaterra una antigua tradición invita a las parejas a besarse debajo del muérdago",
-   "link": "https://www.merca20.com/mientras-los-mexicanos-decoran-sus-casas-con-flores-de-nochebuena-en-navidad-en-inglaterra-una-antigua-tradicion-invita-a-las-parejas-a-besarse-debajo-del-muerdago/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-decoran-sus-casas-con-flores-de-nochebuena-en-navidad-en-inglaterra-una-antigua-tradicion-invita-a-las-parejas-a-besarse-debajo-del-muerdago",
-   "date": "2026-12-03T21:17:49+00:00",
-   "summary": "Actualmente, el beso debajo del muérdago es una costumbre voluntaria que aparece frecuentemente en películas, series, campañas publicitarias y decoraciones de temporada",
-   "image": "https://files.merca20.com/uploads/2026/12/regalos-de-navidad-ipm66cffe1f95844c71b1bcd702b769a08d.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T23:11:49.059245+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
    "title": "Europa lleva años hablando de su dependencia tecnológica: Airbus, ASML y BMW quieren empezar a resolverla juntos",
    "link": "https://www.xataka.com/empresas-y-economia/europa-lleva-anos-hablando-su-dependencia-tecnologica-airbus-asml-bmw-quieren-empezar-a-resolverla-juntos",
    "date": "2026-12-03T21:00:26+00:00",
@@ -2976,7 +3240,7 @@
    "title": "Abercrombie & Fitch casts real-life ‘Off Campus’ couple for holiday campaign",
    "link": "https://www.marketingdive.com/news/abercrombie-fitch-casts-real-life-off-campus-couple-for-holiday-campaig/876264/",
    "date": "2026-12-03T15:23:00+00:00",
-   "summary": "Mika Abdalla and Josh Heuston, two of the stars of the hit Prime Video show, celebrate their first Christmas together in a rom-com-inspired brand video.",
+   "summary": "Mika Abdalla and Josh Heuston, two of the stars of the hit Prime Video show, are featured in an effort created with UTA Advisory and MGX Creative.",
    "image": "https://imgproxy.divecdn.com/U5FFApAnZyQvq0pcKOFnS0QGPsfbamxIFBVPAezwohU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS92ZXJ5LWFiZXJjcm9tYmllLWhvbGlkYXkuanBn.webp",
    "source": "Marketing Dive",
    "category": "marketing",
@@ -12744,254 +13008,6 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-01T04:57:44.186028+00:00",
-   "topics": []
-  },
-  {
-   "title": "Meta streamlines reporting options for EU users",
-   "link": "https://www.socialmediatoday.com/news/meta-streamlines-reporting-options-for-eu-users/875936/",
-   "date": "2026-11-30T22:32:31+00:00",
-   "summary": "New changes are intended to make it easier for users to flag illegal content.",
-   "image": "",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T07:17:33.272805+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-   "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-   "date": "2026-11-30T22:19:21+00:00",
-   "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface.png",
-   "source": "Ars Technica IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-11-30T23:05:39.345853+00:00",
-   "topics": []
-  },
-  {
-   "title": "Aviso SEP, así quedan las clases de diciembre 2026, alumnos tendrán solo 14 días de escuela antes de las vacaciones de invierno",
-   "link": "https://www.merca20.com/aviso-sep-asi-quedan-las-clases-de-diciembre-2026-alumnos-tendran-solo-14-dias-de-escuela-antes-de-las-vacaciones-de-invierno/?utm_source=rss&utm_medium=rss&utm_campaign=aviso-sep-asi-quedan-las-clases-de-diciembre-2026-alumnos-tendran-solo-14-dias-de-escuela-antes-de-las-vacaciones-de-invierno",
-   "date": "2026-11-30T22:09:18+00:00",
-   "summary": "Descubre cómo quedan las clases de diciembre 2026 según la SEP, cuál será el último día de escuela y cuándo comienzan las vacaciones de invierno.",
-   "image": "https://files.merca20.com/uploads/2026/11/Aviso-SEP-asi-quedan-las-clases-de-diciembre-2026-alumnos-tendran-solo-14-dias-de-escuela-antes-de-las-vacaciones-de-invierno-.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T23:05:39.345853+00:00",
-   "topics": []
-  },
-  {
-   "title": "Why AI-powered marketing needs decision intelligence",
-   "link": "https://digiday.com/sponsored/why-ai-powered-marketing-needs-decision-intelligence/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-11-30T22:07:36+00:00",
-   "summary": "Oli Marlow-Thomas, Chief Innovation Officer, Smartly Marketing has spent years making execution faster. Teams can produce more creative, activate campaigns across platforms and move budgets quickly. AI is accelerating this work even further. But speed alone does not answer the…",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/11/ai-human-agreement-2.webp",
-   "source": "Digiday",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-30T23:05:39.345853+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "China’s new export rules may block US access to robotics hardware",
-   "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-   "date": "2026-11-30T22:07:30+00:00",
-   "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg",
-   "source": "Ars Technica IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-11-30T23:05:39.345853+00:00",
-   "topics": []
-  },
-  {
-   "title": "The Organizational AI Gap",
-   "link": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
-   "date": "2026-11-30T22:03:20+00:00",
-   "summary": "Single-player AIs in a multiplayer world",
-   "image": "https://substackcdn.com/image/fetch/$s_!XU5y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F22485fdb-55c4-414b-bacb-6a0819912be8_2400x1260.png",
-   "source": "One Useful Thing (Ethan Mollick)",
-   "category": "ia",
-   "lang": "en",
-   "type": "newsletter",
-   "first_seen": "2026-11-30T23:05:39.345853+00:00",
-   "topics": []
-  },
-  {
-   "title": "La china GAC ha presentado una batería capaz de sobrevivir a la explosión de una granada de mano. Hay vídeo",
-   "link": "https://www.xataka.com/movilidad/china-gac-ha-presentado-bateria-capaz-sobrevivir-a-explosion-granada-mano-hay-video",
-   "date": "2026-11-30T22:00:24+00:00",
-   "summary": "Hay pruebas de seguridad de los coches eléctricos que estamos acostumbrados a ver y otras que difícilmente imaginaríamos fuera de un campo de ensayos. Los fabricantes someten sus baterías a golpes, temperaturas extremas y d istintos tipos de daños físicos para comprobar cómo…",
-   "image": "https://i.blogs.es/098386/gac--1/1024_2000.png",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T23:05:39.345853+00:00",
-   "topics": []
-  },
-  {
-   "title": "El costo de crecer a punta de descuentos y su impacto en la rentabilidad de las marcas",
-   "link": "https://www.merca20.com/el-costo-de-crecer-a-punta-de-descuentos-y-su-impacto-en-la-rentabilidad-de-las-marcas/?utm_source=rss&utm_medium=rss&utm_campaign=el-costo-de-crecer-a-punta-de-descuentos-y-su-impacto-en-la-rentabilidad-de-las-marcas",
-   "date": "2026-11-30T21:26:11+00:00",
-   "summary": "Los descuentos impulsan las ventas, pero también pueden reducir los márgenes, debilitar el valor de marca y acostumbrar al consumidor a comprar solo en promoción.",
-   "image": "https://files.merca20.com/uploads/2026/11/descuentos-bigstock-34252838.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T02:35:44.583142+00:00",
-   "topics": []
-  },
-  {
-   "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-   "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-   "date": "2026-11-30T21:17:40+00:00",
-   "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305721727.jpg?w=1024",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-30T21:52:53.207023+00:00",
-   "topics": []
-  },
-  {
-   "title": "Microsoft y Google llevan años dominando la ofimática. Amazon acaba de presentar sus propias alternativas con una gran apuesta por la IA",
-   "link": "https://www.xataka.com/aplicaciones/microsoft-google-llevan-anos-dominando-ofimatica-amazon-acaba-presentar-sus-propias-alternativas-gran-apuesta-ia",
-   "date": "2026-11-30T21:00:25+00:00",
-   "summary": "En 2006, Google se propuso competir en un terreno en el que Microsoft llevaba mucho tiempo marcando el ritmo: el de la ofimática. Recuerdo que aquella propuesta de trabajar con documentos desde el navegador, sin instalar nada en el ordenador, despertó tanto mi curiosidad como…",
-   "image": "https://i.blogs.es/0f9945/aws-quick-office-featured/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T21:52:53.207023+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Is ChatGPT down right now? OpenAI provides information on the status and meaning of “Unable to load conversation”",
-   "link": "https://www.merca20.com/is-chatgpt-down-right-now-openai-provides-information-on-the-status-and-meaning-of-unable-to-load-conversation/?utm_source=rss&utm_medium=rss&utm_campaign=is-chatgpt-down-right-now-openai-provides-information-on-the-status-and-meaning-of-unable-to-load-conversation",
-   "date": "2026-11-30T20:53:17+00:00",
-   "summary": "Is ChatGPT down right now? OpenAI confirms a partial outage as Google searches for \"Unable to load conversation\" and ChatGPT errors surge",
-   "image": "https://files.merca20.com/uploads/2026/11/OPENAI-GEMINI.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T21:52:53.207023+00:00",
-   "topics": []
-  },
-  {
-   "title": "The College Board says SAT test taker data was breached with help from AI",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-   "date": "2026-11-30T20:32:52+00:00",
-   "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "source": "The Verge IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-11-30T20:45:15.054609+00:00",
-   "topics": []
-  },
-  {
-   "title": "Las ambiciones de Amazon con sus chips de IA la ponen rumbo a competir con Nvidia",
-   "link": "https://www.xataka.com/empresas-y-economia/ambiciones-amazon-sus-chips-ia-ponen-rumbo-a-competir-nvidia",
-   "date": "2026-11-30T20:30:23+00:00",
-   "summary": "Si hay una compañía que ha sabido aprovechar el auge de la inteligencia artificial generativa, esa es Nvidia. La firma de Jensen Huang llegó a alcanzar una capitalización bursátil de cinco billones de dólares y ha consolidado su liderazgo en el mercado de los aceleradores que…",
-   "image": "https://i.blogs.es/5397a9/trainium2chip/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T20:45:15.054609+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "México ante la incertidumbre económica: ¿cómo deben ajustar las marcas sus estrategias de marketing este 2027?",
-   "link": "https://www.merca20.com/mexico-ante-la-incertidumbre-economica-como-deben-ajustar-las-marcas-sus-estrategias-de-marketing-este-2027/?utm_source=rss&utm_medium=rss&utm_campaign=mexico-ante-la-incertidumbre-economica-como-deben-ajustar-las-marcas-sus-estrategias-de-marketing-este-2027",
-   "date": "2026-11-30T20:20:47+00:00",
-   "summary": "Una de las principales oportunidades para las marcas estará en construir propuestas de valor que vayan más allá de los descuentos.",
-   "image": "https://files.merca20.com/uploads/2026/11/incertidumbre-economica-bigstock-44233027.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T02:35:44.583142+00:00",
-   "topics": []
-  },
-  {
-   "title": "Cinépolis lanza menú de Avengers: Doomsday con vaso coleccionable",
-   "link": "https://www.merca20.com/cinepolis-lanza-menu-de-avengers-doomsday-con-vaso-coleccionable/?utm_source=rss&utm_medium=rss&utm_campaign=cinepolis-lanza-menu-de-avengers-doomsday-con-vaso-coleccionable",
-   "date": "2026-11-30T20:15:11+00:00",
-   "summary": "La expectativa por Avengers: Doomsday comienza a trasladarse de la pantalla a los productos promocionales. Cinépolis anunció una experiencia gastronómica inspirada en la próxima película de Marvel Studios, con un paquete que combina alimentos, bebida y un artículo coleccionable…",
-   "image": "https://files.merca20.com/uploads/2026/11/MENU-TEMATICO-AVENGERS-DOOMSDAY-CORTESIA-CINEPOLIS.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T20:45:15.054609+00:00",
-   "topics": []
-  },
-  {
-   "title": "Mientras Sam’s Club vende Rosca Gourmet Member’s Mark de 2 kg en 419 pesos, sus socios comparten opiniones más sinceras tras probarla",
-   "link": "https://www.merca20.com/mientras-sams-club-vende-rosca-gourmet-members-mark-de-2-kg-en-419-pesos-sus-socios-comparten-opiniones-mas-sinceras-tras-probarla/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-sams-club-vende-rosca-gourmet-members-mark-de-2-kg-en-419-pesos-sus-socios-comparten-opiniones-mas-sinceras-tras-probarla",
-   "date": "2026-11-30T20:14:17+00:00",
-   "summary": "Sam’s Club ya vende su Rosca de Reyes Gourmet Member’s Mark de 2 kilos en 419 pesos. Esto opinan los consumidores que ya la probaron.",
-   "image": "https://files.merca20.com/uploads/2026/11/Feliz-Dia-de-Reyes-Sams-Club-ya-vende-rosca-gourmet-de-2-kilos-con-queso-crema-y-La-Lechera-por-419-pesos-hasta-el-2-de-diciembre-.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T20:45:15.054609+00:00",
-   "topics": []
-  },
-  {
-   "title": "Amazon takes another shot at productivity software, this time with AI agents",
-   "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-   "date": "2026-11-30T20:13:36+00:00",
-   "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg",
-   "source": "Ars Technica IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-11-30T20:45:15.054609+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-   "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-   "date": "2026-11-30T20:09:28+00:00",
-   "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/deChabot.jpg?resize=1200,780",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-30T20:45:15.054609+00:00",
    "topics": []
   }
  ]
