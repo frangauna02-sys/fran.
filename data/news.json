@@ -1,16 +1,14 @@
 {
- "updated": "2026-12-04T01:37:28.213137+00:00",
- "sources_ok": 31,
+ "updated": "2026-12-04T03:39:02.268615+00:00",
+ "sources_ok": 32,
  "sources_total": 32,
- "sources_failed": [
-  "Marketing4eCommerce"
- ],
+ "sources_failed": [],
  "count": 900,
  "trends": [
   {
    "term": "google",
-   "count": 60,
-   "growth": 17.1
+   "count": 64,
+   "growth": 18.2
   },
   {
    "term": "navidad",
@@ -100,6 +98,71 @@
  ],
  "items": [
   {
+   "title": "Google’s UK AI Click Tag Is Already Showing Up In Shared Links via @sejournal, @MattGSouthern",
+   "link": "https://www.searchenginejournal.com/google-uk-ai-click-tag-shared-links/600178/",
+   "date": "2026-12-04T02:57:41+00:00",
+   "summary": "A URL parameter marks UK clicks from AI Overviews and AI Mode, but shared links carry it too, so analytics segments need a referrer check.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-uk-ai-click-tag.jpg",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-04T03:39:02.268615+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "Google’s Core Update Saw Blog Traffic Fall As Store Pages Gained via @sejournal, @MattGSouthern",
+   "link": "https://www.searchenginejournal.com/googles-core-update-saw-blog-traffic-fall-as-store-pages-gained/600168/",
+   "date": "2026-12-04T02:24:36+00:00",
+   "summary": "Across one agency's client sites, blog posts lost rankings in the core update's first two weeks while product and category pages gained clicks.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/blog-rankings-core-update.jpg",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-04T03:39:02.268615+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo",
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Google Aggregator & Supplier Features Can Show In AI Mode / AI Overviews",
+   "link": "https://www.seroundtable.com/google-aggregator-supplier-ai-search-42682.html",
+   "date": "2026-12-04T02:13:00+00:00",
+   "summary": "Google updated the aggregator feature and supplier feature help documentation to state that these features can also in the AI Mode and AI Overviews results within Google Search. This follows Google's update to the ecosystem carousel documentation earlier today, which added AI…",
+   "image": "https://images.seroundtable.com/aggregator-google-ai-mode-no598DJR.png",
+   "source": "Search Engine Roundtable",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-04T03:39:02.268615+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "Gemini 4 Neon Now On Google AI Mode For Subscribers",
+   "link": "https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html",
+   "date": "2026-12-04T02:02:00+00:00",
+   "summary": "Google AI Mode in Google Search now offers the latest Gemini model, Gemini 4 Neon, for Google AI Pro & Ultra subscribers. Google announced Gemini 4 Neon a couple of weeks ago and it is now finally in Google AI Mode.",
+   "image": "https://images.seroundtable.com/gemini-4-neon-google-ai-mode-XLvCr1Y8.jpg",
+   "source": "Search Engine Roundtable",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-04T03:39:02.268615+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
    "title": "Zendaya Turns the Dune 3 Red Carpet Into a Marketing Tool, How She Uses Fashion to Promote Her Movies",
    "link": "https://www.merca20.com/zendaya-turns-the-dune-3-red-carpet-into-a-marketing-tool-how-she-uses-fashion-to-promote-her-movies/?utm_source=rss&utm_medium=rss&utm_campaign=zendaya-turns-the-dune-3-red-carpet-into-a-marketing-tool-how-she-uses-fashion-to-promote-her-movies",
    "date": "2026-12-04T00:42:56+00:00",
@@ -122,8 +185,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-04T01:37:28.213137+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T01:37:28.213137+00:00",
    "topics": []
   },
   {
@@ -136,8 +199,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-04T01:37:28.213137+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T01:37:28.213137+00:00",
    "topics": []
   },
   {
@@ -150,8 +213,8 @@
    "category": "ia",
    "lang": "en",
    "type": "newsletter",
-   "first_seen": "2026-12-04T01:37:28.213137+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T01:37:28.213137+00:00",
    "topics": []
   },
   {
@@ -680,8 +743,8 @@
    "category": "ia",
    "lang": "en",
    "type": "newsletter",
-   "first_seen": "2026-12-04T01:37:28.213137+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T01:37:28.213137+00:00",
    "topics": []
   },
   {
@@ -1376,7 +1439,7 @@
    "title": "Sally Beauty teams with Uber for value-focused holiday campaign",
    "link": "https://www.marketingdive.com/news/sally-beauty-teams-with-uber-for-value-focused-holiday-campaign/876209/",
    "date": "2026-12-03T16:00:00+00:00",
-   "summary": "The effort includes co-branded vehicles that will drive the streets of Los Angeles and a promotion code offering $10 off a ride to a Sally Beauty store.",
+   "summary": "The effort includes co-branded vehicles that will drive the streets of Los Angeles and a promotion offering $10 off a ride to one of the retailer’s stores.",
    "image": "https://imgproxy.divecdn.com/0LMW5DkXKccquB-OAHBvhkCOwWXNczFtDEMcx3qxVtc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TYWxseS1CZWF1dHktUGhvdG8uanBn.webp",
    "source": "Marketing Dive",
    "category": "marketing",
@@ -1384,7 +1447,8 @@
    "type": "article",
    "first_seen": "2026-12-03T16:56:57.968747+00:00",
    "topics": [
-    "publicidad"
+    "publicidad",
+    "ecommerce"
    ]
   },
   {
@@ -3718,7 +3782,7 @@
    "title": "Meta announces AI upgrades to Facebook Dating",
    "link": "https://www.socialmediatoday.com/news/meta-announces-ai-upgrades-to-facebook-dating/876235/",
    "date": "2026-12-02T23:52:20+00:00",
-   "summary": "New AI matching, along with Instagram profile integrations, will provide more context for the system to find potential partners.",
+   "summary": "New AI matching, along with Instagram profile integration, will provide more context for the system to find potential partners.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3779,7 +3843,7 @@
    "title": "Facebook expands AI disclosures",
    "link": "https://www.socialmediatoday.com/news/facebook-expands-ai-disclosures/876232/",
    "date": "2026-12-02T22:58:11+00:00",
-   "summary": "Updated rules are meant to limit the reach of unlabeled AI-generated content.",
+   "summary": "The platform is updating its rules to limit the reach of unlabeled artificial intelligence-generated content.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -4261,10 +4325,10 @@
    "topics": []
   },
   {
-   "title": "Instagram ups enforcement of AI content labeling",
+   "title": "Instagram expands enforcement of AI content labels",
    "link": "https://www.socialmediatoday.com/news/instagram-expands-enforcement-of-ai-content-labels/876230/",
    "date": "2026-12-02T19:20:25+00:00",
-   "summary": "The platform is putting more pressure on creators to label their AI-generated images and videos in the app.",
+   "summary": "The platform is putting more onus on creators to label their AI-generated images and videos in the app.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -5362,7 +5426,7 @@
    "title": "Ally’s CMO on women’s sports and marketing that moves at the speed of bots",
    "link": "https://www.marketingdive.com/news/allys-cmo-on-womens-sports-and-marketing-that-moves-at-the-speed-of-bots/875638/",
    "date": "2026-12-02T13:00:00+00:00",
-   "summary": "A recent activation around the NWSL championship shows how the digital-only bank is engaging with customers around women’s sports.",
+   "summary": "A recent activation around the NWSL championship shows hows experiential can drive content for both social and AI-powered channels.",
    "image": "https://imgproxy.divecdn.com/15rbRaL1QHE6FB6gBXMStwrzyxcOYkf05HJKdl_lKBo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yNjExMjBfVE1MX1RNTF9OV1NMQUxMWUhPVVNFXzA0MjFfTE8uanBn.webp",
    "source": "Marketing Dive",
    "category": "marketing",
@@ -12885,63 +12949,6 @@
    "topics": [
     "ecommerce"
    ]
-  },
-  {
-   "title": "KFC sends the Colonel to Arrakis with multichannel ‘Dune’ collaboration",
-   "link": "https://www.marketingdive.com/news/kfc-sends-the-colonel-to-arrakis-with-multichannel-dune-collaboration/875822/",
-   "date": "2026-11-30T14:00:00+00:00",
-   "summary": "The partnership revolves around a new 12th Spice — in addition to the brand’s iconic 11 herbs and spices — that riffs on the film franchise’s central resource.",
-   "image": "https://imgproxy.divecdn.com/Yb4Jt4ajhpUVHKZJAeDNXYau3lOUW5WFWrE9TfTlmHM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdW5lX19QYXJ0X1RocmVlX3hfS0ZDXzEydGhfU3BpY2VfTWVhbF9QYWNrYWdpbmcuanBlZw==.webp",
-   "source": "Marketing Dive",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-11-30T14:45:06.626086+00:00",
-   "topics": []
-  },
-  {
-   "title": "How Danone’s new CMO will integrate media with recommendation-led model",
-   "link": "https://www.marketingdive.com/news/how-danones-new-cmo-will-integrate-media-with-recommendation-led-model/875618/",
-   "date": "2026-11-30T14:00:00+00:00",
-   "summary": "Company veteran Patricia Oliva, appointed to the role in November, explains how the food giant is adapting marketing for the age of creators and LLMs.",
-   "image": "https://imgproxy.divecdn.com/Qn0pmQu0TObpbtAs9rRy_pag_3rRmGr0mGOxXsuWcsk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Qcm9kdWN0aW9uX3NpdGVfRGFub25lX1JvdHNlbGFhcl8tX091dHNpZGVfMi5qcGc=.webp",
-   "source": "Marketing Dive",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-11-30T14:45:06.626086+00:00",
-   "topics": [
-    "redes",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Less than half of programmatic ad spend reaches quality media: report",
-   "link": "https://www.marketingdive.com/news/less-than-half-of-programmatic-ad-spend-reaches-quality-media-report/875694/",
-   "date": "2026-11-30T14:00:00+00:00",
-   "summary": "Nearly a quarter of programmatic CTV spending went to nonmeasurable inventory in Q3, up from 16.9% in the prior quarter, the ANA found.",
-   "image": "https://imgproxy.divecdn.com/5l9-zJ_wFpTj_wfV2Raz6_xrgJajMGsAiNFpXqeweFk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9UVmNvdWNoLmpwZw==.webp",
-   "source": "Marketing Dive",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-11-30T14:45:06.626086+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Sismo de 6.8 sacude México hoy lunes 30 de noviembre, ¿cuál es el mejor lugar para resguardarse?",
-   "link": "https://www.merca20.com/sismo-de-6-8-sacude-mexico-hoy-lunes-30-de-noviembre-cual-es-el-mejor-lugar-para-resguardarse/?utm_source=rss&utm_medium=rss&utm_campaign=sismo-de-6-8-sacude-mexico-hoy-lunes-30-de-noviembre-cual-es-el-mejor-lugar-para-resguardarse",
-   "date": "2026-11-30T13:55:00+00:00",
-   "summary": "¿Dónde resguardarte durante un sismo? Protección Civil explica cómo identificar una zona de menor riesgo en un edificio y qué hacer si estás en la calle.",
-   "image": "https://files.merca20.com/uploads/2026/09/Cual-es-el-mejor-lugar-para-resguardarse-durante-un-sismo-esto-recomienda-Proteccion-Civil-en-Mexico-.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T14:45:06.626086+00:00",
-   "topics": []
   }
  ]
 }
