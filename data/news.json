@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:05:47.708090+00:00",
+ "updated": "2026-12-04T11:28:54.048721+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,18 +7,13 @@
  "trends": [
   {
    "term": "google",
-   "count": 63,
-   "growth": 17.9
-  },
-  {
-   "term": "líderes",
-   "count": 28,
-   "growth": 29.0
+   "count": 62,
+   "growth": 15.8
   },
   {
    "term": "navidad",
    "count": 27,
-   "growth": 8.9
+   "growth": 10.3
   },
   {
    "term": "marketing",
@@ -41,14 +36,14 @@
    "growth": 15.0
   },
   {
-   "term": "marcas",
-   "count": 17,
-   "growth": 4.5
+   "term": "black friday",
+   "count": 14,
+   "growth": 10.5
   },
   {
-   "term": "black friday",
-   "count": 13,
-   "growth": 6.1
+   "term": "marcas",
+   "count": 17,
+   "growth": 5.0
   },
   {
    "term": "está",
@@ -56,19 +51,24 @@
    "growth": 7.4
   },
   {
-   "term": "españa",
+   "term": "apple",
    "count": 16,
-   "growth": 6.3
+   "growth": 9.2
+  },
+  {
+   "term": "españa",
+   "count": 15,
+   "growth": 5.1
+  },
+  {
+   "term": "spotify",
+   "count": 14,
+   "growth": 6.6
   },
   {
    "term": "china",
    "count": 14,
    "growth": 4.8
-  },
-  {
-   "term": "apple",
-   "count": 14,
-   "growth": 6.6
   },
   {
    "term": "wrapped",
@@ -81,11 +81,6 @@
    "growth": 11.0
   },
   {
-   "term": "spotify",
-   "count": 13,
-   "growth": 6.1
-  },
-  {
    "term": "amazon",
    "count": 13,
    "growth": 5.2
@@ -94,9 +89,241 @@
    "term": "holiday",
    "count": 12,
    "growth": 13.0
+  },
+  {
+   "term": "euros",
+   "count": 12,
+   "growth": 5.7
   }
  ],
  "items": [
+  {
+   "title": "Falabella lleva a Chayanne y al Grinch al Metro de Chile con 10 mil tarjetas coleccionables",
+   "link": "https://www.merca20.com/falabella-chayanne-grinch-tarjetas-coleccionables-metro-chile/?utm_source=rss&utm_medium=rss&utm_campaign=falabella-chayanne-grinch-tarjetas-coleccionables-metro-chile",
+   "date": "2026-12-04T11:26:17+00:00",
+   "summary": "Falabella convierte las tarjetas del transporte público de Santiago de Chile en piezas coleccionables protagonizadas por Chayanne y el Grinch.",
+   "image": "https://files.merca20.com/uploads/2026/10/Grinch_x_Lush_collection.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T11:28:54.048721+00:00",
+   "topics": []
+  },
+  {
+   "title": "Madrid acaba de hacer el negocio del año con una vivienda pública: vende una casa de 90m2 por un 51% más de lo tasado",
+   "link": "https://www.xataka.com/magnet/madrid-acaba-hacer-negocio-ano-vivienda-publica-vende-casa-90m2-51-tasado",
+   "date": "2026-12-04T11:01:25+00:00",
+   "summary": "Te propongo un juego antes de meternos en materia: abre Google Maps, busca la calle de la Atalaya nº20 de Chamartín (Madrid) y echa un ojo a la casa que aparecerá en pantalla. Pequeña. Discreta. El tejado no pasa por su mejor momento, la parte baja de la fachada está ennegrecida…",
+   "image": "https://i.blogs.es/58d8e3/madrid/1024_2000.png",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T11:28:54.048721+00:00",
+   "topics": []
+  },
+  {
+   "title": "MediaMarkt liquida el accesorio más top de PlayStation para disfrutar de tus videojuegos favoritos en (casi) cualquier lugar",
+   "link": "https://www.xataka.com/seleccion/mediamarkt-liquida-accesorio-top-playstation-para-disfrutar-tus-videojuegos-favoritos-casi-cualquier-lugar",
+   "date": "2026-12-04T11:00:23+00:00",
+   "summary": "Ha pasado bastante tiempo desde que se lanzó la PlayStation Portal y hoy en día podemos decir que es un accesorio mucho más completo de lo que era al principio. Desde entonces, hemos encontrado este accesorio de oferta a cuentagotas, y si no llegamos a aprovechar el descuento…",
+   "image": "https://i.blogs.es/534717/playstation-portal/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T11:28:54.048721+00:00",
+   "topics": []
+  },
+  {
+   "title": "AI Kids Toys Are Close to Extinction This Christmas",
+   "link": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+   "date": "2026-12-04T11:00:00+00:00",
+   "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
+   "image": "https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/master/pass/GettyImages-2244624735.jpg",
+   "source": "Wired IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-04T11:28:54.048721+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Un robot de Mitsubishi resuelve el cubo de Rubik en 0,081 segundos y pulveriza el récord mundial",
+   "link": "https://www.xataka.com/magnet/robot-mitsubishi-resuelve-cubo-rubik-0-081-segundos-pulveriza-record-mundial",
+   "date": "2026-12-04T11:00:00+00:00",
+   "summary": "Resolver un cubo de Rubik es una tarea que puede llevar horas, días o incluso años para alguien poco experimentado. Para los ingenieros de Mitsubishi Electric, sin embargo, el problema se mide ya en milésimas de segundo. La compañía japonesa acaba de recuperar el récord mundial…",
+   "image": "https://i.blogs.es/8df6ab/1201_fa2/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T11:28:54.048721+00:00",
+   "topics": []
+  },
+  {
+   "title": "Cinco muertos y un incendio en el gran centro ruso de armas nucleares: esto es lo que sabemos, lo que intuimos y lo que no podemos saber",
+   "link": "https://www.xataka.com/investigacion/cinco-muertos-incendio-gran-centro-ruso-armas-nucleares-esto-que-sabemos-que-intuimos-que-no-podemos-saber",
+   "date": "2026-12-04T10:52:10+00:00",
+   "summary": "A las 9:01 de la mañana (hora de Moscú) del viernes 4 de diciembre, una de las dos instituciones que diseñan y mantienen las armas nucleares de Rusia publicó un escueto comunicado en VK. Decía que la tarde anterior, durante unos \"trabajos planificados\", se había producido una…",
+   "image": "https://i.blogs.es/5167f9/34750825260_f6af9437ee_k/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T11:28:54.048721+00:00",
+   "topics": []
+  },
+  {
+   "title": "Isaac Asimov sobre la educación: “Recibí las bases de mi educación en la escuela, pero eso no fue suficiente. Mi verdadera educación salió de la biblioteca pública”",
+   "link": "https://www.merca20.com/isaac-asimov-sobre-la-educacion-recibi-las-bases-de-mi-educacion-en-la-escuela-pero-eso-no-fue-suficiente-mi-verdadera-educacion-salio-de-la-biblioteca-publica/?utm_source=rss&utm_medium=rss&utm_campaign=isaac-asimov-sobre-la-educacion-recibi-las-bases-de-mi-educacion-en-la-escuela-pero-eso-no-fue-suficiente-mi-verdadera-educacion-salio-de-la-biblioteca-publica",
+   "date": "2026-12-04T10:43:37+00:00",
+   "summary": "Isaac Asimov plantea que uno de los principales objetivos de la educación debería ser proporcionar las herramientas necesarias para que las personas continúen aprendiendo por iniciativa propia",
+   "image": "https://files.merca20.com/uploads/2026/11/isaac-asimov-by-gemini.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T11:28:54.048721+00:00",
+   "topics": []
+  },
+  {
+   "title": "La psicología dice que el famoso “miedo al cambio” tiene truco: a veces no es pánico a lo nuevo, sino comprobar que no compensa",
+   "link": "https://www.xataka.com/medicina-y-salud/psicologia-dice-que-famoso-miedo-al-cambio-tiene-truco-a-veces-no-panico-a-nuevo-sino-comprobar-que-no-compensa",
+   "date": "2026-12-04T10:40:40+00:00",
+   "summary": "Cada vez que aparece en el mercado un producto que se presenta como \"revolucionario\" y al que nadie le hace caso, aparece una frase bastante clásica: \"La gente se resiste al cambio\". Y es que en la actualidad se asume que los humanos somos criaturas conservadoras por naturaleza…",
+   "image": "https://i.blogs.es/eed15a/skeptical-person-new-technology./1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T11:28:54.048721+00:00",
+   "topics": []
+  },
+  {
+   "title": "Qatar Airways explora nuevas formas de conectar con los viajeros en su primer anime original",
+   "link": "https://www.reasonwhy.es/actualidad/qatar-airways-nuevas-formas-conectar-primer-anime-original",
+   "date": "2026-12-04T10:40:00+00:00",
+   "summary": "La aerolínea trasciende la publicidad tradicional con una apuesta por el entretenimiento y la cultura digital.",
+   "image": "https://www.reasonwhy.es/media/library/qatar-airways-anime.jpg",
+   "source": "Reason Why",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T11:28:54.048721+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Detenidos Alcasec y Anas Andaloussi, colaborador de ‘El Hormiguero’, en una operación de la Policía Nacional, según El Mundo",
+   "link": "https://www.xataka.com/seguridad/detenidos-alcasec-anas-andaloussi-colaborador-hormiguero-operacion-policia-nacional-mundo",
+   "date": "2026-12-04T10:39:57+00:00",
+   "summary": "La tecnología ha llevado a José Luis Huertas y a Anas Andaloussi por caminos muy diferentes. Al primero, conocido como Alcasec, lo hemos visto protagonizar algunos de los casos de delitos informáticos que han llegado a la Audiencia Nacional en los últimos años. El segundo ha…",
+   "image": "https://i.blogs.es/caa403/anas-andaloussi-/1024_2000.png",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T11:28:54.048721+00:00",
+   "topics": []
+  },
+  {
+   "title": "Una red de control aéreo, un aviso a navegantes y unas restricciones de la FAA: todo apunta a una fecha para el vuelo 16 de Starship",
+   "link": "https://www.xataka.com/espacio/red-control-aereo-aviso-a-navegantes-unas-restricciones-faa-todo-apunta-a-fecha-para-vuelo-16-starship",
+   "date": "2026-12-04T10:37:45+00:00",
+   "summary": "Desde que SpaceX completó el vuelo 15 de Starship con éxito parcial, la siguiente pregunta está clara: ¿para cuándo el 16? De momento, la compañía de Elon Musk no ha hecho ninguna declaración al respecto, por lo que todas las fechas que se han planteado son especulativas. Sin…",
+   "image": "https://i.blogs.es/59c1ae/starship-v15/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T11:28:54.048721+00:00",
+   "topics": []
+  },
+  {
+   "title": "Iris Murdoch sobre la educación: “No somos felices por ser libres, ni por tener educación. Pero la educación puede ser el medio que nos permite descubrir que somos felices”",
+   "link": "https://www.merca20.com/iris-murdoch-sobre-la-educacion-no-somos-felices-por-ser-libres-ni-por-tener-educacion-pero-la-educacion-puede-ser-el-medio-que-nos-permite-descubrir-que-somos-felices/?utm_source=rss&utm_medium=rss&utm_campaign=iris-murdoch-sobre-la-educacion-no-somos-felices-por-ser-libres-ni-por-tener-educacion-pero-la-educacion-puede-ser-el-medio-que-nos-permite-descubrir-que-somos-felices",
+   "date": "2026-12-04T10:31:43+00:00",
+   "summary": "Para Iris Murdoch, la educación no representa una garantía de felicidad, pero puede proporcionar herramientas intelectuales que permitan comprender mejor la realidad y descubrir nuevas formas de disfrutar la vida",
+   "image": "https://files.merca20.com/uploads/2026/11/IRIS-MURDOCH-gemini.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T11:28:54.048721+00:00",
+   "topics": []
+  },
+  {
+   "title": "Chrome da solo tres meses para retirar una pieza de los certificados HTTPS tras la alerta de la NSA. Qué cambia y a quién afecta",
+   "link": "https://www.xataka.com/aplicaciones/chrome-da-solo-tres-meses-para-retirar-pieza-certificados-https-alerta-nsa-que-cambia-a-quien-afecta",
+   "date": "2026-12-04T10:31:00+00:00",
+   "summary": "Cuando entramos en el banco, hacemos una compra online o leemos el correo, damos por hecho que la conexión entre nuestro navegador y la web es privada. Detrás del protocolo HTTPS hay una maquinaria invisible de firmas matemáticas que garantizan dos cosas: que la página es quien…",
+   "image": "https://i.blogs.es/c0afe8/chrome-encriptado-/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T11:28:54.048721+00:00",
+   "topics": []
+  },
+  {
+   "title": "Cazando Gangas tras el Black Friday con ofertas en móviles de 1 TB, ordenadores Apple, videojuegos y más",
+   "link": "https://www.xataka.com/seleccion/cazando-gangas-black-friday-ofertas-moviles-1-tb-ordenadores-apple-videojuegos",
+   "date": "2026-12-04T10:30:21+00:00",
+   "summary": "El Black Friday ha finalizado, hemos tenido un Cyber Monday y muy pronto llegará la Navidad. Por esta razón, todavía podemos encontrar muchas ofertas en tecnología y entretenimiento. Aprovechando la entrada del mes de diciembre, vamos a repasar cuáles son las mejores ofertas que…",
+   "image": "https://i.blogs.es/8521ed/cazando-gangas/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T11:28:54.048721+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+   "link": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+   "date": "2026-12-04T10:30:00+00:00",
+   "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
+   "image": "https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/master/pass/112326-AI%20Math%20Error.jpg",
+   "source": "Wired IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-04T11:28:54.048721+00:00",
+   "topics": []
+  },
+  {
+   "title": "Oscar Wilde sobre la inteligencia: “En esta estúpida y tediosa época, lo más excéntrico que uno puede hacer es tener cerebro”",
+   "link": "https://www.merca20.com/oscar-wilde-sobre-la-inteligencia-en-esta-estupida-y-tediosa-epoca-lo-mas-excentrico-que-uno-puede-hacer-es-tener-cerebro/?utm_source=rss&utm_medium=rss&utm_campaign=oscar-wilde-sobre-la-inteligencia-en-esta-estupida-y-tediosa-epoca-lo-mas-excentrico-que-uno-puede-hacer-es-tener-cerebro",
+   "date": "2026-12-04T10:21:59+00:00",
+   "summary": "Mediante la ironía, Oscar Wilde plantea que ejercer la inteligencia y atreverse a pensar de manera diferente puede convertirse en una forma de rebeldía frente a una sociedad que privilegia las apariencias y la aceptación colectiva.",
+   "image": "https://files.merca20.com/uploads/2026/09/OSCAR-WILDE-FOTO-GEMINI-IA.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T11:28:54.048721+00:00",
+   "topics": []
+  },
+  {
+   "title": "Diógenes sobre la riqueza: “Si eres rico, come cuando quieras; si eres pobre, come cuando puedas”",
+   "link": "https://www.merca20.com/diogenes-sobre-la-riqueza-si-eres-rico-come-cuando-quieras-si-eres-pobre-come-cuando-puedas/?utm_source=rss&utm_medium=rss&utm_campaign=diogenes-sobre-la-riqueza-si-eres-rico-come-cuando-quieras-si-eres-pobre-come-cuando-puedas",
+   "date": "2026-12-04T10:11:49+00:00",
+   "summary": "La reflexión de Diógenes pone de manifiesto que una de las principales ventajas de la riqueza es la posibilidad de elegir.",
+   "image": "https://files.merca20.com/uploads/2026/11/diogenes-gemini.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T11:28:54.048721+00:00",
+   "topics": []
+  },
   {
    "title": "Charlotte Mason, pedagoga británica: “Nuestra necesidad más urgente no es tanto un mejor método de educación como una concepción adecuada de los niños, sencillamente como seres humanos”",
    "link": "https://www.merca20.com/charlotte-mason-pedagoga-britanica-nuestra-necesidad-mas-urgente-no-es-tanto-un-mejor-metodo-de-educacion-como-una-concepcion-adecuada-de-los-ninos-sencillamente-como-seres-humanos/?utm_source=rss&utm_medium=rss&utm_campaign=charlotte-mason-pedagoga-britanica-nuestra-necesidad-mas-urgente-no-es-tanto-un-mejor-metodo-de-educacion-como-una-concepcion-adecuada-de-los-ninos-sencillamente-como-seres-humanos",
@@ -139,6 +366,19 @@
    "topics": [
     "publicidad"
    ]
+  },
+  {
+   "title": "AI discoveries trigger Big Tech’s encryption alarm",
+   "link": "https://therundownai.beehiiv.com/p/ai-discoveries-trigger-big-tech-encryption-alarm",
+   "date": "2026-12-04T10:00:00+00:00",
+   "summary": "PLUS: Turn survey comments into a chart with AI",
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/7e62374e-3dea-4ad8-839f-9fb81e20895b/Post-Quantum_Cryptography__A_Global_Tech_Alert.png",
+   "source": "The Rundown AI",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-04T11:28:54.048721+00:00",
+   "topics": []
   },
   {
    "title": "Mientras Walmart esconde los regalos de Navidad más deseados, Movistar muestra qué sucede con aquellos que nadie quiere recibir",
@@ -191,8 +431,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-04T10:05:47.708090+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T10:05:47.708090+00:00",
    "topics": [
     "seo"
    ]
@@ -207,8 +447,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-04T10:05:47.708090+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T10:05:47.708090+00:00",
    "topics": []
   },
   {
@@ -234,8 +474,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-04T10:05:47.708090+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T10:05:47.708090+00:00",
    "topics": []
   },
   {
@@ -279,8 +519,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-04T10:05:47.708090+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T10:05:47.708090+00:00",
    "topics": []
   },
   {
@@ -369,19 +609,6 @@
    "topics": []
   },
   {
-   "title": "Da igual el plan de fútbol que pagues en DAZN, esta jornada de LaLiga se emite al completo en Movistar Plus",
-   "link": "https://www.xataka.com/internet-y-television/da-igual-plan-futbol-que-pagues-dazn-esta-jornada-laliga-se-emite-al-completo-movistar-plus",
-   "date": "2026-12-04T07:30:24+00:00",
-   "summary": "Contrariamente a lo que mucha gente piensa, cuando se subastaron los derechos de LaLiga hasta 2027, el reparto de partidos de LaLiga entre Movistar Plus y DAZN no fue al 50%. Cada plataforma ofrece la mitad de los encuentros en 35 de las 38 jornadas de cada temporada, pero las…",
-   "image": "https://i.blogs.es/3f7f79/jornada-4-movistar-plus-03/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T08:30:54.930429+00:00",
-   "topics": []
-  },
-  {
    "title": "Sears convirtió el cierre del Buen Fin 2026 en una experiencia con Matisse",
    "link": "https://www.merca20.com/sears-convirtio-el-cierre-del-buen-fin-2026-en-una-experiencia-con-matisse/?utm_source=rss&utm_medium=rss&utm_campaign=sears-convirtio-el-cierre-del-buen-fin-2026-en-una-experiencia-con-matisse",
    "date": "2026-12-04T07:30:04+00:00",
@@ -389,6 +616,19 @@
    "image": "https://files.merca20.com/uploads/2026/12/sears-convirtio-el-cierre-del-buen-fin-2026-en-una-experiencia-con-matisse-ipm7a7607a80bcc42c09bba7e9188a7fd48.jpg",
    "source": "Merca2.0",
    "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T08:30:54.930429+00:00",
+   "topics": []
+  },
+  {
+   "title": "Si tienes DAZN, malas noticias: Movistar Plus emitirá esta jornada de LaLiga al completo",
+   "link": "https://www.xataka.com/internet-y-television/da-igual-plan-futbol-que-pagues-dazn-esta-jornada-laliga-se-emite-al-completo-movistar-plus",
+   "date": "2026-12-04T07:30:00+00:00",
+   "summary": "Contrariamente a lo que mucha gente piensa, cuando se subastaron los derechos de LaLiga hasta 2027, el reparto de partidos de LaLiga entre Movistar Plus y DAZN no fue al 50%. Cada plataforma ofrece la mitad de los encuentros en 35 de las 38 jornadas de cada temporada, pero las…",
+   "image": "https://i.blogs.es/3f7f79/jornada-4-movistar-plus-03/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-04T08:30:54.930429+00:00",
@@ -459,6 +699,22 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-04T08:30:54.930429+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Ads of the Week: 7 Campaigns That Caught Our Eye, From Spotify to Apple",
+   "link": "https://www.adweek.com/creativity/ads-of-the-week-7-campaigns-that-caught-our-eye-from-spotify-to-apple/",
+   "date": "2026-12-04T06:00:00+00:00",
+   "summary": "Spotify, Uber Eats, Apple, Macy’s, and more are behind the week’s most notable ads.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/AdsofWeekDec4.png?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-04T11:28:54.048721+00:00",
+   "og_tried": true,
    "topics": [
     "publicidad"
    ]
@@ -1694,7 +1950,7 @@
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Here are Google’s latest AI updates from November 2026",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12647,7 +12903,7 @@
    "date": "2026-11-30T17:00:00+00:00",
    "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12697,273 +12953,6 @@
    "lang": "en",
    "type": "article",
    "og_tried": true,
-   "first_seen": "2026-11-30T17:05:25.692666+00:00",
-   "topics": []
-  },
-  {
-   "title": "Here’s what you need to know about AI’s potential threat to encryption",
-   "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-   "date": "2026-11-30T16:40:30+00:00",
-   "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes…",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/encryption.jpg?resize=1200,600",
-   "source": "MIT Technology Review",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-30T17:05:25.692666+00:00",
-   "topics": []
-  },
-  {
-   "title": "Monday, Nov. 23 Daily Cable News Ratings: CNN Takes Primetime Demo",
-   "link": "https://www.adweek.com/tvnewser/monday-nov-23-daily-cable-news-ratings/",
-   "date": "2026-11-30T16:26:57+00:00",
-   "summary": "Fox News remained the No. 1 network in total viewers.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/09/Overnight-Ratings-Mon-e1791240687917.jpg?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-30T21:52:53.207023+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "En Japón hay un tren amarillo que circula cada diez días y nunca lleva pasajeros: es el encargado de que su sistema ferroviario funcione",
-   "link": "https://www.xataka.com/movilidad/japon-hay-tren-amarillo-que-circula-cada-diez-dias-nunca-lleva-pasajeros-encargado-que-su-sistema-ferroviario-funcione",
-   "date": "2026-11-30T16:22:59+00:00",
-   "summary": "Entre los trenes en circulación más rápidos de Japón, los llamados Shinkansen, hay una línea caracterizada por su color amarillo que se desplaza por el corredor de alta velocidad más transitado del país sin pasajeros a bordo. Eso sí, no le queda mucho, pues ya tiene los días…",
-   "image": "https://i.blogs.es/dbf528/type923-t4/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T17:05:25.692666+00:00",
-   "topics": []
-  },
-  {
-   "title": "KitKat amplía su portafolio con una bebida lista para tomar inspirada en su chocolate",
-   "link": "https://www.merca20.com/kitkat-amplia-su-portafolio-con-una-bebida-lista-para-tomar-inspirada-en-su-chocolate/?utm_source=rss&utm_medium=rss&utm_campaign=kitkat-amplia-su-portafolio-con-una-bebida-lista-para-tomar-inspirada-en-su-chocolate",
-   "date": "2026-11-30T16:20:54+00:00",
-   "summary": "La propuesta conserva el logotipo y el característico color rojo de KitKat, elementos que facilitan su reconocimiento en el punto de venta.",
-   "image": "https://files.merca20.com/uploads/2026/11/KitKat-bigstock-158653598.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T17:05:25.692666+00:00",
-   "topics": []
-  },
-  {
-   "title": "Adidas lanza los Adizero EVO SL 2, los tenis para correr con los que la marca alemana quiere romper más récords mundiales",
-   "link": "https://www.merca20.com/adidas-lanza-los-adizero-evo-sl-2-los-tenis-para-correr-con-los-que-la-marca-alemana-quiere-romper-mas-records-mundiales/?utm_source=rss&utm_medium=rss&utm_campaign=adidas-lanza-los-adizero-evo-sl-2-los-tenis-para-correr-con-los-que-la-marca-alemana-quiere-romper-mas-records-mundiales",
-   "date": "2026-11-30T16:20:53+00:00",
-   "summary": "Una de las principales novedades de los tenis Adidas Adizero EVO SL 2 es la incorporación de la tecnología Dynamic Density,",
-   "image": "https://files.merca20.com/uploads/2026/11/ADIDAS-Adizero-EVO-SL-2-CORTESIA-4.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T18:26:57.694316+00:00",
-   "topics": []
-  },
-  {
-   "title": "MUBI lanza promoción de Black Friday 2026: fechas, requisitos y películas que puedes ver",
-   "link": "https://www.merca20.com/mubi-lanza-promocion-de-black-friday-2026-fechas-requisitos-y-peliculas-que-puedes-ver/?utm_source=rss&utm_medium=rss&utm_campaign=mubi-lanza-promocion-de-black-friday-2026-fechas-requisitos-y-peliculas-que-puedes-ver",
-   "date": "2026-11-30T16:17:21+00:00",
-   "summary": "MUBI activó una promoción para disfrutar todo su catálogo de películas, documentales y series durante un año a cambio de un precio especial.",
-   "image": "https://files.merca20.com/uploads/2026/10/bigstock-Empty-Movie-Theatre-Cinema-Ha-318290341.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T17:05:25.692666+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Elon Musk planea construir el edificio más grande del mundo: así será Terafab y busca competir con Nvidia",
-   "link": "https://www.merca20.com/elon-musk-planea-construir-el-edificio-mas-grande-del-mundo-asi-sera-terafab-y-busca-competir-con-nvidia/?utm_source=rss&utm_medium=rss&utm_campaign=elon-musk-planea-construir-el-edificio-mas-grande-del-mundo-asi-sera-terafab-y-busca-competir-con-nvidia",
-   "date": "2026-11-30T16:17:08+00:00",
-   "summary": "Elon Musk planea construir una fábrica gigante en Texas que será utilizada para almacenar semiconductores con IA para Tesla y SpaceX.",
-   "image": "https://files.merca20.com/uploads/2026/09/bigstock-June-Famous-Founder-245987011.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T17:05:25.692666+00:00",
-   "topics": []
-  },
-  {
-   "title": "¿Dónde ver Avengers: Doomsday en Infinity Vision en México? Lista con las salas de Cinépolis y Cinemex que tendrán funciones especiales",
-   "link": "https://www.merca20.com/donde-ver-avengers-doomsday-en-infinity-vision-en-mexico-lista-con-las-salas-de-cinepolis-y-cinemex-que-tendran-funciones-especiales/?utm_source=rss&utm_medium=rss&utm_campaign=donde-ver-avengers-doomsday-en-infinity-vision-en-mexico-lista-con-las-salas-de-cinepolis-y-cinemex-que-tendran-funciones-especiales",
-   "date": "2026-11-30T16:17:00+00:00",
-   "summary": "La tecnología Infinity Vision de Marvel es necesaria para ver Avengers: Doomsday en su máxima calidad de audio y video en cines.",
-   "image": "https://files.merca20.com/uploads/2026/04/bigstock-Moscow-Russia-March-240917248-scaled.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T17:05:25.692666+00:00",
-   "topics": []
-  },
-  {
-   "title": "DAZN deja a mitad de precio por primera vez en la historia su Plan Fútbol: podrás ver el Barcelona-Atlético de Madrid y más partidos",
-   "link": "https://www.xataka.com/seleccion/dazn-deja-a-mitad-precio-primera-vez-historia-su-plan-futbol-podras-ver-barcelona-atletico-madrid-partidos",
-   "date": "2026-11-30T16:16:20+00:00",
-   "summary": "Sabemos que el Black Friday ya pasó, pero hoy es el Cyber Monday. Tenemos una última ventana para aprovechar varios descuentos o promociones, incluyendo algunas plataformas de streaming. Una de las más destacadas que sigue disponible la tiene DAZN, que ha rebajado por primera…",
-   "image": "https://i.blogs.es/bfc357/dazn-black-friday/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T17:05:25.692666+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-   "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-   "date": "2026-11-30T16:15:45+00:00",
-   "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2303769281.jpg?resize=1200,800",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-11-30T17:05:25.692666+00:00",
-   "topics": []
-  },
-  {
-   "title": "Steps supera a KPop Demon Hunters durante su estreno en Netflix: ¿será nominada a los Premios Óscar 2027?",
-   "link": "https://www.merca20.com/steps-supera-a-kpop-demon-hunters-durante-su-estreno-en-netflix-sera-nominada-a-los-premios-oscar-2027/?utm_source=rss&utm_medium=rss&utm_campaign=steps-supera-a-kpop-demon-hunters-durante-su-estreno-en-netflix-sera-nominada-a-los-premios-oscar-2027",
-   "date": "2026-11-30T16:14:49+00:00",
-   "summary": "Steps superó por más de dos millones el total de visualizaciones que logró KPop Demon Hunters durante su primera semana en Netflix.",
-   "image": "https://files.merca20.com/uploads/2026/09/bigstock-Sankt-petersburg-Russia-Febr-227801113.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T17:05:25.692666+00:00",
-   "topics": []
-  },
-  {
-   "title": "WhatsApp busca competir con Holafly: anuncia el lanzamiento de su propia eSIM para viajeros",
-   "link": "https://www.merca20.com/whatsapp-busca-competir-con-holafly-anuncia-el-lanzamiento-de-su-propia-esim-para-viajeros/?utm_source=rss&utm_medium=rss&utm_campaign=whatsapp-busca-competir-con-holafly-anuncia-el-lanzamiento-de-su-propia-esim-para-viajeros",
-   "date": "2026-11-30T16:14:39+00:00",
-   "summary": "WhatsApp anunció el lanzamiento de Travel eSIM para convertirse en una alternativa para gestionar la conectividad móvil durante los viajes.",
-   "image": "https://files.merca20.com/uploads/2025/10/bigstock-223521637.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T17:05:25.692666+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Paramount+ lanza promoción por el Black Friday 2026: ofrece hasta 75% de descuento en la suscripción mensual",
-   "link": "https://www.merca20.com/paramount-lanza-promocion-por-el-black-friday-2026-ofrece-hasta-75-de-descuento-en-la-suscripcion-mensual/?utm_source=rss&utm_medium=rss&utm_campaign=paramount-lanza-promocion-por-el-black-friday-2026-ofrece-hasta-75-de-descuento-en-la-suscripcion-mensual",
-   "date": "2026-11-30T16:14:30+00:00",
-   "summary": "Paramount+ anunció una de las mayores promociones del Black Friday 2026 para disfrutar de producciones como Yellowstone, Tulsa King y South Park.",
-   "image": "https://files.merca20.com/uploads/2025/12/bigstock-Man-Watching-Tv-Or-Streaming-M-226408240.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T17:05:25.692666+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Samay Raina supera a MrBeast: es la primera persona del mundo en conseguir un millón de miembros de pago en YouTube",
-   "link": "https://www.merca20.com/samay-raina-supera-a-mrbeast-es-la-primera-persona-del-mundo-en-conseguir-un-millon-de-miembros-de-pago-en-youtube/?utm_source=rss&utm_medium=rss&utm_campaign=samay-raina-supera-a-mrbeast-es-la-primera-persona-del-mundo-en-conseguir-un-millon-de-miembros-de-pago-en-youtube",
-   "date": "2026-11-30T16:14:19+00:00",
-   "summary": "Samay Raina se convirtió en el primer creador de contenido con más de un millón de miembros de pago dentro de YouTube.",
-   "image": "https://files.merca20.com/uploads/2026/10/bigstock-220456099.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T17:05:25.692666+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Dunesday: ¿el nuevo Barbenheimer que podría conquistar las salas de cine en 2026?",
-   "link": "https://www.merca20.com/dunesday-el-nuevo-barbenheimer-que-podria-conquistar-las-salas-de-cine-en-2026/?utm_source=rss&utm_medium=rss&utm_campaign=dunesday-el-nuevo-barbenheimer-que-podria-conquistar-las-salas-de-cine-en-2026",
-   "date": "2026-11-30T16:14:09+00:00",
-   "summary": "El fenómeno Dunesday fue acuñado porque las películas Avengers: Doomsday y Dune: Part Three se estrenan en cines el mismo día.",
-   "image": "https://files.merca20.com/uploads/2026/10/bigstock-Empty-Movie-Theatre-Cinema-Ha-318290341.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T17:05:25.692666+00:00",
-   "topics": []
-  },
-  {
-   "title": "De Nike a Visa: así han conquistado las marcas el negocio de la publicidad dentro de los videojuegos",
-   "link": "https://www.merca20.com/de-nike-a-visa-asi-han-conquistado-las-marcas-el-negocio-de-la-publicidad-dentro-de-los-videojuegos/?utm_source=rss&utm_medium=rss&utm_campaign=de-nike-a-visa-asi-han-conquistado-las-marcas-el-negocio-de-la-publicidad-dentro-de-los-videojuegos",
-   "date": "2026-11-30T16:14:00+00:00",
-   "summary": "La publicidad siempre se transforma y como parte de su constante evolución ha encontrado en los videojuegos a un nuevo aliado.",
-   "image": "https://files.merca20.com/uploads/2025/08/bigstock-Vilnius-Lithuania-March-287113141.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T17:05:25.692666+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "De The Rolling Stones a Daft Punk: la música que protagoniza los comerciales de navidad en 2026",
-   "link": "https://www.merca20.com/de-the-rolling-stones-a-daft-punk-la-musica-que-protagoniza-los-comerciales-de-navidad-en-2026/?utm_source=rss&utm_medium=rss&utm_campaign=de-the-rolling-stones-a-daft-punk-la-musica-que-protagoniza-los-comerciales-de-navidad-en-2026",
-   "date": "2026-11-30T16:13:51+00:00",
-   "summary": "Los comerciales de navidad ayudan a las marcas a posicionar sus productos y para lograr mejores resultados pueden recurrir a la música.",
-   "image": "https://files.merca20.com/uploads/2026/11/Merry-Christmas-Foto-de-bigstock-442265957.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T17:05:25.692666+00:00",
-   "topics": []
-  },
-  {
-   "title": "TikTok Shop, Facebook e Instagram: cuando las redes sociales se convierten en aliadas del e-commerce",
-   "link": "https://www.merca20.com/tiktok-shop-facebook-e-instagram-cuando-las-redes-sociales-se-convierten-en-aliadas-del-e-commerce/?utm_source=rss&utm_medium=rss&utm_campaign=tiktok-shop-facebook-e-instagram-cuando-las-redes-sociales-se-convierten-en-aliadas-del-e-commerce",
-   "date": "2026-11-30T16:13:43+00:00",
-   "summary": "TikTok Shop está disponible en México desde hace poco más de un año y desde entonces ha impulsado el social commerce.",
-   "image": "https://files.merca20.com/uploads/2026/01/bigstock-Child-Holding-Smartphone-With-456403987.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T17:05:25.692666+00:00",
-   "topics": [
-    "redes",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Apple lanza una colección especial en rojo para conmemorar el Día Mundial del Sida: así lucen",
-   "link": "https://www.merca20.com/apple-lanza-una-coleccion-especial-en-rojo-para-conmemorar-el-dia-mundial-del-sida-asi-lucen/?utm_source=rss&utm_medium=rss&utm_campaign=apple-lanza-una-coleccion-especial-en-rojo-para-conmemorar-el-dia-mundial-del-sida-asi-lucen",
-   "date": "2026-11-30T16:10:44+00:00",
-   "summary": "La estrategia de Apple también puede analizarse a partir de la investigación sobre marketing vinculado con causas sociales.",
-   "image": "https://files.merca20.com/uploads/2026/11/bigstock-Iphone-RED-338738863.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
    "first_seen": "2026-11-30T17:05:25.692666+00:00",
    "topics": []
   }
