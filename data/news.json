@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:58:25.651099+00:00",
+ "updated": "2026-12-04T19:06:17.729398+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,38 +7,38 @@
  "trends": [
   {
    "term": "google",
-   "count": 53,
-   "growth": 5.4
+   "count": 55,
+   "growth": 5.9
   },
   {
    "term": "navidad",
-   "count": 34,
-   "growth": 12.9
+   "count": 35,
+   "growth": 19.4
   },
   {
    "term": "marketing",
    "count": 23,
-   "growth": 7.6
+   "growth": 8.8
   },
   {
    "term": "jensen huang",
-   "count": 14,
-   "growth": 10.5
+   "count": 16,
+   "growth": 11.9
   },
   {
    "term": "openai",
-   "count": 18,
-   "growth": 8.3
-  },
-  {
-   "term": "marcas",
    "count": 17,
-   "growth": 5.7
+   "growth": 6.6
   },
   {
    "term": "black friday",
    "count": 13,
    "growth": 7.5
+  },
+  {
+   "term": "marcas",
+   "count": 16,
+   "growth": 6.3
   },
   {
    "term": "españa",
@@ -71,6 +71,11 @@
    "growth": 6.1
   },
   {
+   "term": "amazon",
+   "count": 13,
+   "growth": 5.2
+  },
+  {
    "term": "ai mode",
    "count": 10,
    "growth": 5.9
@@ -83,20 +88,170 @@
   {
    "term": "holiday",
    "count": 12,
-   "growth": 9.1
+   "growth": 7.0
   },
   {
    "term": "euros",
    "count": 12,
    "growth": 4.8
-  },
-  {
-   "term": "casi",
-   "count": 12,
-   "growth": 7.0
   }
  ],
  "items": [
+  {
+   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+   "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+   "date": "2026-12-04T18:52:15+00:00",
+   "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-04T19:06:17.729398+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "November sponsors-only newsletter",
+   "link": "https://simonwillison.net/2026/Dec/4/november/",
+   "date": "2026-12-04T18:48:52+00:00",
+   "summary": "I just sent the November edition of my sponsors-only monthly newsletter. If you are a sponsor (or start a sponsorship now) you can access it here. This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2…",
+   "image": "",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-04T19:06:17.729398+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+   "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+   "date": "2026-12-04T18:45:03+00:00",
+   "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\"…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "source": "The Verge IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-04T19:06:17.729398+00:00",
+   "topics": []
+  },
+  {
+   "title": "Kinder lanza 12 juguetes que brillan en la oscuridad y sirven para decorar el árbol de Navidad, además de nuevos chocolates y regalos",
+   "link": "https://www.merca20.com/kinder-lanza-12-juguetes-que-brillan-en-la-oscuridad-y-sirven-para-decorar-el-arbol-de-navidad-ademas-de-nuevos-chocolates-y-regalos/?utm_source=rss&utm_medium=rss&utm_campaign=kinder-lanza-12-juguetes-que-brillan-en-la-oscuridad-y-sirven-para-decorar-el-arbol-de-navidad-ademas-de-nuevos-chocolates-y-regalos",
+   "date": "2026-12-04T18:40:49+00:00",
+   "summary": "Kinder lanza su colección de Navidad 2026 con 12 juguetes que brillan en la oscuridad, chocolates de The Elf on the Shelf y calendarios de Adviento.",
+   "image": "https://files.merca20.com/uploads/2026/12/kinder-lanza-12-juguetes-ipme03095e13d63499bb6cf3e4f3465ba31.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T19:06:17.729398+00:00",
+   "topics": []
+  },
+  {
+   "title": "Pokémon llega a Costco con una máquina de pinball de lujo; este es su precio en México",
+   "link": "https://www.merca20.com/pokemon-llega-a-costco-con-una-maquina-de-pinball-de-lujo-este-es-su-precio-en-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=pokemon-llega-a-costco-con-una-maquina-de-pinball-de-lujo-este-es-su-precio-en-mexico",
+   "date": "2026-12-04T18:33:41+00:00",
+   "summary": "La propuesta lleva a Pikachu, Meowth y el Equipo Rocket a una consola arcade para jugar en casa, con capacidad para uno y hasta cuatro participantes",
+   "image": "https://files.merca20.com/uploads/2026/12/fachada-de-costco-ipm012345f3494e45f5aa49195aca50be87.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T19:06:17.729398+00:00",
+   "topics": []
+  },
+  {
+   "title": "Amazon lanza su propio Office y busca competir con Microsoft y Google",
+   "link": "https://www.merca20.com/amazon-lanza-su-propio-office-y-busca-competir-con-microsoft-y-google/?utm_source=rss&utm_medium=rss&utm_campaign=amazon-lanza-su-propio-office-y-busca-competir-con-microsoft-y-google",
+   "date": "2026-12-04T18:32:13+00:00",
+   "summary": "Durante AWS re:Invent 2026, celebrado en Las Vegas, Amazon Web Services (AWS) presentó Quick Docs, Quick Sheets y Quick Slides, tres herramientas que forman parte de su entorno empresarial AWS Quick.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T19:06:17.729398+00:00",
+   "og_tried": true,
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "La UE se prepara para vetar el gas ruso, pero antes ha disparado sus compras hasta los 10.200 millones",
+   "link": "https://www.xataka.com/energia/ue-se-prepara-para-vetar-gas-ruso-antes-ha-disparado-sus-compras-10-200-millones",
+   "date": "2026-12-04T18:30:26+00:00",
+   "summary": "Desde la invasión de Ucrania en 2022, la Unión Europea intenta reducir su dependencia energética en general y de Rusia en particular. Pero no se le está dando del todo bien. Según un informe de la ONG Urgewald, en lo que llevamos de año, Europa ha gastado más de 10.000 millones…",
+   "image": "https://i.blogs.es/7ed956/pexels-kuntum-kuro-701395675-18115096/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T19:06:17.729398+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Bath & Body Works llega a 50 tiendas en México con nueva apertura en Monterrey",
+   "link": "https://www.merca20.com/bath-body-works-llega-a-50-tiendas-en-mexico-con-nueva-apertura-en-monterrey/?utm_source=rss&utm_medium=rss&utm_campaign=bath-body-works-llega-a-50-tiendas-en-mexico-con-nueva-apertura-en-monterrey",
+   "date": "2026-12-04T18:23:38+00:00",
+   "summary": "La marca celebra 11 años en el mercado mexicano con una nueva sucursal en Paseo La Fe y acompaña su expansión con Candle Day, que ofrecerá velas de tres pabilos desde 299 pesos.",
+   "image": "https://files.merca20.com/uploads/2025/08/bigstock-Couple-Doing-Shopping-176813572.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T19:06:17.729398+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Burger King x Peanuts Menu: How Long Can You Get It?",
+   "link": "https://www.merca20.com/burger-king-x-peanuts-menu-how-long-can-you-get-it/?utm_source=rss&utm_medium=rss&utm_campaign=burger-king-x-peanuts-menu-how-long-can-you-get-it",
+   "date": "2026-12-04T18:17:42+00:00",
+   "summary": "The Burger King x Peanuts menu features seasonal items, collectible packaging, and surprises for different age groups",
+   "image": "https://files.merca20.com/uploads/2026/11/Burger-King-x-Peanuts-courtesy-of-Burger-King-Newsroom.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T19:06:17.729398+00:00",
+   "topics": []
+  },
+  {
+   "title": "Tren navideño Pascual Boing: ¿Cómo conseguirlo y cuánto cuesta?",
+   "link": "https://www.merca20.com/tren-navideno-pascual-boing-como-conseguirlo-y-cuanto-cuesta/?utm_source=rss&utm_medium=rss&utm_campaign=tren-navideno-pascual-boing-como-conseguirlo-y-cuanto-cuesta",
+   "date": "2026-12-04T18:00:28+00:00",
+   "summary": "La temporada navideña llegó a los productos de Pascual con una promoción que busca conquistar a los consumidores y coleccionistas. Se trata de un tren de juguete inspirado en Boing!, que acompaña el lanzamiento de su edición especial de ponche de frutas. El paquete tiene un…",
+   "image": "https://files.merca20.com/uploads/2026/12/regalos-de-navidad-ipm9a249b06125c4b73b68c79116877097d.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T19:06:17.729398+00:00",
+   "topics": []
+  },
+  {
+   "title": "Google’s Generative AI Click Reports In GSC: What You Can Do With This Information via @sejournal, @marie_haynes",
+   "link": "https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/",
+   "date": "2026-12-04T18:00:00+00:00",
+   "summary": "Which of your pages earn clicks from AI Overviews and AI Mode? Marie Haynes dug into her own Search Console data to find out.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/click-report-288.jpeg",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-04T19:06:17.729398+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
   {
    "title": "WPP Media México reúne a la industria en The Intelligent Shift para intercambiar visión, compartir experiencia y definir el futuro del marketi",
    "link": "https://www.merca20.com/wpp-media-mexico-reune-a-la-industria-en-the-intelligent-shift-para-intercambiar-vision-compartir-experiencia-y-definir-el-futuro-del-marketi/?utm_source=rss&utm_medium=rss&utm_campaign=wpp-media-mexico-reune-a-la-industria-en-the-intelligent-shift-para-intercambiar-vision-compartir-experiencia-y-definir-el-futuro-del-marketi",
@@ -133,8 +288,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-04T17:58:25.651099+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T17:58:25.651099+00:00",
    "topics": []
   },
   {
@@ -191,8 +346,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-04T17:58:25.651099+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T17:58:25.651099+00:00",
    "topics": [
     "publicidad"
    ]
@@ -207,8 +362,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-04T17:58:25.651099+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T17:58:25.651099+00:00",
    "topics": [
     "redes"
    ]
@@ -223,8 +378,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-04T17:58:25.651099+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T17:58:25.651099+00:00",
    "topics": []
   },
   {
@@ -237,8 +392,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-04T17:58:25.651099+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T17:58:25.651099+00:00",
    "topics": [
     "publicidad"
    ]
@@ -339,8 +494,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-04T17:58:25.651099+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T17:58:25.651099+00:00",
    "topics": [
     "seo"
    ]
@@ -777,6 +932,22 @@
    "topics": []
   },
   {
+   "title": "Ticker: Ayman Mohyeldin Re-Ups with MS NOW",
+   "link": "https://www.adweek.com/tvnewser/ticker-ayman-mohyeldin-re-ups-with-ms-now/",
+   "date": "2026-12-04T13:44:07+00:00",
+   "summary": "MS NOW reached a late-night buzzer-beating agreement with the Writers Guild of America East.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2025/11/Door-Image-MS-NOW.jpg-e1763400594111.jpeg?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-04T19:06:17.729398+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
    "title": "España ya sabe dónde guardará sus residuos nucleares durante décadas. Lo que todavía no sabe es dónde enterrarlos para siempre",
    "link": "https://www.xataka.com/energia/espana-sabe-donde-guardara-sus-residuos-nucleares-durante-decadas-que-todavia-no-sabe-donde-enterrarlos-para-siempre",
    "date": "2026-12-04T13:42:25+00:00",
@@ -802,6 +973,22 @@
    "og_tried": true,
    "first_seen": "2026-12-04T14:16:03.504722+00:00",
    "topics": []
+  },
+  {
+   "title": "Friday, Nov. 27 Daily Cable News Ratings: Holiday Hangover Affects Viewership",
+   "link": "https://www.adweek.com/tvnewser/friday-nov-27-2026-daily-cable-news-ratings/",
+   "date": "2026-12-04T13:20:52+00:00",
+   "summary": "Fox News remained the most-watched network across the board.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/09/Overnight-Ratings-Fri-e1791240712780.jpg?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-04T19:06:17.729398+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
   },
   {
    "title": "Google Updates Favorites Button Docs With More Customizations & Info",
@@ -2310,7 +2497,7 @@
    "title": "TikTok Shop drove more than $1B in early holiday sales in the US",
    "link": "https://www.socialmediatoday.com/news/tiktok-shop-drove-more-than-1b-in-early-holiday-sales-in-the-us/876379/",
    "date": "2026-12-03T22:27:39+00:00",
-   "summary": "Purchases in the app from Black Friday to Cyber Monday were up more than 85% year over year thanks to more than 10 million app customers.",
+   "summary": "Purchases in the app from Black Friday to Cyber Monday were up more than 85% year over year thanks to more than 10 million customers.",
    "image": "https://imgproxy.divecdn.com/yUucHuGCiMg1zM9Zwk7T0eO6kB5WB7ffh0y3QqoNNKY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9CQlktVGlrVG9rLVNob3AtMS0xLXRoZWdlbS1ibG9nLWRlZmF1bHQuanBn.webp",
    "source": "Social Media Today",
    "category": "marketing",
@@ -2397,7 +2584,7 @@
    "title": "More than 40% of LinkedIn posts flagged as AI-generated",
    "link": "https://www.socialmediatoday.com/news/more-than-40-of-linkedin-posts-flagged-as-ai-generated/876372/",
    "date": "2026-12-03T21:42:43+00:00",
-   "summary": "A new report from GTPZero found that while about 20% of overall social media is artificial intelligence-generated, LinkedIn has twice as much AI slop.",
+   "summary": "A new report from GTPZero found that while about 20% of overall social media content is artificial intelligence-generated, LinkedIn has twice as much AI slop.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -2467,7 +2654,7 @@
    "title": "Muse Charm launches in the US",
    "link": "https://www.socialmediatoday.com/news/muse-charm-launches-in-the-us/876365/",
    "date": "2026-12-03T21:20:08+00:00",
-   "summary": "Meta’s personal artificial intelligence device features a customizable, pocket-sized version of its chatbot personal assistant and costs $299.",
+   "summary": "The personal artificial intelligence device features a customizable, pocket-sized version of its chatbot personal assistant and costs $299.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -2794,7 +2981,7 @@
    "topics": []
   },
   {
-   "title": "LinkedIn report sourced from AI-generated personas",
+   "title": "LinkedIn publishes report sourced from AI-generated personas",
    "link": "https://www.socialmediatoday.com/news/linkedin-report-sourced-from-ai-generated-personas/876362/",
    "date": "2026-12-03T19:18:57+00:00",
    "summary": "The platform’s latest B2B survey, created in partnership with Evidenza, was based entirely on synthetic research and featured no human responses.",
@@ -3244,7 +3431,7 @@
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Here are Google’s latest AI updates from November 2026",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12831,180 +13018,6 @@
    "topics": [
     "publicidad"
    ]
-  },
-  {
-   "title": "Academia: Universidades llevan innovación al mercado",
-   "link": "https://www.merca20.com/academia-universidades-llevan-innovacion-al-mercado/?utm_source=rss&utm_medium=rss&utm_campaign=academia-universidades-llevan-innovacion-al-mercado",
-   "date": "2026-12-01T08:00:54+00:00",
-   "summary": "La academia busca convertir patentes en soluciones para la industria y nuevos negocios",
-   "image": "https://files.merca20.com/uploads/2026/11/unam-1.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T10:10:45.616157+00:00",
-   "topics": []
-  },
-  {
-   "title": "Francia ha encontrado la forma de medir la crisis de la vivienda y el fin de la clase media: la ubicación del inodoro en las casas",
-   "link": "https://www.xataka.com/magnet/francia-ha-encontrado-forma-medir-crisis-vivienda-desaparicion-clase-media-ubicacion-inodoro-casas",
-   "date": "2026-12-01T08:00:25+00:00",
-   "summary": "Durante décadas, la casa unifamiliar con jardín ha sido uno de los grandes símbolos del ascenso social en Francia. Sin embargo, la crisis inmobiliaria está transformando ese ideal hasta extremos insospechados. Tanto es así que los constructores han empezado a identificar la…",
-   "image": "https://i.blogs.es/e511a7/toilettes_mg_3870/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T10:10:45.616157+00:00",
-   "topics": []
-  },
-  {
-   "title": "Los regalos prácticos ganan protagonismo en Navidad: dinero y tarjetas compiten con juguetes, perfumes y productos tecnológicos",
-   "link": "https://www.merca20.com/los-regalos-practicos-ganan-protagonismo-en-navidad-dinero-y-tarjetas-compiten-con-juguetes-perfumes-y-productos-tecnologicos/?utm_source=rss&utm_medium=rss&utm_campaign=los-regalos-practicos-ganan-protagonismo-en-navidad-dinero-y-tarjetas-compiten-con-juguetes-perfumes-y-productos-tecnologicos",
-   "date": "2026-12-01T08:00:25+00:00",
-   "summary": "El dinero y las tarjetas de regalo destacan entre los obsequios más deseados para Navidad 2026, por encima de perfumes y productos tecnológicos",
-   "image": "https://files.merca20.com/uploads/2026/10/regalos-navidad-gemini-1.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T10:10:45.616157+00:00",
-   "topics": []
-  },
-  {
-   "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
-   "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-   "date": "2026-12-01T08:00:00+00:00",
-   "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/Thibaut-and-Michael-Aries.jpg?resize=1200,800",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T10:10:45.616157+00:00",
-   "topics": []
-  },
-  {
-   "title": "Samsung lleva la experiencia de sus móviles plegables a los robots: busca manos capaces de manipular objetos con precisión",
-   "link": "https://www.xataka.com/robotica-e-ia/samsung-tiene-listo-su-primer-robot-humanoide-no-viene-a-bailar-viene-a-trabajar-sus-fabricas",
-   "date": "2026-12-01T07:56:52+00:00",
-   "summary": "Samsung es uno de los mayores fabricantes de chips de memoria y smartphones del mundo, pero se estaba quedando atrás en la gran carrera para la próxima década: la de fabricar robots humanoides. Según recogía Reuters, los surcoreanos ya tienen listo el prototipo de su primer…",
-   "image": "https://i.blogs.es/216090/katja-ano-_7cegxtatyq-unsplash/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T13:16:20.710151+00:00",
-   "topics": []
-  },
-  {
-   "title": "Gráfica del día: ¿Cuánto elevan las marcas el gasto en juguetes de Navidad?",
-   "link": "https://www.merca20.com/grafica-del-dia-cuanto-elevan-las-marcas-el-gasto-en-juguetes-de-navidad/?utm_source=rss&utm_medium=rss&utm_campaign=grafica-del-dia-cuanto-elevan-las-marcas-el-gasto-en-juguetes-de-navidad",
-   "date": "2026-12-01T07:50:50+00:00",
-   "summary": "Cuando el niño menciona la marca, el ticket sube casi el 100 %",
-   "image": "https://files.merca20.com/uploads/2026/11/Grafica-del-dia-¿Cuanto-elevan-las-marcas-el-gasto-en-juguetes-de-Navidad.jpeg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T10:10:45.616157+00:00",
-   "topics": []
-  },
-  {
-   "title": "Breves MKTG: Watson asume nuevo cargo en PepsiCo",
-   "link": "https://www.merca20.com/breves-mktg-watson-asume-nuevo-cargo-en-pepsico/?utm_source=rss&utm_medium=rss&utm_campaign=breves-mktg-watson-asume-nuevo-cargo-en-pepsico",
-   "date": "2026-12-01T07:45:35+00:00",
-   "summary": "El ejecutivo queda al frente del marketing de snacks salados en México",
-   "image": "https://files.merca20.com/uploads/2026/11/Martin_Watson.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T10:10:45.616157+00:00",
-   "topics": []
-  },
-  {
-   "title": "Rosca de Reyes: Costco y Sam’s Club cambian la tradición con nuevas fórmulas para conquistar al consumidor",
-   "link": "https://www.merca20.com/rosca-de-reyes-costco-y-sams-club-cambian-la-tradicion-con-nuevas-formulas-para-conquistar-al-consumidor/?utm_source=rss&utm_medium=rss&utm_campaign=rosca-de-reyes-costco-y-sams-club-cambian-la-tradicion-con-nuevas-formulas-para-conquistar-al-consumidor",
-   "date": "2026-12-01T07:40:09+00:00",
-   "summary": "La Rosca de Reyes dejó de ser solo un producto de temporada para convertirse en una oportunidad comercial para las cadenas de retail",
-   "image": "https://files.merca20.com/uploads/2026/11/rosca-de-reyes-costco-sams-chatgpt.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T10:10:45.616157+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "“Texture-maxxing”: cuando la textura de los alimentos se convierte en un argumento de venta",
-   "link": "https://www.reasonwhy.es/actualidad/texture-maxxing-tendencia-alimentacion-texturas-marketing-sensorial",
-   "date": "2026-12-01T07:33:00+00:00",
-   "summary": "La búsqueda de contrastes de texturas en los alimentos abre oportunidades para la innovación de producto.",
-   "image": "https://www.reasonwhy.es/media/library/texture-maxxing.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T10:10:45.616157+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Numeralia: PPG Comex invertirá 2 mil 400 mdp en Edomex",
-   "link": "https://www.merca20.com/ppg-comex-invertira-2-mil-400-mdp-en-edomex/?utm_source=rss&utm_medium=rss&utm_campaign=ppg-comex-invertira-2-mil-400-mdp-en-edomex",
-   "date": "2026-12-01T07:30:34+00:00",
-   "summary": "La nueva planta de resinas en Acolman contempla la generación de 500 empleos.",
-   "image": "https://files.merca20.com/uploads/2026/12/comex_1.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T10:10:45.616157+00:00",
-   "topics": []
-  },
-  {
-   "title": "Marketing hack: El negocio de hacer que se sienta diciembre",
-   "link": "https://www.merca20.com/el-negocio-de-hacer-que-se-sienta-diciembre/?utm_source=rss&utm_medium=rss&utm_campaign=el-negocio-de-hacer-que-se-sienta-diciembre",
-   "date": "2026-12-01T07:25:08+00:00",
-   "summary": "Calendarios, vasos y envolturas llevan a las marcas a los preparativos de Navidad.",
-   "image": "https://files.merca20.com/uploads/2026/12/Loccitane.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T10:10:45.616157+00:00",
-   "topics": []
-  },
-  {
-   "title": "Así lucen las marcas que aprendieron a convertir insights en resultados este 2026",
-   "link": "https://www.merca20.com/asi-lucen-las-marcas-que-aprendieron-a-convertir-insights-en-resultados-este-2026/?utm_source=rss&utm_medium=rss&utm_campaign=asi-lucen-las-marcas-que-aprendieron-a-convertir-insights-en-resultados-este-2026",
-   "date": "2026-12-01T07:00:40+00:00",
-   "summary": "Las marcas que están creciendo en 2026 no se limitan a conocer a sus consumidores; sino que han aprendido a transformar sus comportamientos, expectativas y necesidades en decisiones que impactan el negocio.",
-   "image": "https://files.merca20.com/uploads/2026/11/Resultados-bigstock-38917468.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T07:17:33.272805+00:00",
-   "topics": []
-  },
-  {
-   "title": "Google por fin compite en serio con Claude Code y Codex: he vuelto a Antigravity con Gemini 4 y solo le pido una cosa",
-   "link": "https://www.xataka.com/robotica-e-ia/google-fin-compite-serio-claude-code-codex-he-vuelto-a-antigravity-gemini-4-solo-le-pido-cosa",
-   "date": "2026-12-01T07:00:32+00:00",
-   "summary": "No es que ande cojo precisamente de herramientas generativas. Uso Claude Code, Codex de ChatGPT y hasta me he peleado con Grok para algunas aplicaciones móviles. Lo que sí había dejado de lado era Gemini y, en especial, Antigravity. Lo probé cuando salió y me pareció aceptable,…",
-   "image": "https://i.blogs.es/7e26a9/antigravity-portada/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T07:17:33.272805+00:00",
-   "topics": []
   }
  ]
 }
