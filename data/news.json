@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:22:50.810226+00:00",
+ "updated": "2026-12-04T22:24:53.534593+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,13 +7,13 @@
  "trends": [
   {
    "term": "google",
-   "count": 53,
-   "growth": 5.2
+   "count": 52,
+   "growth": 4.9
   },
   {
    "term": "navidad",
-   "count": 36,
-   "growth": 19.9
+   "count": 35,
+   "growth": 15.8
   },
   {
    "term": "marketing",
@@ -98,6 +98,20 @@
  ],
  "items": [
   {
+   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "date": "2026-12-04T22:07:35+00:00",
+   "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-04T22:24:53.534593+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
    "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
    "date": "2026-12-04T21:02:42+00:00",
@@ -107,8 +121,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-04T21:22:50.810226+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T21:22:50.810226+00:00",
    "topics": []
   },
   {
@@ -163,8 +177,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-04T21:22:50.810226+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T21:22:50.810226+00:00",
    "topics": []
   },
   {
@@ -719,8 +733,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-04T21:22:50.810226+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T21:22:50.810226+00:00",
    "topics": [
     "publicidad"
    ]
@@ -12994,22 +13008,6 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-01T10:10:45.616157+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Fuse Media Acquires mitú, Adding Social Reach to Its Streaming Business",
-   "link": "https://www.adweek.com/media/fuse-media-acquires-mitu/",
-   "date": "2026-12-01T09:14:59+00:00",
-   "summary": "The eight-figure deal brings Fuse's CTV and FAST operation together with mitú's social brands for English-first and bilingual Latinos.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/Fuse-Media-and-Mitu-Logo-Partnership.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "topics": [
     "publicidad"
    ]
