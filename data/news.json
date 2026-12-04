@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:36:39.215561+00:00",
+ "updated": "2026-12-04T16:57:14.916398+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,13 +7,13 @@
  "trends": [
   {
    "term": "google",
-   "count": 54,
-   "growth": 6.0
+   "count": 53,
+   "growth": 5.6
   },
   {
    "term": "navidad",
-   "count": 31,
-   "growth": 10.2
+   "count": 32,
+   "growth": 10.5
   },
   {
    "term": "marketing",
@@ -26,24 +26,24 @@
    "growth": 10.5
   },
   {
-   "term": "black friday",
-   "count": 14,
-   "growth": 8.1
-  },
-  {
    "term": "openai",
    "count": 18,
-   "growth": 13.3
+   "growth": 10.2
   },
   {
    "term": "marcas",
    "count": 17,
-   "growth": 5.0
+   "growth": 5.7
+  },
+  {
+   "term": "black friday",
+   "count": 13,
+   "growth": 7.5
   },
   {
    "term": "españa",
-   "count": 17,
-   "growth": 5.7
+   "count": 16,
+   "growth": 4.8
   },
   {
    "term": "apple",
@@ -51,19 +51,19 @@
    "growth": 9.2
   },
   {
-   "term": "está",
-   "count": 15,
-   "growth": 8.6
-  },
-  {
-   "term": "search",
-   "count": 17,
-   "growth": 3.4
-  },
-  {
    "term": "spotify",
    "count": 14,
    "growth": 15.0
+  },
+  {
+   "term": "está",
+   "count": 14,
+   "growth": 6.6
+  },
+  {
+   "term": "amazon",
+   "count": 14,
+   "growth": 8.1
   },
   {
    "term": "wrapped",
@@ -74,11 +74,6 @@
    "term": "warren buffett",
    "count": 10,
    "growth": 11.0
-  },
-  {
-   "term": "amazon",
-   "count": 13,
-   "growth": 7.5
   },
   {
    "term": "holiday",
@@ -93,10 +88,103 @@
   {
    "term": "data",
    "count": 12,
-   "growth": 4.8
+   "growth": 5.7
+  },
+  {
+   "term": "china",
+   "count": 12,
+   "growth": 4.1
   }
  ],
  "items": [
+  {
+   "title": "Este walkie-talkie funciona por WiFi para que los niños hablen sin móvil ni tarjeta SIM",
+   "link": "https://www.xataka.com/seleccion/este-walkie-talkie-funciona-wifi-ninos-hablen-movil-tarjeta-sim",
+   "date": "2026-12-04T16:46:19+00:00",
+   "summary": "Durante la campaña navideña, el primer teléfono móvil suele colarse en muchas cartas de niños que aún no tienen edad para gestionar el acceso libre a internet o redes sociales. Entre un juguete tradicional sin utilidad real y un smartphone con control parental, empiezan a ganar…",
+   "image": "https://i.blogs.es/cca3cc/walkie-talkie-talkid/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T16:57:14.916398+00:00",
+   "topics": [
+    "redes",
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Mientras KFC tiene sus Buckets Navidad, Sanborns lanza sus paquetes especiales para Navidad y Año Nuevo en casa",
+   "link": "https://www.merca20.com/mientras-kfc-tiene-sus-buckets-navidad-sanborns-lanza-sus-paquetes-especiales-para-navidad-y-ano-nuevo-en-casa/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-kfc-tiene-sus-buckets-navidad-sanborns-lanza-sus-paquetes-especiales-para-navidad-y-ano-nuevo-en-casa",
+   "date": "2026-12-04T16:16:03+00:00",
+   "summary": "Con estas propuestas, ambas marcas buscan formar parte de las celebraciones de diciembre y captar a consumidores que desean llevar la comida a casa",
+   "image": "https://files.merca20.com/uploads/2026/11/KFC-NEWSROOM-.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T16:57:14.916398+00:00",
+   "topics": []
+  },
+  {
+   "title": "Expanding AI access for California’s public servants",
+   "link": "https://openai.com/index/expanding-ai-access-california-government",
+   "date": "2026-12-04T16:00:00+00:00",
+   "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-04T16:57:14.916398+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Una mujer de EEUU empaquetó sin querer a su gato mientras preparaba un envío de Amazon. El animal acabó viajando casi 1.000 km",
+   "link": "https://www.xataka.com/magnet/mujer-eeuu-empaqueto-querer-a-su-gato-preparaba-envio-amazon-animal-acabo-viajando-casi-1-000-km",
+   "date": "2026-12-04T16:00:00+00:00",
+   "summary": "Si tienes gatos sabrás que es más fácil contener una turba enfurecida que evitar que tu minino se meta en esa caja de cartón que acabas de desembalar. Rebekah Veal, una mujer de Dakota del Sur, acaba de comprobarlo de una forma bastante peculiar: sin querer precintó una caja de…",
+   "image": "https://i.blogs.es/7390a5/luku-muffin-cp_5kzxniwy-unsplash/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T16:57:14.916398+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Why Adobe’s first F1 deal embodies the brand’s new approach to sports",
+   "link": "https://www.marketingbrew.com/stories/adobes-f1-sports-sponsorship?utm_source=&utm_medium=syndication&utm_campaign=feed",
+   "date": "2026-12-04T16:00:00+00:00",
+   "summary": "Adobe has integrated not only its branding, but its actual technology, into a slew of sports sponsorships this year.",
+   "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=313;0;312;0/https://storage.morningbrew.com/image/2026-12-03/image-93e9a1601543708051145f11118347bc598e79ae-6000x4000-jpg/NFLNOV07BengalsvsFalcons",
+   "source": "Marketing Brew",
+   "category": "marketing",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-04T16:57:14.916398+00:00",
+   "topics": []
+  },
+  {
+   "title": "National Cookie Day: Where to Find the Best Deals",
+   "link": "https://www.merca20.com/national-cookie-day-where-to-find-the-best-deals/?utm_source=rss&utm_medium=rss&utm_campaign=national-cookie-day-where-to-find-the-best-deals",
+   "date": "2026-12-04T15:50:40+00:00",
+   "summary": "Restaurant chains and retailers are rolling out special offers for customers celebrating National Cookie Day",
+   "image": "https://files.merca20.com/uploads/2026/12/galletas-cookie-day-ipm112a45ec7acd4793a0420198e1fcc381.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T16:57:14.916398+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
   {
    "title": "La mayor rebaja del Galaxy Watch Ultra2 llega justo después del Cyber Monday: es uno de los mejores relojes con Android",
    "link": "https://www.xataka.com/seleccion/mayor-rebaja-galaxy-watch-ultra2-llega-justo-despues-cyber-monday-uno-mejores-relojes-android",
@@ -111,6 +199,20 @@
    "topics": [
     "ecommerce"
    ]
+  },
+  {
+   "title": "Hace un mes un auto de BYD alcanzó 503 kilómetros por hora; ahora la automotriz china anuncia una alianza estratégica con la FIA",
+   "link": "https://www.merca20.com/hace-un-mes-un-auto-de-byd-alcanzo-503-kilometros-por-hora-ahora-la-automotriz-china-anuncia-una-alianza-estrategica-con-la-fia/?utm_source=rss&utm_medium=rss&utm_campaign=hace-un-mes-un-auto-de-byd-alcanzo-503-kilometros-por-hora-ahora-la-automotriz-china-anuncia-una-alianza-estrategica-con-la-fia",
+   "date": "2026-12-04T15:28:59+00:00",
+   "summary": "BYD anuncia una alianza con la FIA y desplegará más de 50 vehículos en Shanghái como parte de su estrategia de movilidad sostenible y posicionamiento global",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T16:57:14.916398+00:00",
+   "og_tried": true,
+   "topics": []
   },
   {
    "title": "Soriana lanza su folleto EN MÉXICO OFERTA SE DICE con descuentos navideños del 50%, 60% y 70% en diversos artículos; estará vigente del 4 al 10 de diciembre",
@@ -137,8 +239,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-04T15:36:39.215561+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T15:36:39.215561+00:00",
    "topics": [
     "seo"
    ]
@@ -179,8 +281,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-04T15:36:39.215561+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T15:36:39.215561+00:00",
    "topics": [
     "seo"
    ]
@@ -200,19 +302,6 @@
     "publicidad",
     "ecommerce"
    ]
-  },
-  {
-   "title": "Alguien ha calculado cuántos multimillonarios hay en el mundo y cuánto patrimonio manejan. Y se ha encontrado con cifras récord",
-   "link": "https://www.xataka.com/empresas-y-economia/alguien-ha-calculado-cuantos-multimillonarios-hay-mundo-cuanto-patrimonio-manejan-se-ha-encontrado-cifras-record",
-   "date": "2026-12-04T15:02:23+00:00",
-   "summary": "La Real Academia (RAE) define “multimillonario” como aquel que tiene “muchos millones”, una clase de persona con la que no es habitual cruzarse al caminar por la calle o ir a comprar pan al súper. Sin embargo, y a pesar de toda el aura de exclusividad que acompaña a la palabra,…",
-   "image": "https://i.blogs.es/980551/54348704457_ab73799054_k/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T15:36:39.215561+00:00",
-   "topics": []
   },
   {
    "title": "Estos auriculares los puedes colgar en el llavero y cuentan con audio espacial y más de 25 horas de batería",
@@ -237,8 +326,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-04T15:36:39.215561+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T15:36:39.215561+00:00",
    "topics": [
     "seo",
     "publicidad"
@@ -260,6 +349,19 @@
    ]
   },
   {
+   "title": "Alguien ha calculado cuántos multimillonarios hay en el mundo y cuánto patrimonio manejan. Y se ha encontrado con cifras récord",
+   "link": "https://www.xataka.com/empresas-y-economia/alguien-ha-calculado-cuantos-multimillonarios-hay-mundo-cuanto-patrimonio-manejan-se-ha-encontrado-cifras-record",
+   "date": "2026-12-04T15:00:00+00:00",
+   "summary": "La Real Academia (RAE) define “multimillonario” como aquel que tiene “muchos millones”, una clase de persona con la que no es habitual cruzarse al caminar por la calle o ir a comprar pan al súper. Sin embargo, y a pesar de toda el aura de exclusividad que acompaña a la palabra,…",
+   "image": "https://i.blogs.es/980551/54348704457_ab73799054_k/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T15:36:39.215561+00:00",
+   "topics": []
+  },
+  {
    "title": "Daily Search Forum Recap: December 4, 2026",
    "link": "https://www.seroundtable.com/recap-12-04-2026-42684.html",
    "date": "2026-12-04T15:00:00+00:00",
@@ -269,8 +371,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-04T15:36:39.215561+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T15:36:39.215561+00:00",
    "topics": [
     "seo"
    ]
@@ -331,6 +433,20 @@
     "redes",
     "publicidad"
    ]
+  },
+  {
+   "title": "‘Los juegos del hambre’ y ‘Tierra de mafiosos’, en lo más alto del podio del streaming en noviembre",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/medios/juegos-hambre-tierra-mafiosos-alto-podio-streaming-noviembre",
+   "date": "2026-12-04T14:10:52+00:00",
+   "summary": "'Tierra de mafiosos' fue la serie más popular del streaming en noviembre. Y 'Los juegos del hambre' fue, por su parte, la película más popular.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/juegos-de-hambre-streaming.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T16:57:14.916398+00:00",
+   "og_tried": true,
+   "topics": []
   },
   {
    "title": "Aviso SEP, así quedan las últimas semanas de clases de diciembre en preescolar, primaria y secundaria, antes de los 19 días de descanso por vacaciones de invierno 2026",
@@ -527,7 +643,7 @@
    "topics": []
   },
   {
-   "title": "AI Named A Store In 9% Of Shopping Answers – Black Friday Questions Made It 64% via @sejournal, @MattGSouthern",
+   "title": "Blind Spot In AI Tracking: Everyday Prompts Missed Deal Changes via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/ai-answers-named-stores-far-more-often-on-black-friday-questions/600149/",
    "date": "2026-12-04T13:00:00+00:00",
    "summary": "Adding \"Black Friday\" to shopping questions led AI answers to name stores more often in LLMtel's tests, and brand changes were most consistent in software.",
@@ -540,6 +656,7 @@
    "first_seen": "2026-12-04T14:16:03.504722+00:00",
    "topics": [
     "seo",
+    "publicidad",
     "ecommerce"
    ]
   },
@@ -841,6 +958,22 @@
    "type": "article",
    "og_tried": true,
    "first_seen": "2026-12-04T12:40:14.668801+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "ChatGPT Ads Hit a $3B Run Rate as OpenAI’s Growth Stalls",
+   "link": "https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/",
+   "date": "2026-12-04T11:33:05+00:00",
+   "summary": "OpenAI's ad business has tripled since August, while the company as a whole sits nearly 20% below its fourth-quarter revenue outlook.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2305403158.jpg?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-04T16:57:14.916398+00:00",
+   "og_tried": true,
    "topics": [
     "publicidad"
    ]
@@ -2850,7 +2983,7 @@
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Here are Google’s latest AI updates from November 2026",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12867,142 +13000,6 @@
    "date": "2026-11-30T23:37:38+00:00",
    "summary": "Construir una marca fuera de la pantalla implica invertir en experiencias, espacios y conexión con el consumidor. ¿Cuánto cuesta y cómo medir su retorno?",
    "image": "https://files.merca20.com/uploads/2026/11/Fuera-de-la-pantalla-bigstock-9077836.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T04:57:44.186028+00:00",
-   "topics": []
-  },
-  {
-   "title": "Anthropic says its AI hasn’t broken current encryption standards",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-   "date": "2026-11-30T23:06:28+00:00",
-   "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford,…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "source": "The Verge IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-01T00:22:44.744304+00:00",
-   "topics": []
-  },
-  {
-   "title": "Instagram expands connected TV app to India",
-   "link": "https://www.socialmediatoday.com/news/instagram-expands-connected-tv-app-to-india/875939/",
-   "date": "2026-11-30T23:00:46+00:00",
-   "summary": "Instagram for TV will be available via Apple TV, Amazon Fire TV and Google TV devices in the country.",
-   "image": "https://imgproxy.divecdn.com/MhDyyoedDuslLWf0E9aecIrrznzWVmEKj-SIcGuBDGw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9pbnN0YWdyYW1fdHYucG5n.webp",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-01T07:17:33.272805+00:00",
-   "topics": [
-    "redes",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Meta expands Connected TV to India",
-   "link": "https://www.socialmediatoday.com/news/meta-expands-connected-tv-to-india/875939/",
-   "date": "2026-11-30T23:00:46+00:00",
-   "summary": "Instagram for TV will be available via Apple TV, Amazon Fire TV and Google TV devices in the country.",
-   "image": "https://imgproxy.divecdn.com/MhDyyoedDuslLWf0E9aecIrrznzWVmEKj-SIcGuBDGw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9pbnN0YWdyYW1fdHYucG5n.webp",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-01T10:10:45.616157+00:00",
-   "topics": [
-    "redes",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Instagram expands CTV app to India",
-   "link": "https://www.socialmediatoday.com/news/instagram-expands-ctv-app-to-india/875939/",
-   "date": "2026-11-30T23:00:46+00:00",
-   "summary": "Instagram for TV will be available via Apple TV, Amazon Fire TV and Google TV devices in the country.",
-   "image": "https://imgproxy.divecdn.com/MhDyyoedDuslLWf0E9aecIrrznzWVmEKj-SIcGuBDGw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9pbnN0YWdyYW1fdHYucG5n.webp",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-02T06:03:19.979026+00:00",
-   "topics": [
-    "redes",
-    "publicidad",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "YouTube expands AI chatbot to livestreams",
-   "link": "https://www.socialmediatoday.com/news/youtube-expands-ai-chatbot-to-livestreams/875938/",
-   "date": "2026-11-30T22:51:31+00:00",
-   "summary": "The Ask YouTube chatbot, which enables users to submit queries in-stream, is now available on selected livestreams.",
-   "image": "",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T07:17:33.272805+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "YouTube brings AI chatbot to livestreams",
-   "link": "https://www.socialmediatoday.com/news/youtube-brings-ai-chatbot-to-livestreams/875938/",
-   "date": "2026-11-30T22:51:31+00:00",
-   "summary": "The Ask YouTube chatbot, which enables users to submit queries in-stream, is now available on select livestreams.",
-   "image": "",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T06:03:19.979026+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "KFC breaks its 11 herbs and spices tradition for Dune Part Three with a 12th spice, giveaways and a restaurant makeover",
-   "link": "https://www.merca20.com/kfc-breaks-its-11-herbs-and-spices-tradition-for-dune-part-three-with-a-12th-spice-giveaways-and-a-restaurant-makeover/?utm_source=rss&utm_medium=rss&utm_campaign=kfc-breaks-its-11-herbs-and-spices-tradition-for-dune-part-three-with-a-12th-spice-giveaways-and-a-restaurant-makeover",
-   "date": "2026-11-30T22:43:12+00:00",
-   "summary": "KFC introduces a 12th spice inspired by Dune: Part Three, launches a limited-edition menu and transforms one of its Los Angeles restaurants.",
-   "image": "https://files.merca20.com/uploads/2026/11/KFC-breaks-its-11-herbs-and-spices-tradition-for-Dune-Part-Three-with-a-12th-spice-giveaways-and-a-restaurant-makeover-.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-11-30T23:05:39.345853+00:00",
-   "topics": []
-  },
-  {
-   "title": "LinkedIn implements restrictions on personal data access",
-   "link": "https://www.socialmediatoday.com/news/linkedin-implements-restrictions-on-personal-data-access/875937/",
-   "date": "2026-11-30T22:42:56+00:00",
-   "summary": "The platform will no longer enable users to download email addresses or current company data on their connections.",
-   "image": "",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T07:17:33.272805+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "El negocio detrás de las marcas que logran conectar con la pasión de los consumidores",
-   "link": "https://www.merca20.com/el-negocio-detras-de-las-marcas-que-logran-conectar-con-la-pasion-de-los-consumidores/?utm_source=rss&utm_medium=rss&utm_campaign=el-negocio-detras-de-las-marcas-que-logran-conectar-con-la-pasion-de-los-consumidores",
-   "date": "2026-11-30T22:32:34+00:00",
-   "summary": "Las marcas que construyen vínculos emocionales con sus consumidores pueden convertir la afinidad en lealtad, recomendaciones y disposición a pagar más.",
-   "image": "https://files.merca20.com/uploads/2026/11/conectar-bigstock-127357196.jpg",
    "source": "Merca2.0",
    "category": "marketing",
    "lang": "es",
