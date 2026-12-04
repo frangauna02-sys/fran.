@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:23:25.268986+00:00",
+ "updated": "2026-12-04T21:22:50.810226+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,8 +7,8 @@
  "trends": [
   {
    "term": "google",
-   "count": 55,
-   "growth": 5.9
+   "count": 53,
+   "growth": 5.2
   },
   {
    "term": "navidad",
@@ -27,6 +27,11 @@
   },
   {
    "term": "openai",
+   "count": 18,
+   "growth": 7.0
+  },
+  {
+   "term": "marcas",
    "count": 17,
    "growth": 6.6
   },
@@ -36,11 +41,6 @@
    "growth": 7.5
   },
   {
-   "term": "marcas",
-   "count": 16,
-   "growth": 6.3
-  },
-  {
    "term": "apple",
    "count": 16,
    "growth": 9.2
@@ -48,7 +48,7 @@
   {
    "term": "españa",
    "count": 15,
-   "growth": 4.0
+   "growth": 4.5
   },
   {
    "term": "spotify",
@@ -63,7 +63,7 @@
   {
    "term": "campaña",
    "count": 14,
-   "growth": 8.1
+   "growth": 10.5
   },
   {
    "term": "warren buffett",
@@ -91,12 +91,82 @@
    "growth": 9.1
   },
   {
-   "term": "euros",
+   "term": "instagram",
    "count": 12,
-   "growth": 5.7
+   "growth": 9.1
   }
  ],
  "items": [
+  {
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "date": "2026-12-04T21:02:42+00:00",
+   "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297239919.jpg?resize=1200,800",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-04T21:22:50.810226+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "La nueva ecuación que deben de saber las marcas del crecimiento rentable",
+   "link": "https://www.merca20.com/la-nueva-ecuacion-que-deben-de-saber-las-marcas-del-crecimiento-rentable/?utm_source=rss&utm_medium=rss&utm_campaign=la-nueva-ecuacion-que-deben-de-saber-las-marcas-del-crecimiento-rentable",
+   "date": "2026-12-04T20:43:59+00:00",
+   "summary": "Una de las variables menos reconocidas en las evaluaciones financieras del marketing es su capacidad para fortalecer el poder de fijación de precios.",
+   "image": "https://files.merca20.com/uploads/2015/09/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T21:22:50.810226+00:00",
+   "topics": []
+  },
+  {
+   "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+   "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+   "date": "2026-12-04T20:37:49+00:00",
+   "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg",
+   "source": "Ars Technica IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-04T21:22:50.810226+00:00",
+   "topics": []
+  },
+  {
+   "title": "Bruselas acusa a Meta de no proteger a los usuarios de Facebook e Instagram frente a los anuncios fraudulentos",
+   "link": "https://www.xataka.com/legislacion-y-derechos/bruselas-acusa-a-meta-no-proteger-a-usuarios-facebook-e-instagram-frente-a-anuncios-fraudulentos",
+   "date": "2026-12-04T20:37:04+00:00",
+   "summary": "No conozco a ningún usuario que esté encantado de ver anuncios mientras navega por sus redes en Instagram o Facebook. Sin embargo, la Comisión Europea va un poco más allá y, cree que Meta, la empresa dueña de ambas redes, no está haciendo lo suficiente para impedir que los…",
+   "image": "https://i.blogs.es/2112b2/meta-y-la-ue/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T21:22:50.810226+00:00",
+   "topics": [
+    "redes",
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Dutch Bros to Open New Coffee Shops Across the U.S.: List of Locations",
+   "link": "https://www.merca20.com/dutch-bros-to-open-new-coffee-shops-across-the-u-s-list-of-locations/?utm_source=rss&utm_medium=rss&utm_campaign=dutch-bros-to-open-new-coffee-shops-across-the-u-s-list-of-locations",
+   "date": "2026-12-04T20:15:44+00:00",
+   "summary": "Dutch Bros will expand its presence across several markets before the end of 2026 and is planning additional openings in early 2027",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-04T21:22:50.810226+00:00",
+   "og_tried": true,
+   "topics": []
+  },
   {
    "title": "Dunkin’ Launches Holiday Play-Doh Collection: What’s Included and When Will It Be Available?",
    "link": "https://www.merca20.com/dunkin-launches-holiday-play-doh-collection-whats-included-and-when-will-it-be-available/?utm_source=rss&utm_medium=rss&utm_campaign=dunkin-launches-holiday-play-doh-collection-whats-included-and-when-will-it-be-available",
@@ -107,8 +177,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-04T20:23:25.268986+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T20:23:25.268986+00:00",
    "topics": []
   },
   {
@@ -134,8 +204,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-04T20:23:25.268986+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T20:23:25.268986+00:00",
    "topics": [
     "seo"
    ]
@@ -211,7 +281,7 @@
    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
    "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
    "date": "2026-12-04T18:52:15+00:00",
-   "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect.",
+   "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200",
    "source": "TechCrunch IA",
    "category": "ia",
@@ -640,6 +710,22 @@
    ]
   },
   {
+   "title": "Former IAS DEI Head Sues, Alleging She Was Fired After Flagging Data on Black Employee Attrition",
+   "link": "https://www.adweek.com/media/former-ias-dei-head-sues-alleging-she-was-fired-after-flagging-data-on-black-employee-attrition/",
+   "date": "2026-12-04T16:18:28+00:00",
+   "summary": "A former IAS DEI and talent leader is suing the adtech company, alleging it ignored her warnings about anti-Black bias and fired her for raising them.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/ias-logo-lawsuit-discrimination-2026.png?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-04T21:22:50.810226+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
    "title": "Mientras KFC tiene sus Buckets Navidad, Sanborns lanza sus paquetes especiales para Navidad y Año Nuevo en casa",
    "link": "https://www.merca20.com/mientras-kfc-tiene-sus-buckets-navidad-sanborns-lanza-sus-paquetes-especiales-para-navidad-y-ano-nuevo-en-casa/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-kfc-tiene-sus-buckets-navidad-sanborns-lanza-sus-paquetes-especiales-para-navidad-y-ano-nuevo-en-casa",
    "date": "2026-12-04T16:16:03+00:00",
@@ -839,8 +925,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-04T20:23:25.268986+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T20:23:25.268986+00:00",
    "topics": [
     "publicidad"
    ]
@@ -3557,7 +3643,7 @@
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Here are Google’s latest AI updates from November 2026",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12926,93 +13012,6 @@
    "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "topics": [
     "publicidad"
-   ]
-  },
-  {
-   "title": "Post-Thanksgiving Ticker: Gayle King Temporarily Steps Away From CBS Mornings",
-   "link": "https://www.adweek.com/tvnewser/post-thanksgiving-ticker-gayle-king-temporarily-steps-away-from-cbs-mornings/",
-   "date": "2026-12-01T09:05:32+00:00",
-   "summary": "MS NOW’s Jacob Soboroff was on the air when an earthquake struck Southern California.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2023/03/gayle-king-convergent-tv-2023.jpg?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "En España el negocio de los súper se ha vuelto tan jugoso que la alemana Aldi ha hecho algo: un plan millonario para expandirse",
-   "link": "https://www.xataka.com/magnet/espana-negocio-super-se-ha-vuelto-jugoso-que-alemana-aldi-ha-hecho-algo-plan-millonario-para-expandirse",
-   "date": "2026-12-01T09:02:24+00:00",
-   "summary": "Aunque Mercadona se ha convertido en reina y señora de la distribución alimentaria en España, en el sector hay más cadenas que pugnan por llevarse un trozo del pastel. Y es comprensible. Los supermercados representan un negocio cada vez más jugoso, tanto por el volumen de dinero…",
-   "image": "https://i.blogs.es/427801/aldi-exterior-torrevieja2/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T10:10:45.616157+00:00",
-   "topics": []
-  },
-  {
-   "title": "«Querer estar en todas las plataformas es la forma más rápida de no destacar en ninguna» A. García (evercom lift)",
-   "link": "https://www.marketingdirecto.com/marketing-general/entrevistas/querer-estar-todas-plataformas-es-forma-mas-rapida-no-destacar-ninguna-garcia-evercom",
-   "date": "2026-12-01T08:57:54+00:00",
-   "summary": "Hablamos con Asier García, director de Evolution y de oficina en Barcelona de evercom lift, sobre el nuevo papel de las plataformas en la estrategia de las marcas, la evolución del proceso de compra y el equilibrio entre creatividad e IA",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Diseno-sin-titulo-2026-12-01T093121.878.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": []
-  },
-  {
-   "title": "Las manchas de los manteles inspiran esta campaña que celebra el poder de la gastronomía para unir a las personas",
-   "link": "https://www.reasonwhy.es/actualidad/manteles-exposicion-academia-iberoamericana-gastronomia",
-   "date": "2026-12-01T08:52:00+00:00",
-   "summary": "\"El arte de juntarnos\" es una idea de Burns para la Academia Iberoamericana de Gastronomía.",
-   "image": "https://www.reasonwhy.es/media/library/academia-iberoamericana-gastronomia-manteles-1.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T10:10:45.616157+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Research Data: El año que cambió al consumidor mexicano",
-   "link": "https://www.merca20.com/research-data-el-ano-que-cambio-al-consumidor-mexicano/?utm_source=rss&utm_medium=rss&utm_campaign=research-data-el-ano-que-cambio-al-consumidor-mexicano",
-   "date": "2026-12-01T08:45:52+00:00",
-   "summary": "El año también dejó cambios en la manera de elegir productos y marca, debido a que el precio tuvo un papel importante, pero no fue el único elemento que apareció en las decisiones de compra",
-   "image": "https://files.merca20.com/uploads/2026/11/imagen-data-dic-bigstock-scaled.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T10:10:45.616157+00:00",
-   "topics": []
-  },
-  {
-   "title": "Local SEO In 2027: Which KPIs Should Guide Your Strategy? [Webinar] via @sejournal, @hethr_campbell",
-   "link": "https://www.searchenginejournal.com/local-seo-in-2027-which-kpis-should-guide-your-strategy/599515/",
-   "date": "2026-12-01T08:45:01+00:00",
-   "summary": "Learn how AI discovery changes local SEO priorities and which visibility KPIs to track beyond rankings. Join Alchemer on December 15 at 2 PM ET.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/local-search-location-pin-and-tablet-sej.png",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T10:10:45.616157+00:00",
-   "topics": [
-    "seo"
    ]
   }
  ]
