@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T10:51:50.896295+00:00",
+ "updated": "2026-12-05T11:48:51.904985+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -76,27 +76,53 @@
    "growth": 5.7
   },
   {
-   "term": "nvidia",
-   "count": 11,
-   "growth": 6.5
-  },
-  {
    "term": "ads",
    "count": 11,
    "growth": 5.2
   },
   {
-   "term": "españa",
-   "count": 12,
-   "growth": 3.6
-  },
-  {
    "term": "marcas",
    "count": 13,
    "growth": 3.2
+  },
+  {
+   "term": "wrapped",
+   "count": 10,
+   "growth": 4.8
+  },
+  {
+   "term": "nvidia",
+   "count": 10,
+   "growth": 4.8
   }
  ],
  "items": [
+  {
+   "title": "Vecinas de Granada llevan veinte años levantando un belén que se recorre a pie y su historia se remonta a la antigua Roma",
+   "link": "https://www.xataka.com/magnet/vecinas-granada-llevan-veinte-anos-levantando-belen-que-se-recorre-a-pie-su-historia-se-remonta-a-antigua-roma",
+   "date": "2026-12-05T11:34:23+00:00",
+   "summary": "Pese a las muchas imprecisiones históricas, montar un belén es una tradición común en buena parte de los hogares españoles. Sin embargo, casi todos los belenes se miran con la nariz pegada al cristal. El de Exfiliana, en la comarca de Guadix, no tiene cristal, ni peana, ni el…",
+   "image": "https://i.blogs.es/5b9dbb/portal/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-05T11:48:51.904985+00:00",
+   "topics": []
+  },
+  {
+   "title": "Bill Gates advierte: la IA puede ser un infierno viviente para bancos y hospitales. Arreglarlo requiere \"cinco años de trabajo\"",
+   "link": "https://www.xataka.com/seguridad/bill-gates-advierte-ia-puede-ser-infierno-viviente-para-bancos-hospitales-arreglarlo-requiere-cinco-anos-trabajo",
+   "date": "2026-12-05T11:00:26+00:00",
+   "summary": "Hay una cosa clara sobre la IA: parece que es capaz tanto de lo mejor como de lo peor que le puede pasar a la humanidad. Y una de las personalidades del sector tecnológico que más y mejor se ha pronunciado sobre los riesgos de la inteligencia artificial es Bill Gates. Ya no es…",
+   "image": "https://i.blogs.es/6ee13d/retrato-editorial-con-fondo-windows-texturizado/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-05T11:48:51.904985+00:00",
+   "topics": []
+  },
   {
    "title": "La teoría más amarga sobre el declive de la fertilidad: los jóvenes creen que tener hijos les hará más infelices",
    "link": "https://www.xataka.com/magnet/teoria-amarga-declive-fertilidad-jovenes-creen-que-tener-hijos-les-hara-infelices",
@@ -178,8 +204,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-05T10:51:50.896295+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-05T10:51:50.896295+00:00",
    "topics": [
     "ecommerce"
    ]
@@ -3052,7 +3078,7 @@
    "title": "TikTok Shop drove more than $1B in early holiday sales in the US",
    "link": "https://www.socialmediatoday.com/news/tiktok-shop-drove-more-than-1b-in-early-holiday-sales-in-the-us/876379/",
    "date": "2026-12-03T22:27:39+00:00",
-   "summary": "Purchases in the app from Black Friday to Cyber Monday were up more than 85% year over year thanks to more than 10 million app customers.",
+   "summary": "Purchases in the app from Black Friday to Cyber Monday were up more than 85% year over year thanks to more than 10 million customers.",
    "image": "https://imgproxy.divecdn.com/yUucHuGCiMg1zM9Zwk7T0eO6kB5WB7ffh0y3QqoNNKY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9CQlktVGlrVG9rLVNob3AtMS0xLXRoZWdlbS1ibG9nLWRlZmF1bHQuanBn.webp",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3139,7 +3165,7 @@
    "title": "More than 40% of LinkedIn posts flagged as AI-generated",
    "link": "https://www.socialmediatoday.com/news/more-than-40-of-linkedin-posts-flagged-as-ai-generated/876372/",
    "date": "2026-12-03T21:42:43+00:00",
-   "summary": "A new report from GTPZero found that while about 20% of overall social media is artificial intelligence-generated, LinkedIn has twice as much AI slop.",
+   "summary": "A new report from GTPZero found that while about 20% of overall social media content is artificial intelligence-generated, LinkedIn has twice as much AI slop.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3209,7 +3235,7 @@
    "title": "Muse Charm launches in the US",
    "link": "https://www.socialmediatoday.com/news/muse-charm-launches-in-the-us/876365/",
    "date": "2026-12-03T21:20:08+00:00",
-   "summary": "Meta’s personal artificial intelligence device features a customizable, pocket-sized version of its chatbot personal assistant and costs $299.",
+   "summary": "The personal artificial intelligence device features a customizable, pocket-sized version of its chatbot personal assistant and costs $299.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3536,7 +3562,7 @@
    "topics": []
   },
   {
-   "title": "LinkedIn report sourced from AI-generated personas",
+   "title": "LinkedIn publishes report sourced from AI-generated personas",
    "link": "https://www.socialmediatoday.com/news/linkedin-report-sourced-from-ai-generated-personas/876362/",
    "date": "2026-12-03T19:18:57+00:00",
    "summary": "The platform’s latest B2B survey, created in partnership with Evidenza, was based entirely on synthetic research and featured no human responses.",
@@ -12975,34 +13001,6 @@
    "topics": [
     "seo"
    ]
-  },
-  {
-   "title": "How to Build an AI Brain: Never Re-Explain, Repeat, or Re-Upload Again",
-   "link": "https://www.socialmediaexaminer.com/how-to-build-an-ai-brain-never-re-explain-repeat-or-re-upload-again/",
-   "date": "2026-12-01T11:00:00+00:00",
-   "summary": "Tired of re-explaining your business to Claude or ChatGPT every time you start a new chat? Wondering how to build a central AI knowledge base that your team, your skills, and any AI tool can use? In this article, you’ll discover how to build an AI business brain with Claude in…",
-   "image": "https://www.socialmediaexaminer.com/wp-content/uploads/2026/11/AIP134_AI.jpg",
-   "source": "Social Media Examiner",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Vodafone se suma a la subida de precios para 2027: prepárate para pagar más a partir de enero",
-   "link": "https://www.xataka.com/telecomunicaciones/vodafone-se-suma-a-subida-precios-para-2027-preparate-para-pagar-a-partir-enero",
-   "date": "2026-12-01T10:41:54+00:00",
-   "summary": "Movistar abrió ayer la veda, hoy es el turno de Vodafone e imaginamos que Orange no tardará en hacer lo propio. Si eres cliente de Vodafone, es muy probable que a lo largo del día recibas el temido correo electrónico avisándote de la tradicional subida de precios para 2027. Con…",
-   "image": "https://i.blogs.es/193d6c/tienda-vodafone/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": []
   }
  ]
 }
