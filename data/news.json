@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T05:59:18.519898+00:00",
+ "updated": "2026-12-05T07:12:45.114516+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -12,8 +12,8 @@
   },
   {
    "term": "navidad",
-   "count": 36,
-   "growth": 19.9
+   "count": 35,
+   "growth": 15.8
   },
   {
    "term": "marketing",
@@ -27,13 +27,8 @@
   },
   {
    "term": "openai",
-   "count": 17,
-   "growth": 5.0
-  },
-  {
-   "term": "marcas",
-   "count": 16,
-   "growth": 5.4
+   "count": 18,
+   "growth": 5.3
   },
   {
    "term": "black friday",
@@ -66,6 +61,11 @@
    "growth": 10.5
   },
   {
+   "term": "marcas",
+   "count": 14,
+   "growth": 3.8
+  },
+  {
    "term": "holiday",
    "count": 13,
    "growth": 7.5
@@ -91,12 +91,39 @@
    "growth": 9.1
   },
   {
-   "term": "euros",
+   "term": "casi",
    "count": 12,
-   "growth": 7.0
+   "growth": 9.1
   }
  ],
  "items": [
+  {
+   "title": "OpenAI va camino de gastar 45.000 millones de dólares este año, un 80 % más de lo previsto",
+   "link": "https://www.xataka.com/empresas-y-economia/openai-va-camino-gastar-45-000-millones-dolares-este-ano-80-previsto",
+   "date": "2026-12-05T07:00:25+00:00",
+   "summary": "Las cuentas de OpenAI siguen sin salir, y la empresa continúa quemando efectivo como si no hubiese un mañana. Va camino de los 45.000 millones de dólares solo en 2026, aproximadamente un 80 % por encima de lo que tenía previsto, según cuentan desde The Information. Qué está…",
+   "image": "https://i.blogs.es/9a65d5/openai/1024_2000.png",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-05T07:12:45.114516+00:00",
+   "topics": []
+  },
+  {
+   "title": "Quoting Lawrence Lessig",
+   "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+   "date": "2026-12-05T06:14:18+00:00",
+   "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said…",
+   "image": "",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-05T07:12:45.114516+00:00",
+   "og_tried": true,
+   "topics": []
+  },
   {
    "title": "Kinder launches 12 glow-in-the-dark toys that double as Christmas tree ornaments, plus new chocolates and gifts for 2026",
    "link": "https://www.merca20.com/kinder-launches-12-glow-in-the-dark-toys-that-double-as-christmas-tree-ornaments-plus-new-chocolates-and-gifts-for-2026/?utm_source=rss&utm_medium=rss&utm_campaign=kinder-launches-12-glow-in-the-dark-toys-that-double-as-christmas-tree-ornaments-plus-new-chocolates-and-gifts-for-2026",
@@ -2911,7 +2938,7 @@
    "title": "TikTok Shop drove more than $1B in early holiday sales in the US",
    "link": "https://www.socialmediatoday.com/news/tiktok-shop-drove-more-than-1b-in-early-holiday-sales-in-the-us/876379/",
    "date": "2026-12-03T22:27:39+00:00",
-   "summary": "Purchases in the app from Black Friday to Cyber Monday were up more than 85% year over year thanks to more than 10 million customers.",
+   "summary": "Purchases in the app from Black Friday to Cyber Monday were up more than 85% year over year thanks to more than 10 million app customers.",
    "image": "https://imgproxy.divecdn.com/yUucHuGCiMg1zM9Zwk7T0eO6kB5WB7ffh0y3QqoNNKY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9CQlktVGlrVG9rLVNob3AtMS0xLXRoZWdlbS1ibG9nLWRlZmF1bHQuanBn.webp",
    "source": "Social Media Today",
    "category": "marketing",
@@ -2998,7 +3025,7 @@
    "title": "More than 40% of LinkedIn posts flagged as AI-generated",
    "link": "https://www.socialmediatoday.com/news/more-than-40-of-linkedin-posts-flagged-as-ai-generated/876372/",
    "date": "2026-12-03T21:42:43+00:00",
-   "summary": "A new report from GTPZero found that while about 20% of overall social media content is artificial intelligence-generated, LinkedIn has twice as much AI slop.",
+   "summary": "A new report from GTPZero found that while about 20% of overall social media is artificial intelligence-generated, LinkedIn has twice as much AI slop.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3068,7 +3095,7 @@
    "title": "Muse Charm launches in the US",
    "link": "https://www.socialmediatoday.com/news/muse-charm-launches-in-the-us/876365/",
    "date": "2026-12-03T21:20:08+00:00",
-   "summary": "The personal artificial intelligence device features a customizable, pocket-sized version of its chatbot personal assistant and costs $299.",
+   "summary": "Meta’s personal artificial intelligence device features a customizable, pocket-sized version of its chatbot personal assistant and costs $299.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3395,7 +3422,7 @@
    "topics": []
   },
   {
-   "title": "LinkedIn publishes report sourced from AI-generated personas",
+   "title": "LinkedIn report sourced from AI-generated personas",
    "link": "https://www.socialmediatoday.com/news/linkedin-report-sourced-from-ai-generated-personas/876362/",
    "date": "2026-12-03T19:18:57+00:00",
    "summary": "The platform’s latest B2B survey, created in partnership with Evidenza, was based entirely on synthetic research and featured no human responses.",
@@ -3845,7 +3872,7 @@
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Here are Google’s latest AI updates from November 2026",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12978,32 +13005,6 @@
    "topics": [
     "redes"
    ]
-  },
-  {
-   "title": "Michael Schumacher sobre el éxito: “Siempre he creído que nunca, jamás hay que rendirse y que siempre hay que seguir luchando incluso cuando la posibilidad es mínima”",
-   "link": "https://www.merca20.com/michael-schumacher-sobre-el-exito-siempre-he-creido-que-nunca-jamas-hay-que-rendirse-y-que-siempre-hay-que-seguir-luchando-incluso-cuando-la-posibilidad-es-minima/?utm_source=rss&utm_medium=rss&utm_campaign=michael-schumacher-sobre-el-exito-siempre-he-creido-que-nunca-jamas-hay-que-rendirse-y-que-siempre-hay-que-seguir-luchando-incluso-cuando-la-posibilidad-es-minima",
-   "date": "2026-12-01T10:01:27+00:00",
-   "summary": "Uno de los episodios que mejor ejemplifican la mentalidad competitiva de Michael Schumacher fue su incorporación a Ferrari en 1996",
-   "image": "https://files.merca20.com/uploads/2026/11/Michael-Schumacher-gemini-1.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T10:10:45.616157+00:00",
-   "topics": []
-  },
-  {
-   "title": "Un satélite acaba de revelar el último engendro naval de China: un arsenal flotante de 55 metros que parece prescindir de los humanos",
-   "link": "https://www.xataka.com/magnet/satelite-acaba-revelar-ultimo-engendro-naval-china-arsenal-flotante-55-metros-que-parece-prescindir-humanos",
-   "date": "2026-12-01T10:00:28+00:00",
-   "summary": "La expansión naval de China está dejando imágenes cada vez más difíciles de interpretar para los servicios de inteligencia occidentales. En sus astilleros aparecen embarcaciones que no encajan en ninguna de las categorías tradicionales de la guerra marítima. La última sorpresa…",
-   "image": "https://i.blogs.es/9938dd/trimaran_enfocado_3072/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T10:10:45.616157+00:00",
-   "topics": []
   }
  ]
 }
