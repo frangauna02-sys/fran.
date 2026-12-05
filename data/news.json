@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:19:41.228497+00:00",
+ "updated": "2026-12-05T18:15:36.797610+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -12,8 +12,8 @@
   },
   {
    "term": "google",
-   "count": 41,
-   "growth": 2.8
+   "count": 39,
+   "growth": 2.6
   },
   {
    "term": "marketing",
@@ -21,14 +21,24 @@
    "growth": 4.3
   },
   {
-   "term": "jensen huang",
+   "term": "huang",
+   "count": 15,
+   "growth": 4.0
+  },
+  {
+   "term": "openai",
+   "count": 17,
+   "growth": 3.4
+  },
+  {
+   "term": "está",
    "count": 13,
-   "growth": 4.5
+   "growth": 3.9
   },
   {
    "term": "holiday",
    "count": 12,
-   "growth": 5.7
+   "growth": 7.0
   },
   {
    "term": "campaña",
@@ -36,9 +46,9 @@
    "growth": 5.7
   },
   {
-   "term": "están",
-   "count": 11,
-   "growth": 4.4
+   "term": "jensen",
+   "count": 12,
+   "growth": 3.6
   },
   {
    "term": "apple",
@@ -46,19 +56,14 @@
    "growth": 3.6
   },
   {
-   "term": "instagram",
-   "count": 10,
-   "growth": 5.9
-  },
-  {
-   "term": "openai",
-   "count": 14,
-   "growth": 2.8
-  },
-  {
    "term": "amazon",
    "count": 11,
    "growth": 3.4
+  },
+  {
+   "term": "instagram",
+   "count": 9,
+   "growth": 4.4
   },
   {
    "term": "casi",
@@ -81,22 +86,83 @@
    "growth": 6.3
   },
   {
-   "term": "facebook",
-   "count": 8,
-   "growth": 9.0
-  },
-  {
    "term": "spotify",
    "count": 10,
    "growth": 3.1
   },
   {
-   "term": "ads",
-   "count": 9,
-   "growth": 3.2
+   "term": "marcas",
+   "count": 11,
+   "growth": 2.7
   }
  ],
  "items": [
+  {
+   "title": "Quoting Joint statement from OpenAI and Anthropic",
+   "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+   "date": "2026-12-05T18:13:53+00:00",
+   "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect…",
+   "image": "",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-05T18:15:36.797610+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "¿Taylor Swift será mamá? Sus últimas apariciones desatan rumores sobre un posible embarazo",
+   "link": "https://www.merca20.com/taylor-swift-sera-mama-sus-ultimas-apariciones-desatan-rumores-sobre-un-posible-embarazo/?utm_source=rss&utm_medium=rss&utm_campaign=taylor-swift-sera-mama-sus-ultimas-apariciones-desatan-rumores-sobre-un-posible-embarazo",
+   "date": "2026-12-05T18:06:47+00:00",
+   "summary": "La cantante volvió a convertirse en tendencia luego de que sus recientes apariciones públicas despertaran especulaciones sobre un posible embarazo. Sin embargo, ni ella ni Travis Kelce han confirmado que esperen a su primer hijo.",
+   "image": "https://files.merca20.com/uploads/2026/09/Taylor-Swift2.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-05T18:15:36.797610+00:00",
+   "topics": []
+  },
+  {
+   "title": "El cambio climático tiene un efecto silencioso en tu taza de café: está degradando su sabor",
+   "link": "https://www.xataka.com/investigacion/cambio-climatico-tiene-efecto-silencioso-tu-taza-cafe-esta-degradando-su-sabor",
+   "date": "2026-12-05T18:00:21+00:00",
+   "summary": "Cuando hablamos de cambio climático, nuestra mente se suele ir automáticamente a las variaciones en las temperaturas, los cambios estacionales o incluso en las lluvias, que cada vez son más devastadoras. Pero la realidad es que tiene también importantes implicaciones en otros…",
+   "image": "https://i.blogs.es/b70e37/cafe-grano/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-05T18:15:36.797610+00:00",
+   "topics": []
+  },
+  {
+   "title": "Salud advierte sobre mutación en nueva variante de Covid-19: ¿Cuáles son los síntomas?",
+   "link": "https://www.merca20.com/salud-advierte-sobre-mutacion-en-nueva-variante-de-covid-19-cuales-son-los-sintomas/?utm_source=rss&utm_medium=rss&utm_campaign=salud-advierte-sobre-mutacion-en-nueva-variante-de-covid-19-cuales-son-los-sintomas",
+   "date": "2026-12-05T17:32:44+00:00",
+   "summary": "La variante PJ.2.1, descendiente de Ómicron, fue identificada inicialmente en Canadá y ya circula en distintos países. La OMS la mantiene bajo vigilancia, aunque no ha identificado un aumento en la gravedad de la enfermedad.",
+   "image": "https://files.merca20.com/uploads/2026/01/Nipah-Virus.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-05T18:15:36.797610+00:00",
+   "topics": []
+  },
+  {
+   "title": "En 1993, un científico de la NASA inventó un sensor para las cámaras espaciales, hoy en día todos lo llevamos en nuestros móviles",
+   "link": "https://www.xataka.com/espacio/1993-cientifico-nasa-invento-sensor-para-camaras-espaciales-hoy-dia-todos-llevamos-nuestros-moviles",
+   "date": "2026-12-05T17:32:24+00:00",
+   "summary": "A veces, cuando escuchamos las ingentes cantidades de dinero que se invierten en el espacio, nos preguntamos para qué. ¿Para qué gastan millones y millones de dólares para conocer un entorno al que nunca podremos viajar? Como mucho hoy en día podemos soñar con Marte, pero nada…",
+   "image": "https://i.blogs.es/f64fd7/camara-movil/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-05T18:15:36.797610+00:00",
+   "topics": []
+  },
   {
    "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
    "link": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
@@ -146,8 +212,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-05T17:19:41.228497+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-05T17:19:41.228497+00:00",
    "topics": []
   },
   {
@@ -549,6 +615,20 @@
    ]
   },
   {
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "date": "2026-12-05T09:00:00+00:00",
+   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-05T18:15:36.797610+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
    "title": "Madrid prorroga la circulación de los coches sin etiqueta por la capital: \"Cumplirá por quinto año consecutivo con Europa\"",
    "link": "https://www.xataka.com/movilidad/madrid-prorroga-circulacion-coches-etiqueta-capital-cumplira-quinto-ano-consecutivo-europa",
    "date": "2026-12-05T08:01:00+00:00",
@@ -711,6 +791,20 @@
    "topics": []
   },
   {
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "date": "2026-12-05T00:00:00+00:00",
+   "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
+   "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+   "source": "Anthropic",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-05T18:15:36.797610+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
    "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
    "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
    "date": "2026-12-04T23:54:46+00:00",
@@ -728,7 +822,7 @@
    "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
    "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
    "date": "2026-12-04T23:34:10+00:00",
-   "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide. Here's a video intro to what that can do and why it's…",
+   "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide. Here's a video intro to what that can do and why it's…",
    "image": "https://img.youtube.com/vi/NbAp4H3FQms/maxresdefault.jpg",
    "source": "Simon Willison",
    "category": "ia",
@@ -12892,109 +12986,6 @@
    "date": "2026-12-01T12:19:06+00:00",
    "summary": "En la Alta Baviera se encuentra el municipio de Fuchstal, una localidad que desde hace ya un tiempo, no solo es pionera en energías renovables, sino que además genera más electricidad de la que consume, gracias a la eólica, la solar y el biogás. Tanto es así que en 2030 su…",
    "image": "https://i.blogs.es/d2b3e4/pexels-einbeck-tourismus-455872439-15555613/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": []
-  },
-  {
-   "title": "El Galaxy S26 Ultra sigue a uno de sus mejores precios tras el Cyber Monday: viene con funda y cargador de regalo",
-   "link": "https://www.xataka.com/seleccion/galaxy-s26-ultra-sigue-a-uno-sus-mejores-precios-cyber-monday-viene-funda-cargador-regalo",
-   "date": "2026-12-01T12:16:19+00:00",
-   "summary": "Durante todo el Black Friday, varias personas de mi entorno han esperado hasta el último minuto para renovar móvil. Muchas de ellas, de hecho, han dejado pasar todo el mes de noviembre entero porque ninguna oferta les convencía. ¿Ya no vamos a tener más oportunidades en lo que…",
-   "image": "https://i.blogs.es/ab892b/s26-ultra-tienda-de-samsung/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Medios: Connected TV atrae a más marcas en México",
-   "link": "https://www.merca20.com/medios-connected-tv-atrae-a-mas-marcas-en-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=medios-connected-tv-atrae-a-mas-marcas-en-mexico",
-   "date": "2026-12-01T12:15:20+00:00",
-   "summary": "Automotriz, retail, consumo masivo y entretenimiento apuestan por el streaming para conectar con audiencias específicas.",
-   "image": "https://files.merca20.com/uploads/2026/12/bigstock-Woman-Streaming-Movie-Or-Watch-353280809.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Google Discover With Older Content Again",
-   "link": "https://www.seroundtable.com/google-discover-older-content-42643.html",
-   "date": "2026-12-01T12:11:00+00:00",
-   "summary": "Google Discover historically has shown older content in the feed, but according to Google Discover expert Damien Andell Google hasn't shown weeks old content in the feed \"for a while\" but that has recently changed. He wrote on X, \"It's been a while, but for the past few days the…",
-   "image": "https://images.seroundtable.com/google-discover-older-content-pQY75vI9.png",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Investigación: Estudio de IA 2026",
-   "link": "https://www.merca20.com/investigacion-estudio-de-ia-2026/?utm_source=rss&utm_medium=rss&utm_campaign=investigacion-estudio-de-ia-2026",
-   "date": "2026-12-01T12:10:37+00:00",
-   "summary": "La adopción de IA avanza en marketing, pero su impacto más profundo está en la transformación del negocio publicitario y en las nuevas reglas de competencia entre agencias, plataformas y anunciantes.",
-   "image": "https://files.merca20.com/uploads/2026/11/bigstock-156382355.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "¿Buscas invertir antes de terminar 2026? REMAX te acompaña para elegir una propiedad",
-   "link": "https://www.merca20.com/buscas-invertir-antes-de-terminar-2026-remax-te-acompana-para-elegir-una-propiedad/?utm_source=rss&utm_medium=rss&utm_campaign=buscas-invertir-antes-de-terminar-2026-remax-te-acompana-para-elegir-una-propiedad",
-   "date": "2026-12-01T12:10:36+00:00",
-   "summary": "REMAX acompaña a quienes buscan aprovechar el cierre de año para analizar oportunidades de inversión y tomar decisiones con mayor tranquilidad",
-   "image": "https://files.merca20.com/uploads/2026/11/PROPIEDAD-REMAX-IMAGEN-CHATGPT.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": []
-  },
-  {
-   "title": "Inflation Hasn’t Scared Consumers From Holiday Spending—Yet",
-   "link": "https://www.adweek.com/commerce/inflation-hasnt-scared-consumers-from-holiday-spendingyet/",
-   "date": "2026-12-01T12:07:19+00:00",
-   "summary": "Breaking down the numbers behind Cyber Week.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2248773984.jpg?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "En 1990, Los Ángeles enterró cables bajo el asfalto para cargar coches eléctricos en marcha. La idea ha resucitado",
-   "link": "https://www.xataka.com/movilidad/1990-angeles-enterro-cables-asfalto-para-cargar-coches-electricos-marcha-idea-ha-resucitado",
-   "date": "2026-12-01T12:03:07+00:00",
-   "summary": "En los años 80, había dos verdades universales en Los Ángeles. Si querías pasarlo bien, nada como disfrutar a Pat Riley dirigiendo a Magic Johnson y compañía. Y que llegar hasta el mítico Forum en día de partido no sólo era un infierno de coches y atasco, también lo era de…",
-   "image": "https://i.blogs.es/3f3f10/mattie-schlesinger-jyfhd7ueaje-unsplash/1024_2000.jpeg",
    "source": "Xataka",
    "category": "tech",
    "lang": "es",
