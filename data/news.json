@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T07:12:45.114516+00:00",
+ "updated": "2026-12-05T08:31:13.765164+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -17,8 +17,8 @@
   },
   {
    "term": "marketing",
-   "count": 22,
-   "growth": 7.3
+   "count": 21,
+   "growth": 6.2
   },
   {
    "term": "jensen huang",
@@ -46,11 +46,6 @@
    "growth": 7.0
   },
   {
-   "term": "spotify",
-   "count": 14,
-   "growth": 10.5
-  },
-  {
    "term": "está",
    "count": 14,
    "growth": 8.1
@@ -61,9 +56,9 @@
    "growth": 10.5
   },
   {
-   "term": "marcas",
-   "count": 14,
-   "growth": 3.8
+   "term": "spotify",
+   "count": 13,
+   "growth": 7.5
   },
   {
    "term": "holiday",
@@ -81,22 +76,40 @@
    "growth": 5.9
   },
   {
-   "term": "wrapped",
-   "count": 12,
-   "growth": 9.1
-  },
-  {
    "term": "instagram",
    "count": 12,
-   "growth": 9.1
+   "growth": 13.0
   },
   {
    "term": "casi",
    "count": 12,
    "growth": 9.1
+  },
+  {
+   "term": "wrapped",
+   "count": 11,
+   "growth": 6.5
+  },
+  {
+   "term": "nvidia",
+   "count": 11,
+   "growth": 6.5
   }
  ],
  "items": [
+  {
+   "title": "Madrid prorroga la circulación de los coches sin etiqueta por la capital: \"Cumplirá por quinto año consecutivo con Europa\"",
+   "link": "https://www.xataka.com/movilidad/madrid-prorroga-circulacion-coches-etiqueta-capital-cumplira-quinto-ano-consecutivo-europa",
+   "date": "2026-12-05T08:01:00+00:00",
+   "summary": "Otro año más y ya son cinco los años en los que Madrid cumple con el límite europeo de dióxido de nitrógeno de 40 microgramos por metro cúbico (µg/m³), según su previsión. El ayuntamiento de la capital española ha informado de los datos recopilados relativos a la calidad del…",
+   "image": "https://i.blogs.es/675cd9/krisztian-korhetz-sxxj1n5a94q-unsplash/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-05T08:31:13.765164+00:00",
+   "topics": []
+  },
   {
    "title": "OpenAI va camino de gastar 45.000 millones de dólares este año, un 80 % más de lo previsto",
    "link": "https://www.xataka.com/empresas-y-economia/openai-va-camino-gastar-45-000-millones-dolares-este-ano-80-previsto",
@@ -111,6 +124,20 @@
    "topics": []
   },
   {
+   "title": "El 81% de los creativos ya trabaja con IA, pero el 62% teme perder su creatividad",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/creativos-ya-trabaja-con-ia-pero-teme-perder-creatividad",
+   "date": "2026-12-05T06:30:00+00:00",
+   "summary": "El estudio de Luma revela ventajas y riesgos de la IA para los creativos, desde la productividad hasta el miedo a perder talento humano.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/Creatividad-AI.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-05T08:31:13.765164+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
    "title": "Quoting Lawrence Lessig",
    "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
    "date": "2026-12-05T06:14:18+00:00",
@@ -120,8 +147,8 @@
    "category": "ia",
    "lang": "en",
    "type": "newsletter",
-   "first_seen": "2026-12-05T07:12:45.114516+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-05T07:12:45.114516+00:00",
    "topics": []
   },
   {
@@ -2938,7 +2965,7 @@
    "title": "TikTok Shop drove more than $1B in early holiday sales in the US",
    "link": "https://www.socialmediatoday.com/news/tiktok-shop-drove-more-than-1b-in-early-holiday-sales-in-the-us/876379/",
    "date": "2026-12-03T22:27:39+00:00",
-   "summary": "Purchases in the app from Black Friday to Cyber Monday were up more than 85% year over year thanks to more than 10 million app customers.",
+   "summary": "Purchases in the app from Black Friday to Cyber Monday were up more than 85% year over year thanks to more than 10 million customers.",
    "image": "https://imgproxy.divecdn.com/yUucHuGCiMg1zM9Zwk7T0eO6kB5WB7ffh0y3QqoNNKY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9CQlktVGlrVG9rLVNob3AtMS0xLXRoZWdlbS1ibG9nLWRlZmF1bHQuanBn.webp",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3025,7 +3052,7 @@
    "title": "More than 40% of LinkedIn posts flagged as AI-generated",
    "link": "https://www.socialmediatoday.com/news/more-than-40-of-linkedin-posts-flagged-as-ai-generated/876372/",
    "date": "2026-12-03T21:42:43+00:00",
-   "summary": "A new report from GTPZero found that while about 20% of overall social media is artificial intelligence-generated, LinkedIn has twice as much AI slop.",
+   "summary": "A new report from GTPZero found that while about 20% of overall social media content is artificial intelligence-generated, LinkedIn has twice as much AI slop.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3095,7 +3122,7 @@
    "title": "Muse Charm launches in the US",
    "link": "https://www.socialmediatoday.com/news/muse-charm-launches-in-the-us/876365/",
    "date": "2026-12-03T21:20:08+00:00",
-   "summary": "Meta’s personal artificial intelligence device features a customizable, pocket-sized version of its chatbot personal assistant and costs $299.",
+   "summary": "The personal artificial intelligence device features a customizable, pocket-sized version of its chatbot personal assistant and costs $299.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3422,7 +3449,7 @@
    "topics": []
   },
   {
-   "title": "LinkedIn report sourced from AI-generated personas",
+   "title": "LinkedIn publishes report sourced from AI-generated personas",
    "link": "https://www.socialmediatoday.com/news/linkedin-report-sourced-from-ai-generated-personas/876362/",
    "date": "2026-12-03T19:18:57+00:00",
    "summary": "The platform’s latest B2B survey, created in partnership with Evidenza, was based entirely on synthetic research and featured no human responses.",
@@ -12975,35 +13002,6 @@
    "topics": [
     "redes",
     "publicidad"
-   ]
-  },
-  {
-   "title": "\"Ya no hay rutas que no podamos cubrir\": los camiones eléctricos siguen dando pasos adelante para su implantación en Europa",
-   "link": "https://www.xataka.com/movilidad/no-hay-rutas-que-no-podamos-cubrir-camiones-electricos-siguen-dando-pasos-adelante-para-su-implantacion-europa",
-   "date": "2026-12-01T10:10:03+00:00",
-   "summary": "- La noticia \"Ya no hay rutas que no podamos cubrir\": los camiones eléctricos siguen dando pasos adelante para su implantación en Europa fue publicada originalmente en Xataka por Alberto de la Torre.",
-   "image": "https://i.blogs.es/7438ee/scania/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T10:10:45.616157+00:00",
-   "topics": []
-  },
-  {
-   "title": "Meta se pliega a las órdenes de la UE y simplifica las denuncias de contenidos ilegales en Instagram y Facebook",
-   "link": "https://www.marketingdirecto.com/digital-general/social-media-marketing/meta-pliega-ordenes-ue-simplifica-denuncias-contenidos-ilegales-instagram-facebook",
-   "date": "2026-12-01T10:08:40+00:00",
-   "summary": "Los usuarios de Instagram y Facebook se toparán de bruces con menos dificultades a la hora de denunciar contenidos susceptibles de ser de naturaleza ilegal.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/meta-denuncias-contenidos-ilegales.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": [
-    "redes"
    ]
   }
  ]
