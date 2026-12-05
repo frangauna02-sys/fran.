@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:16:25.806784+00:00",
+ "updated": "2026-12-05T23:14:16.541285+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -13,7 +13,7 @@
   {
    "term": "google",
    "count": 36,
-   "growth": 2.3
+   "growth": 2.4
   },
   {
    "term": "openai",
@@ -32,16 +32,21 @@
   },
   {
    "term": "holiday",
-   "count": 12,
-   "growth": 7.0
-  },
-  {
-   "term": "campaña",
-   "count": 12,
-   "growth": 5.7
+   "count": 13,
+   "growth": 7.5
   },
   {
    "term": "están",
+   "count": 11,
+   "growth": 4.4
+  },
+  {
+   "term": "campaña",
+   "count": 11,
+   "growth": 4.4
+  },
+  {
+   "term": "amazon",
    "count": 11,
    "growth": 4.4
   },
@@ -54,11 +59,6 @@
    "term": "apple",
    "count": 12,
    "growth": 3.6
-  },
-  {
-   "term": "amazon",
-   "count": 11,
-   "growth": 3.4
   },
   {
    "term": "black friday",
@@ -86,17 +86,43 @@
    "growth": 4.3
   },
   {
-   "term": "global",
+   "term": "convierte",
    "count": 7,
    "growth": 4.3
   },
   {
-   "term": "facebook",
+   "term": "cambio",
    "count": 7,
    "growth": 5.6
   }
  ],
  "items": [
+  {
+   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+   "date": "2026-12-05T22:46:47+00:00",
+   "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0,0,100,100",
+   "source": "The Verge IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-05T23:14:16.541285+00:00",
+   "topics": []
+  },
+  {
+   "title": "Avengers: Doomsday: qué películas de Marvel debes ver antes del estreno para entender la historia",
+   "link": "https://www.merca20.com/avengers-doomsday-que-peliculas-de-marvel-debes-ver-antes-del-estreno-para-entender-la-historia/?utm_source=rss&utm_medium=rss&utm_campaign=avengers-doomsday-que-peliculas-de-marvel-debes-ver-antes-del-estreno-para-entender-la-historia",
+   "date": "2026-12-05T22:45:48+00:00",
+   "summary": "La próxima película de Marvel podría conectar distintas generaciones de superhéroes. Estas producciones ayudan a entender los antecedentes de sus personajes y las realidades alternativas.",
+   "image": "https://files.merca20.com/uploads/2026/11/Avengers-Doomsday-cortesia-Disney-Latino.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-05T23:14:16.541285+00:00",
+   "topics": []
+  },
   {
    "title": "Beca de Transporte y Más 2026, cómo registrarte para recibir mil 500 pesos bimestrales en CDMX",
    "link": "https://www.merca20.com/beca-de-transporte-y-mas-2026-como-registrarte-para-recibir-mil-500-pesos-bimestrales-en-cdmx/?utm_source=rss&utm_medium=rss&utm_campaign=beca-de-transporte-y-mas-2026-como-registrarte-para-recibir-mil-500-pesos-bimestrales-en-cdmx",
@@ -4542,7 +4568,7 @@
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Here are Google’s latest AI updates from November 2026",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12956,36 +12982,6 @@
    "type": "article",
    "first_seen": "2026-12-01T12:45:26.887832+00:00",
    "topics": []
-  },
-  {
-   "title": "Así es Miross, la plataforma española que gestiona Amazon y otros 50 marketplaces desde un solo sitio",
-   "link": "https://marketing4ecommerce.net/miross-gestion-marketplaces-ecommerce/",
-   "date": "2026-12-01T12:29:53+00:00",
-   "summary": "Incorpora un director de operaciones virtual con IA que analiza datos, detecta incidencias y automatiza tareas de gestión del eCommerce.[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/miross-1024x614.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T10:10:45.616157+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "La UE prepara un impuesto del 3% a los gigantes digitales: de Google y Meta a Amazon y Airbnb",
-   "link": "https://marketing4ecommerce.net/impuesto-europa-empresas-digitales/",
-   "date": "2026-12-01T12:27:56+00:00",
-   "summary": "El impuesto afectaría a empresas con facturación anual en actividades digitales de 50M€ en la UE, y una facturación global superior a 750M€.[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/impuesto-europa-gigantes-digitales-1-1024x614.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": [
-    "ecommerce"
-   ]
   }
  ]
 }
