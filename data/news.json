@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:15:36.797610+00:00",
+ "updated": "2026-12-05T19:28:25.012998+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -12,13 +12,13 @@
   },
   {
    "term": "google",
-   "count": 39,
-   "growth": 2.6
+   "count": 37,
+   "growth": 2.3
   },
   {
    "term": "marketing",
    "count": 18,
-   "growth": 4.3
+   "growth": 4.8
   },
   {
    "term": "huang",
@@ -61,11 +61,6 @@
    "growth": 3.4
   },
   {
-   "term": "instagram",
-   "count": 9,
-   "growth": 4.4
-  },
-  {
    "term": "casi",
    "count": 9,
    "growth": 4.4
@@ -86,17 +81,51 @@
    "growth": 6.3
   },
   {
-   "term": "spotify",
-   "count": 10,
-   "growth": 3.1
-  },
-  {
    "term": "marcas",
    "count": 11,
    "growth": 2.7
+  },
+  {
+   "term": "ads",
+   "count": 9,
+   "growth": 3.2
+  },
+  {
+   "term": "shopping",
+   "count": 7,
+   "growth": 4.3
   }
  ],
  "items": [
+  {
+   "title": "Hace 2.500 años, alguien enterró 20 lingotes de hierro junto al Rin. Ahora sabemos de dónde venían",
+   "link": "https://www.xataka.com/magnet/hace-2-500-anos-alguien-enterro-20-lingotes-hierro-al-rin-ahora-sabemos-donde-venian",
+   "date": "2026-12-05T19:00:22+00:00",
+   "summary": "Hace unos 2.500 años, allá por la Edad del Hierro, el hierro era mucho más que un metal útil en Europa: era prestigio, estaba ligado al poder y al estatus de las élites. Sin embargo, conocer de dónde salía y cuáles eran sus rutas es uno de los grandes misterios que siguen…",
+   "image": "https://i.blogs.es/687e2a/lingo/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-05T19:28:25.012998+00:00",
+   "topics": []
+  },
+  {
+   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "date": "2026-12-05T18:51:03+00:00",
+   "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-05T19:28:25.012998+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
+  },
   {
    "title": "Quoting Joint statement from OpenAI and Anthropic",
    "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
@@ -107,8 +136,8 @@
    "category": "ia",
    "lang": "en",
    "type": "newsletter",
-   "first_seen": "2026-12-05T18:15:36.797610+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-05T18:15:36.797610+00:00",
    "topics": []
   },
   {
@@ -624,8 +653,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-05T18:15:36.797610+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-05T18:15:36.797610+00:00",
    "topics": []
   },
   {
@@ -800,8 +829,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-05T18:15:36.797610+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-05T18:15:36.797610+00:00",
    "topics": []
   },
   {
@@ -12966,32 +12995,6 @@
    "topics": [
     "ecommerce"
    ]
-  },
-  {
-   "title": "Marketing Pop: La galleta de jengibre sale del horno y llega a toda la casa",
-   "link": "https://www.merca20.com/la-galleta-de-jengibre-sale-del-horno-y-llega-a-toda-la-casa/?utm_source=rss&utm_medium=rss&utm_campaign=la-galleta-de-jengibre-sale-del-horno-y-llega-a-toda-la-casa",
-   "date": "2026-12-01T12:20:35+00:00",
-   "summary": "Una casita comestible de Costco, una colección de mesa y decoración de Pottery Barn y un jabón líquido de Zara Home llevan la galleta de jengibre a distintos rincones del hogar.",
-   "image": "https://files.merca20.com/uploads/2026/12/Costco_1.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": []
-  },
-  {
-   "title": "Un pueblo alemán ha conseguido recuperar la luz tras un apagón usando solo renovables. Hasta que se quedó sin viento",
-   "link": "https://www.xataka.com/energia/pueblo-aleman-ha-conseguido-recuperar-luz-apagon-usando-solo-renovables-que-se-quedo-viento",
-   "date": "2026-12-01T12:19:06+00:00",
-   "summary": "En la Alta Baviera se encuentra el municipio de Fuchstal, una localidad que desde hace ya un tiempo, no solo es pionera en energías renovables, sino que además genera más electricidad de la que consume, gracias a la eólica, la solar y el biogás. Tanto es así que en 2030 su…",
-   "image": "https://i.blogs.es/d2b3e4/pexels-einbeck-tourismus-455872439-15555613/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": []
   }
  ]
 }
