@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:30:19.661880+00:00",
+ "updated": "2026-12-05T02:29:28.595006+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -27,8 +27,8 @@
   },
   {
    "term": "openai",
-   "count": 18,
-   "growth": 6.0
+   "count": 17,
+   "growth": 5.0
   },
   {
    "term": "marcas",
@@ -98,6 +98,20 @@
  ],
  "items": [
   {
+   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "date": "2026-12-05T01:29:08+00:00",
+   "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-05T02:29:28.595006+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
    "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
    "date": "2026-12-05T00:14:47+00:00",
@@ -107,8 +121,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-05T00:30:19.661880+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-05T00:30:19.661880+00:00",
    "topics": []
   },
   {
@@ -121,8 +135,8 @@
    "category": "ia",
    "lang": "en",
    "type": "newsletter",
-   "first_seen": "2026-12-05T00:30:19.661880+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-05T00:30:19.661880+00:00",
    "topics": []
   },
   {
@@ -135,8 +149,8 @@
    "category": "ia",
    "lang": "en",
    "type": "newsletter",
-   "first_seen": "2026-12-05T00:30:19.661880+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-05T00:30:19.661880+00:00",
    "topics": []
   },
   {
@@ -3752,7 +3766,7 @@
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Here are Google’s latest AI updates from November 2026",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12995,20 +13009,6 @@
    "topics": [
     "publicidad"
    ]
-  },
-  {
-   "title": "«Brandformance es generar demanda y capturarla como un único sistema» M. de Lorenzo (ADG MedIA Group)",
-   "link": "https://www.marketingdirecto.com/marketing-general/entrevistas/brandformance-es-generar-demanda-y-capturarla-como-un-unico-sistema-m-de-lorenzo-adg-media-group",
-   "date": "2026-12-01T09:37:53+00:00",
-   "summary": "Hablamos con María de Lorenzo, Managing Director de ADG Med[IA] Group, sobre el impacto de la IA en las decisiones de marketing y la necesidad de integrar marca, medios, datos, creatividad y tecnología",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Diseno-sin-titulo-2026-12-01T100958.926.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": []
   }
  ]
 }
