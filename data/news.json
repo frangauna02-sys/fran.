@@ -1,16 +1,14 @@
 {
- "updated": "2026-12-04T23:27:36.455128+00:00",
- "sources_ok": 31,
+ "updated": "2026-12-05T00:30:19.661880+00:00",
+ "sources_ok": 32,
  "sources_total": 32,
- "sources_failed": [
-  "Marketing4eCommerce"
- ],
+ "sources_failed": [],
  "count": 900,
  "trends": [
   {
    "term": "google",
-   "count": 51,
-   "growth": 4.6
+   "count": 50,
+   "growth": 4.4
   },
   {
    "term": "navidad",
@@ -24,28 +22,28 @@
   },
   {
    "term": "jensen huang",
-   "count": 16,
-   "growth": 11.9
+   "count": 15,
+   "growth": 8.6
   },
   {
    "term": "openai",
    "count": 18,
-   "growth": 7.0
+   "growth": 6.0
   },
   {
    "term": "marcas",
-   "count": 17,
-   "growth": 6.6
+   "count": 16,
+   "growth": 5.4
   },
   {
    "term": "black friday",
-   "count": 13,
-   "growth": 7.5
+   "count": 12,
+   "growth": 5.7
   },
   {
    "term": "españa",
    "count": 15,
-   "growth": 5.1
+   "growth": 5.9
   },
   {
    "term": "apple",
@@ -88,17 +86,59 @@
    "growth": 9.1
   },
   {
-   "term": "warren",
+   "term": "instagram",
    "count": 12,
    "growth": 9.1
   },
   {
-   "term": "instagram",
+   "term": "euros",
    "count": 12,
-   "growth": 9.1
+   "growth": 5.7
   }
  ],
  "items": [
+  {
+   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "date": "2026-12-05T00:14:47+00:00",
+   "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-05T00:30:19.661880+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+   "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
+   "date": "2026-12-04T23:54:46+00:00",
+   "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent, my post about why Python 3.15 means I can start using Python…",
+   "image": "",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-05T00:30:19.661880+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+   "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+   "date": "2026-12-04T23:34:10+00:00",
+   "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide. Here's a video intro to what that can do and why it's…",
+   "image": "https://img.youtube.com/vi/NbAp4H3FQms/maxresdefault.jpg",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-05T00:30:19.661880+00:00",
+   "og_tried": true,
+   "topics": []
+  },
   {
    "title": "El consumidor mexicano necesita crédito para comprar ¿Qué revela esto sobre el poder adquisitivo?",
    "link": "https://www.merca20.com/el-consumidor-mexicano-necesita-credito-para-comprar-que-revela-esto-sobre-el-poder-adquisitivo/?utm_source=rss&utm_medium=rss&utm_campaign=el-consumidor-mexicano-necesita-credito-para-comprar-que-revela-esto-sobre-el-poder-adquisitivo",
@@ -2678,8 +2718,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-04T23:27:36.455128+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-04T23:27:36.455128+00:00",
    "topics": []
   },
   {
@@ -3712,7 +3752,7 @@
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Here are Google’s latest AI updates from November 2026",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12962,49 +13002,6 @@
    "date": "2026-12-01T09:37:53+00:00",
    "summary": "Hablamos con María de Lorenzo, Managing Director de ADG Med[IA] Group, sobre el impacto de la IA en las decisiones de marketing y la necesidad de integrar marca, medios, datos, creatividad y tecnología",
    "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Diseno-sin-titulo-2026-12-01T100958.926.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": []
-  },
-  {
-   "title": "Understand Where the Customer Is (Not Where You Want Them to Be) ft. Shachar Scott",
-   "link": "https://www.adweek.com/brand-marketing/understand-where-the-customer-is-not-where-you-want-them-to-be-ft-shachar-scott/",
-   "date": "2026-12-01T09:37:32+00:00",
-   "summary": "Plus, how to market complex products with the first CMO of Sunbit.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/marketing-vanguard-sunbit-shachar-scott.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Juan Roig, presidente de Mercadona: \"Los empresarios deberían pensar 'qué podría hacer yo por España' y no lo que España puede hacer por mí\"",
-   "link": "https://www.xataka.com/magnet/juan-roig-presidente-mercadona-empresarios-deberian-pensar-que-podria-hacer-yo-espana-no-que-espana-puede-hacer-mi",
-   "date": "2026-12-01T09:30:22+00:00",
-   "summary": "Juan Roig no solo es el tercer español más acaudalado (su patrimonio únicamente lo superan Amancio y Sandra Ortega, ligados al imperio Inditex). El empresario valenciano lleva también las riendas de Mercadona, la cadena de supermercados con mayor peso en el país y que está…",
-   "image": "https://i.blogs.es/5751c4/1200_900/1024_2000.png",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T10:10:45.616157+00:00",
-   "topics": []
-  },
-  {
-   "title": "Heinz convierte la botella de kétchup «GORGE» del GTA VI en un producto real",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/heinz-convierte-botella-gta-vi-producto-real",
-   "date": "2026-12-01T09:26:23+00:00",
-   "summary": "La marca recrea el envase de GORGE, una marca de kétchup que aparece en el videojuego, y lanza una edición limitada con su propia salsa.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/GORGE-HEINZ.webp",
    "source": "MarketingDirecto",
    "category": "marketing",
    "lang": "es",
