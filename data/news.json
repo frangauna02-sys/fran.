@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T09:51:42.068312+00:00",
+ "updated": "2026-12-05T10:51:50.896295+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,8 +7,8 @@
  "trends": [
   {
    "term": "google",
-   "count": 50,
-   "growth": 4.4
+   "count": 48,
+   "growth": 3.9
   },
   {
    "term": "navidad",
@@ -32,23 +32,8 @@
   },
   {
    "term": "black friday",
-   "count": 13,
-   "growth": 5.2
-  },
-  {
-   "term": "españa",
-   "count": 15,
-   "growth": 7.0
-  },
-  {
-   "term": "está",
-   "count": 14,
-   "growth": 8.1
-  },
-  {
-   "term": "campaña",
-   "count": 14,
-   "growth": 10.5
+   "count": 12,
+   "growth": 4.1
   },
   {
    "term": "apple",
@@ -56,14 +41,14 @@
    "growth": 5.5
   },
   {
+   "term": "spotify",
+   "count": 13,
+   "growth": 6.1
+  },
+  {
    "term": "ai mode",
    "count": 10,
    "growth": 5.9
-  },
-  {
-   "term": "spotify",
-   "count": 12,
-   "growth": 5.7
   },
   {
    "term": "instagram",
@@ -76,14 +61,19 @@
    "growth": 5.7
   },
   {
+   "term": "está",
+   "count": 12,
+   "growth": 4.8
+  },
+  {
    "term": "casi",
    "count": 12,
    "growth": 9.1
   },
   {
-   "term": "amazon",
+   "term": "campaña",
    "count": 12,
-   "growth": 4.1
+   "growth": 5.7
   },
   {
    "term": "nvidia",
@@ -94,9 +84,47 @@
    "term": "ads",
    "count": 11,
    "growth": 5.2
+  },
+  {
+   "term": "españa",
+   "count": 12,
+   "growth": 3.6
+  },
+  {
+   "term": "marcas",
+   "count": 13,
+   "growth": 3.2
   }
  ],
  "items": [
+  {
+   "title": "La teoría más amarga sobre el declive de la fertilidad: los jóvenes creen que tener hijos les hará más infelices",
+   "link": "https://www.xataka.com/magnet/teoria-amarga-declive-fertilidad-jovenes-creen-que-tener-hijos-les-hara-infelices",
+   "date": "2026-12-05T10:30:17+00:00",
+   "summary": "El declive generalizado de la fecundidad en todo el mundo es una cuestión que nos obsesiona. Hay múltiples teorías para explicar por qué estamos más cerca que nunca de 'Hijos de los Hombres' —recordemos: está ambientada en 2027 — y dos parecen competir ferozmente por el relato.…",
+   "image": "https://i.blogs.es/b8b628/photo-1614704491351-999da01877ae/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-05T10:51:50.896295+00:00",
+   "topics": []
+  },
+  {
+   "title": "Spotify etiqueta la música hecha con IA, pero YouTube va a hacer algo que duele más: no pagarla con las suscripciones",
+   "link": "https://www.xataka.com/robotica-e-ia/spotify-etiqueta-musica-hecha-ia-youtube-va-a-hacer-algo-que-duele-no-pagarla-suscripciones",
+   "date": "2026-12-05T10:00:29+00:00",
+   "summary": "El contenido hecho con IA es una abrumadora realidad nos guste o no: libros, vídeos, juegos y apps y por supuesto, canciones. Y si hablamos de música, las principales plataformas de streaming han tomado sus propias medidas para hacerle frente en ese difícil equilibrio (a veces,…",
+   "image": "https://i.blogs.es/2574b2/boton-de-youtube-en-sinfonia-digital/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-05T10:51:50.896295+00:00",
+   "topics": [
+    "redes"
+   ]
+  },
   {
    "title": "Jack Dorsey acaba de explicar por qué despidió a 4.000 personas: \"La cadena de mando frenaba buena parte de la información\"",
    "link": "https://www.xataka.com/empresas-y-economia/jack-dorsey-acaba-explicar-que-despidio-a-4-000-personas-cadena-mando-frenaba-buena-parte-informacion",
@@ -139,6 +167,22 @@
    "type": "article",
    "first_seen": "2026-12-05T09:51:42.068312+00:00",
    "topics": []
+  },
+  {
+   "title": "El encanto de lo analógico en la era digital: hablamos con Gloria Costa (FUJIFILM instax)",
+   "link": "https://www.marketingdirecto.com/marketing-general/entrevistas/encanto-analogico-era-digital-hablamos-gloria-costa-fujifilm-instax",
+   "date": "2026-12-05T09:00:00+00:00",
+   "summary": "Hablamos con Gloria Costa, Digital Marketing & eCommerce de FUJIFILM instax, quien destaca cómo se está renovado interés por la fotografía instantánea, especialmente en la GenZ.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/11/Gloria-Costa-FUJIFILM-instax.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-05T10:51:50.896295+00:00",
+   "og_tried": true,
+   "topics": [
+    "ecommerce"
+   ]
   },
   {
    "title": "Madrid prorroga la circulación de los coches sin etiqueta por la capital: \"Cumplirá por quinto año consecutivo con Europa\"",
@@ -12959,48 +13003,6 @@
    "type": "article",
    "first_seen": "2026-12-01T12:45:26.887832+00:00",
    "topics": []
-  },
-  {
-   "title": "Borja Quiroga, nefrólogo: “Comer cada día un bocadillo de fuet o jamón no es saludable, por la cantidad de sal que contienen”",
-   "link": "https://www.xataka.com/medicina-y-salud/borja-quiroga-nefrologo-comer-cada-dia-bocadillo-fuet-jamon-no-saludable-cantidad-sal-que-contienen",
-   "date": "2026-12-01T10:39:00+00:00",
-   "summary": "Un desayuno clásico en España está protagonizado sin duda por el jamón. El problema es que este no siempre es bueno, como ha apuntado el nefrólogo Borja Quiroga en La Vanguardia, donde ha apuntado que comerse cada día un bocadillo de jamón serrano o de fuet no es una opción…",
-   "image": "https://i.blogs.es/098a65/bocadillo/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": []
-  },
-  {
-   "title": "Dos de los 26 Starlink V3 que lanzó la Starship en su vuelo 15 ya dan problemas, pero SpaceX lo tenía previsto",
-   "link": "https://www.xataka.com/espacio/dos-26-starlink-v3-que-lanzo-starship-su-vuelo-15-dan-problemas-spacex-tenia-previsto",
-   "date": "2026-12-01T10:36:40+00:00",
-   "summary": "El vuelo 15 de la Starship de SpaceX fue un tanto agridulce. Por primera vez, se logró recuperar la segunda etapa de un cohete en plena bajada, gracias a los brazos robóticos de la torre Mechazilla. No obstante, lo supuestamente más fácil, lo que ya se había hecho, no fue…",
-   "image": "https://i.blogs.es/1918a1/starlink-1-/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": []
-  },
-  {
-   "title": "Reels Edits, TikTok Conversion Features, and Industry News",
-   "link": "https://www.socialmediaexaminer.com/reels-edits-tiktok-conversion-features-and-industry-news/",
-   "date": "2026-12-01T10:30:00+00:00",
-   "summary": "Cyber Week: save $800 on All-Access tickets to Social Media Marketing World, and get 90 days of AI training free. Ends Friday. Save $800 on tickets Here’s a recap of the most important insights, trends, and updates you need to know about today! Catch up in minutes and go into…",
-   "image": "",
-   "source": "Social Media Examiner",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": [
-    "redes"
-   ]
   }
  ]
 }
