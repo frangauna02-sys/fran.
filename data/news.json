@@ -1,21 +1,19 @@
 {
- "updated": "2026-12-05T15:14:09.532337+00:00",
- "sources_ok": 31,
+ "updated": "2026-12-05T16:19:42.817985+00:00",
+ "sources_ok": 32,
  "sources_total": 32,
- "sources_failed": [
-  "Simon Willison"
- ],
+ "sources_failed": [],
  "count": 900,
  "trends": [
   {
-   "term": "google",
-   "count": 42,
-   "growth": 2.9
+   "term": "navidad",
+   "count": 29,
+   "growth": 6.8
   },
   {
-   "term": "navidad",
-   "count": 30,
-   "growth": 7.8
+   "term": "google",
+   "count": 41,
+   "growth": 2.8
   },
   {
    "term": "marketing",
@@ -26,26 +24,6 @@
    "term": "jensen huang",
    "count": 13,
    "growth": 5.2
-  },
-  {
-   "term": "apple",
-   "count": 14,
-   "growth": 5.5
-  },
-  {
-   "term": "black friday",
-   "count": 11,
-   "growth": 3.4
-  },
-  {
-   "term": "spotify",
-   "count": 12,
-   "growth": 4.8
-  },
-  {
-   "term": "instagram",
-   "count": 12,
-   "growth": 13.0
   },
   {
    "term": "holiday",
@@ -63,9 +41,19 @@
    "growth": 5.7
   },
   {
-   "term": "marcas",
-   "count": 13,
-   "growth": 3.2
+   "term": "apple",
+   "count": 12,
+   "growth": 3.6
+  },
+  {
+   "term": "spotify",
+   "count": 11,
+   "growth": 3.8
+  },
+  {
+   "term": "instagram",
+   "count": 10,
+   "growth": 5.9
   },
   {
    "term": "openai",
@@ -78,14 +66,24 @@
    "growth": 3.4
   },
   {
+   "term": "casi",
+   "count": 9,
+   "growth": 4.4
+  },
+  {
+   "term": "black friday",
+   "count": 10,
+   "growth": 2.8
+  },
+  {
+   "term": "marcas",
+   "count": 12,
+   "growth": 2.9
+  },
+  {
    "term": "ai mode",
    "count": 8,
    "growth": 3.3
-  },
-  {
-   "term": "wrapped",
-   "count": 9,
-   "growth": 3.7
   },
   {
    "term": "nvidia",
@@ -93,12 +91,51 @@
    "growth": 3.7
   },
   {
-   "term": "casi",
-   "count": 9,
-   "growth": 3.7
+   "term": "regalos",
+   "count": 8,
+   "growth": 6.3
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 para PC, ¿cuándo podría llegar? Take-Two da una pista sobre su lanzamiento",
+   "link": "https://www.merca20.com/gta-6-para-pc-cuando-podria-llegar-take-two-da-una-pista-sobre-su-lanzamiento/?utm_source=rss&utm_medium=rss&utm_campaign=gta-6-para-pc-cuando-podria-llegar-take-two-da-una-pista-sobre-su-lanzamiento",
+   "date": "2026-12-05T16:19:39+00:00",
+   "summary": "Take-Two Interactive reconoció que trabaja en un lanzamiento comercial de GTA 6 para computadoras al presentar reclamos contra versiones pirata del videojuego, aunque todavía no existe una fecha oficial para su estreno.",
+   "image": "https://files.merca20.com/uploads/2026/11/who-plays-lucia-caminos-gta-6.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-05T16:19:42.817985+00:00",
+   "topics": []
+  },
+  {
+   "title": "En 2020, Reino Unido hizo algo insólito en la historia de sus condecoraciones militares: premiar a una rata por su valor",
+   "link": "https://www.xataka.com/magnet/2020-reino-unido-hizo-algo-insolito-historia-sus-condecoraciones-premiar-a-rata-su-valor",
+   "date": "2026-12-05T16:02:20+00:00",
+   "summary": "Durante décadas, las guerras dejaron bajo el suelo de Camboya un enemigo invisible que continuó matando mucho después de que se firmara la paz. Localizarlo era una tarea extremadamente lenta, costosa y peligrosa, qué duda cabe. Hasta que una organización humanitaria decidió…",
+   "image": "https://i.blogs.es/c4311e/magawa_hd/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-05T16:19:42.817985+00:00",
+   "topics": []
+  },
+  {
+   "title": "Una mujer holandesa \"hibernaba\" cada invierno desde los 27 años. Cuando murió, su cerebro llamó la atención de los científicos",
+   "link": "https://www.xataka.com/medicina-y-salud/mujer-holandesa-hibernaba-cada-invierno-27-anos-cuando-murio-su-cerebro-llamo-atencion-cientificos",
+   "date": "2026-12-05T15:30:28+00:00",
+   "summary": "La capacidad de hibernar es el sueño de muchos humanos. Hay personas a las que les gustaría ser como los osos, que se encierran en su madriguera mientras el frío y la escasez siguen su curso sin ellos. Después, cuando llega la primavera, recuperan sus rutinas en plena forma.…",
+   "image": "https://i.blogs.es/8f7e55/mujer-hibernando/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-05T16:19:42.817985+00:00",
+   "topics": []
+  },
   {
    "title": "Las aerolíneas quieren aviones pequeños para vuelos largos: United acaba de dar el paso con el Airbus A321XLR de un pasillo para cruzar el charco",
    "link": "https://www.xataka.com/movilidad/aerolineas-quieren-aviones-pequenos-para-vuelos-largos-united-acaba-dar-paso-airbus-a321xlr-pasillo-para-cruzar-charco",
@@ -123,6 +160,20 @@
    "lang": "en",
    "type": "article",
    "first_seen": "2026-12-05T15:14:09.532337+00:00",
+   "topics": []
+  },
+  {
+   "title": "NordVPN ha bloqueado el 92% de las páginas web de phishing en 2026",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/nordvpn-bloqueado-92-paginas-web-phishing-2026",
+   "date": "2026-12-05T15:00:00+00:00",
+   "summary": "Las pruebas independientes de AV-Comparatives confirman que no se han producido falsos positivos en todo el año.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2024/11/estafas-online-NordVPN.jpg",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-05T16:19:42.817985+00:00",
+   "og_tried": true,
    "topics": []
   },
   {
@@ -1507,7 +1558,7 @@
    "topics": []
   },
   {
-   "title": "Shoppers Let AI Shop But Want The Final Say, Data Shows – Where PPC Wins The Review Step via @sejournal, @gregjarboe",
+   "title": "Only 13% Would Let AI Buy Unchecked – Where PPC Wins The Review Step via @sejournal, @gregjarboe",
    "link": "https://www.searchenginejournal.com/shoppers-let-ai-shop-but-want-the-final-say-data-shows/599943/",
    "date": "2026-12-04T15:00:45+00:00",
    "summary": "PPC teams can win sales at the review step, where a Samsung Ads survey of 1,000 holiday shoppers suggests most want the final say.",
@@ -12944,61 +12995,6 @@
    "image": "https://i.blogs.es/b503ce/pedro-serrahima/1024_2000.png",
    "source": "Xataka",
    "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": []
-  },
-  {
-   "title": "Valve cancels indie game showcase amid a deluge of AI slop",
-   "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
-   "date": "2026-12-01T11:48:41+00:00",
-   "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24062777/STK138_Stream_Kradtke_02.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "source": "The Verge IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": []
-  },
-  {
-   "title": "Ford se encamina a terminar con casi un siglo de producción de automóviles en Alemania en medio de la crisis del sector",
-   "link": "https://www.merca20.com/ford-fin-produccion-automoviles-alemania-colonia-2028/?utm_source=rss&utm_medium=rss&utm_campaign=ford-fin-produccion-automoviles-alemania-colonia-2028",
-   "date": "2026-12-01T11:42:43+00:00",
-   "summary": "Tras invertir 2,000 millones de dólares en la reconversión de su histórica fábrica de Colonia, Ford se prepara para dejar de producir automóviles en Alemania.",
-   "image": "https://files.merca20.com/uploads/2026/12/bigstock-Ford-Sign-67726195.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": []
-  },
-  {
-   "title": "Don’t Let AI Write Your First Draft",
-   "link": "https://www.adweek.com/brand-marketing/dont-let-ai-write-your-first-draft/",
-   "date": "2026-12-01T11:41:33+00:00",
-   "summary": "A novelist and creative leader explains why his first drafts stay human, and why the real risk of AI is skipping the work that builds a creative voice.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/07/GettyImages-2271701908.jpg?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Mercadotecnia: Marcas mexicanas 2026",
-   "link": "https://www.merca20.com/mercadotecnia-marcas-mexicanas-2026/?utm_source=rss&utm_medium=rss&utm_campaign=mercadotecnia-marcas-mexicanas-2026",
-   "date": "2026-12-01T11:40:20+00:00",
-   "summary": "El origen mexicano mantiene su valor como diferenciador, pero las marcas nacionales necesitan ir más allá de su identidad y fortalecer su propuesta de valor.",
-   "image": "https://files.merca20.com/uploads/2026/11/bigstock_1-1.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-01T12:45:26.887832+00:00",
