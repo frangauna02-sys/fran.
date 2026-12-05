@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:55:44.795005+00:00",
+ "updated": "2026-12-05T14:04:52.454808+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,18 +7,18 @@
  "trends": [
   {
    "term": "navidad",
-   "count": 32,
-   "growth": 9.2
+   "count": 30,
+   "growth": 7.0
   },
   {
    "term": "google",
-   "count": 41,
+   "count": 42,
    "growth": 2.8
   },
   {
    "term": "marketing",
-   "count": 21,
-   "growth": 6.2
+   "count": 20,
+   "growth": 5.2
   },
   {
    "term": "jensen huang",
@@ -36,14 +36,14 @@
    "growth": 5.5
   },
   {
-   "term": "spotify",
-   "count": 13,
-   "growth": 6.1
-  },
-  {
    "term": "black friday",
    "count": 11,
    "growth": 3.4
+  },
+  {
+   "term": "spotify",
+   "count": 12,
+   "growth": 4.8
   },
   {
    "term": "instagram",
@@ -61,24 +61,19 @@
    "growth": 4.1
   },
   {
-   "term": "casi",
-   "count": 12,
-   "growth": 9.1
-  },
-  {
    "term": "campaña",
    "count": 12,
    "growth": 5.7
   },
   {
+   "term": "casi",
+   "count": 11,
+   "growth": 6.5
+  },
+  {
    "term": "marcas",
    "count": 13,
    "growth": 3.2
-  },
-  {
-   "term": "wrapped",
-   "count": 10,
-   "growth": 4.8
   },
   {
    "term": "nvidia",
@@ -94,9 +89,82 @@
    "term": "españa",
    "count": 12,
    "growth": 3.2
+  },
+  {
+   "term": "amazon",
+   "count": 11,
+   "growth": 3.4
   }
  ],
  "items": [
+  {
+   "title": "Los expertos coinciden: bajar un grado la calefacción ahorra un 7% de energía",
+   "link": "https://www.xataka.com/energia/expertos-coinciden-bajar-grado-calefaccion-ahorra-7-energia",
+   "date": "2026-12-05T13:30:22+00:00",
+   "summary": "A las puertas del invierno climatológico, la mayoría de los hogares se preparan (si no lo llevan haciendo ya un tiempo) para calentarse ante las bajas temperaturas. Y muchos, en este año en el que los precios de la energía han estado al alza, esperan la factura con preocupación.…",
+   "image": "https://i.blogs.es/21b448/huum-3_nf1qkjgf4-unsplash/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-05T14:04:52.454808+00:00",
+   "topics": []
+  },
+  {
+   "title": "En 1995 apenas había 51 ejemplares del loro más pesado del mundo. Hoy son 325 y su supervivencia empieza a ser posible",
+   "link": "https://www.xataka.com/ecologia-y-naturaleza/1995-apenas-habia-51-ejemplares-loro-pesado-mundo-hoy-325-su-supervivencia-empieza-a-ser-posible",
+   "date": "2026-12-05T13:08:00+00:00",
+   "summary": "El kakapo ( Strigops habroptilus ) es de todo menos un loro cualquiera: es el único loro no volador del mundo, aunque seguramente parte de la culpa la tiene el hecho de que sea el loro más pesado, algo que tampoco ayuda (puede llegar a 4 kg). Además tiene un sistema de…",
+   "image": "https://i.blogs.es/9aac76/kakapo_head/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-05T14:04:52.454808+00:00",
+   "topics": []
+  },
+  {
+   "title": "Ucrania ha destapado una de sus armas más preciadas: un avión que convierte la curvatura de la Tierra en ventaja militar",
+   "link": "https://www.xataka.com/magnet/ucrania-ha-destapado-sus-armas-preciadas-avion-que-convierte-curvatura-tierra-ventaja-militar",
+   "date": "2026-12-05T13:00:31+00:00",
+   "summary": "En una guerra en la que los drones y los misiles de crucero han adquirido un protagonismo extraordinario, Ucrania acaba de mostrar públicamente uno de sus recursos militares más preciados. Se trata de un avión sueco que no necesita disparar un solo misil para resultar valioso.…",
+   "image": "https://i.blogs.es/5bfdd4/erieye-recreacion/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-05T14:04:52.454808+00:00",
+   "topics": []
+  },
+  {
+   "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+   "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+   "date": "2026-12-05T13:00:00+00:00",
+   "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+   "image": "https://media.wired.com/photos/6b13160fca0103b386d88fa8/master/pass/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg",
+   "source": "Wired IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-05T14:04:52.454808+00:00",
+   "topics": []
+  },
+  {
+   "title": "Google Reveals AI Click Data & How It Picks Sources – SEO Pulse via @sejournal, @MattGSouthern",
+   "link": "https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/",
+   "date": "2026-12-05T13:00:00+00:00",
+   "summary": "Search Console shows AI clicks, docs explain how AI search picks pages, and a 410 note, Favorites, and a Discover roadmap fill out the week.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/seo-pulse-ai-clicks-featured-1600x840-1.jpg",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-05T14:04:52.454808+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
   {
    "title": "Todos deberíamos saber lo que cobra todo el mundo: la idea a la que España siempre se ha resistido ya es inevitable",
    "link": "https://www.xataka.com/empresas-y-economia/todos-deberiamos-saber-que-cobra-todo-mundo-idea-a-que-espana-siempre-se-ha-resistido-inevitable",
@@ -159,8 +227,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-05T12:55:44.795005+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-05T12:55:44.795005+00:00",
    "topics": [
     "redes"
    ]
@@ -203,8 +271,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-05T12:55:44.795005+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-05T12:55:44.795005+00:00",
    "topics": []
   },
   {
@@ -3134,7 +3202,7 @@
    "title": "TikTok Shop drove more than $1B in early holiday sales in the US",
    "link": "https://www.socialmediatoday.com/news/tiktok-shop-drove-more-than-1b-in-early-holiday-sales-in-the-us/876379/",
    "date": "2026-12-03T22:27:39+00:00",
-   "summary": "Purchases in the app from Black Friday to Cyber Monday were up more than 85% year over year thanks to more than 10 million app customers.",
+   "summary": "Purchases in the app from Black Friday to Cyber Monday were up more than 85% year over year thanks to more than 10 million customers.",
    "image": "https://imgproxy.divecdn.com/yUucHuGCiMg1zM9Zwk7T0eO6kB5WB7ffh0y3QqoNNKY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9CQlktVGlrVG9rLVNob3AtMS0xLXRoZWdlbS1ibG9nLWRlZmF1bHQuanBn.webp",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3221,7 +3289,7 @@
    "title": "More than 40% of LinkedIn posts flagged as AI-generated",
    "link": "https://www.socialmediatoday.com/news/more-than-40-of-linkedin-posts-flagged-as-ai-generated/876372/",
    "date": "2026-12-03T21:42:43+00:00",
-   "summary": "A new report from GTPZero found that while about 20% of overall social media is artificial intelligence-generated, LinkedIn has twice as much AI slop.",
+   "summary": "A new report from GTPZero found that while about 20% of overall social media content is artificial intelligence-generated, LinkedIn has twice as much AI slop.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3291,7 +3359,7 @@
    "title": "Muse Charm launches in the US",
    "link": "https://www.socialmediatoday.com/news/muse-charm-launches-in-the-us/876365/",
    "date": "2026-12-03T21:20:08+00:00",
-   "summary": "Meta’s personal artificial intelligence device features a customizable, pocket-sized version of its chatbot personal assistant and costs $299.",
+   "summary": "The personal artificial intelligence device features a customizable, pocket-sized version of its chatbot personal assistant and costs $299.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3618,7 +3686,7 @@
    "topics": []
   },
   {
-   "title": "LinkedIn report sourced from AI-generated personas",
+   "title": "LinkedIn publishes report sourced from AI-generated personas",
    "link": "https://www.socialmediatoday.com/news/linkedin-report-sourced-from-ai-generated-personas/876362/",
    "date": "2026-12-03T19:18:57+00:00",
    "summary": "The platform’s latest B2B survey, created in partnership with Evidenza, was based entirely on synthetic research and featured no human responses.",
@@ -4068,7 +4136,7 @@
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Here are Google’s latest AI updates from November 2026",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -5100,7 +5168,7 @@
    "link": "https://www.marketingdive.com/news/ai-can-make-retail-media-smarter-but-it-cant-make-customers-care/875254/",
    "date": "2026-12-03T13:00:00+00:00",
    "summary": "Even the most sophisticated prediction model cannot make an uninspiring ad resonate, writes Sam's Club Connect’s Harvey Ma.",
-   "image": "https://imgproxy.divecdn.com/D56gvO8jIh5b6U36FLdHngu2NDdrX77Zc0nSq2km05o/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TYW1zX0NsdWJfU3RvcmVmcm9udC5qcGVn.webp",
+   "image": "https://imgproxy.divecdn.com/Hey_0JCEus_RARlBKQ6xXOha0O3PnYDW8BLo1oBIYpc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjI0MDE1MjAxLmpwZw==.webp",
    "source": "Marketing Dive",
    "category": "marketing",
    "lang": "en",
@@ -12927,77 +12995,6 @@
    "image": "https://www.reasonwhy.es/media/library/pantone-color-ano-2027.jpg",
    "source": "Reason Why",
    "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": []
-  },
-  {
-   "title": "Los Premios Ídolo se enfrentan a una nueva polémica en su llegada a Barcelona",
-   "link": "https://www.marketingdirecto.com/marketing-general/eventos-y-formacion/premios-idolo-enfrentan-nueva-polemica-llegada-barcelona",
-   "date": "2026-12-01T11:10:48+00:00",
-   "summary": "La gran cita de los influencers cambia Madrid por Barcelona en una edición que llega con novedades y una polémica que ya ha dado qué hablar.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Premios-Idolo-2026.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Una actualización de software deja KO algunas fundas inteligentes de colchones que cuestan más de 2.000 dólares",
-   "link": "https://www.xataka.com/empresas-y-economia/actualizacion-software-deja-ko-algunas-fundas-inteligentes-colchones-que-cuestan-2-000-dolares",
-   "date": "2026-12-01T11:06:05+00:00",
-   "summary": "Vivimos tiempos tan apasionantes que podemos confirmar que una actualización de firmware ha dejado inutilizables algunas fundas inteligentes de colchones de Eight Sleep, empresa de Nueva York valorada en 1.500 millones de dólares. Los afectados son una parte de sus Pods 3 y Pod…",
-   "image": "https://i.blogs.es/d77da2/eight-sleep-pod-4-1920/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": []
-  },
-  {
-   "title": "Burger King Boss Tom Curtis Hit the Road to Eat With Customers. Here’s What They Told Him.",
-   "link": "https://www.adweek.com/brand-marketing/burger-king-boss-tom-curtis-hit-the-road-to-eat-with-customers-heres-what-they-told-him/",
-   "date": "2026-12-01T11:05:02+00:00",
-   "summary": "Burger King's U.S. and Canada president sat down with diners from Georgia to Arizona and came back with lessons every marketer can use.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/11/Tom-Curtis-HERO-image.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Antena 3 recupera el liderazgo de la audiencia por la mínima y La Séptima se posiciona en el top 10 de cadenas más vistas",
-   "link": "https://www.reasonwhy.es/actualidad/consumo-audiencia-television-informe-barlovento-noviembre-2026",
-   "date": "2026-12-01T11:03:00+00:00",
-   "summary": "Antena 3 recupera el liderazgo de la audiencia, aunque tan solo 0,1 puntos por delante de La 1, según el informe mensual de Barlovento.",
-   "image": "https://www.reasonwhy.es/media/library/audiencia-television-noviembre-2026.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": []
-  },
-  {
-   "title": "Ante los últimos ataques, Castilla y León autorizará volver a cazar lobos en zonas donde se hayan denunciado",
-   "link": "https://www.xataka.com/magnet/rioja-protege-castilla-leon-autorizara-volver-a-cazar-lobos-zonas-donde-se-hayan-denunciado-ataques",
-   "date": "2026-12-01T11:00:28+00:00",
-   "summary": "Castilla y León es la comunidad con más lobos de España ( Galicia es la segunda ). 93 manadas contabilizadas. Por eso quiere volver a controlar su población. ¿Cómo? A tiros: la Junta pretende recuperar los controles poblacionales a partir del 1 de enero de 2027 en las zonas…",
-   "image": "https://i.blogs.es/c5f39a/pexels-erwan-grey-33203471-27056109/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-01T12:45:26.887832+00:00",
