@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:28:25.012998+00:00",
+ "updated": "2026-12-05T20:23:29.470455+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,12 +7,12 @@
  "trends": [
   {
    "term": "navidad",
-   "count": 29,
-   "growth": 6.8
+   "count": 28,
+   "growth": 6.0
   },
   {
    "term": "google",
-   "count": 37,
+   "count": 36,
    "growth": 2.3
   },
   {
@@ -21,19 +21,14 @@
    "growth": 4.8
   },
   {
+   "term": "openai",
+   "count": 19,
+   "growth": 3.8
+  },
+  {
    "term": "huang",
    "count": 15,
    "growth": 4.0
-  },
-  {
-   "term": "openai",
-   "count": 17,
-   "growth": 3.4
-  },
-  {
-   "term": "está",
-   "count": 13,
-   "growth": 3.9
   },
   {
    "term": "holiday",
@@ -44,6 +39,11 @@
    "term": "campaña",
    "count": 12,
    "growth": 5.7
+  },
+  {
+   "term": "están",
+   "count": 11,
+   "growth": 4.4
   },
   {
    "term": "jensen",
@@ -61,11 +61,6 @@
    "growth": 3.4
   },
   {
-   "term": "casi",
-   "count": 9,
-   "growth": 4.4
-  },
-  {
    "term": "black friday",
    "count": 10,
    "growth": 2.8
@@ -81,22 +76,69 @@
    "growth": 6.3
   },
   {
-   "term": "marcas",
-   "count": 11,
-   "growth": 2.7
-  },
-  {
-   "term": "ads",
-   "count": 9,
-   "growth": 3.2
-  },
-  {
    "term": "shopping",
    "count": 7,
    "growth": 4.3
+  },
+  {
+   "term": "news",
+   "count": 7,
+   "growth": 4.3
+  },
+  {
+   "term": "global",
+   "count": 7,
+   "growth": 4.3
+  },
+  {
+   "term": "facebook",
+   "count": 7,
+   "growth": 5.6
   }
  ],
  "items": [
+  {
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "date": "2026-12-05T20:22:40+00:00",
+   "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-05T20:23:29.470455+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "date": "2026-12-05T19:49:32+00:00",
+   "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "source": "The Verge IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-05T20:23:29.470455+00:00",
+   "topics": []
+  },
+  {
+   "title": "Netflix revive el universo de 300 con Sparta, la serie precuela que traerá de regreso a Zack Snyder",
+   "link": "https://www.merca20.com/netflix-revive-el-universo-de-300-con-sparta-la-serie-precuela-que-traera-de-regreso-a-zack-snyder/?utm_source=rss&utm_medium=rss&utm_campaign=netflix-revive-el-universo-de-300-con-sparta-la-serie-precuela-que-traera-de-regreso-a-zack-snyder",
+   "date": "2026-12-05T19:38:26+00:00",
+   "summary": "La plataforma prepara una producción de ocho episodios ambientada 20 años antes de la película protagonizada por Gerard Butler. La historia explorará las luchas por el poder en Esparta y tendría a Zack Snyder detrás de la dirección.",
+   "image": "https://files.merca20.com/uploads/2026/12/netflix-oficinas-instalaciones-media-center-1-ipmeacd196ed0cf4982a8bf9d7e0286604c.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-05T20:23:29.470455+00:00",
+   "topics": []
+  },
   {
    "title": "Hace 2.500 años, alguien enterró 20 lingotes de hierro junto al Rin. Ahora sabemos de dónde venían",
    "link": "https://www.xataka.com/magnet/hace-2-500-anos-alguien-enterro-20-lingotes-hierro-al-rin-ahora-sabemos-donde-venian",
@@ -120,8 +162,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-05T19:28:25.012998+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-05T19:28:25.012998+00:00",
    "topics": [
     "redes"
    ]
@@ -4473,7 +4515,7 @@
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Here are Google’s latest AI updates from November 2026",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -5505,7 +5547,7 @@
    "link": "https://www.marketingdive.com/news/ai-can-make-retail-media-smarter-but-it-cant-make-customers-care/875254/",
    "date": "2026-12-03T13:00:00+00:00",
    "summary": "Even the most sophisticated prediction model cannot make an uninspiring ad resonate, writes Sam's Club Connect’s Harvey Ma.",
-   "image": "https://imgproxy.divecdn.com/D56gvO8jIh5b6U36FLdHngu2NDdrX77Zc0nSq2km05o/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TYW1zX0NsdWJfU3RvcmVmcm9udC5qcGVn.webp",
+   "image": "https://imgproxy.divecdn.com/Hey_0JCEus_RARlBKQ6xXOha0O3PnYDW8BLo1oBIYpc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjI0MDE1MjAxLmpwZw==.webp",
    "source": "Marketing Dive",
    "category": "marketing",
    "lang": "en",
@@ -9801,7 +9843,7 @@
    "title": "Joint statement on transition to post-quantum cryptography",
    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
    "date": "2026-12-02T08:00:00+00:00",
-   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
    "source": "OpenAI",
    "category": "ia",
@@ -12947,54 +12989,6 @@
    "type": "article",
    "first_seen": "2026-12-01T12:45:26.887832+00:00",
    "topics": []
-  },
-  {
-   "title": "Google Ads Documents Agency & Third-Party Partner Verification Requirement",
-   "link": "https://www.seroundtable.com/google-ads-agency-and-third-party-partner-verification-requirement-42652.html",
-   "date": "2026-12-01T12:21:00+00:00",
-   "summary": "Google Ads posted a new document named Agency and Third-party partner verification requirement. This document explains how and why Google reviews and verifies that participating partners are agencies or third-party partners that manage Google Ads accounts for their customers.",
-   "image": "https://images.seroundtable.com/agency-and-third-party-partner-verification-requirement-google-ads-help-12-01-2026-06-11-am-LtUyfh1s.png",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": [
-    "seo",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Beyond the Usual Suspects: Ryan Schinman Rethinks Celebrity Partnerships",
-   "link": "https://www.adweek.com/brand-marketing/beyond-the-usual-suspects-ryan-schinman-rethinks-celebrity-partnerships/",
-   "date": "2026-12-01T12:20:55+00:00",
-   "summary": "How brands can structure better deals for maximum cultural impact.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/speed-of-culture-mayflower-entertainment-Ryan-Schinman.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T19:17:39.854902+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Los clientes realizan menos compras en Chedraui: sus transacciones caen 1.8% mientras el ticket promedio aumenta 1.1%",
-   "link": "https://www.merca20.com/los-clientes-realizan-menos-compras-en-chedraui-sus-transacciones-caen-1-8-mientras-el-ticket-promedio-aumenta-1-1/?utm_source=rss&utm_medium=rss&utm_campaign=los-clientes-realizan-menos-compras-en-chedraui-sus-transacciones-caen-1-8-mientras-el-ticket-promedio-aumenta-1-1",
-   "date": "2026-12-01T12:20:35+00:00",
-   "summary": "Ante la desaceleración del consumo, Chedraui mantiene una estrategia comercial basada en tres pilares: ofrecer precios bajos, adaptar el surtido a las necesidades de cada establecimiento y mejorar la experiencia de compra.",
-   "image": "https://files.merca20.com/uploads/2026/09/CHEDRAUI-LAURA-ISLAS.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": [
-    "ecommerce"
-   ]
   }
  ]
 }
