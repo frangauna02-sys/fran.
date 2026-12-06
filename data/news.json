@@ -1,34 +1,29 @@
 {
- "updated": "2026-12-06T15:42:25.784924+00:00",
+ "updated": "2026-12-06T16:43:43.530962+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
  "count": 900,
  "trends": [
   {
-   "term": "huang",
-   "count": 14,
-   "growth": 3.4
-  },
-  {
-   "term": "navidad",
-   "count": 19,
-   "growth": 2.2
-  },
-  {
-   "term": "google",
-   "count": 24,
-   "growth": 1.4
-  },
-  {
-   "term": "jensen",
+   "term": "jensen huang",
    "count": 11,
    "growth": 3.0
   },
   {
-   "term": "holiday",
-   "count": 10,
-   "growth": 3.1
+   "term": "navidad",
+   "count": 18,
+   "growth": 2.0
+  },
+  {
+   "term": "google",
+   "count": 24,
+   "growth": 1.5
+  },
+  {
+   "term": "ai mode",
+   "count": 7,
+   "growth": 3.5
   },
   {
    "term": "openai",
@@ -36,22 +31,12 @@
    "growth": 2.0
   },
   {
-   "term": "ai mode",
-   "count": 7,
-   "growth": 2.9
-  },
-  {
    "term": "hoy",
    "count": 7,
    "growth": 3.5
   },
   {
-   "term": "ofertas",
-   "count": 6,
-   "growth": 3.8
-  },
-  {
-   "term": "amazon",
+   "term": "están",
    "count": 9,
    "growth": 2.5
   },
@@ -66,24 +51,9 @@
    "growth": 5.0
   },
   {
-   "term": "data",
-   "count": 9,
-   "growth": 2.3
-  },
-  {
    "term": "anthropic",
    "count": 9,
    "growth": 2.3
-  },
-  {
-   "term": "toys",
-   "count": 5,
-   "growth": 6.0
-  },
-  {
-   "term": "kids",
-   "count": 5,
-   "growth": 6.0
   },
   {
    "term": "regalos",
@@ -91,12 +61,98 @@
    "growth": 3.1
   },
   {
-   "term": "news",
-   "count": 6,
-   "growth": 3.1
+   "term": "data",
+   "count": 8,
+   "growth": 2.2
+  },
+  {
+   "term": "dos",
+   "count": 7,
+   "growth": 2.5
+  },
+  {
+   "term": "holiday",
+   "count": 8,
+   "growth": 2.0
+  },
+  {
+   "term": "amazon",
+   "count": 8,
+   "growth": 2.0
+  },
+  {
+   "term": "menos",
+   "count": 5,
+   "growth": 3.2
+  },
+  {
+   "term": "king",
+   "count": 4,
+   "growth": 5.0
+  },
+  {
+   "term": "dunkin",
+   "count": 4,
+   "growth": 5.0
   }
  ],
  "items": [
+  {
+   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+   "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+   "date": "2026-12-06T16:32:36+00:00",
+   "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-06T16:43:43.530962+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Los parques eólicos marinos son gigantescos, están en mitad del océano y mantenerlos es un infierno. La solución pasa por enviar robots",
+   "link": "https://www.xataka.com/energia/parques-eolicos-marinos-gigantescos-estan-mitad-oceano-mantenerlos-infierno-solucion-pasa-enviar-robots",
+   "date": "2026-12-06T16:30:26+00:00",
+   "summary": "La energía eólica marina va viento en popa. Y no es un decir. Según las previsiones, Europa pasará de los 39 GW que tiene a día de hoy a 73 GW en los próximos tres años, por lo que es una tecnología que está creciendo con mucha fuerza. Sin embargo, lo que hace de esta energía un…",
+   "image": "https://i.blogs.es/25e2a0/jesse-de-meulenaere--iatiyqrtl8-unsplash/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-06T16:43:43.530962+00:00",
+   "topics": []
+  },
+  {
+   "title": "En 1950, le pusieron cuatro termómetros a un perro y crearon el gran un mito sobre los huskies. Lamentablemente, su gran secreto contra el frío no es el pelo",
+   "link": "https://www.xataka.com/ecologia-y-naturaleza/mitad-frio-extremo-husky-desarrollo-poderosisima-bufanda-natural-bueno-que-ahora-se-ha-vuelto-problema",
+   "date": "2026-12-06T16:00:21+00:00",
+   "summary": "El aire estaba a 19 grados bajo cero y el perro llevaba cuatro termómetros encima. Uno en el recto ( marcaba 40 °C ), otro debajo de la piel (38,2), uno más en la superficie de la piel (30) y el cuarto en la punta del pelo (y marcaba 10 bajo cero). Es decir, de los 59 grados que…",
+   "image": "https://i.blogs.es/d569a0/jackson-simmer-qzetqik1hzc-unsplash/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-06T16:43:43.530962+00:00",
+   "topics": []
+  },
+  {
+   "title": "Google Search Interview On 2027, Search Console Releases, AI Agents & More",
+   "link": "https://www.seroundtable.com/google-search-interview-2027-42695.html",
+   "date": "2026-12-06T15:55:00+00:00",
+   "summary": "Aleyda Solis sat down with John Mueller, Martin Splitt, and Daniel Waisberg of the Google Search team for an hour-long interview. Aleyda summed up the interview on her blog if you don't want to watch the whole interview, but the key points that I liked were how Google decides…",
+   "image": "https://images.seroundtable.com/google-crystal-ball-Jx89k6HQ.jpg",
+   "source": "Search Engine Roundtable",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-06T16:43:43.530962+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
   {
    "title": "Richard Socher, CEO de Recursive y experto automejora recursiva: \"No hay un camino para que la IA termine con la humanidad\"",
    "link": "https://www.xataka.com/robotica-e-ia/richard-socher-ceo-recursive-experto-automejora-recursiva-no-hay-camino-ia-termine-humanidad",
@@ -4952,7 +5008,7 @@
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Here are Google’s latest AI updates from November 2026",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12882,68 +12938,6 @@
    "summary": "Preferred Sources and Discover follows are becoming Favorites, one feature that will apply across Top Stories, AI features and Discover. Search profiles expand.",
    "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/search-update-d7ef823b3a6f29.jpg",
    "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Elon Musk pagó 60.000 millones por Cursor y se ha quedado con todo menos con el nombre: ahora es Grok Build",
-   "link": "https://www.xataka.com/aplicaciones/elon-musk-pago-60-000-millones-cursor-se-ha-quedado-todo-nombre-ahora-grok-build",
-   "date": "2026-12-01T13:30:23+00:00",
-   "summary": "Con una fusión sobrevolando a Tesla y SpaceX, la segunda anda reorganizando todo su catálogo de productos con la intención de unificar servicios. La IA está bien presente desde que xAI y SpaceX se fusionaron en febrero. Así que han decidido darle un impulso a una herramienta que…",
-   "image": "https://i.blogs.es/74ddb0/grok-build-cursor-portada/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": []
-  },
-  {
-   "title": "Google Breaks Out AI Overview & AI Mode Clicks In Search Console via @sejournal, @MattGSouthern",
-   "link": "https://www.searchenginejournal.com/google-search-console-ai-overviews-ai-mode-clicks/599547/",
-   "date": "2026-12-01T13:30:18+00:00",
-   "summary": "Search Console breaks out clicks and click-through rate from AI Overviews and AI Mode, with AI query groups and an AI impression share figure coming.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/google-search-console-featured.jpg",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Google expands AI search click data to publishers globally",
-   "link": "https://digiday.com/media/google-expands-ai-search-click-data-to-publishers-globally/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-12-01T13:30:00+00:00",
-   "summary": "Google is releasing Search Console data globally showing how often users click through to publishers’ sites from AI Overviews and AI Mode.",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/10/google-zero-traffic.jpg",
-   "source": "Digiday",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": [
-    "seo",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Google Search Console Generative Al Click, Query & Impression Share Data",
-   "link": "https://www.seroundtable.com/google-search-console-generative-ai-data-42650.html",
-   "date": "2026-12-01T13:30:00+00:00",
-   "summary": "I told you it was coming and it is now here, Google Search Console has not only just given us click data for the Search Console Generative AI features report, we are also getting query groups, and AI impression share data. And yes, this is also for the cross-property dashboard…",
-   "image": "https://images.seroundtable.com/google-search-console-ai-performance-report-sRKQ8yCK.png",
-   "source": "Search Engine Roundtable",
    "category": "marketing",
    "lang": "en",
    "type": "article",
