@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:44:07.101487+00:00",
+ "updated": "2026-12-06T22:43:33.353449+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -46,9 +46,9 @@
    "growth": 1.0
   },
   {
-   "term": "jensen huang",
+   "term": "data",
    "count": 8,
-   "growth": 1.6
+   "growth": 2.0
   },
   {
    "term": "cambio",
@@ -91,9 +91,9 @@
    "growth": 3.5
   },
   {
-   "term": "data",
-   "count": 7,
-   "growth": 1.8
+   "term": "vivienda",
+   "count": 3,
+   "growth": 4.0
   }
  ],
  "items": [
@@ -107,7 +107,21 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
+   "og_tried": true,
    "first_seen": "2026-12-06T21:44:07.101487+00:00",
+   "topics": []
+  },
+  {
+   "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+   "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+   "date": "2026-12-06T21:40:29+00:00",
+   "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In…",
+   "image": "https://img.youtube.com/vi/nOL3aDkAjZg/maxresdefault.jpg",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-06T22:43:33.353449+00:00",
    "og_tried": true,
    "topics": []
   },
@@ -121,8 +135,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-06T21:44:07.101487+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-06T21:44:07.101487+00:00",
    "topics": [
     "seo",
     "publicidad"
@@ -138,8 +152,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-06T21:44:07.101487+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-06T21:44:07.101487+00:00",
    "topics": []
   },
   {
@@ -491,9 +505,9 @@
    "topics": []
   },
   {
-   "title": "Así he utilizado Dot de ChatGPT para organizar el amigo invisible con mis amigos. Este es el prompt que mejor me ha funcionado",
+   "title": "Otro año igual: me ha tocado organizar el amigo invisible. Aunque este año tengo ayuda: mi agente de IA",
    "link": "https://www.xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado",
-   "date": "2026-12-06T13:02:20+00:00",
+   "date": "2026-12-06T13:00:00+00:00",
    "summary": "Ser el más responsable de los grupos de amigos y familiares suele acarrear la organización de los eventos a futuro. Que si preparar la escapada del finde, encontrar el mejor precio para los vuelos o, algo típico, organizar el amigo invisible de cada año. Y hemos llegado a esa…",
    "image": "https://i.blogs.es/846c91/dot-amigo-invisible-ia-lab/1024_2000.jpeg",
    "source": "Xataka",
@@ -5267,7 +5281,7 @@
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Here are Google’s latest AI updates from November 2026",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12919,19 +12933,6 @@
    "date": "2026-12-01T14:45:35+00:00",
    "summary": "Define el rol del director de comunicación como quien \"convierte la estrategia del negocio en una historia que la gente entiende, cree y hace suya\"",
    "image": "https://files.merca20.com/uploads/2026/11/Daniela-Cuellar.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": []
-  },
-  {
-   "title": "50 Líderes de Comunicación: Daniel Soto Morfín, Director de Comunicación de Netflix",
-   "link": "https://www.merca20.com/50-lideres-de-comunicacion-daniel-soto-morfin-director-de-comunicacion-de-netflix/?utm_source=rss&utm_medium=rss&utm_campaign=50-lideres-de-comunicacion-daniel-soto-morfin-director-de-comunicacion-de-netflix",
-   "date": "2026-12-01T14:40:25+00:00",
-   "summary": "Con 15 años de trayectoria, su primer empleo fue en Guerra Castellanos y Asociados (GCYA), donde llegó sin saber nada de relaciones públicas: había estudiado Relaciones Internacionales",
-   "image": "https://files.merca20.com/uploads/2026/11/Daniel-Soto.jpg",
    "source": "Merca2.0",
    "category": "marketing",
    "lang": "es",
