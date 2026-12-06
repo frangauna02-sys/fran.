@@ -1,34 +1,24 @@
 {
- "updated": "2026-12-06T14:45:52.687210+00:00",
+ "updated": "2026-12-06T15:42:25.784924+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
  "count": 900,
  "trends": [
   {
-   "term": "navidad",
-   "count": 22,
-   "growth": 2.9
-  },
-  {
    "term": "huang",
    "count": 14,
    "growth": 3.4
   },
   {
-   "term": "holiday",
-   "count": 11,
-   "growth": 3.8
+   "term": "navidad",
+   "count": 19,
+   "growth": 2.2
   },
   {
    "term": "google",
-   "count": 26,
-   "growth": 1.5
-  },
-  {
-   "term": "openai",
-   "count": 16,
-   "growth": 2.3
+   "count": 24,
+   "growth": 1.4
   },
   {
    "term": "jensen",
@@ -36,14 +26,14 @@
    "growth": 3.0
   },
   {
-   "term": "regalos",
-   "count": 8,
-   "growth": 6.3
-  },
-  {
-   "term": "amazon",
+   "term": "holiday",
    "count": 10,
    "growth": 3.1
+  },
+  {
+   "term": "openai",
+   "count": 15,
+   "growth": 2.0
   },
   {
    "term": "ai mode",
@@ -59,6 +49,11 @@
    "term": "ofertas",
    "count": 6,
    "growth": 3.8
+  },
+  {
+   "term": "amazon",
+   "count": 9,
+   "growth": 2.5
   },
   {
    "term": "corte inglés",
@@ -86,17 +81,48 @@
    "growth": 6.0
   },
   {
-   "term": "microsoft",
+   "term": "kids",
    "count": 5,
    "growth": 6.0
   },
   {
-   "term": "kids",
-   "count": 5,
-   "growth": 6.0
+   "term": "regalos",
+   "count": 6,
+   "growth": 3.1
+  },
+  {
+   "term": "news",
+   "count": 6,
+   "growth": 3.1
   }
  ],
  "items": [
+  {
+   "title": "Richard Socher, CEO de Recursive y experto automejora recursiva: \"No hay un camino para que la IA termine con la humanidad\"",
+   "link": "https://www.xataka.com/robotica-e-ia/richard-socher-ceo-recursive-experto-automejora-recursiva-no-hay-camino-ia-termine-humanidad",
+   "date": "2026-12-06T15:30:21+00:00",
+   "summary": "Hace poco que un paper resonó con fuerza en el sector de la IA. Y no es fácil que esto ocurra porque se publican miles de ellos todos los meses. Se trataba de un ensayo en el que una IA (GPT-6 Astra) era capaz de mejorar a otra IA (el modelo Qwen3.5-0.8B, de Alibaba). Para…",
+   "image": "https://i.blogs.es/3687ce/automejora-recursiva-buena/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-06T15:42:25.784924+00:00",
+   "topics": []
+  },
+  {
+   "title": "El enigma más elaborado y misterioso de la historia de internet sigue sin resolverse: la oscura historia de Cicada 3301",
+   "link": "https://www.xataka.com/magnet/enigma-elaborado-misterioso-historia-internet-sigue-resolverse-oscura-historia-cicada-3301",
+   "date": "2026-12-06T15:00:22+00:00",
+   "summary": "Este misterio comienza con una imagen firmada con el número 3301 que buscaba en 4chan \"individuos muy inteligentes\" y prometía un examen para testear a posibles aspirantes. Catorce años después nadie sabe quién publicó aquello, y el único rastro que dejaron sus supuestos autores…",
+   "image": "https://i.blogs.es/93ae75/descarga-4-/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-06T15:42:25.784924+00:00",
+   "topics": []
+  },
   {
    "title": "Anthropic y OpenAI dicen haber levantado el pie del acelerador con la IA. China no quiere seguirles",
    "link": "https://www.xataka.com/robotica-e-ia/anthropic-openai-aseguran-haber-levantado-pie-acelerador-ia-china-no-quiere-seguirles",
@@ -3992,7 +4018,7 @@
    "title": "TikTok Shop drove more than $1B in early holiday sales in the US",
    "link": "https://www.socialmediatoday.com/news/tiktok-shop-drove-more-than-1b-in-early-holiday-sales-in-the-us/876379/",
    "date": "2026-12-03T22:27:39+00:00",
-   "summary": "Purchases in the app from Black Friday to Cyber Monday were up more than 85% year over year thanks to more than 10 million app customers.",
+   "summary": "Purchases in the app from Black Friday to Cyber Monday were up more than 85% year over year thanks to more than 10 million customers.",
    "image": "https://imgproxy.divecdn.com/yUucHuGCiMg1zM9Zwk7T0eO6kB5WB7ffh0y3QqoNNKY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9CQlktVGlrVG9rLVNob3AtMS0xLXRoZWdlbS1ibG9nLWRlZmF1bHQuanBn.webp",
    "source": "Social Media Today",
    "category": "marketing",
@@ -4079,7 +4105,7 @@
    "title": "More than 40% of LinkedIn posts flagged as AI-generated",
    "link": "https://www.socialmediatoday.com/news/more-than-40-of-linkedin-posts-flagged-as-ai-generated/876372/",
    "date": "2026-12-03T21:42:43+00:00",
-   "summary": "A new report from GTPZero found that while about 20% of overall social media is artificial intelligence-generated, LinkedIn has twice as much AI slop.",
+   "summary": "A new report from GTPZero found that while about 20% of overall social media content is artificial intelligence-generated, LinkedIn has twice as much AI slop.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -4149,7 +4175,7 @@
    "title": "Muse Charm launches in the US",
    "link": "https://www.socialmediatoday.com/news/muse-charm-launches-in-the-us/876365/",
    "date": "2026-12-03T21:20:08+00:00",
-   "summary": "Meta’s personal artificial intelligence device features a customizable, pocket-sized version of its chatbot personal assistant and costs $299.",
+   "summary": "The personal artificial intelligence device features a customizable, pocket-sized version of its chatbot personal assistant and costs $299.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -4476,7 +4502,7 @@
    "topics": []
   },
   {
-   "title": "LinkedIn report sourced from AI-generated personas",
+   "title": "LinkedIn publishes report sourced from AI-generated personas",
    "link": "https://www.socialmediatoday.com/news/linkedin-report-sourced-from-ai-generated-personas/876362/",
    "date": "2026-12-03T19:18:57+00:00",
    "summary": "The platform’s latest B2B survey, created in partnership with Evidenza, was based entirely on synthetic research and featured no human responses.",
@@ -5958,7 +5984,7 @@
    "link": "https://www.marketingdive.com/news/ai-can-make-retail-media-smarter-but-it-cant-make-customers-care/875254/",
    "date": "2026-12-03T13:00:00+00:00",
    "summary": "Even the most sophisticated prediction model cannot make an uninspiring ad resonate, writes Sam's Club Connect’s Harvey Ma.",
-   "image": "https://imgproxy.divecdn.com/Hey_0JCEus_RARlBKQ6xXOha0O3PnYDW8BLo1oBIYpc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjI0MDE1MjAxLmpwZw==.webp",
+   "image": "https://imgproxy.divecdn.com/D56gvO8jIh5b6U36FLdHngu2NDdrX77Zc0nSq2km05o/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TYW1zX0NsdWJfU3RvcmVmcm9udC5qcGVn.webp",
    "source": "Marketing Dive",
    "category": "marketing",
    "lang": "en",
@@ -12917,38 +12943,6 @@
    "date": "2026-12-01T13:30:00+00:00",
    "summary": "I told you it was coming and it is now here, Google Search Console has not only just given us click data for the Search Console Generative AI features report, we are also getting query groups, and AI impression share data. And yes, this is also for the cross-property dashboard…",
    "image": "https://images.seroundtable.com/google-search-console-ai-performance-report-sRKQ8yCK.png",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Google Search Console Cross Property Dashboard For Web, Social & Video",
-   "link": "https://www.seroundtable.com/google-search-console-cross-property-dashboard-42649.html",
-   "date": "2026-12-01T13:30:00+00:00",
-   "summary": "Google is rolling out a new cross property dashboard that combines your web properties with your social and video content properties into one. This will let you \"measure AI Search performance across web, social, and video platforms\" in one place, Google wrote.",
-   "image": "https://images.seroundtable.com/google-search-console-cross-property-report-ILY2HMgj.png",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Google Search Profiles Goes Global With Insights",
-   "link": "https://www.seroundtable.com/google-search-profiles-goes-global-with-insights-42648.html",
-   "date": "2026-12-01T13:30:00+00:00",
-   "summary": "We know Google rolled out Google Search Profiles globally over a week ago, but it has now officially announced it. Along with that, Google also released Search Profiles insights and analytics data to all users.",
-   "image": "https://images.seroundtable.com/google-search-profiles-insights-VbKUNfBX.jpg",
    "source": "Search Engine Roundtable",
    "category": "marketing",
    "lang": "en",
