@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:45:50.866225+00:00",
+ "updated": "2026-12-06T21:44:07.101487+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -12,8 +12,8 @@
   },
   {
    "term": "navidad",
-   "count": 17,
-   "growth": 1.8
+   "count": 16,
+   "growth": 1.6
   },
   {
    "term": "openai",
@@ -31,11 +31,6 @@
    "growth": 5.0
   },
   {
-   "term": "google",
-   "count": 19,
-   "growth": 1.1
-  },
-  {
    "term": "youtube",
    "count": 6,
    "growth": 3.1
@@ -44,6 +39,21 @@
    "term": "regalos",
    "count": 6,
    "growth": 3.1
+  },
+  {
+   "term": "google",
+   "count": 18,
+   "growth": 1.0
+  },
+  {
+   "term": "jensen huang",
+   "count": 8,
+   "growth": 1.6
+  },
+  {
+   "term": "cambio",
+   "count": 5,
+   "growth": 3.2
   },
   {
    "term": "king",
@@ -66,11 +76,6 @@
    "growth": 4.0
   },
   {
-   "term": "anthropic",
-   "count": 8,
-   "growth": 1.9
-  },
-  {
    "term": "video",
    "count": 4,
    "growth": 3.5
@@ -81,22 +86,62 @@
    "growth": 3.5
   },
   {
-   "term": "toys",
-   "count": 4,
-   "growth": 3.5
-  },
-  {
    "term": "saber",
    "count": 4,
    "growth": 3.5
   },
   {
-   "term": "funciona",
-   "count": 4,
-   "growth": 3.5
+   "term": "data",
+   "count": 7,
+   "growth": 1.8
   }
  ],
  "items": [
+  {
+   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "date": "2026-12-06T21:42:49+00:00",
+   "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-06T21:44:07.101487+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Marvin: Smart Bidding Can Learn From Just 10 Closed Deals A Month via @sejournal, @brookeosmundson",
+   "link": "https://www.searchenginejournal.com/marvin-smart-bidding-can-learn-from-just-10-closed-deals-a-month/600389/",
+   "date": "2026-12-06T21:33:11+00:00",
+   "summary": "Google’s Ginny Marvin explains how low-volume Google Ads accounts can bid toward qualified leads and use closed deals as secondary conversions in Smart Bidding.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-smart-bidding-1600x840-176.png",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-06T21:44:07.101487+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo",
+    "publicidad"
+   ]
+  },
+  {
+   "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+   "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+   "date": "2026-12-06T21:03:40+00:00",
+   "summary": "This was probably inevitable.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/bowen-yang-jensen-huang.jpg?resize=1200,645",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-06T21:44:07.101487+00:00",
+   "og_tried": true,
+   "topics": []
+  },
   {
    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
    "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
@@ -107,8 +152,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-06T20:45:50.866225+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-06T20:45:50.866225+00:00",
    "topics": []
   },
   {
@@ -121,8 +166,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-06T20:45:50.866225+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-06T20:45:50.866225+00:00",
    "topics": []
   },
   {
@@ -5222,7 +5267,7 @@
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Here are Google’s latest AI updates from November 2026",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12887,50 +12932,6 @@
    "date": "2026-12-01T14:40:25+00:00",
    "summary": "Con 15 años de trayectoria, su primer empleo fue en Guerra Castellanos y Asociados (GCYA), donde llegó sin saber nada de relaciones públicas: había estudiado Relaciones Internacionales",
    "image": "https://files.merca20.com/uploads/2026/11/Daniel-Soto.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": []
-  },
-  {
-   "title": "50 Líderes de Comunicación: Cynthia Rios, Head of Corporate Communications and Public Affairs Latin America de Henkel",
-   "link": "https://www.merca20.com/50-lideres-de-comunicacion-cynthia-rios-head-of-corporate-communications-and-public-affairs-latin-america-de-henkel/?utm_source=rss&utm_medium=rss&utm_campaign=50-lideres-de-comunicacion-cynthia-rios-head-of-corporate-communications-and-public-affairs-latin-america-de-henkel",
-   "date": "2026-12-01T14:35:56+00:00",
-   "summary": "Con 30 años de experiencia en la industria y graduada de la Universidad Católica Andrés Bello, su primer trabajo en comunicaciones fue en una agencia de relaciones públicas",
-   "image": "https://files.merca20.com/uploads/2026/11/Cynthia_Rios.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "En este desternillante spot navideño el añorado cambio manual de Volkswagen da pie a la carcajada",
-   "link": "https://www.marketingdirecto.com/campanas-navidenas/desternillante-spot-navideno-anorado-cambio-manual-volkswagen-da-pie-carcajada",
-   "date": "2026-12-01T14:35:16+00:00",
-   "summary": "El protagonista del nuevo anuncio navideño de Volkswagen añora sobremanera el cambio manual en el Golf GTI (y ello desata la carcajada).",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/volkswagen-golf-gti-1976.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "50 Líderes de Comunicación: Caroll Phillips, Directora de Comunicación Externa e Instituto de Nutrición Lala",
-   "link": "https://www.merca20.com/50-lideres-de-comunicacion-caroll-phillips-directora-de-comunicacion-externa-e-instituto-de-nutricion-lala/?utm_source=rss&utm_medium=rss&utm_campaign=50-lideres-de-comunicacion-caroll-phillips-directora-de-comunicacion-externa-e-instituto-de-nutricion-lala",
-   "date": "2026-12-01T14:30:47+00:00",
-   "summary": "Hoy enfrenta el reto de relanzar el Instituto de Nutrición de su empresa y convertirlo \"en un referente de la ciencia en lácteos para México\"",
-   "image": "https://files.merca20.com/uploads/2026/11/Caroll-Phillips.jpg",
    "source": "Merca2.0",
    "category": "marketing",
    "lang": "es",
