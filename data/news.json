@@ -1,10 +1,8 @@
 {
- "updated": "2026-12-06T08:28:35.943793+00:00",
- "sources_ok": 31,
+ "updated": "2026-12-06T09:27:38.696102+00:00",
+ "sources_ok": 32,
  "sources_total": 32,
- "sources_failed": [
-  "Marketing4eCommerce"
- ],
+ "sources_failed": [],
  "count": 900,
  "trends": [
   {
@@ -28,22 +26,7 @@
    "growth": 6.1
   },
   {
-   "term": "openai",
-   "count": 17,
-   "growth": 2.9
-  },
-  {
-   "term": "están",
-   "count": 11,
-   "growth": 4.4
-  },
-  {
    "term": "campaña",
-   "count": 11,
-   "growth": 4.4
-  },
-  {
-   "term": "amazon",
    "count": 11,
    "growth": 4.4
   },
@@ -53,19 +36,24 @@
    "growth": 3.6
   },
   {
+   "term": "openai",
+   "count": 16,
+   "growth": 2.6
+  },
+  {
    "term": "ai mode",
    "count": 8,
    "growth": 3.9
   },
   {
-   "term": "marketing",
-   "count": 14,
-   "growth": 2.8
+   "term": "están",
+   "count": 10,
+   "growth": 3.5
   },
   {
-   "term": "apple",
-   "count": 11,
-   "growth": 3.0
+   "term": "amazon",
+   "count": 10,
+   "growth": 3.5
   },
   {
    "term": "regalos",
@@ -73,14 +61,9 @@
    "growth": 6.3
   },
   {
-   "term": "hoy",
-   "count": 8,
-   "growth": 3.9
-  },
-  {
-   "term": "anthropic",
-   "count": 10,
-   "growth": 3.1
+   "term": "marketing",
+   "count": 13,
+   "growth": 2.4
   },
   {
    "term": "shopping",
@@ -93,12 +76,40 @@
    "growth": 4.3
   },
   {
-   "term": "convierte",
+   "term": "cambio",
    "count": 7,
-   "growth": 4.3
+   "growth": 5.6
+  },
+  {
+   "term": "black friday",
+   "count": 9,
+   "growth": 2.3
+  },
+  {
+   "term": "hoy",
+   "count": 7,
+   "growth": 3.5
+  },
+  {
+   "term": "europa",
+   "count": 7,
+   "growth": 3.5
   }
  ],
  "items": [
+  {
+   "title": "Europa vista por sus árboles: el mapa que revela que España tiene mucho monte, pero pocos árboles",
+   "link": "https://www.xataka.com/ecologia-y-naturaleza/europa-vista-sus-arboles-mapa-que-revela-que-espana-tiene-mucho-monte-pocos-arboles",
+   "date": "2026-12-06T09:00:24+00:00",
+   "summary": "Cuando pensamos en bosques, irremediablemente se nos viene a la cabeza el Amazonas, pero también alguna imagen bucólica de bosque del centro de Europa. Y bueno, sí y no: es cierto que los trópicos concentran más del 40% de los árboles del planeta, pero no son donde más apretados…",
+   "image": "https://i.blogs.es/2a08d9/mapa/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-06T09:27:38.696102+00:00",
+   "topics": []
+  },
   {
    "title": "OpenAI y Anthropic se ponen crípticas con las debilidades del cifrado de internet: \"no son una amenaza inmediata\"",
    "link": "https://www.xataka.com/seguridad/openai-anthropic-se-ponen-cripticas-debilidades-cifrado-internet-no-amenaza-inmediata",
@@ -135,8 +146,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-06T08:28:35.943793+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-06T08:28:35.943793+00:00",
    "topics": [
     "publicidad"
    ]
@@ -4678,7 +4689,7 @@
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Here are Google’s latest AI updates from November 2026",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12958,22 +12969,6 @@
    "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "topics": [
     "publicidad",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Las gangas del día hoy (martes 1 de diciembre) en tecnología: 'EA Sports FC 27' para PS5, Android Auto al 72% de descuento y más",
-   "link": "https://www.xataka.com/seleccion/gangas-dia-hoy-martes-1-diciembre-tecnologia-ea-sports-fc-27-para-ps5-android-auto-al-72-descuento",
-   "date": "2026-12-01T12:46:20+00:00",
-   "summary": "Una selección con los descuentazos más top hoy, 1 de diciembre: EA SPORTS FC™ 27 79,99 € -51% 39,59 € Amazon whatsapp facebook twitter Edición Estándar PlayStation 5 (formato físico) Adaptador CarPlay y Android Auto (inalámbrico) 99,99 € -72% 28,49 € Amazon whatsapp facebook…",
-   "image": "https://i.blogs.es/b6455e/gangas-dia/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": [
-    "redes",
     "ecommerce"
    ]
   }
