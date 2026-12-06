@@ -1,8 +1,10 @@
 {
- "updated": "2026-12-06T01:49:17.757822+00:00",
- "sources_ok": 32,
+ "updated": "2026-12-06T02:50:06.938890+00:00",
+ "sources_ok": 31,
  "sources_total": 32,
- "sources_failed": [],
+ "sources_failed": [
+  "Marketing4eCommerce"
+ ],
  "count": 900,
  "trends": [
   {
@@ -21,11 +23,6 @@
    "growth": 4.5
   },
   {
-   "term": "openai",
-   "count": 18,
-   "growth": 3.6
-  },
-  {
    "term": "huang",
    "count": 15,
    "growth": 4.0
@@ -34,6 +31,11 @@
    "term": "holiday",
    "count": 14,
    "growth": 8.1
+  },
+  {
+   "term": "openai",
+   "count": 17,
+   "growth": 3.1
   },
   {
    "term": "están",
@@ -133,8 +135,8 @@
    "category": "ia",
    "lang": "en",
    "type": "newsletter",
-   "first_seen": "2026-12-06T01:49:17.757822+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-06T01:49:17.757822+00:00",
    "topics": []
   },
   {
@@ -5666,7 +5668,7 @@
    "link": "https://www.marketingdive.com/news/ai-can-make-retail-media-smarter-but-it-cant-make-customers-care/875254/",
    "date": "2026-12-03T13:00:00+00:00",
    "summary": "Even the most sophisticated prediction model cannot make an uninspiring ad resonate, writes Sam's Club Connect’s Harvey Ma.",
-   "image": "https://imgproxy.divecdn.com/Hey_0JCEus_RARlBKQ6xXOha0O3PnYDW8BLo1oBIYpc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjI0MDE1MjAxLmpwZw==.webp",
+   "image": "https://imgproxy.divecdn.com/D56gvO8jIh5b6U36FLdHngu2NDdrX77Zc0nSq2km05o/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TYW1zX0NsdWJfU3RvcmVmcm9udC5qcGVn.webp",
    "source": "Marketing Dive",
    "category": "marketing",
    "lang": "en",
