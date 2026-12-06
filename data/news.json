@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:14:16.541285+00:00",
+ "updated": "2026-12-06T00:14:34.951022+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -16,14 +16,14 @@
    "growth": 2.4
   },
   {
-   "term": "openai",
-   "count": 19,
-   "growth": 3.8
-  },
-  {
    "term": "marketing",
    "count": 17,
    "growth": 4.1
+  },
+  {
+   "term": "openai",
+   "count": 18,
+   "growth": 3.6
   },
   {
    "term": "huang",
@@ -76,6 +76,11 @@
    "growth": 6.3
   },
   {
+   "term": "hoy",
+   "count": 8,
+   "growth": 3.9
+  },
+  {
    "term": "shopping",
    "count": 7,
    "growth": 4.3
@@ -89,14 +94,35 @@
    "term": "convierte",
    "count": 7,
    "growth": 4.3
-  },
-  {
-   "term": "cambio",
-   "count": 7,
-   "growth": 5.6
   }
  ],
  "items": [
+  {
+   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+   "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+   "date": "2026-12-05T23:57:34+00:00",
+   "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration…",
+   "image": "https://static.simonwillison.net/static/2026/datasette-advent.webp",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-06T00:14:34.951022+00:00",
+   "topics": []
+  },
+  {
+   "title": "Cruz Azul vs. Toluca hoy: dónde ver EN VIVO la semifinal de vuelta y qué necesita cada equipo para llegar a la final",
+   "link": "https://www.merca20.com/cruz-azul-vs-toluca-hoy-donde-ver-en-vivo-la-semifinal-de-vuelta-y-que-necesita-cada-equipo-para-llegar-a-la-final/?utm_source=rss&utm_medium=rss&utm_campaign=cruz-azul-vs-toluca-hoy-donde-ver-en-vivo-la-semifinal-de-vuelta-y-que-necesita-cada-equipo-para-llegar-a-la-final",
+   "date": "2026-12-05T23:45:25+00:00",
+   "summary": "La Máquina y los Diablos Rojos se enfrentan este sábado 5 de diciembre en el Estadio Banorte para definir al primer finalista del Apertura 2026. Conoce el horario, los canales de transmisión y los escenarios para avanzar.",
+   "image": "https://files.merca20.com/uploads/2024/12/Morterito.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-06T00:14:34.951022+00:00",
+   "topics": []
+  },
   {
    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
@@ -4568,7 +4594,7 @@
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Here are Google’s latest AI updates from November 2026",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -5600,7 +5626,7 @@
    "link": "https://www.marketingdive.com/news/ai-can-make-retail-media-smarter-but-it-cant-make-customers-care/875254/",
    "date": "2026-12-03T13:00:00+00:00",
    "summary": "Even the most sophisticated prediction model cannot make an uninspiring ad resonate, writes Sam's Club Connect’s Harvey Ma.",
-   "image": "https://imgproxy.divecdn.com/Hey_0JCEus_RARlBKQ6xXOha0O3PnYDW8BLo1oBIYpc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjI0MDE1MjAxLmpwZw==.webp",
+   "image": "https://imgproxy.divecdn.com/D56gvO8jIh5b6U36FLdHngu2NDdrX77Zc0nSq2km05o/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TYW1zX0NsdWJfU3RvcmVmcm9udC5qcGVn.webp",
    "source": "Marketing Dive",
    "category": "marketing",
    "lang": "en",
@@ -12956,32 +12982,6 @@
    "topics": [
     "ecommerce"
    ]
-  },
-  {
-   "title": "Anthropic y OpenAI ya tratan algunas matemáticas como material sensible. El cifrado de Internet depende de ellas",
-   "link": "https://www.xataka.com/robotica-e-ia/anthropic-openai-tratan-algunas-matematicas-como-material-sensible-cifrado-internet-depende-ellas",
-   "date": "2026-12-01T12:30:25+00:00",
-   "summary": "Anthropic acaba de publicar cuatro trabajos sobre criptografía de retículos hechos con (que no \"por\") un modelo interno de Claude. El principal resultado es un algoritmo cuántico que ataca la base matemática de ML-KEM y ML-DSA, los estándares poscuánticos del NIST, más rápido de…",
-   "image": "https://i.blogs.es/77f52d/mates/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": []
-  },
-  {
-   "title": "POP: Anaqueles inteligentes, el POP guiado por datos",
-   "link": "https://www.merca20.com/pop-anaqueles-inteligentes-el-pop-guiado-por-datos/?utm_source=rss&utm_medium=rss&utm_campaign=pop-anaqueles-inteligentes-el-pop-guiado-por-datos",
-   "date": "2026-12-01T12:30:21+00:00",
-   "summary": "Los datos del shopper transforman los anaqueles y materiales POP en herramientas para mejorar la exhibición y las ventas.",
-   "image": "https://files.merca20.com/uploads/2026/11/bigstock-Women-And-Shopping-109864163.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": []
   }
  ]
 }
