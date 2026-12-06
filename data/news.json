@@ -1,39 +1,31 @@
 {
- "updated": "2026-12-06T09:27:38.696102+00:00",
- "sources_ok": 32,
+ "updated": "2026-12-06T10:28:26.369978+00:00",
+ "sources_ok": 31,
  "sources_total": 32,
- "sources_failed": [],
+ "sources_failed": [
+  "Marketing4eCommerce"
+ ],
  "count": 900,
  "trends": [
   {
    "term": "navidad",
-   "count": 27,
-   "growth": 5.3
+   "count": 26,
+   "growth": 4.7
   },
   {
    "term": "google",
-   "count": 35,
-   "growth": 2.4
-  },
-  {
-   "term": "huang",
-   "count": 15,
-   "growth": 4.0
+   "count": 33,
+   "growth": 2.2
   },
   {
    "term": "holiday",
-   "count": 13,
-   "growth": 6.1
-  },
-  {
-   "term": "campaña",
-   "count": 11,
-   "growth": 4.4
-  },
-  {
-   "term": "jensen",
    "count": 12,
-   "growth": 3.6
+   "growth": 4.8
+  },
+  {
+   "term": "huang",
+   "count": 14,
+   "growth": 3.4
   },
   {
    "term": "openai",
@@ -51,9 +43,14 @@
    "growth": 3.5
   },
   {
-   "term": "amazon",
+   "term": "jensen",
+   "count": 11,
+   "growth": 3.0
+  },
+  {
+   "term": "black friday",
    "count": 10,
-   "growth": 3.5
+   "growth": 2.5
   },
   {
    "term": "regalos",
@@ -71,19 +68,24 @@
    "growth": 4.3
   },
   {
+   "term": "ofertas",
+   "count": 7,
+   "growth": 5.6
+  },
+  {
    "term": "news",
    "count": 7,
    "growth": 4.3
   },
   {
-   "term": "cambio",
-   "count": 7,
-   "growth": 5.6
+   "term": "campaña",
+   "count": 9,
+   "growth": 2.8
   },
   {
-   "term": "black friday",
+   "term": "amazon",
    "count": 9,
-   "growth": 2.3
+   "growth": 2.8
   },
   {
    "term": "hoy",
@@ -98,6 +100,50 @@
  ],
  "items": [
   {
+   "title": "El \"segundo cerebro\" era un archivo para nuestro yo del futuro. Con la IA su sentido ha cambiado por completo",
+   "link": "https://www.xataka.com/empresas-y-economia/segundo-cerebro-era-archivo-para-nuestro-yo-futuro-ia-su-sentido-ha-cambiado-completo",
+   "date": "2026-12-06T10:02:23+00:00",
+   "summary": "Hace casi tres años escribí aquí sobre el auge del segundo cerebro, el método de Tiago Forte para sacar de la cabeza todo lo que merece guardarse: \"capturar, organizar, destilar y expresar\". Pero el propio Forte, para entonces, ya había dejado de enseñarlo. A principios de 2023,…",
+   "image": "https://i.blogs.es/6597eb/sbrain/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-06T10:28:26.369978+00:00",
+   "topics": []
+  },
+  {
+   "title": "Nuevos LG Days de MediaMarkt tras el Black Friday con ofertas top en teles, monitores, barras de sonido y más",
+   "link": "https://www.xataka.com/seleccion/nuevos-lg-days-mediamarkt-black-friday-ofertas-top-teles-monitores-barras-sonido",
+   "date": "2026-12-06T09:46:18+00:00",
+   "summary": "MediaMarkt ha dado comienzo el mes de diciembre con nuevas ofertas tras el Black Friday. Lo ha hecho con varias campañas, siendo la de los LG Days una de las más atractivas teniendo en cuenta los precios que podemos encontrar en los dispositivos de la marca. Si buscas una tele,…",
+   "image": "https://i.blogs.es/c7aaf0/mediamarkt/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-06T10:28:26.369978+00:00",
+   "topics": [
+    "publicidad",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Unos brasileños encontraron en YouTube una oferta de trabajo de 100.000 dólares. Han acabado sin dinero en las trincheras de Ucrania",
+   "link": "https://www.xataka.com/magnet/unos-brasilenos-encontraron-youtube-oferta-trabajo-100-000-dolares-han-acabado-dinero-trincheras-ucrania",
+   "date": "2026-12-06T09:30:23+00:00",
+   "summary": "Alistarse en un ejército extranjero a más de 11.000 kilómetros de casa en busca de dinero fácil suena a locura, pero si encima te estafan... Eso fue lo que pasó con un grupo de ciudadanos brasileños que, atraídos por ofertas de trabajo encontradas en internet, acabaron viviendo…",
+   "image": "https://i.blogs.es/55a775/unos-brasilenos-encontraron-en-youtube-una-oferta-de-trabajo-de-100.000-dolares.-han-acabado-sin-dinero-en-las-trincheras-de-ucrania/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-06T10:28:26.369978+00:00",
+   "topics": [
+    "redes"
+   ]
+  },
+  {
    "title": "Europa vista por sus árboles: el mapa que revela que España tiene mucho monte, pero pocos árboles",
    "link": "https://www.xataka.com/ecologia-y-naturaleza/europa-vista-sus-arboles-mapa-que-revela-que-espana-tiene-mucho-monte-pocos-arboles",
    "date": "2026-12-06T09:00:24+00:00",
@@ -109,6 +155,23 @@
    "type": "article",
    "first_seen": "2026-12-06T09:27:38.696102+00:00",
    "topics": []
+  },
+  {
+   "title": "La IA revoluciona las compras navideñas: así deben actuar las marcas",
+   "link": "https://www.marketingdirecto.com/digital-general/digital/inteligencia-artificial-compras-navidenas-marcas",
+   "date": "2026-12-06T09:00:00+00:00",
+   "summary": "Muchos consumidores investigan, comparan, toman decisiones y hacen sus pedidos sin salir de entornos de búsqueda intermediados por IA.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/navidad-compras-google-IA.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-06T10:28:26.369978+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo",
+    "ecommerce"
+   ]
   },
   {
    "title": "OpenAI y Anthropic se ponen crípticas con las debilidades del cifrado de internet: \"no son una amenaza inmediata\"",
@@ -3755,7 +3818,7 @@
    "title": "TikTok Shop drove more than $1B in early holiday sales in the US",
    "link": "https://www.socialmediatoday.com/news/tiktok-shop-drove-more-than-1b-in-early-holiday-sales-in-the-us/876379/",
    "date": "2026-12-03T22:27:39+00:00",
-   "summary": "Purchases in the app from Black Friday to Cyber Monday were up more than 85% year over year thanks to more than 10 million app customers.",
+   "summary": "Purchases in the app from Black Friday to Cyber Monday were up more than 85% year over year thanks to more than 10 million customers.",
    "image": "https://imgproxy.divecdn.com/yUucHuGCiMg1zM9Zwk7T0eO6kB5WB7ffh0y3QqoNNKY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9CQlktVGlrVG9rLVNob3AtMS0xLXRoZWdlbS1ibG9nLWRlZmF1bHQuanBn.webp",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3842,7 +3905,7 @@
    "title": "More than 40% of LinkedIn posts flagged as AI-generated",
    "link": "https://www.socialmediatoday.com/news/more-than-40-of-linkedin-posts-flagged-as-ai-generated/876372/",
    "date": "2026-12-03T21:42:43+00:00",
-   "summary": "A new report from GTPZero found that while about 20% of overall social media is artificial intelligence-generated, LinkedIn has twice as much AI slop.",
+   "summary": "A new report from GTPZero found that while about 20% of overall social media content is artificial intelligence-generated, LinkedIn has twice as much AI slop.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3912,7 +3975,7 @@
    "title": "Muse Charm launches in the US",
    "link": "https://www.socialmediatoday.com/news/muse-charm-launches-in-the-us/876365/",
    "date": "2026-12-03T21:20:08+00:00",
-   "summary": "Meta’s personal artificial intelligence device features a customizable, pocket-sized version of its chatbot personal assistant and costs $299.",
+   "summary": "The personal artificial intelligence device features a customizable, pocket-sized version of its chatbot personal assistant and costs $299.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -4239,7 +4302,7 @@
    "topics": []
   },
   {
-   "title": "LinkedIn report sourced from AI-generated personas",
+   "title": "LinkedIn publishes report sourced from AI-generated personas",
    "link": "https://www.socialmediatoday.com/news/linkedin-report-sourced-from-ai-generated-personas/876362/",
    "date": "2026-12-03T19:18:57+00:00",
    "summary": "The platform’s latest B2B survey, created in partnership with Evidenza, was based entirely on synthetic research and featured no human responses.",
@@ -4689,7 +4752,7 @@
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Here are Google’s latest AI updates from November 2026",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12909,67 +12972,6 @@
    "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "topics": [
     "publicidad"
-   ]
-  },
-  {
-   "title": "Apple ha eliminado una app que llevaba meses en su tienda: han descubierto que era una herramienta de espionaje gubernamental",
-   "link": "https://www.xataka.com/seguridad/apple-ha-eliminado-app-que-llevaba-meses-su-tienda-han-descubierto-que-era-herramienta-espionaje-gubernamental",
-   "date": "2026-12-01T12:52:00+00:00",
-   "summary": "Una aplicación llamada MySupport prometía ayudar a los usuarios italianos a revisar la cobertura de sus móviles y la calidad de las llamadas. En apariencia era una herramienta de análisis de red corriente, de las que se instalan para salir de un apuro y, una vez resuelto, se…",
-   "image": "https://i.blogs.es/6c9067/caspar-camille-rubin-89xup-xmyra-unsplash/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Google Search Console Sends Out Google Publisher Pulse Survey",
-   "link": "https://www.seroundtable.com/google-publisher-pulse-survey-42646.html",
-   "date": "2026-12-01T12:51:00+00:00",
-   "summary": "Google has sent out a \"Google Publisher Pulse Survey\" through Google Search Console that asks all sorts of questions, including AI-focused questions and AI agentic questions.",
-   "image": "https://images.seroundtable.com/google-search-console-publisher-pulse-survey-p0tEMovu.png",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Pantone se zambulle en las aguas del mar: «Aqua Splash» es el color del año 2027",
-   "link": "https://www.marketingdirecto.com/actualidad/pantone-zambulle-aguas-mar-aqua-splash-es-color-ano-2027",
-   "date": "2026-12-01T12:50:05+00:00",
-   "summary": "Pantone describe \"Aqua Splash\" como un color fluido, ágil y adaptable que cambia de tonalidad como podría hacerlo el agua del mar en la que a todas luces se inspira.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/pantone-aqua-splash.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": []
-  },
-  {
-   "title": "3 tendencias de CRO para vender más en 2027 sin aumentar tu presupuesto en Ads",
-   "link": "https://marketing4ecommerce.net/tendencias-cro-ecommerce-2027/",
-   "date": "2026-12-01T12:47:40+00:00",
-   "summary": "Los tests A/B de Boost revelan cómo la recurrencia, la personalización y la segmentación ayudan a mejorar la conversión.[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/Boost-1024x614.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": [
-    "publicidad",
-    "ecommerce"
    ]
   }
  ]
