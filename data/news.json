@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:50:33.610006+00:00",
+ "updated": "2026-12-06T20:45:50.866225+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -17,8 +17,8 @@
   },
   {
    "term": "openai",
-   "count": 14,
-   "growth": 1.8
+   "count": 13,
+   "growth": 1.6
   },
   {
    "term": "corte inglés",
@@ -44,16 +44,6 @@
    "term": "regalos",
    "count": 6,
    "growth": 3.1
-  },
-  {
-   "term": "jensen huang",
-   "count": 8,
-   "growth": 1.7
-  },
-  {
-   "term": "store",
-   "count": 4,
-   "growth": 5.0
   },
   {
    "term": "king",
@@ -94,9 +84,62 @@
    "term": "toys",
    "count": 4,
    "growth": 3.5
+  },
+  {
+   "term": "saber",
+   "count": 4,
+   "growth": 3.5
+  },
+  {
+   "term": "funciona",
+   "count": 4,
+   "growth": 3.5
   }
  ],
  "items": [
+  {
+   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+   "date": "2026-12-06T20:29:22+00:00",
+   "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2286225221.jpg?w=1024",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-06T20:45:50.866225+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Backstreet Boys regresan a México en 2027, ¿cuánto cuesta vivir su espectáculo en el Estadio GNP?",
+   "link": "https://www.merca20.com/backstreet-boys-regresan-a-mexico-en-2027-cuanto-cuesta-vivir-su-espectaculo-en-el-estadio-gnp/?utm_source=rss&utm_medium=rss&utm_campaign=backstreet-boys-regresan-a-mexico-en-2027-cuanto-cuesta-vivir-su-espectaculo-en-el-estadio-gnp",
+   "date": "2026-12-06T20:22:43+00:00",
+   "summary": "La agrupación ofrecerá dos presentaciones en la Ciudad de México en abril de 2027 con su espectáculo Into The Millennium – Homecoming. Los boletos van desde mil 339 pesos hasta más de 24 mil pesos por experiencias VIP.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-06T20:45:50.866225+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Imaginábamos a los robots humanoides trabajando en fábricas. Su mercado está creciendo en tiendas y parques temáticos",
+   "link": "https://www.xataka.com/robotica-e-ia/imaginabamos-a-robots-humanoides-trabajando-fabricas-su-mercado-esta-creciendo-tiendas-parques-tematicos",
+   "date": "2026-12-06T20:00:23+00:00",
+   "summary": "Durante los últimos años hemos visto a robots humanoides caminar por instalaciones industriales, manipular piezas y trasladar cajas de un lugar a otro. Buena parte de las expectativas que rodean a esta tecnología tiene que ver precisamente con su capacidad para desenvolverse en…",
+   "image": "https://i.blogs.es/cb9477/agibot/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-06T20:45:50.866225+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
   {
    "title": "Últimos días en Ikea (rebajada a 19,99 euros) la solución 2 en 1 con la que ganas espacio en la mesa de trabajo a la par que elevas la pantalla del PC",
    "link": "https://www.xataka.com/seleccion/ultimos-dias-ikea-rebajada-a-19-99-euros-solucion-2-1-que-ganas-espacio-mesa-trabajo-a-par-que-elevas-pantalla-pc",
@@ -643,10 +686,10 @@
    ]
   },
   {
-   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
    "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
    "date": "2026-12-05T23:57:34+00:00",
-   "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration…",
+   "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration…",
    "image": "https://static.simonwillison.net/static/2026/datasette-advent.webp",
    "source": "Simon Willison",
    "category": "ia",
@@ -4245,7 +4288,7 @@
    "title": "TikTok Shop drove more than $1B in early holiday sales in the US",
    "link": "https://www.socialmediatoday.com/news/tiktok-shop-drove-more-than-1b-in-early-holiday-sales-in-the-us/876379/",
    "date": "2026-12-03T22:27:39+00:00",
-   "summary": "Purchases in the app from Black Friday to Cyber Monday were up more than 85% year over year thanks to more than 10 million app customers.",
+   "summary": "Purchases in the app from Black Friday to Cyber Monday were up more than 85% year over year thanks to more than 10 million customers.",
    "image": "https://imgproxy.divecdn.com/yUucHuGCiMg1zM9Zwk7T0eO6kB5WB7ffh0y3QqoNNKY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9CQlktVGlrVG9rLVNob3AtMS0xLXRoZWdlbS1ibG9nLWRlZmF1bHQuanBn.webp",
    "source": "Social Media Today",
    "category": "marketing",
@@ -4332,7 +4375,7 @@
    "title": "More than 40% of LinkedIn posts flagged as AI-generated",
    "link": "https://www.socialmediatoday.com/news/more-than-40-of-linkedin-posts-flagged-as-ai-generated/876372/",
    "date": "2026-12-03T21:42:43+00:00",
-   "summary": "A new report from GTPZero found that while about 20% of overall social media is artificial intelligence-generated, LinkedIn has twice as much AI slop.",
+   "summary": "A new report from GTPZero found that while about 20% of overall social media content is artificial intelligence-generated, LinkedIn has twice as much AI slop.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -4402,7 +4445,7 @@
    "title": "Muse Charm launches in the US",
    "link": "https://www.socialmediatoday.com/news/muse-charm-launches-in-the-us/876365/",
    "date": "2026-12-03T21:20:08+00:00",
-   "summary": "Meta’s personal artificial intelligence device features a customizable, pocket-sized version of its chatbot personal assistant and costs $299.",
+   "summary": "The personal artificial intelligence device features a customizable, pocket-sized version of its chatbot personal assistant and costs $299.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -4729,7 +4772,7 @@
    "topics": []
   },
   {
-   "title": "LinkedIn report sourced from AI-generated personas",
+   "title": "LinkedIn publishes report sourced from AI-generated personas",
    "link": "https://www.socialmediatoday.com/news/linkedin-report-sourced-from-ai-generated-personas/876362/",
    "date": "2026-12-03T19:18:57+00:00",
    "summary": "The platform’s latest B2B survey, created in partnership with Evidenza, was based entirely on synthetic research and featured no human responses.",
@@ -5179,7 +5222,7 @@
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Here are Google’s latest AI updates from November 2026",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -6211,7 +6254,7 @@
    "link": "https://www.marketingdive.com/news/ai-can-make-retail-media-smarter-but-it-cant-make-customers-care/875254/",
    "date": "2026-12-03T13:00:00+00:00",
    "summary": "Even the most sophisticated prediction model cannot make an uninspiring ad resonate, writes Sam's Club Connect’s Harvey Ma.",
-   "image": "https://imgproxy.divecdn.com/Hey_0JCEus_RARlBKQ6xXOha0O3PnYDW8BLo1oBIYpc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjI0MDE1MjAxLmpwZw==.webp",
+   "image": "https://imgproxy.divecdn.com/D56gvO8jIh5b6U36FLdHngu2NDdrX77Zc0nSq2km05o/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TYW1zX0NsdWJfU3RvcmVmcm9udC5qcGVn.webp",
    "source": "Marketing Dive",
    "category": "marketing",
    "lang": "en",
@@ -12888,47 +12931,6 @@
    "date": "2026-12-01T14:30:47+00:00",
    "summary": "Hoy enfrenta el reto de relanzar el Instituto de Nutrición de su empresa y convertirlo \"en un referente de la ciencia en lácteos para México\"",
    "image": "https://files.merca20.com/uploads/2026/11/Caroll-Phillips.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": []
-  },
-  {
-   "title": "Multas de hasta 10.000 euros si no devuelve una acera de la calle que convirtió en terraza de su casa en Vigo",
-   "link": "https://www.xataka.com/magnet/multas-10-000-euros-no-devuelve-acera-calle-que-convirtio-terraza-su-casa-vigo",
-   "date": "2026-12-01T14:30:22+00:00",
-   "summary": "En la calle Xuncal, en el barrio vigués de Navia, la acera termina contra una pared de paneles de aluminio de 1,2 metros. No hay desvíos ni carteles, el peatón que quiera seguir tendrá que tirar por la carretera. Lo que queda dentro de la valla es la terraza de una casa,…",
-   "image": "https://i.blogs.es/da178e/ww/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": []
-  },
-  {
-   "title": "BowFlex eyes a rebound with fourth-wall-breaking ad from Maximum Effort",
-   "link": "https://www.marketingdive.com/news/bowflex-eyes-a-rebound-with-fourth-wall-breaking-ad-from-maximum-effort/875918/",
-   "date": "2026-12-01T14:27:00+00:00",
-   "summary": "Ryan Reynolds stars in a humorous spot for the fitness brand, which is under new ownership.",
-   "image": "https://imgproxy.divecdn.com/gRLLgAMx_vWKavb5SoHNblNGoUQ9oNVpznhBi2xijhQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9hZTM3NjQ0ZC03ZjdmLTRkZjQtOTE1Yi0xNzU2NWM2NGY2MmQucG5n.webp",
-   "source": "Marketing Dive",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "50 Líderes de Comunicación: Carlos Chamón, CEO y socio de Trendsetera",
-   "link": "https://www.merca20.com/50-lideres-de-comunicacion-carlos-chamon-ceo-y-socio-de-trendsetera/?utm_source=rss&utm_medium=rss&utm_campaign=50-lideres-de-comunicacion-carlos-chamon-ceo-y-socio-de-trendsetera",
-   "date": "2026-12-01T14:25:14+00:00",
-   "summary": "Con 15 años de experiencia en la industria, formado en Stanford y al frente de su organización desde 2019, lo que más disfruta de su rol es \"hacer que las cosas pasen\"",
-   "image": "https://files.merca20.com/uploads/2026/11/Carlos-Chamon.jpg",
    "source": "Merca2.0",
    "category": "marketing",
    "lang": "es",
