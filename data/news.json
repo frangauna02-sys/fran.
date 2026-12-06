@@ -1,10 +1,8 @@
 {
- "updated": "2026-12-06T10:28:26.369978+00:00",
- "sources_ok": 31,
+ "updated": "2026-12-06T11:25:12.996066+00:00",
+ "sources_ok": 32,
  "sources_total": 32,
- "sources_failed": [
-  "Marketing4eCommerce"
- ],
+ "sources_failed": [],
  "count": 900,
  "trends": [
   {
@@ -28,14 +26,14 @@
    "growth": 3.4
   },
   {
-   "term": "openai",
-   "count": 16,
-   "growth": 2.6
-  },
-  {
    "term": "ai mode",
    "count": 8,
    "growth": 3.9
+  },
+  {
+   "term": "openai",
+   "count": 16,
+   "growth": 2.4
   },
   {
    "term": "están",
@@ -48,11 +46,6 @@
    "growth": 3.0
   },
   {
-   "term": "black friday",
-   "count": 10,
-   "growth": 2.5
-  },
-  {
    "term": "regalos",
    "count": 8,
    "growth": 6.3
@@ -61,6 +54,16 @@
    "term": "marketing",
    "count": 13,
    "growth": 2.4
+  },
+  {
+   "term": "amazon",
+   "count": 10,
+   "growth": 3.1
+  },
+  {
+   "term": "campaña",
+   "count": 9,
+   "growth": 3.2
   },
   {
    "term": "shopping",
@@ -73,21 +76,6 @@
    "growth": 5.6
   },
   {
-   "term": "news",
-   "count": 7,
-   "growth": 4.3
-  },
-  {
-   "term": "campaña",
-   "count": 9,
-   "growth": 2.8
-  },
-  {
-   "term": "amazon",
-   "count": 9,
-   "growth": 2.8
-  },
-  {
    "term": "hoy",
    "count": 7,
    "growth": 3.5
@@ -96,9 +84,47 @@
    "term": "europa",
    "count": 7,
    "growth": 3.5
+  },
+  {
+   "term": "black friday",
+   "count": 9,
+   "growth": 2.1
+  },
+  {
+   "term": "christmas",
+   "count": 6,
+   "growth": 3.8
   }
  ],
  "items": [
+  {
+   "title": "OpenAI tiene mala pinta",
+   "link": "https://www.xataka.com/opinion/openai-tiene-mala-pinta",
+   "date": "2026-12-06T11:00:23+00:00",
+   "summary": "Un reportaje del Financial Times arroja algo de luz sobre la situación económica de OpenAI. Las conclusiones deberían ser inquietantes para cualquier persona relacionada financieramente con la empresa. El punto de partida es una ronda de 20.000 millones de dólares aún…",
+   "image": "https://i.blogs.es/b1f855/xataka-opinion-openai-mala-pinta-vaca/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-06T11:25:12.996066+00:00",
+   "topics": []
+  },
+  {
+   "title": "Amazon quiere triplicar el consumo eléctrico de Aragón con sus centros de datos, pero solo tiene el enchufe del 18%",
+   "link": "https://www.xataka.com/energia/amazon-quiere-triplicar-consumo-electrico-aragon-sus-centros-datos-solo-tiene-enchufe-18",
+   "date": "2026-12-06T10:30:25+00:00",
+   "summary": "El Boletín Oficial de Aragón del 3 de diciembre recogía la luz verde gubernamental a los nuevos centros de datos de Amazon en la comunidad autónoma, que añade tres nuevos campus. Por si había alguna duda, está claro ya que Aragón es el bastión de Amazon Web Services en el sur de…",
+   "image": "https://i.blogs.es/162181/centro-/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-06T11:25:12.996066+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
   {
    "title": "El \"segundo cerebro\" era un archivo para nuestro yo del futuro. Con la IA su sentido ha cambiado por completo",
    "link": "https://www.xataka.com/empresas-y-economia/segundo-cerebro-era-archivo-para-nuestro-yo-futuro-ia-su-sentido-ha-cambiado-completo",
@@ -166,8 +192,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-06T10:28:26.369978+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-06T10:28:26.369978+00:00",
    "topics": [
     "seo",
     "ecommerce"
@@ -3818,7 +3844,7 @@
    "title": "TikTok Shop drove more than $1B in early holiday sales in the US",
    "link": "https://www.socialmediatoday.com/news/tiktok-shop-drove-more-than-1b-in-early-holiday-sales-in-the-us/876379/",
    "date": "2026-12-03T22:27:39+00:00",
-   "summary": "Purchases in the app from Black Friday to Cyber Monday were up more than 85% year over year thanks to more than 10 million customers.",
+   "summary": "Purchases in the app from Black Friday to Cyber Monday were up more than 85% year over year thanks to more than 10 million app customers.",
    "image": "https://imgproxy.divecdn.com/yUucHuGCiMg1zM9Zwk7T0eO6kB5WB7ffh0y3QqoNNKY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9CQlktVGlrVG9rLVNob3AtMS0xLXRoZWdlbS1ibG9nLWRlZmF1bHQuanBn.webp",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3905,7 +3931,7 @@
    "title": "More than 40% of LinkedIn posts flagged as AI-generated",
    "link": "https://www.socialmediatoday.com/news/more-than-40-of-linkedin-posts-flagged-as-ai-generated/876372/",
    "date": "2026-12-03T21:42:43+00:00",
-   "summary": "A new report from GTPZero found that while about 20% of overall social media content is artificial intelligence-generated, LinkedIn has twice as much AI slop.",
+   "summary": "A new report from GTPZero found that while about 20% of overall social media is artificial intelligence-generated, LinkedIn has twice as much AI slop.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3975,7 +4001,7 @@
    "title": "Muse Charm launches in the US",
    "link": "https://www.socialmediatoday.com/news/muse-charm-launches-in-the-us/876365/",
    "date": "2026-12-03T21:20:08+00:00",
-   "summary": "The personal artificial intelligence device features a customizable, pocket-sized version of its chatbot personal assistant and costs $299.",
+   "summary": "Meta’s personal artificial intelligence device features a customizable, pocket-sized version of its chatbot personal assistant and costs $299.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -4302,7 +4328,7 @@
    "topics": []
   },
   {
-   "title": "LinkedIn publishes report sourced from AI-generated personas",
+   "title": "LinkedIn report sourced from AI-generated personas",
    "link": "https://www.socialmediatoday.com/news/linkedin-report-sourced-from-ai-generated-personas/876362/",
    "date": "2026-12-03T19:18:57+00:00",
    "summary": "The platform’s latest B2B survey, created in partnership with Evidenza, was based entirely on synthetic research and featured no human responses.",
@@ -4752,7 +4778,7 @@
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Here are Google’s latest AI updates from November 2026",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12942,36 +12968,6 @@
    "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "topics": [
     "seo"
-   ]
-  },
-  {
-   "title": "Securing the enterprise with AI detection and response",
-   "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-   "date": "2026-12-01T13:00:00+00:00",
-   "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which…",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Crowdstrike-e-Brief-cover.png",
-   "source": "MIT Technology Review",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Discriminación laboral y Eurobest 2026: la campaña que convirtió correos de rechazo en un cortometraje",
-   "link": "https://www.merca20.com/discriminacion-laboral-inteligencia-artificial-campana-cortometraje/?utm_source=rss&utm_medium=rss&utm_campaign=discriminacion-laboral-inteligencia-artificial-campana-cortometraje",
-   "date": "2026-12-01T12:58:44+00:00",
-   "summary": "Una organización británica transformó mensajes reales de rechazo laboral en una película que cuestiona los sesgos de los sistemas automatizados de contratación y propone cambios en las prácticas empresariales.",
-   "image": "https://files.merca20.com/uploads/2026/08/desempleo-Gemini-AI.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": [
-    "publicidad"
    ]
   }
  ]
