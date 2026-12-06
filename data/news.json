@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:36:49.536711+00:00",
+ "updated": "2026-12-06T14:45:52.687210+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,13 +7,8 @@
  "trends": [
   {
    "term": "navidad",
-   "count": 23,
-   "growth": 3.2
-  },
-  {
-   "term": "holiday",
-   "count": 12,
-   "growth": 4.8
+   "count": 22,
+   "growth": 2.9
   },
   {
    "term": "huang",
@@ -21,14 +16,19 @@
    "growth": 3.4
   },
   {
-   "term": "openai",
-   "count": 16,
-   "growth": 2.4
+   "term": "holiday",
+   "count": 11,
+   "growth": 3.8
   },
   {
    "term": "google",
    "count": 26,
    "growth": 1.5
+  },
+  {
+   "term": "openai",
+   "count": 16,
+   "growth": 2.3
   },
   {
    "term": "jensen",
@@ -51,17 +51,7 @@
    "growth": 2.9
   },
   {
-   "term": "están",
-   "count": 9,
-   "growth": 2.8
-  },
-  {
    "term": "hoy",
-   "count": 7,
-   "growth": 3.5
-  },
-  {
-   "term": "europa",
    "count": 7,
    "growth": 3.5
   },
@@ -86,17 +76,53 @@
    "growth": 2.3
   },
   {
-   "term": "marketing",
-   "count": 11,
-   "growth": 1.8
+   "term": "anthropic",
+   "count": 9,
+   "growth": 2.3
   },
   {
    "term": "toys",
    "count": 5,
    "growth": 6.0
+  },
+  {
+   "term": "microsoft",
+   "count": 5,
+   "growth": 6.0
+  },
+  {
+   "term": "kids",
+   "count": 5,
+   "growth": 6.0
   }
  ],
  "items": [
+  {
+   "title": "Anthropic y OpenAI dicen haber levantado el pie del acelerador con la IA. China no quiere seguirles",
+   "link": "https://www.xataka.com/robotica-e-ia/anthropic-openai-aseguran-haber-levantado-pie-acelerador-ia-china-no-quiere-seguirles",
+   "date": "2026-12-06T14:30:25+00:00",
+   "summary": "¿Qué tienen en común OpenAI y Anthropic? Pues ambas son dos de las empresas de IA más grandes y avanzadas del mundo, las dos son estadounidenses y sus respectivos CEOs han dicho (y repetido) que están frenando deliberadamente la evolución de sus modelos más potentes de…",
+   "image": "https://i.blogs.es/b9745e/portada/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-06T14:45:52.687210+00:00",
+   "topics": []
+  },
+  {
+   "title": "Galicia quiere producir más energía eólica con un 86% menos de aerogeneradores",
+   "link": "https://www.xataka.com/energia/galicia-quiere-producir-energia-eolica-86-aerogeneradores",
+   "date": "2026-12-06T14:00:27+00:00",
+   "summary": "El desarrollo de la tecnología y la apuesta por las renovables han conseguido que las instalaciones sean cada vez mejores y más eficientes. Es lo que ocurre con los aerogeneradores, cuya potencia actual no tiene nada que ver con la de los primeros parques que empezaron a…",
+   "image": "https://i.blogs.es/a1300b/yoneken-5wpfmb0novy-unsplash/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-06T14:45:52.687210+00:00",
+   "topics": []
+  },
   {
    "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
    "link": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
@@ -4900,7 +4926,7 @@
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Here are Google’s latest AI updates from November 2026",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12932,37 +12958,6 @@
    "topics": [
     "seo"
    ]
-  },
-  {
-   "title": "Google Favorites Combines Preferred Sources & Follow Features",
-   "link": "https://www.seroundtable.com/google-favorites-combines-preferred-sources-and-follow-42647.html",
-   "date": "2026-12-01T13:30:00+00:00",
-   "summary": "Google has now replaced the preferred sources feature within Google Search and the follow feature within Google Discover with a single feature named Favorites. Favorites is now how you follow a publisher or creator across Google Search, Top Stories, AI Mode, Google Discover, etc.",
-   "image": "https://images.seroundtable.com/google-search-favorites-khyXFmN8.png",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": [
-    "redes",
-    "seo"
-   ]
-  },
-  {
-   "title": "Coca-Cola presenta en España su edición limitada Zero Creamy Vanilla",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/coca-cola-presenta-espana-edicion-limitada-zero-creamy-vanilla",
-   "date": "2026-12-01T13:23:39+00:00",
-   "summary": "Disponible en versión Zero Azúcar, esta propuesta navideña combina el sabor icónico de Coca-Cola con suaves y cremosas notas de vainilla.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Horizontal_Coca-Cola-Zero-Creamy-Vanilla-1.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": []
   }
  ]
 }
