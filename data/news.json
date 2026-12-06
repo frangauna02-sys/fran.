@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:25:12.996066+00:00",
+ "updated": "2026-12-06T12:21:33.770376+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -8,12 +8,12 @@
   {
    "term": "navidad",
    "count": 26,
-   "growth": 4.7
+   "growth": 4.4
   },
   {
    "term": "google",
-   "count": 33,
-   "growth": 2.2
+   "count": 30,
+   "growth": 1.9
   },
   {
    "term": "holiday",
@@ -51,29 +51,14 @@
    "growth": 6.3
   },
   {
-   "term": "marketing",
-   "count": 13,
-   "growth": 2.4
-  },
-  {
    "term": "amazon",
    "count": 10,
    "growth": 3.1
   },
   {
-   "term": "campaña",
-   "count": 9,
-   "growth": 3.2
-  },
-  {
-   "term": "shopping",
-   "count": 7,
-   "growth": 4.3
-  },
-  {
-   "term": "ofertas",
-   "count": 7,
-   "growth": 5.6
+   "term": "marketing",
+   "count": 12,
+   "growth": 2.1
   },
   {
    "term": "hoy",
@@ -91,12 +76,66 @@
    "growth": 2.1
   },
   {
-   "term": "christmas",
+   "term": "ofertas",
    "count": 6,
    "growth": 3.8
+  },
+  {
+   "term": "cambio",
+   "count": 6,
+   "growth": 3.8
+  },
+  {
+   "term": "corte inglés",
+   "count": 4,
+   "growth": 5.0
+  },
+  {
+   "term": "ai click",
+   "count": 4,
+   "growth": 5.0
   }
  ],
  "items": [
+  {
+   "title": "El azafrán es uno de los cultivos más emblemáticos de La Mancha. Ahora afronta su gran crisis existencial",
+   "link": "https://www.xataka.com/magnet/azafran-uno-cultivos-emblematicos-mancha-ahora-afronta-su-gran-crisis-existencial",
+   "date": "2026-12-06T12:00:25+00:00",
+   "summary": "En los campos de Castilla-La Mancha resulta cada vez más fácil encontrarse con pistacheros y almendros, pero hay otro cultivo (mucho más arraigado) que pasa por horas bajas: el azafrán. Tras un 2023 con una cosecha tan baja que hizo saltar las alarmas en el sector y un 2024…",
+   "image": "https://i.blogs.es/9bb150/mohammad-amiri-yrjfootdcfu-unsplash/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-06T12:21:33.770376+00:00",
+   "topics": []
+  },
+  {
+   "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+   "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+   "date": "2026-12-06T12:00:00+00:00",
+   "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+   "image": "https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/master/pass/GettyImages-1245691514.jpg",
+   "source": "Wired IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-06T12:21:33.770376+00:00",
+   "topics": []
+  },
+  {
+   "title": "Movistar y Vodafone tienen un regalo para sus clientes: canales premium gratis en Navidad",
+   "link": "https://www.xataka.com/telecomunicaciones/movistar-vodafone-tienen-regalo-para-sus-clientes-canales-premium-gratis-navidad",
+   "date": "2026-12-06T11:30:21+00:00",
+   "summary": "Diciembre, mes de la Navidad y mes de los regalos (no sé muy bien en qué orden). Y hace años que los operadores aprovechan estas fechas para obsequiar a sus clientes de diferentes maneras. Algunos, como Lowi o Simyo, optan por regalar bonos de hasta 100 GB de datos, mientras que…",
+   "image": "https://i.blogs.es/991bd5/regalos-navidad-movistar-plus-vodafone-tv/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-06T12:21:33.770376+00:00",
+   "topics": []
+  },
   {
    "title": "OpenAI tiene mala pinta",
    "link": "https://www.xataka.com/opinion/openai-tiene-mala-pinta",
@@ -109,6 +148,22 @@
    "type": "article",
    "first_seen": "2026-12-06T11:25:12.996066+00:00",
    "topics": []
+  },
+  {
+   "title": "De esta llamativa valla publicitaria brota un enjambre de avispas gigantes",
+   "link": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/llamativa-valla-publicitaria-brota-enjambre-avispas-gigantes",
+   "date": "2026-12-06T11:00:00+00:00",
+   "summary": "Paramount+ ha promocionado la cuarta temporada de la serie Yellowjackets con un enjambre de avispas gigantes brotando de una valla publicitaria.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/yellowjackets-valla-publicitaria.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-06T12:21:33.770376+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
   },
   {
    "title": "Amazon quiere triplicar el consumo eléctrico de Aragón con sus centros de datos, pero solo tiene el enchufe del 18%",
@@ -12911,63 +12966,6 @@
    "first_seen": "2026-12-01T19:17:39.854902+00:00",
    "topics": [
     "publicidad"
-   ]
-  },
-  {
-   "title": "Walmart ya incorpora entregas de comida de más de 2,400 restaurantes a su aplicación y ahora busca llevar más productos hasta los hogares en Estados Unidos",
-   "link": "https://www.merca20.com/walmart-ya-incorpora-entregas-de-comida-de-mas-de-2400-restaurantes-a-su-aplicacion-y-ahora-busca-llevar-mas-productos-hasta-los-hogares-en-estados-unidos/?utm_source=rss&utm_medium=rss&utm_campaign=walmart-ya-incorpora-entregas-de-comida-de-mas-de-2400-restaurantes-a-su-aplicacion-y-ahora-busca-llevar-mas-productos-hasta-los-hogares-en-estados-unidos",
-   "date": "2026-12-01T13:00:46+00:00",
-   "summary": "Walmart está utilizando su red de distribución de última milla para integrar restaurantes de servicio rápido a su ecosistema de comercio electrónico.",
-   "image": "https://files.merca20.com/uploads/2026/10/walmart-CORTESIA-4.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Montarte un escritorio doble en cualquier parte es facilísimo con este monitor portátil que ahora está rebajado",
-   "link": "https://www.xataka.com/seleccion/montarte-escritorio-doble-cualquier-parte-facilisimo-este-monitor-portatil-que-ahora-esta-rebajado",
-   "date": "2026-12-01T13:00:35+00:00",
-   "summary": "Si estás acostumbrado a trabajar con dos pantallas en la oficina o en casa, sabes lo difícil que resulta volver a la pantalla única de un portátil cuando te toca viajar, ir a una cafetería o trabajar desde una segunda residencia. Por suerte, desde hace un tiempo, los monitores…",
-   "image": "https://i.blogs.es/4b2651/monitor-portatil-arzopa/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": []
-  },
-  {
-   "title": "Un nuevo malware no solo roba tus contraseñas: también le pregunta a una IA cuánto vales para atacarte mejor",
-   "link": "https://www.xataka.com/robotica-e-ia/nuevo-malware-no-solo-roba-tus-contrasenas-tambien-le-pregunta-a-ia-cuanto-vales-para-atacarte-mejor",
-   "date": "2026-12-01T13:00:35+00:00",
-   "summary": "Estamos en una época en la que una tecnología ha irrumpido en la sociedad como un elefante en una cacharrería. La inteligencia artificial facilita multitud de tareas y abre la puerta a herramientas que no habríamos imaginado hace cinco años. La otra cara es que vivimos una…",
-   "image": "https://i.blogs.es/f71475/ordenador-hombre-portada/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": []
-  },
-  {
-   "title": "Conductor’s AJ Kieffer On The Cost Of Getting AI Adoption Wrong via @sejournal, @hethr_campbell",
-   "link": "https://www.searchenginejournal.com/conductors-aj-kieffer-on-the-cost-of-getting-ai-adoption-wrong/599011/",
-   "date": "2026-12-01T13:00:23+00:00",
-   "summary": "Conductor’s AJ Kieffer explains on SEJ Podcast why frontline managers should set automation requirements and what he asks AI vendors before buying.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/aj-kieffer-sej-featured-1600x840-1.webp",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": [
-    "seo"
    ]
   }
  ]
