@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:21:33.770376+00:00",
+ "updated": "2026-12-06T13:36:49.536711+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,13 +7,8 @@
  "trends": [
   {
    "term": "navidad",
-   "count": 26,
-   "growth": 4.4
-  },
-  {
-   "term": "google",
-   "count": 30,
-   "growth": 1.9
+   "count": 23,
+   "growth": 3.2
   },
   {
    "term": "holiday",
@@ -26,19 +21,14 @@
    "growth": 3.4
   },
   {
-   "term": "ai mode",
-   "count": 8,
-   "growth": 3.9
-  },
-  {
    "term": "openai",
    "count": 16,
    "growth": 2.4
   },
   {
-   "term": "están",
-   "count": 10,
-   "growth": 3.5
+   "term": "google",
+   "count": 26,
+   "growth": 1.5
   },
   {
    "term": "jensen",
@@ -56,9 +46,14 @@
    "growth": 3.1
   },
   {
-   "term": "marketing",
-   "count": 12,
-   "growth": 2.1
+   "term": "ai mode",
+   "count": 7,
+   "growth": 2.9
+  },
+  {
+   "term": "están",
+   "count": 9,
+   "growth": 2.8
   },
   {
    "term": "hoy",
@@ -71,17 +66,7 @@
    "growth": 3.5
   },
   {
-   "term": "black friday",
-   "count": 9,
-   "growth": 2.1
-  },
-  {
    "term": "ofertas",
-   "count": 6,
-   "growth": 3.8
-  },
-  {
-   "term": "cambio",
    "count": 6,
    "growth": 3.8
   },
@@ -94,9 +79,91 @@
    "term": "ai click",
    "count": 4,
    "growth": 5.0
+  },
+  {
+   "term": "data",
+   "count": 9,
+   "growth": 2.3
+  },
+  {
+   "term": "marketing",
+   "count": 11,
+   "growth": 1.8
+  },
+  {
+   "term": "toys",
+   "count": 5,
+   "growth": 6.0
   }
  ],
  "items": [
+  {
+   "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
+   "link": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+   "date": "2026-12-06T13:31:28+00:00",
+   "summary": "Listen now (94 mins) | Jack Gaul on why forward deployed engineering is the fastest-growing role in tech",
+   "image": "https://substackcdn.com/image/fetch/$s_!rsRR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb8be0dc5-8675-4225-b4bf-da5626ce70ee_1920x1080.png",
+   "source": "Lenny's Newsletter",
+   "category": "marketing",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-06T13:36:49.536711+00:00",
+   "topics": []
+  },
+  {
+   "title": "A Almería le prometieron un AVE en el año 2005. Ahora sabemos que no llegará antes de 2030",
+   "link": "https://www.xataka.com/movilidad/a-almeria-le-prometieron-ave-ano-2005-ahora-sabemos-que-no-llegara-antes-2030",
+   "date": "2026-12-06T13:30:26+00:00",
+   "summary": "Tres décadas. Es el plazo en el que podría construirse el AVE a Almería. Y, visto lo visto, parece que sus potenciales pasajeros estarían dispuesto a firmarlo. Porque en el año 2000 empezaron los trámites para sacarlo adelante en un lustro. Desde entonces, promesas y fechas…",
+   "image": "https://i.blogs.es/68bbd8/almeria-obras-tren/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-06T13:36:49.536711+00:00",
+   "topics": []
+  },
+  {
+   "title": "Así he utilizado Dot de ChatGPT para organizar el amigo invisible con mis amigos. Este es el prompt que mejor me ha funcionado",
+   "link": "https://www.xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado",
+   "date": "2026-12-06T13:02:20+00:00",
+   "summary": "Ser el más responsable de los grupos de amigos y familiares suele acarrear la organización de los eventos a futuro. Que si preparar la escapada del finde, encontrar el mejor precio para los vuelos o, algo típico, organizar el amigo invisible de cada año. Y hemos llegado a esa…",
+   "image": "https://i.blogs.es/846c91/dot-amigo-invisible-ia-lab/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-06T13:36:49.536711+00:00",
+   "topics": []
+  },
+  {
+   "title": "Xiaomi cree que seguiremos con el mismo móvil hasta dos años más. La crisis de la memoria tiene mucho que ver",
+   "link": "https://www.xataka.com/empresas-y-economia/xiaomi-cree-que-seguiremos-movil-dos-anos-crisis-memoria-tiene-mucho-que-ver",
+   "date": "2026-12-06T12:30:23+00:00",
+   "summary": "Tal y como están los precios de todo, y en un contexto de crisis de memoria NAND y DRAM que ha puesto en jaque a toda la cadena de suministro de la industria tecnológica, tiene todo el sentido que empecemos a estirar el chicle con nuestros móviles todo lo posible. Sobre esto, Lu…",
+   "image": "https://i.blogs.es/d7c1f6/original/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-06T13:36:49.536711+00:00",
+   "topics": []
+  },
+  {
+   "title": "TikTok borra vídeos que animan a viajar en cayuco a Canarias tras un naufragio con más de 200 migrantes desaparecidos",
+   "link": "https://www.xataka.com/magnet/tiktok-borra-videos-que-animan-a-viajar-cayuco-a-canarias-naufragio-200-migrantes-desaparecidos",
+   "date": "2026-12-06T12:17:00+00:00",
+   "summary": "TikTok ha empezado a retirar contenidos \"que promueven la migración irregular por mar\" después de la que la Policía Nacional de Senegal se lo solicitara, según una carta que las autoridades del país africano han enviado a la red social y a la que Reuters ha tenido acceso. A su…",
+   "image": "https://i.blogs.es/7cca2d/le_eithne_operation_triton/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-06T13:36:49.536711+00:00",
+   "topics": [
+    "redes"
+   ]
+  },
   {
    "title": "El azafrán es uno de los cultivos más emblemáticos de La Mancha. Ahora afronta su gran crisis existencial",
    "link": "https://www.xataka.com/magnet/azafran-uno-cultivos-emblematicos-mancha-ahora-afronta-su-gran-crisis-existencial",
@@ -159,8 +226,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-06T12:21:33.770376+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-06T12:21:33.770376+00:00",
    "topics": [
     "publicidad"
    ]
@@ -5865,7 +5932,7 @@
    "link": "https://www.marketingdive.com/news/ai-can-make-retail-media-smarter-but-it-cant-make-customers-care/875254/",
    "date": "2026-12-03T13:00:00+00:00",
    "summary": "Even the most sophisticated prediction model cannot make an uninspiring ad resonate, writes Sam's Club Connect’s Harvey Ma.",
-   "image": "https://imgproxy.divecdn.com/D56gvO8jIh5b6U36FLdHngu2NDdrX77Zc0nSq2km05o/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TYW1zX0NsdWJfU3RvcmVmcm9udC5qcGVn.webp",
+   "image": "https://imgproxy.divecdn.com/Hey_0JCEus_RARlBKQ6xXOha0O3PnYDW8BLo1oBIYpc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjI0MDE1MjAxLmpwZw==.webp",
    "source": "Marketing Dive",
    "category": "marketing",
    "lang": "en",
@@ -12896,77 +12963,6 @@
    "og_tried": true,
    "first_seen": "2026-12-01T15:03:22.367817+00:00",
    "topics": []
-  },
-  {
-   "title": "Siete juegos por el precio de uno: así es la 'Kingdom Hearts Collection' en oferta para adentrarse en el universo de Disney y Pixar",
-   "link": "https://www.xataka.com/seleccion/siete-juegos-precio-uno-asi-kingdom-hearts-collection-oferta-para-adentrarse-universo-disney-pixar",
-   "date": "2026-12-01T13:16:21+00:00",
-   "summary": "Si le preguntas a un fan de la saga de qué va ' Kingdom Hearts ', puede que te diga que no lo sabe. Y es normal, hay tantos títulos que se han lanzado en tantas consolas que puede que nos cueste seguir el hilo, sobre todo teniendo en cuenta que todos, o su gran mayoría, son…",
-   "image": "https://i.blogs.es/bc9ae3/kingdom-hearts-collection/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": []
-  },
-  {
-   "title": "Josep Plana (La Puta Suegra): “Necesitamos reescribir la palabra Experiencia”",
-   "link": "https://www.reasonwhy.es/actualidad/josep-plana-la-puta-suegra-entrevista-como-hacer-eventos-2026",
-   "date": "2026-12-01T13:15:00+00:00",
-   "summary": "Josep Plana, Fundador de La Puta Suegra, dice que la industria de los eventos ha normalizado lo previsible. Crear encuentros que merezcan ser recordados exige valentía.",
-   "image": "https://www.reasonwhy.es/media/library/entrevista-josep-plana-la-puta-suegra.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": []
-  },
-  {
-   "title": "Barry B invita a sus fans a descubrir su nuevo disco a través de un videojuego (diseñado por Bluecell)",
-   "link": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/barry-b-disco-videojuego-bluecell-universal-fortuna-kid",
-   "date": "2026-12-01T13:14:20+00:00",
-   "summary": "Bluecell, Universal Music Spain y el equipo creativo de Barry B dan vida a una experiencia digital para conocer más sobre \"Fortuna Kid\".",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/barryb-fortune-kid-bluecel-universal-3.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": []
-  },
-  {
-   "title": "China ha calculado cómo tener 40 aviones espaciales en órbita listos para empezar a descender a cualquier punto del planeta en minutos: la peor pesadilla de Estados Unidos",
-   "link": "https://www.xataka.com/espacio/china-ha-calculado-como-tener-40-aviones-espaciales-orbita-listos-para-empezar-a-descender-a-cualquier-punto-planeta-minutos-peor-pesadilla-estados-unidos",
-   "date": "2026-12-01T13:04:01+00:00",
-   "summary": "El pasado mes de octubre de 2026, la Agencia de Inteligencia de Defensa de Estados Unidos (DIA) compartió en su informe Challenges to Security in Space una polémica foto tomada por un satélite comercial. En ella, se veía lo que parece ser un avión espacial chino con las puertas…",
-   "image": "https://i.blogs.es/6fe70c/shenlong/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "AMC Merry About Best Christmas Ever, Including Revenue and Sponsor Growth",
-   "link": "https://www.adweek.com/convergent-tv/amc-merry-about-best-christmas-ever-including-revenue-and-sponsor-growth/",
-   "date": "2026-12-01T13:03:10+00:00",
-   "summary": "The signature annual event has sold out its ad inventory, linning up 18 sponsors, including 13 new ones.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-01-at-11.42.11-AM-e1796143513362.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T19:17:39.854902+00:00",
-   "topics": [
-    "publicidad"
-   ]
   }
  ]
 }
