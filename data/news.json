@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:14:34.951022+00:00",
+ "updated": "2026-12-06T01:49:17.757822+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -18,7 +18,7 @@
   {
    "term": "marketing",
    "count": 17,
-   "growth": 4.1
+   "growth": 4.5
   },
   {
    "term": "openai",
@@ -32,8 +32,8 @@
   },
   {
    "term": "holiday",
-   "count": 13,
-   "growth": 7.5
+   "count": 14,
+   "growth": 8.1
   },
   {
    "term": "están",
@@ -121,6 +121,20 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-06T00:14:34.951022+00:00",
+   "topics": []
+  },
+  {
+   "title": "datasette-llm 0.2a0",
+   "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+   "date": "2026-12-05T23:12:52+00:00",
+   "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM. datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can…",
+   "image": "",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-06T01:49:17.757822+00:00",
+   "og_tried": true,
    "topics": []
   },
   {
@@ -219,6 +233,19 @@
    "topics": []
   },
   {
+   "title": "Poner papel aluminio en los pies: para qué sirve y por qué recomiendan este truco en invierno",
+   "link": "https://www.merca20.com/poner-papel-aluminio-en-los-pies-para-que-sirve-y-por-que-recomiendan-este-truco-en-invierno/?utm_source=rss&utm_medium=rss&utm_campaign=poner-papel-aluminio-en-los-pies-para-que-sirve-y-por-que-recomiendan-este-truco-en-invierno",
+   "date": "2026-12-05T19:00:29+00:00",
+   "summary": "Uno de los motivos por los que se utiliza papel aluminio en los pies es su capacidad para funcionar como barrera térmica",
+   "image": "https://files.merca20.com/uploads/2026/12/papel-aluminio-ipmf7c6d02d9fc24fe883edf9e999318d51.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-06T01:49:17.757822+00:00",
+   "topics": []
+  },
+  {
    "title": "Hace 2.500 años, alguien enterró 20 lingotes de hierro junto al Rin. Ahora sabemos de dónde venían",
    "link": "https://www.xataka.com/magnet/hace-2-500-anos-alguien-enterro-20-lingotes-hierro-al-rin-ahora-sabemos-donde-venian",
    "date": "2026-12-05T19:00:22+00:00",
@@ -272,6 +299,19 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-05T18:15:36.797610+00:00",
+   "topics": []
+  },
+  {
+   "title": "Dunkin’ Launches New Holiday Menu: Here’s What’s Included",
+   "link": "https://www.merca20.com/dunkin-launches-new-holiday-menu-heres-whats-included/?utm_source=rss&utm_medium=rss&utm_campaign=dunkin-launches-new-holiday-menu-heres-whats-included",
+   "date": "2026-12-05T18:00:49+00:00",
+   "summary": "Dunkin’s New Holiday Menu Features Espresso, Matcha, and Iced Coffee Drinks, Along With the Return of One of Its Most Popular Offerings",
+   "image": "https://files.merca20.com/uploads/2026/12/dunkin-new-seasonal-menu-and-a-play-doh-collaboration-1-ipmfd2fa75b84214545b4fd403a40d320ca.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-06T01:49:17.757822+00:00",
    "topics": []
   },
   {
@@ -5626,7 +5666,7 @@
    "link": "https://www.marketingdive.com/news/ai-can-make-retail-media-smarter-but-it-cant-make-customers-care/875254/",
    "date": "2026-12-03T13:00:00+00:00",
    "summary": "Even the most sophisticated prediction model cannot make an uninspiring ad resonate, writes Sam's Club Connect’s Harvey Ma.",
-   "image": "https://imgproxy.divecdn.com/D56gvO8jIh5b6U36FLdHngu2NDdrX77Zc0nSq2km05o/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TYW1zX0NsdWJfU3RvcmVmcm9udC5qcGVn.webp",
+   "image": "https://imgproxy.divecdn.com/Hey_0JCEus_RARlBKQ6xXOha0O3PnYDW8BLo1oBIYpc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjI0MDE1MjAxLmpwZw==.webp",
    "source": "Marketing Dive",
    "category": "marketing",
    "lang": "en",
@@ -12938,50 +12978,6 @@
    "type": "article",
    "first_seen": "2026-12-01T12:45:26.887832+00:00",
    "topics": []
-  },
-  {
-   "title": "Marketing Pop: Estos detalles te van a sorprender al cerrar el año",
-   "link": "https://www.merca20.com/marketing-pop-estos-detalles-te-van-a-sorprender-al-cerrar-el-ano/?utm_source=rss&utm_medium=rss&utm_campaign=marketing-pop-estos-detalles-te-van-a-sorprender-al-cerrar-el-ano",
-   "date": "2026-12-01T12:35:56+00:00",
-   "summary": "El cierre de año abre la oportunidad para elegir regalos que tengan relación con los gustos de cada persona",
-   "image": "https://files.merca20.com/uploads/2026/11/JBL_1.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": []
-  },
-  {
-   "title": "Google Search History Setting Lets You Opt Out Of AI Training",
-   "link": "https://www.seroundtable.com/ai-training-google-search-history-42645.html",
-   "date": "2026-12-01T12:31:00+00:00",
-   "summary": "Google added a new search setting to let you opt out of AI training for Google Search History. The setting I believe is named \"Allow review of saved media to help improve Google Al.\" It says, \"Allow review of your media to train Google's generative Al models so they work even…",
-   "image": "https://images.seroundtable.com/google-search-history-setting-ai-95yjF0L4.png",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Espacios: El retail suma nuevos conceptos en México",
-   "link": "https://www.merca20.com/espacios-el-retail-suma-nuevos-conceptos-en-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=espacios-el-retail-suma-nuevos-conceptos-en-mexico",
-   "date": "2026-12-01T12:30:37+00:00",
-   "summary": "Dos propuestas de origen internacional abrieron sus primeras tiendas en el país y colocaron a la CDMX y el Edomex para conquistar consumidores",
-   "image": "https://files.merca20.com/uploads/2026/11/Daiso_4.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T12:45:26.887832+00:00",
-   "topics": [
-    "ecommerce"
-   ]
   }
  ]
 }
