@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-07T02:36:59.378136+00:00",
+ "updated": "2026-12-07T04:04:04.234534+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
  "count": 900,
  "trends": [
+  {
+   "term": "youtube",
+   "count": 8,
+   "growth": 3.9
+  },
   {
    "term": "navidad",
    "count": 16,
@@ -21,19 +26,9 @@
    "growth": 5.0
   },
   {
-   "term": "ai click",
-   "count": 4,
-   "growth": 5.0
-  },
-  {
    "term": "cuáles",
    "count": 5,
    "growth": 6.0
-  },
-  {
-   "term": "youtube",
-   "count": 6,
-   "growth": 3.1
   },
   {
    "term": "regalos",
@@ -94,9 +89,30 @@
    "term": "mesa",
    "count": 3,
    "growth": 4.0
+  },
+  {
+   "term": "antigua",
+   "count": 3,
+   "growth": 4.0
   }
  ],
  "items": [
+  {
+   "title": "One-year update on Meta’s compliance with Australia’s social media ban",
+   "link": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/",
+   "date": "2026-12-07T03:33:51+00:00",
+   "summary": "From December 2025 to 30 November 2026, we removed access to more than 1.5 million Facebook and Instagram accounts in Australia that we assessed as belonging to people under 16. Throughout 2026, we’ve strengthened AI detection, made reporting easier and improved measures to…",
+   "image": "https://about.fb.com/wp-content/uploads/2021/10/meta-social-16x9-1.jpg?w=1200",
+   "source": "Meta Newsroom",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-07T04:04:04.234534+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
+  },
   {
    "title": "Nintendo Switch tendrá 11 videojuegos gratis en diciembre de 2026, cómo conseguirlos y cuáles son los requisitos",
    "link": "https://www.merca20.com/nintendo-switch-tendra-11-videojuegos-gratis-en-diciembre-de-2026-como-conseguirlos-y-cuales-son-los-requisitos/?utm_source=rss&utm_medium=rss&utm_campaign=nintendo-switch-tendra-11-videojuegos-gratis-en-diciembre-de-2026-como-conseguirlos-y-cuales-son-los-requisitos",
@@ -181,6 +197,86 @@
    "topics": [
     "seo",
     "publicidad"
+   ]
+  },
+  {
+   "title": "YouTube tests Watch With expansion",
+   "link": "https://www.socialmediatoday.com/news/youtube-tests-watch-with-expansion/876517/",
+   "date": "2026-12-06T21:27:35+00:00",
+   "summary": "The feature enables users to broadcast real-time reactions using their mobile device cameras.",
+   "image": "",
+   "source": "Social Media Today",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-07T04:04:04.234534+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "LinkedIn teases new posting features",
+   "link": "https://www.socialmediatoday.com/news/linkedin-teases-new-posting-features/876516/",
+   "date": "2026-12-06T21:25:12+00:00",
+   "summary": "The platform is adding text formatting, post previews and expanded insights as it works to make itself more appealing to creators.",
+   "image": "",
+   "source": "Social Media Today",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-07T04:04:04.234534+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "TikTok shares top trends for 2026",
+   "link": "https://www.socialmediatoday.com/news/tiktok-shares-top-trends-for-2026/876514/",
+   "date": "2026-12-06T21:18:37+00:00",
+   "summary": "The app highlighted videos of the Artemis II shuttle, performances by athlete Alysa Liu and musician Ariana Grande, and an Empire State Building tribute to Dolly Parton.",
+   "image": "",
+   "source": "Social Media Today",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-07T04:04:04.234534+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "YouTube demonetizes AI-generated music",
+   "link": "https://www.socialmediatoday.com/news/youtube-demonetizes-ai-generated-music/876513/",
+   "date": "2026-12-06T21:15:42+00:00",
+   "summary": "The platform said it wants to connect fans with “high-quality music made by humans” and also added more likeness detection tools.",
+   "image": "",
+   "source": "Social Media Today",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-07T04:04:04.234534+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "Threads tests auto-translations",
+   "link": "https://www.socialmediatoday.com/news/threads-tests-auto-translations/876512/",
+   "date": "2026-12-06T21:13:25+00:00",
+   "summary": "The app will automatically update posts before they’re displayed, with initial trials focused on translating Chinese, Japanese and Korean to English for people in the U.S.",
+   "image": "",
+   "source": "Social Media Today",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-07T04:04:04.234534+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
    ]
   },
   {
@@ -5338,7 +5434,7 @@
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Here are Google’s latest AI updates from November 2026",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12855,92 +12951,6 @@
    "type": "article",
    "first_seen": "2026-12-01T17:18:06.237843+00:00",
    "topics": []
-  },
-  {
-   "title": "Daily Search Forum Recap: December 1, 2026",
-   "link": "https://www.seroundtable.com/recap-12-01-2026-42653.html",
-   "date": "2026-12-01T15:00:00+00:00",
-   "summary": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. It's here, we got the Google AI Mode, AI Overview click data in Google Search Console, with query groups...",
-   "image": "https://www.seroundtable.com/images/ser-feature-graphic-recap.png",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "La presa de La Tajera se construyó en 1991 y ese mismo año ya presentaba grietas: 35 años después toca arreglarla",
-   "link": "https://www.xataka.com/ingenieria-y-megaconstrucciones/presa-tajera-se-construyo-1991-ese-ano-presentaba-grietas-35-anos-despues-toca-arreglarla",
-   "date": "2026-12-01T14:59:57+00:00",
-   "summary": "El Ministerio para la Transición Ecológica ha sacado a licitación las obras para regularizar las condiciones estructurales de la presa de La Tajera, con un valor estimado de 1.845.885 euros. El anuncio, emitido por la Dirección General del Agua, se publicó en el Boletín Oficial…",
-   "image": "https://i.blogs.es/a543ae/embalse_tajera/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "50 Líderes de la Comunicación: Fernanda Godínez Directora de Comunicación de Nu México",
-   "link": "https://www.merca20.com/50-lideres-de-la-comunicacion-fernanda-godinez-directora-de-comunicacion-de-nu-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=50-lideres-de-la-comunicacion-fernanda-godinez-directora-de-comunicacion-de-nu-mexico",
-   "date": "2026-12-01T14:55:53+00:00",
-   "summary": "Con más de 13 años de trayectoria en la industria y formada en el Tecnológico de Monterrey",
-   "image": "https://files.merca20.com/uploads/2026/12/Fernanda-Godinez.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": []
-  },
-  {
-   "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
-   "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
-   "date": "2026-12-01T14:55:32+00:00",
-   "summary": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space,…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK083_NVIDIA_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "source": "The Verge IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": []
-  },
-  {
-   "title": "¿Qué fue lo más visto de noviembre?: Los debates del 29N arrasan en televisión",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/medios/que-fue-lo-mas-visto-noviembre-debates-29n-arrasan-television",
-   "date": "2026-12-01T14:53:20+00:00",
-   "summary": "Los debates del 29N superan los diez millones de espectadores en un mes en el que Antena 3 vuelve a liderar las audiencias televisivas.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Lo-mas-visto-TV-noviembre-2026-.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": []
-  },
-  {
-   "title": "Skims hires familiar face for first CMO as brand scales globally",
-   "link": "https://www.marketingdive.com/news/skims-hires-familiar-face-for-first-cmo-as-brand-scales-globally/875974/",
-   "date": "2026-12-01T14:52:00+00:00",
-   "summary": "Most recently CMO at J. Crew, Julia Collier previously served as senior vice president of marketing for the clothing brand co-founded by Kim Kardashian.",
-   "image": "https://imgproxy.divecdn.com/EHofzFM42RrBJYHia9DZvE7nrPokFFVn-eXDWV7k7wA/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9za2ltcy05LmpwZw==.webp",
-   "source": "Marketing Dive",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": [
-    "publicidad"
-   ]
   }
  ]
 }
