@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:43:32.753039+00:00",
+ "updated": "2026-12-07T16:02:03.858903+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,13 +7,13 @@
  "trends": [
   {
    "term": "openai",
-   "count": 17,
-   "growth": 2.3
+   "count": 18,
+   "growth": 2.4
   },
   {
    "term": "youtube",
    "count": 8,
-   "growth": 4.8
+   "growth": 6.3
   },
   {
    "term": "media",
@@ -21,19 +21,24 @@
    "growth": 3.9
   },
   {
-   "term": "dinero",
-   "count": 6,
-   "growth": 4.9
-  },
-  {
    "term": "cuáles",
    "count": 5,
    "growth": 6.0
   },
   {
+   "term": "data",
+   "count": 8,
+   "growth": 2.2
+  },
+  {
    "term": "anthropic",
    "count": 8,
    "growth": 2.2
+  },
+  {
+   "term": "dinero",
+   "count": 5,
+   "growth": 3.2
   },
   {
    "term": "deben",
@@ -46,22 +51,7 @@
    "growth": 1.1
   },
   {
-   "term": "google",
-   "count": 17,
-   "growth": 0.8
-  },
-  {
-   "term": "data",
-   "count": 7,
-   "growth": 1.8
-  },
-  {
    "term": "wpp",
-   "count": 3,
-   "growth": 4.0
-  },
-  {
-   "term": "slop",
    "count": 3,
    "growth": 4.0
   },
@@ -74,6 +64,11 @@
    "term": "camino",
    "count": 3,
    "growth": 4.0
+  },
+  {
+   "term": "hoy",
+   "count": 6,
+   "growth": 2.0
   },
   {
    "term": "joint statement",
@@ -91,12 +86,149 @@
    "growth": 2.7
   },
   {
-   "term": "beauty",
+   "term": "artificial",
    "count": 4,
    "growth": 2.7
+  },
+  {
+   "term": "google",
+   "count": 15,
+   "growth": 0.7
   }
  ],
  "items": [
+  {
+   "title": "This Robot Punches FOR YOU?!",
+   "link": "https://www.youtube.com/shorts/F3-3L9NtaeY",
+   "date": "2026-12-07T15:56:34+00:00",
+   "summary": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Instagram: https://instagram.com/mr.eflow 🧵 Threads:…",
+   "image": "https://www.youtube.com/v/F3-3L9NtaeY?version=3",
+   "source": "Matt Wolfe (YouTube)",
+   "category": "ia",
+   "lang": "en",
+   "type": "video",
+   "first_seen": "2026-12-07T16:02:03.858903+00:00",
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+   "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "date": "2026-12-07T15:47:33+00:00",
+   "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-07T16:02:03.858903+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Before You Finalize Your 2027 Search Plan, Join Us [Free Event]",
+   "link": "https://www.searchenginejournal.com/what-belongs-in-your-2027-ai-search-plan-free-sej-live-event/599745/",
+   "date": "2026-12-07T15:41:51+00:00",
+   "summary": "Join SEJ's Newsroom, December 9, to decide what to keep in your AI search plan, what to fund in 2027, and how to measure results.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/sej-live.webp",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-07T16:02:03.858903+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "Dunkin’ Is Giving Away Free Tote Bags! Here’s How to Get Yours",
+   "link": "https://www.merca20.com/dunkin-is-giving-away-free-tote-bags-heres-how-to-get-yours/?utm_source=rss&utm_medium=rss&utm_campaign=dunkin-is-giving-away-free-tote-bags-heres-how-to-get-yours",
+   "date": "2026-12-07T15:40:55+00:00",
+   "summary": "Dunkin’ will give away custom tote bags, perfect for carrying the chain’s products to holiday gatherings and other seasonal celebrations",
+   "image": "https://files.merca20.com/uploads/2026/12/dunkin-new-seasonal-menu-and-a-play-doh-collaboration-1-ipmb547fa42d3f84fd3b2ca7b11b1e8fc82.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T16:02:03.858903+00:00",
+   "topics": []
+  },
+  {
+   "title": "Lidl pone a la venta hoy un palomitero dos en uno con brazo agitador eléctrico por menos de 25 euros",
+   "link": "https://www.xataka.com/seleccion/lidl-pone-a-venta-hoy-palomitero-dos-uno-brazo-agitador-electrico-25-euros",
+   "date": "2026-12-07T15:16:23+00:00",
+   "summary": "Lidl tampoco para de añadir pequeños electrodomésticos a su catálogo en Navidad. Estamos en una época del año donde pega (y mucho) hacer un buen maratón de series y pelis en el sofá. Y, para ello, pocas cosas hay mejores que añadir a la fórmula un buen bol de palomitas.…",
+   "image": "https://i.blogs.es/86c994/lidl-palomitero-portada/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T16:02:03.858903+00:00",
+   "topics": []
+  },
+  {
+   "title": "Muse ya está disponible en España: el agente de IA de Meta llega a la UE con foco local",
+   "link": "https://marketing4ecommerce.net/muse-ya-esta-disponible-en-espana-y-europa/",
+   "date": "2026-12-07T15:14:21+00:00",
+   "summary": "Llega a Europa tras haberse lanzado en EE.UU en septiembre y es proactivo, es decir, puede enviarte mensajes sin que se lo pidas.[…]",
+   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/muse-llega-a-europa-1024x614.jpg",
+   "source": "Marketing4eCommerce",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T16:02:03.858903+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "39% Of Advertisers Are Losing Search Query Data – 45% Are Gaining It, IAB Finds via @sejournal, @gregjarboe",
+   "link": "https://www.searchenginejournal.com/39-of-advertisers-are-losing-search-query-data-45-are-gaining-it-iab-finds/599927/",
+   "date": "2026-12-07T15:00:33+00:00",
+   "summary": "Check how much of your Google Ads spend you can tie to search terms as advertisers report both gains and losses in query data.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ai-shoppers-2.webp",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-07T16:02:03.858903+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo",
+    "publicidad"
+   ]
+  },
+  {
+   "title": "El fundador de Infosys pide seguir contratando perfiles junior: sustituirlos por IA sería \"un error para el negocio\"",
+   "link": "https://www.xataka.com/empresas-y-economia/fundador-infosys-pide-seguir-contratando-perfiles-junior-sustituirlos-ia-seria-error-para-negocio",
+   "date": "2026-12-07T15:00:19+00:00",
+   "summary": "La IA se ha convertido en la excusa favorita de muchas tecnológicas para recortar plantillas, mientras a los más jóvenes les cuesta más entrar en el sector. Narayana Murthy, fundador de Infosys, defiende ahora lo contrario: que las empresas sigan contratando a recién graduados.…",
+   "image": "https://i.blogs.es/618d98/murthy-y-los-empleos-junior/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T16:02:03.858903+00:00",
+   "topics": []
+  },
+  {
+   "title": "¿Quo vadis, influencer marketing? 5 tendencias que abrazará esta disciplina en 2027",
+   "link": "https://www.marketingdirecto.com/digital-general/social-media-marketing/quo-vadis-influencer-marketing-tendencias-abrazara-disciplina-2027",
+   "date": "2026-12-07T15:00:00+00:00",
+   "summary": "La importancia de las ventas canalizadas a través de las redes sociales y los influencers orientados a nichos específicos son algunas de las tendencias para el influencer marketing en 2027.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/influencer-marketing-tendencias-2027.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T16:02:03.858903+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
+  },
   {
    "title": "En 1968, Francia perdió un submarino con 52 hombres. 51 años después, la pista para encontrarlo la tenían delante desde el primer día",
    "link": "https://www.xataka.com/magnet/1968-francia-perdio-submarino-52-hombres-51-anos-despues-pista-para-encontrarlo-tenian-delante-primer-dia",
@@ -166,8 +298,21 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-07T14:43:32.753039+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-07T14:43:32.753039+00:00",
+   "topics": []
+  },
+  {
+   "title": "Educación suspende clases el viernes 11 de diciembre por festejos de la Virgen de Guadalupe",
+   "link": "https://www.merca20.com/educacion-suspende-clases-el-viernes-11-de-diciembre-por-festejos-de-la-virgen-de-guadalupe/?utm_source=rss&utm_medium=rss&utm_campaign=educacion-suspende-clases-el-viernes-11-de-diciembre-por-festejos-de-la-virgen-de-guadalupe",
+   "date": "2026-12-07T14:07:27+00:00",
+   "summary": "La suspensión de clases aplicará un día antes de la celebración del Día de la Virgen de Guadalupe, una de las festividades religiosas con mayor arraigo entre los mexicanos",
+   "image": "https://files.merca20.com/uploads/2026/09/SEP-EDUCACION-CALENDARIO-ESCOLAR-GEMINI.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T16:02:03.858903+00:00",
    "topics": []
   },
   {
@@ -208,8 +353,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-07T14:43:32.753039+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-07T14:43:32.753039+00:00",
    "topics": []
   },
   {
@@ -366,8 +511,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-07T14:43:32.753039+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-07T14:43:32.753039+00:00",
    "topics": []
   },
   {
@@ -380,8 +525,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-07T14:43:32.753039+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-07T14:43:32.753039+00:00",
    "topics": [
     "seo"
    ]
@@ -440,8 +585,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-07T14:43:32.753039+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-07T14:43:32.753039+00:00",
    "topics": [
     "seo",
     "publicidad"
@@ -470,8 +615,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-07T14:43:32.753039+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-07T14:43:32.753039+00:00",
    "topics": [
     "seo",
     "publicidad"
@@ -739,12 +884,11 @@
    "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
    "date": "2026-12-07T11:21:08+00:00",
    "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development…",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg?resize=1200,600",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/241107_OAI_ExecPortraits_JakubPachocki_2422.jpg?w=840",
    "source": "MIT Technology Review",
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "og_tried": true,
    "first_seen": "2026-12-07T11:54:44.498493+00:00",
    "topics": []
   },
@@ -999,6 +1143,38 @@
    ]
   },
   {
+   "title": "Mindy Kaling Laughs Off Comments About Her GLP-1 Weight Loss in Ro’s New Campaign",
+   "link": "https://www.adweek.com/creativity/mindy-kaling-laughs-off-comments-about-her-glp-1-weight-loss-in-ros-new-campaign/",
+   "date": "2026-12-07T10:00:00+00:00",
+   "summary": "Mindy Kaling speaks publicly about her GLP-1 use for the first time as Ro's newest celebrity patient ambassador.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/RoMindyKaling.png?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-07T16:02:03.858903+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Exclusive: Entertainment Tonight ‘In Training Mode’ Ahead of Awards Season",
+   "link": "https://www.adweek.com/convergent-tv/exclusive-entertainment-tonight-in-training-mode-ahead-of-awards-season/",
+   "date": "2026-12-07T09:43:01+00:00",
+   "summary": "This is the first time a brand campaign has been developed for the entertainment news magazine show.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/Awards-season-Entertainment-Tonight-e1796604167334.jpeg?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-07T16:02:03.858903+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
    "title": "Adding Stats & Quotes Barely Moved AI Citations, Study Finds via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/adding-stats-quotes-barely-moved-ai-citations-study-finds/600401/",
    "date": "2026-12-07T09:30:03+00:00",
@@ -1088,6 +1264,21 @@
    ]
   },
   {
+   "title": "Cuál es el estado de la conexión a Internet en el mundo",
+   "link": "https://marketing4ecommerce.net/estado-de-la-conexion-a-internet-en-el-mundo/",
+   "date": "2026-12-07T08:00:17+00:00",
+   "summary": "La velocidad de conexión a Internet en el mundo desde una red fija se sitúa en los 129,68 Mbps de media. En España es de 262,62 Mbs.[…]",
+   "image": "https://marketing4ecommerce.net/wp-content/uploads/2023/02/estado-de-la-conexion-a-internet-en-el-mundo.jpg",
+   "source": "Marketing4eCommerce",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T16:02:03.858903+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
    "title": "Comprar regalos solo para los niños y reutilizar obsequios: las estrategias de las familias para ahorrar dinero en Navidad 2026",
    "link": "https://www.merca20.com/comprar-regalos-solo-para-los-ninos-y-reutilizar-obsequios-las-estrategias-de-las-familias-para-ahorrar-dinero-en-navidad-2026/?utm_source=rss&utm_medium=rss&utm_campaign=comprar-regalos-solo-para-los-ninos-y-reutilizar-obsequios-las-estrategias-de-las-familias-para-ahorrar-dinero-en-navidad-2026",
    "date": "2026-12-07T08:00:13+00:00",
@@ -1101,7 +1292,7 @@
    "topics": []
   },
   {
-   "title": "Google Trends Is Retiring Classic Explore. Here’s What Replaces It via @sejournal, @MattGSouthern",
+   "title": "Google Is Gradually Sunsetting Classic Explore In Google Trends via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/google-trends-retiring-classic-explore/600392/",
    "date": "2026-12-07T08:00:00+00:00",
    "summary": "Google says it's gradually sunsetting classic Explore in Google Trends. The new page adds associated topics alongside quick comparisons and interactive maps.",
@@ -2673,7 +2864,7 @@
    "topics": []
   },
   {
-   "title": "Did AI Just Break EVERYTHING??",
+   "title": "HUGE AI Encryption Scandal Explained",
    "link": "https://www.youtube.com/shorts/MnpZBhxzFss",
    "date": "2026-12-05T14:15:12+00:00",
    "summary": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Instagram: https://instagram.com/mr.eflow 🧵 Threads:…",
@@ -12800,188 +12991,6 @@
    "image": "https://i.blogs.es/d6df6d/unitree1.png/1024_2000.jpeg",
    "source": "Xataka",
    "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T23:17:11.758742+00:00",
-   "topics": []
-  },
-  {
-   "title": "Buscan a Inti, un perrito de 10 años perdido en Xochimilco; cómo evitar extorsiones si alguien dice que encontró a tu perro",
-   "link": "https://www.merca20.com/buscan-a-inti-un-perrito-de-10-anos-perdido-en-xochimilco-como-evitar-extorsiones-si-alguien-dice-que-encontro-a-tu-perro/?utm_source=rss&utm_medium=rss&utm_campaign=buscan-a-inti-un-perrito-de-10-anos-perdido-en-xochimilco-como-evitar-extorsiones-si-alguien-dice-que-encontro-a-tu-perro",
-   "date": "2026-12-01T22:10:25+00:00",
-   "summary": "La familia de Inti busca a su perrito en Xochimilco. Conoce cómo verificar si alguien encontró a tu perro, evitar extorsiones y reportarlas en CDMX.",
-   "image": "https://files.merca20.com/uploads/2026/11/IMG_4928.jpeg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T23:17:11.758742+00:00",
-   "topics": []
-  },
-  {
-   "title": "Shrek sale del pantano para conquistar la Navidad",
-   "link": "https://www.merca20.com/shrek-sale-del-pantano-para-conquistar-la-navidad/?utm_source=rss&utm_medium=rss&utm_campaign=shrek-sale-del-pantano-para-conquistar-la-navidad",
-   "date": "2026-12-01T22:08:29+00:00",
-   "summary": "La franquicia lleva su humor e irreverencia a productos, tiendas y experiencias que buscan conectar con sus fans.",
-   "image": "https://files.merca20.com/uploads/2026/12/mariangeles-migoya-vicepresidente-de-universal-consumer-products-games-para-lati-ipmb22c7e6b993d461e93bebc567d31bca0.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T23:17:11.758742+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "La marca no puede ser una invitada en su propia historia",
-   "link": "https://www.merca20.com/la-marca-no-puede-ser-una-invitada-en-su-propia-historia/?utm_source=rss&utm_medium=rss&utm_campaign=la-marca-no-puede-ser-una-invitada-en-su-propia-historia",
-   "date": "2026-12-01T21:59:14+00:00",
-   "summary": "Euphoria Creative convierte el entretenimiento social en una vía para construir marcas y conectar con audiencias de forma real.",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T23:17:11.758742+00:00",
-   "topics": []
-  },
-  {
-   "title": "Food & Wine Festival: un mundo de sabores",
-   "link": "https://www.merca20.com/food-wine-festival-un-mundo-de-sabores/?utm_source=rss&utm_medium=rss&utm_campaign=food-wine-festival-un-mundo-de-sabores",
-   "date": "2026-12-01T21:56:21+00:00",
-   "summary": "Food & Wine en español y Dynamic transformaron los Jardines de Campo Marte en una experiencia donde la gastronomía fue protagonista.",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T23:17:11.758742+00:00",
-   "topics": []
-  },
-  {
-   "title": "Saba convierte sus promociones en experiencias de marca",
-   "link": "https://www.merca20.com/saba-convierte-sus-promociones-en-experiencias-de-marca/?utm_source=rss&utm_medium=rss&utm_campaign=saba-convierte-sus-promociones-en-experiencias-de-marca",
-   "date": "2026-12-01T21:54:35+00:00",
-   "summary": "La marca incorpora licencias, belleza y colaboraciones para generar valor agregado y fortalecer el vínculo con sus consumidoras.",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T23:17:11.758742+00:00",
-   "topics": []
-  },
-  {
-   "title": "ty 1.0",
-   "link": "https://simonwillison.net/2026/Dec/1/ty/",
-   "date": "2026-12-01T21:53:09+00:00",
-   "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted…",
-   "image": "",
-   "source": "Simon Willison",
-   "category": "ia",
-   "lang": "en",
-   "type": "newsletter",
-   "og_tried": true,
-   "first_seen": "2026-12-01T23:17:11.758742+00:00",
-   "topics": []
-  },
-  {
-   "title": "Cotemar: una empresa preparada para el futuro energético",
-   "link": "https://www.merca20.com/cotemar-una-empresa-preparada-para-el-futuro-energetico/?utm_source=rss&utm_medium=rss&utm_campaign=cotemar-una-empresa-preparada-para-el-futuro-energetico",
-   "date": "2026-12-01T21:52:31+00:00",
-   "summary": "Cotemar mantiene el sello que la ha distinguido por años: considerar a su gente un elemento central de sus operaciones",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T23:17:11.758742+00:00",
-   "topics": []
-  },
-  {
-   "title": "YouTube reveals top trends of 2026",
-   "link": "https://www.socialmediatoday.com/news/youtube-reveals-top-trends-of-2026/876084/",
-   "date": "2026-12-01T21:48:48+00:00",
-   "summary": "The platform shared the most-viewed topics, songs and podcasts of 2026 and also announced some new elements for users’ annual recaps.",
-   "image": "",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T06:03:19.979026+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Destinan 500 mil pesos a impulsar la investigación sobre envejecimiento saludable en México",
-   "link": "https://www.merca20.com/destinan-500-mil-pesos-a-impulsar-la-investigacion-sobre-envejecimiento-saludable-en-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=destinan-500-mil-pesos-a-impulsar-la-investigacion-sobre-envejecimiento-saludable-en-mexico",
-   "date": "2026-12-01T21:47:59+00:00",
-   "summary": "Comprender los cambios que experimenta la microbiota intestinal a lo largo de la vida podría abrir nuevas perspectivas para promover un envejecimiento saludable. Con este objetivo, el Instituto Danone México reconoció a la Dra. Isabel Arrieta Cruz, investigadora del Instituto…",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T23:17:11.758742+00:00",
-   "topics": []
-  },
-  {
-   "title": "La IA ha dado un vuelco a las exportaciones de Corea del Sur. En noviembre, los chips superaron a todos los demás productos",
-   "link": "https://www.xataka.com/empresas-y-economia/ia-ha-dado-vuelco-a-exportaciones-corea-sur-noviembre-chips-superaron-a-todos-demas-productos",
-   "date": "2026-12-01T21:32:20+00:00",
-   "summary": "Cuando hablamos de la carrera por la inteligencia artificial, buena parte de nuestra atención se centra en las empresas que desarrollan los modelos y en los servicios que llegan a nuestros dispositivos. Sin embargo, hacer posibles esos avances requiere una infraestructura física…",
-   "image": "https://i.blogs.es/fb1a8e/samsung-corea/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T23:17:11.758742+00:00",
-   "topics": []
-  },
-  {
-   "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-   "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-   "date": "2026-12-01T21:31:12+00:00",
-   "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/06/elon-nasdaq-spacex-ipo.jpg?resize=1200,801",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T23:17:11.758742+00:00",
-   "topics": []
-  },
-  {
-   "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-   "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-   "date": "2026-12-01T21:21:29+00:00",
-   "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/04/Screenshot-2025-04-22-at-1.24.23PM.png?resize=1200,672",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T21:29:56.383926+00:00",
-   "topics": []
-  },
-  {
-   "title": "ADO, ETN, Primera Plus, Estrella Blanca, Futura y Ómnibus de México lanzan promoción para adultos mayores con INAPAM en diciembre 2026",
-   "link": "https://www.merca20.com/ado-etn-primera-plus-estrella-blanca-futura-y-omnibus-de-mexico-lanzan-promocion-para-adultos-mayores-con-inapam-en-diciembre-2026/?utm_source=rss&utm_medium=rss&utm_campaign=ado-etn-primera-plus-estrella-blanca-futura-y-omnibus-de-mexico-lanzan-promocion-para-adultos-mayores-con-inapam-en-diciembre-2026",
-   "date": "2026-12-01T21:15:46+00:00",
-   "summary": "Empresas como ADO, ETN-Turistar, Primera Plus, Estrella Blanca, ofrecen tarifas preferenciales para adultos mayores con INAPAM rumbo a las vacaciones de diciembre 2026",
-   "image": "https://files.merca20.com/uploads/2026/09/AUTOBUS-ADO-ETN-PRIMERA-PLUS-.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-01T23:17:11.758742+00:00",
