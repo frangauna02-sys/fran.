@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:29:06.765227+00:00",
+ "updated": "2026-12-07T18:31:28.681036+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -11,14 +11,14 @@
    "growth": 2.6
   },
   {
-   "term": "youtube",
-   "count": 8,
-   "growth": 6.3
+   "term": "search",
+   "count": 11,
+   "growth": 2.0
   },
   {
    "term": "media",
-   "count": 8,
-   "growth": 3.9
+   "count": 7,
+   "growth": 2.9
   },
   {
    "term": "cuáles",
@@ -26,14 +26,14 @@
    "growth": 6.0
   },
   {
+   "term": "youtube",
+   "count": 6,
+   "growth": 3.1
+  },
+  {
    "term": "anthropic",
    "count": 8,
    "growth": 2.2
-  },
-  {
-   "term": "search",
-   "count": 10,
-   "growth": 1.8
   },
   {
    "term": "dinero",
@@ -51,7 +51,22 @@
    "growth": 1.0
   },
   {
-   "term": "wpp",
+   "term": "cerebro",
+   "count": 4,
+   "growth": 3.5
+  },
+  {
+   "term": "google",
+   "count": 17,
+   "growth": 0.8
+  },
+  {
+   "term": "star",
+   "count": 3,
+   "growth": 4.0
+  },
+  {
+   "term": "marvel",
    "count": 3,
    "growth": 4.0
   },
@@ -71,11 +86,6 @@
    "growth": 2.0
   },
   {
-   "term": "google",
-   "count": 15,
-   "growth": 0.7
-  },
-  {
    "term": "joint statement",
    "count": 3,
    "growth": 2.8
@@ -84,19 +94,250 @@
    "term": "publicitaria",
    "count": 4,
    "growth": 2.7
-  },
-  {
-   "term": "cryptography",
-   "count": 4,
-   "growth": 2.7
-  },
-  {
-   "term": "artificial",
-   "count": 4,
-   "growth": 2.7
   }
  ],
  "items": [
+  {
+   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+   "date": "2026-12-07T18:26:12+00:00",
+   "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "source": "The Verge IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-07T18:31:28.681036+00:00",
+   "topics": []
+  },
+  {
+   "title": "Aldi trae, el miércoles 9 de diciembre, una mochila de cabina de 27,5 litros por 14,99 euros pensada para viajar sin facturar",
+   "link": "https://www.xataka.com/seleccion/aldi-trae-miercoles-9-diciembre-mochila-cabina-27-5-litros-14-99-euros-pensada-para-viajar-facturar",
+   "date": "2026-12-07T18:16:20+00:00",
+   "summary": "Las aerolíneas low cost cada vez son más estrictas respecto al equipaje de mano en cabina. Las mochilas dimensionadas específicamente para colocarse bajo el asiento se han convertido en el recurso habitual para escapadas cortas sin pagar suplementos. En el folleto de Aldi, hemos…",
+   "image": "https://i.blogs.es/9e23e3/aldi-5-/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T18:31:28.681036+00:00",
+   "topics": []
+  },
+  {
+   "title": "El problema de los ultraprocesados no es solo lo que llevan, sino cómo se fabrican: así es como engañan al cerebro",
+   "link": "https://www.xataka.com/medicina-y-salud/problema-ultraprocesados-no-solo-que-llevan-sino-como-se-fabrican-asi-como-enganan-al-cerebro",
+   "date": "2026-12-07T18:04:20+00:00",
+   "summary": "Algo que no hemos parado de escuchar es que los alimentos ultraprocesados empujan a comer más, pero la pregunta que debemos hacernos es por qué. En este caso, los sospechosos que tenemos encima de la mesa son los azúcares añadidos, las grasas saturadas, el sodio o una escasez de…",
+   "image": "https://i.blogs.es/ffeef4/ultraprocesados/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T18:31:28.681036+00:00",
+   "topics": []
+  },
+  {
+   "title": "More Than Half Of Shoppers Used AI On Black Friday – But AI Agents Only Placed 1 Order In 6,150 via @sejournal, @slobodanmanic",
+   "link": "https://www.searchenginejournal.com/more-than-half-of-shoppers-used-ai-on-black-friday-but-ai-agents-only-placed-1-order-in-6150/600426/",
+   "date": "2026-12-07T18:00:44+00:00",
+   "summary": "About 30 Black Friday AI shopping numbers line up like a ladder. Every step down, from choosing to buying, the number gets smaller.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/robot-shopping-cart-featured-600426-1600x840-1.jpg",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-07T18:31:28.681036+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+   "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+   "date": "2026-12-07T17:52:54+00:00",
+   "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ck3-1152x648.jpg",
+   "source": "Ars Technica IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-07T18:31:28.681036+00:00",
+   "topics": []
+  },
+  {
+   "title": "Marlyne Barrett, Chicago Med Actress, Dies: Cause of Death and Net Worth",
+   "link": "https://www.merca20.com/marlyne-barrett-chicago-med-actress-dies-cause-of-death-and-net-worth/?utm_source=rss&utm_medium=rss&utm_campaign=marlyne-barrett-chicago-med-actress-dies-cause-of-death-and-net-worth",
+   "date": "2026-12-07T17:47:51+00:00",
+   "summary": "Marlyne Barrett was a renowned American actress whose extensive career spanned film and television productions",
+   "image": "https://files.merca20.com/uploads/2026/12/lazo-negro-ipm91dbe353f90b445d90a66f9c16761829.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T18:31:28.681036+00:00",
+   "topics": []
+  },
+  {
+   "title": "Se acerca Avengers: Doomsday y Cinemex lanzará la palomera de Doctor Doom el 15 de diciembre",
+   "link": "https://www.merca20.com/se-acerca-avengers-doomsday-y-cinemex-lanzara-la-palomera-de-doctor-doom-el-15-de-diciembre/?utm_source=rss&utm_medium=rss&utm_campaign=se-acerca-avengers-doomsday-y-cinemex-lanzara-la-palomera-de-doctor-doom-el-15-de-diciembre",
+   "date": "2026-12-07T17:38:31+00:00",
+   "summary": "La expectativa por Avengers: Doomsday comienza a llegar a las salas de cine, ya que Cinemex prepara una colección de artículos promocionales inspirados en la próxima película de Marvel",
+   "image": "https://files.merca20.com/uploads/2024/10/Avengers_-Dommsday.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T18:31:28.681036+00:00",
+   "topics": []
+  },
+  {
+   "title": "Google Search Console Precision Improvements In Branded Query Classification",
+   "link": "https://www.seroundtable.com/google-search-console-improvements-in-branded-query-classification-42704.html",
+   "date": "2026-12-07T17:38:00+00:00",
+   "summary": "You may see a decrease in clicks and impressions when filtering to branded queries starting from December 5, 2026, due to \"precision improvements in branded query classification\" that Google made to the Search Console performance reports. This would appear starting on December…",
+   "image": "https://images.seroundtable.com/google-search-console-branded-queries-GzCVvE3I.png",
+   "source": "Search Engine Roundtable",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-07T18:31:28.681036+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "Tubi regresa al Super Bowl 2027: así buscará conquistar a la audiencia deportiva",
+   "link": "https://www.merca20.com/tubi-regresa-al-super-bowl-2027-asi-buscara-conquistar-a-la-audiencia-deportiva/?utm_source=rss&utm_medium=rss&utm_campaign=tubi-regresa-al-super-bowl-2027-asi-buscara-conquistar-a-la-audiencia-deportiva",
+   "date": "2026-12-07T17:30:44+00:00",
+   "summary": "Tubi es la marca más reciente en anunciar que participará como anunciante en el Super Bowl 2027, después de no aparecer en la edición anterior.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T18:31:28.681036+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Star Wars Episodio X empieza su preproducción: todo lo que se sabe acerca de la nueva película de Disney",
+   "link": "https://www.merca20.com/star-wars-episodio-x-empieza-su-preproduccion-todo-lo-que-se-sabe-acerca-de-la-nueva-pelicula-de-disney/?utm_source=rss&utm_medium=rss&utm_campaign=star-wars-episodio-x-empieza-su-preproduccion-todo-lo-que-se-sabe-acerca-de-la-nueva-pelicula-de-disney",
+   "date": "2026-12-07T17:30:34+00:00",
+   "summary": "Star Wars: Episodio X ya empezó las pruebas de casting para encontrar a los protagonistas de la próxima película de la saga Skywalker.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T18:31:28.681036+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Meta prepara una nueva generación de dispositivos con IA: así será su ecosistema impulsado por Muse",
+   "link": "https://www.merca20.com/meta-prepara-una-nueva-generacion-de-dispositivos-con-ia-asi-sera-su-ecosistema-impulsado-por-muse/?utm_source=rss&utm_medium=rss&utm_campaign=meta-prepara-una-nueva-generacion-de-dispositivos-con-ia-asi-sera-su-ecosistema-impulsado-por-muse",
+   "date": "2026-12-07T17:30:25+00:00",
+   "summary": "El Director de Tecnología de Meta reveló algunos de los planes que tiene la empresa para integrar a Muse con otros dispositivos digitales.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T18:31:28.681036+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Employee advocacy: cuando los empleados se convierten en la mejor estrategia de marketing de una marca",
+   "link": "https://www.merca20.com/employee-advocacy-cuando-los-empleados-se-convierten-en-la-mejor-estrategia-de-marketing-de-una-marca/?utm_source=rss&utm_medium=rss&utm_campaign=employee-advocacy-cuando-los-empleados-se-convierten-en-la-mejor-estrategia-de-marketing-de-una-marca",
+   "date": "2026-12-07T17:30:16+00:00",
+   "summary": "El employee advocacy es una oportunidad para que las compañías amplíen su presencia digital y extiendan sus canales de comunicación.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T18:31:28.681036+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Coca-Cola y la navidad: cómo una marca logró dominar de una de las temporadas comerciales más importantes del año",
+   "link": "https://www.merca20.com/coca-cola-y-la-navidad-como-una-marca-logro-dominar-de-una-de-las-temporadas-comerciales-mas-importantes-del-ano/?utm_source=rss&utm_medium=rss&utm_campaign=coca-cola-y-la-navidad-como-una-marca-logro-dominar-de-una-de-las-temporadas-comerciales-mas-importantes-del-ano",
+   "date": "2026-12-07T17:30:03+00:00",
+   "summary": "Coca-Cola es una de las marcas que mejor ha aprovechado el marketing estacional para dominar en temporadas como la navidad.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T18:31:28.681036+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Pillowfort: así es la nueva innovación de Google para crear videojuegos a partir de instrucciones escritas",
+   "link": "https://www.merca20.com/pillowfort-asi-es-la-nueva-innovacion-de-google-para-crear-videojuegos-a-partir-de-instrucciones-escritas/?utm_source=rss&utm_medium=rss&utm_campaign=pillowfort-asi-es-la-nueva-innovacion-de-google-para-crear-videojuegos-a-partir-de-instrucciones-escritas",
+   "date": "2026-12-07T17:29:55+00:00",
+   "summary": "Pillowfort es una herramienta creada por Google Labs para crear videojuegos 2D y 3D a partir de instrucciones escritas o dibujos.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T18:31:28.681036+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Celebridades virtuales: la nueva apuesta de las marcas para conectar con los consumidores",
+   "link": "https://www.merca20.com/celebridades-virtuales-la-nueva-apuesta-de-las-marcas-para-conectar-con-los-consumidores/?utm_source=rss&utm_medium=rss&utm_campaign=celebridades-virtuales-la-nueva-apuesta-de-las-marcas-para-conectar-con-los-consumidores",
+   "date": "2026-12-07T17:29:44+00:00",
+   "summary": "Cada vez más marcas utilizan a celebridades virtuales dentro de sus campañas de publicidad para promover sus productos y servicios.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T18:31:28.681036+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Prime Video es el ganador de la final de fútbol entre Chivas y Cruz Azul: transmitirá en exclusiva el partido decisivo",
+   "link": "https://www.merca20.com/prime-video-es-el-ganador-de-la-final-de-futbol-entre-chivas-y-cruz-azul-transmitira-en-exclusiva-el-partido-decisivo/?utm_source=rss&utm_medium=rss&utm_campaign=prime-video-es-el-ganador-de-la-final-de-futbol-entre-chivas-y-cruz-azul-transmitira-en-exclusiva-el-partido-decisivo",
+   "date": "2026-12-07T17:29:25+00:00",
+   "summary": "Por primera vez en la historia el partido decisivo para definir al campeón del fútbol mexicano se verá en exclusiva a través de Prime Video.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T18:31:28.681036+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "¿Spider-Man: Beyond the Spider-Verse tendrá conexión con Avengers: Doomsday? Sony y Marvel reavivan las teorías del multiverso",
+   "link": "https://www.merca20.com/spider-man-beyond-the-spider-verse-tendra-conexion-con-avengers-doomsday-sony-y-marvel-reavivan-las-teorias-del-multiverso/?utm_source=rss&utm_medium=rss&utm_campaign=spider-man-beyond-the-spider-verse-tendra-conexion-con-avengers-doomsday-sony-y-marvel-reavivan-las-teorias-del-multiverso",
+   "date": "2026-12-07T17:29:11+00:00",
+   "summary": "Spider-Man Beyond Spider-Verse será la conclusión de la trilogía animada de Sony Pictures, ¿pero tendrá relación con las películas de Marvel?",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T18:31:28.681036+00:00",
+   "og_tried": true,
+   "topics": []
+  },
   {
    "title": "NFL Christmas Gameday: qué partidos habrá y dónde verlos en vivo",
    "link": "https://www.merca20.com/nfl-christmas-gameday-que-partidos-habra-y-donde-verlos-en-vivo/?utm_source=rss&utm_medium=rss&utm_campaign=nfl-christmas-gameday-que-partidos-habra-y-donde-verlos-en-vivo",
@@ -107,8 +348,21 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-07T17:29:06.765227+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-07T17:29:06.765227+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mientras los mexicanos que ganan el salario mínimo recibirán más dinero y trabajarán menos horas en 2027, los empresarios solicitan estímulos fiscales",
+   "link": "https://www.merca20.com/mientras-los-mexicanos-que-ganan-el-salario-minimo-recibiran-mas-dinero-y-trabajaran-menos-horas-en-2027-los-empresarios-solicitan-estimulos-fiscales/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-que-ganan-el-salario-minimo-recibiran-mas-dinero-y-trabajaran-menos-horas-en-2027-los-empresarios-solicitan-estimulos-fiscales",
+   "date": "2026-12-07T17:11:14+00:00",
+   "summary": "El salario mínimo aumentará 10.5% en México en 2027. Coparmex, Canacintra y Canaco respaldan el incremento, pero solicitan estímulos fiscales y apoyos al empleo formal",
+   "image": "https://files.merca20.com/uploads/2026/10/CLAUDIA-SHEINBAUM-PARDO-CORTESIA-PRESIDENCIA.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T18:31:28.681036+00:00",
    "topics": []
   },
   {
@@ -149,8 +403,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-07T17:29:06.765227+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-07T17:29:06.765227+00:00",
    "topics": []
   },
   {
@@ -186,13 +440,12 @@
    "link": "https://www.merca20.com/amancio-ortega-fundador-de-zara-supera-a-bernard-arnault-ceo-del-grupo-lvmh-y-se-convierte-en-el-hombre-mas-rico-de-europa/?utm_source=rss&utm_medium=rss&utm_campaign=amancio-ortega-fundador-de-zara-supera-a-bernard-arnault-ceo-del-grupo-lvmh-y-se-convierte-en-el-hombre-mas-rico-de-europa",
    "date": "2026-12-07T16:20:08+00:00",
    "summary": "La evolución de ambas compañías muestra dos realidades distintas del mercado de la moda.",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "image": "https://files.merca20.com/uploads/2026/12/tienda-zara-en-centro-comercial-ipm62c5e0b5eecd4dff8289c82c91e20044.jpg",
    "source": "Merca2.0",
    "category": "marketing",
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-07T17:29:06.765227+00:00",
-   "og_tried": true,
    "topics": []
   },
   {
@@ -205,8 +458,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-07T17:29:06.765227+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-07T17:29:06.765227+00:00",
    "topics": [
     "seo"
    ]
@@ -288,8 +541,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-07T17:29:06.765227+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-07T17:29:06.765227+00:00",
    "topics": [
     "seo"
    ]
@@ -465,8 +718,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-07T17:29:06.765227+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-07T17:29:06.765227+00:00",
    "topics": [
     "seo"
    ]
@@ -586,10 +839,10 @@
    "topics": []
   },
   {
-   "title": "Cohere updates its open-source transcription model, launches a nano version",
+   "title": "Cohere updates its open source transcription model, launches a nano version",
    "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
    "date": "2026-12-07T14:00:00+00:00",
-   "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
+   "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/10/gettyimages-2295204296-2048x2048-1.jpg?resize=1200,800",
    "source": "TechCrunch IA",
    "category": "ia",
@@ -670,6 +923,22 @@
    "first_seen": "2026-12-07T14:43:32.753039+00:00",
    "topics": [
     "ecommerce"
+   ]
+  },
+  {
+   "title": "So, About Those Gemini Ads: Google Is Hiring to Build Them",
+   "link": "https://www.adweek.com/media/google-gemini-ads-hiring-director/",
+   "date": "2026-12-07T13:10:42+00:00",
+   "summary": "A DeepMind listing for a director of \"GeminiApp Monetization\" lays out an ad system built for a chatbot.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/gemini-google-newfronts-2026.webp?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-07T18:31:28.681036+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
    ]
   },
   {
@@ -848,6 +1117,22 @@
    "topics": []
   },
   {
+   "title": "Virtual Vanguard: Rebuilding the Marketing Team",
+   "link": "https://www.adweek.com/brand-marketing/virtual-vanguard-rebuilding-the-marketing-team/",
+   "date": "2026-12-07T12:31:53+00:00",
+   "summary": "The best marketing teams are organizing around capacity, not headcount. In November, Lara Vandenberg joined a group of ~10 Marketing Vanguard members for a discussion on what the future marketing […]",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/Rebuilding-the-Marketing-Team.jpg?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-07T18:31:28.681036+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
    "title": "OpenAI Tests More Visual ChatGPT Ads With Call-To-Action",
    "link": "https://www.seroundtable.com/visual-chatgpt-ads-42697.html",
    "date": "2026-12-07T12:31:00+00:00",
@@ -900,8 +1185,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-07T17:29:06.765227+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-07T17:29:06.765227+00:00",
    "topics": [
     "redes",
     "publicidad"
@@ -7233,7 +7518,7 @@
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Here are Google’s latest AI updates from November 2026",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12697,302 +12982,6 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-02T09:02:41.009001+00:00",
-   "topics": []
-  },
-  {
-   "title": "Action liquida juegos de Nintendo Switch a 9,95 euros justo a tiempo para Navidad",
-   "link": "https://www.xataka.com/seleccion/action-liquida-juegos-nintendo-switch-a-9-95-euros-justo-a-tiempo-para-navidad",
-   "date": "2026-12-02T06:46:19+00:00",
-   "summary": "No es algo muy común encontrar juegos para Nintendo Switch a 9,95 euros. Sin embargo, de cara a la campaña de Navidad y los regalos del amigo invisible, Action ha lanzado una promoción en su catálogo semanal en el que hemos descubierto varios títulos populares a un precio…",
-   "image": "https://i.blogs.es/453a19/juegos-nintendo-action/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T09:02:41.009001+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "¿Cuándo las marcas se convierten en tradiciones?",
-   "link": "https://www.merca20.com/cuando-las-marcas-se-convierten-en-tradiciones/?utm_source=rss&utm_medium=rss&utm_campaign=cuando-las-marcas-se-convierten-en-tradiciones",
-   "date": "2026-12-02T06:45:35+00:00",
-   "summary": "Diciembre tiene algo interesante. Hay cosas que hacemos todos los años sin detenernos demasiado a pensar por qué las hacemos. Decoramos la casa, buscamos determinados productos, visitamos ciertos lugares y hasta esperamos que aparezca algún anuncio que nos recuerde que ya…",
-   "image": "https://files.merca20.com/uploads/2023/08/Arturo-Ortiz.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T09:02:41.009001+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Buffalo Trace Will Be the First Bourbon Brand to Advertise Nationally in the Super Bowl",
-   "link": "https://www.adweek.com/creativity/buffalo-trace-will-be-the-first-bourbon-brand-to-advertise-nationally-in-the-super-bowl/",
-   "date": "2026-12-02T06:42:14+00:00",
-   "summary": "Sazerac's Buffalo Trace Kentucky Straight Bourbon will make its Super Bowl debut.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/BuffaloTraceBigGame.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T11:47:27.788123+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "¿Cuándo aprenderemos a construir un mundo para todos?",
-   "link": "https://www.merca20.com/cuando-aprenderemos-a-construir-un-mundo-para-todos/?utm_source=rss&utm_medium=rss&utm_campaign=cuando-aprenderemos-a-construir-un-mundo-para-todos",
-   "date": "2026-12-02T06:35:43+00:00",
-   "summary": "Utilizar un elevador, comprar por internet o solicitar empleo son actividades cotidianas que pueden representar enormes dificultades para las personas con discapacidad. Está en nuestras manos construir una sociedad más incluyente.",
-   "image": "https://files.merca20.com/uploads/2022/02/Foto_columnista_Jorge-Arturo-Castillo-.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T09:02:41.009001+00:00",
-   "topics": []
-  },
-  {
-   "title": "«La mejor manera de transmitir la innovación es permitir que se experimente», L. Visús (Garmin)",
-   "link": "https://www.marketingdirecto.com/marketing-general/entrevistas/entrevista-luis-visus-marketing-manager-garmin",
-   "date": "2026-12-02T06:30:00+00:00",
-   "summary": "Luis Visús, Marketing Manager de Garmin, revela cómo la marca conecta con sus consumidores a través de la innovación y las experiencias.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Luis-Visus.-Garmin.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T09:02:41.009001+00:00",
-   "topics": []
-  },
-  {
-   "title": "La tele que se conectó: por qué el streaming con anuncios es el nuevo prime time",
-   "link": "https://www.merca20.com/la-tele-que-se-conecto-por-que-el-streaming-con-anuncios-es-el-nuevo-prime-time/?utm_source=rss&utm_medium=rss&utm_campaign=la-tele-que-se-conecto-por-que-el-streaming-con-anuncios-es-el-nuevo-prime-time",
-   "date": "2026-12-02T06:25:57+00:00",
-   "summary": "64% de los usuarios de CTV en Latinoamérica está dispuesto a ver anuncios a cambio de plataformas gratuitas o más baratas, y 21% ya canceló alguna suscripción de streaming en el último año, según un estudio de Teads en la región, con México incluido. El consumidor ya hizo su…",
-   "image": "https://files.merca20.com/uploads/2025/07/eduardo-jerome.jpeg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T09:02:41.009001+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "La NFL no vino a jugar, vino a conquistar mercados",
-   "link": "https://www.merca20.com/la-nfl-no-vino-a-jugar-vino-a-conquistar-mercados/?utm_source=rss&utm_medium=rss&utm_campaign=la-nfl-no-vino-a-jugar-vino-a-conquistar-mercados",
-   "date": "2026-12-02T06:15:13+00:00",
-   "summary": "El encuentro de la NFL a la Ciudad de México con el triunfo 35-10 de los San Francisco 49ers sobre los Minnesota Vikings dejó resultados históricos en audiencia y asistencia, además de una derrama económica oficial de más de 1,555 millones de pesos. El pasado 22 de noviembre…",
-   "image": "https://files.merca20.com/uploads/2022/07/jorge-valencia.jpeg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T09:02:41.009001+00:00",
-   "topics": []
-  },
-  {
-   "title": "La doble vara del poder",
-   "link": "https://www.merca20.com/la-doble-vara-del-poder/?utm_source=rss&utm_medium=rss&utm_campaign=la-doble-vara-del-poder",
-   "date": "2026-12-02T06:05:15+00:00",
-   "summary": "Cuando el poder puede ser juez y parte de sí mismo",
-   "image": "https://files.merca20.com/uploads/2022/01/Carlos-Vargas-Merca2-thumb.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T09:02:41.009001+00:00",
-   "topics": []
-  },
-  {
-   "title": "ADWEEK Agencies Advantage: Humans are in Limbo as Agencies Adopt Agentic",
-   "link": "https://www.adweek.com/agencies/adweek-agencies-advantage-humans-are-in-limbo-as-agencies-adopt-agentic/",
-   "date": "2026-12-02T06:00:00+00:00",
-   "summary": "Agencies are putting the pieces in place to adopt agentic AI at scale, as employee roles hang in the balance",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/agentic-ai-agencies-advantage.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T11:47:27.788123+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Future of TV Briefing: The creator economy isn’t getting a measurement currency for brand deals anytime soon",
-   "link": "https://digiday.com/future-of-tv/future-of-tv-briefing-the-creator-economy-isnt-getting-a-measurement-currency-for-brand-deals-anytime-soon/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-12-02T05:01:00+00:00",
-   "summary": "This week’s Future of TV Briefing looks at the IAB’s decision to drop plans to issue measurement currency guidelines for brand-creator deals and instead focusing on defining a view.",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2025/08/creator-scrutiny-digiday.jpg",
-   "source": "Digiday",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T06:03:19.979026+00:00",
-   "topics": [
-    "redes",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "TikTok Shop shines during the Black Friday weekend",
-   "link": "https://digiday.com/marketing/tiktok-shop-shines-during-the-black-friday-weekend/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-12-02T05:01:00+00:00",
-   "summary": "After years of experimenting on the platform, major companies from Best Buy to Ulta officially invested in TikTok Shop storefronts ahead of the holiday season.",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2024/05/tiktok-stage-digiday.gif",
-   "source": "Digiday",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T06:03:19.979026+00:00",
-   "topics": [
-    "redes",
-    "publicidad",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Why ad exchanges are making room for bidders",
-   "link": "https://digiday.com/media-buying/why-ad-exchanges-are-making-room-for-bidders/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-12-02T05:01:00+00:00",
-   "summary": "PubMatic preps a charm offensive on niche DSPs, touting Decision Fabric's ability to lower CPMs.",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2024/12/measuring-success-1.webp?w=230&h=130&crop=1",
-   "source": "Digiday",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-02T06:03:19.979026+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "New platform Brightstream aims to ensure research stays true through the marketing workflow",
-   "link": "https://digiday.com/media-buying/brightstream-aims-to-ensure-research-findings-stay-true-through-the-marketing-workflow/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-12-02T05:01:00+00:00",
-   "summary": "The new platform aims to help brands, agencies, and publishers maintain consistency of concept in research’s intended findings from conception through to go-to market strategies and execution.",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/03/marketers-react-digiday.jpg",
-   "source": "Digiday",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T06:03:19.979026+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "The Late Warren Buffett Bought a Slew of Famous Brands—But Not Without Trying Them First",
-   "link": "https://www.adweek.com/brand-marketing/the-late-warren-buffett-bought-a-slew-of-famous-brandsbut-not-without-trying-them-first/",
-   "date": "2026-12-02T04:23:47+00:00",
-   "summary": "Warren Buffett, who died on Dec. 1, kept his investing approach simple: buy what you know.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/Buffett-hero.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T11:47:27.788123+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Pago Beca Benito Juárez diciembre 2026, esto se sabe sobre el depósito de mil 900 pesos y el calendario por apellido",
-   "link": "https://www.merca20.com/pago-beca-benito-juarez-diciembre-2026-esto-se-sabe-sobre-el-deposito-de-mil-900-pesos-y-el-calendario-por-apellido/?utm_source=rss&utm_medium=rss&utm_campaign=pago-beca-benito-juarez-diciembre-2026-esto-se-sabe-sobre-el-deposito-de-mil-900-pesos-y-el-calendario-por-apellido",
-   "date": "2026-12-02T04:18:56+00:00",
-   "summary": "Consulta qué se sabe del pago de la Beca Benito Juárez en diciembre de 2026, el calendario por apellido y cómo verificar tu depósito de mil 900 pesos.",
-   "image": "https://files.merca20.com/uploads/2026/09/becas-benito-juarez-cortesia-SEP_2026-11.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T06:03:19.979026+00:00",
-   "topics": []
-  },
-  {
-   "title": "Pensión IMSS 2027, jubilados de la Ley 73 recibirán un aumento en febrero y así se determinará cuánto dinero les corresponde",
-   "link": "https://www.merca20.com/pension-imss-2027-jubilados-de-la-ley-73-recibiran-un-aumento-en-febrero-y-asi-se-determinara-cuanto-dinero-les-corresponde/?utm_source=rss&utm_medium=rss&utm_campaign=pension-imss-2027-jubilados-de-la-ley-73-recibiran-un-aumento-en-febrero-y-asi-se-determinara-cuanto-dinero-les-corresponde",
-   "date": "2026-12-02T02:09:54+00:00",
-   "summary": "La pensión IMSS de la Ley 73 se actualizará en febrero de 2027. Conoce cómo se determina el aumento y cuándo se conocerá el porcentaje.",
-   "image": "https://files.merca20.com/uploads/2026/10/Modalidades-del-IMSS-que-dan-pension-en-2026-conoce-cuales-solo-ofrecen-servicio-medico-.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T03:50:24.643350+00:00",
-   "topics": []
-  },
-  {
-   "title": "Warren Buffett Bought GEICO. Three Years Later, the Gecko That Became Its Mascot Made Its Debut",
-   "link": "https://www.merca20.com/warren-buffett-bought-geico-three-years-later-the-gecko-that-became-its-mascot-made-its-debut/?utm_source=rss&utm_medium=rss&utm_campaign=warren-buffett-bought-geico-three-years-later-the-gecko-that-became-its-mascot-made-its-debut",
-   "date": "2026-12-02T01:25:21+00:00",
-   "summary": "Berkshire Hathaway completed its acquisition of GEICO in 1996. Three years later, the insurer turned a mispronunciation of its name into an advertising mascot.",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T03:50:24.643350+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-   "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-   "date": "2026-12-02T01:05:00+00:00",
-   "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T23:21:18.038805+00:00",
-   "topics": []
-  },
-  {
-   "title": "Warren Buffett Dies at 96, What His $25 Million See’s Candies Deal Taught Him About Brand Value",
-   "link": "https://www.merca20.com/warren-buffett-dies-at-96-what-his-25-million-sees-candies-deal-taught-him-about-brand-value/?utm_source=rss&utm_medium=rss&utm_campaign=warren-buffett-dies-at-96-what-his-25-million-sees-candies-deal-taught-him-about-brand-value",
-   "date": "2026-12-02T01:03:47+00:00",
-   "summary": "Warren Buffett Dies at 96: The Candy Company He Bought for $25 Million That Taught Him What a Brand Is Worth.",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T01:09:42.790770+00:00",
-   "topics": []
-  },
-  {
-   "title": "Bringing dots to more people in ChatGPT",
-   "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-   "date": "2026-12-02T00:00:00+00:00",
-   "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T16:40:24.491829+00:00",
    "topics": []
   }
  ]
