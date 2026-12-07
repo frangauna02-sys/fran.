@@ -1,10 +1,8 @@
 {
- "updated": "2026-12-07T10:45:44.479310+00:00",
- "sources_ok": 31,
+ "updated": "2026-12-07T11:54:44.498493+00:00",
+ "sources_ok": 32,
  "sources_total": 32,
- "sources_failed": [
-  "Marketing4eCommerce"
- ],
+ "sources_failed": [],
  "count": 900,
  "trends": [
   {
@@ -13,9 +11,14 @@
    "growth": 3.9
   },
   {
-   "term": "navidad",
-   "count": 16,
-   "growth": 1.5
+   "term": "openai",
+   "count": 14,
+   "growth": 1.8
+  },
+  {
+   "term": "media",
+   "count": 7,
+   "growth": 3.5
   },
   {
    "term": "dinero",
@@ -23,19 +26,14 @@
    "growth": 3.8
   },
   {
-   "term": "openai",
-   "count": 13,
-   "growth": 1.6
-  },
-  {
    "term": "cuáles",
    "count": 5,
    "growth": 6.0
   },
   {
-   "term": "media",
-   "count": 6,
-   "growth": 3.1
+   "term": "navidad",
+   "count": 15,
+   "growth": 1.3
   },
   {
    "term": "invierno",
@@ -48,19 +46,9 @@
    "growth": 3.5
   },
   {
-   "term": "saber",
+   "term": "beauty",
    "count": 4,
    "growth": 3.5
-  },
-  {
-   "term": "google",
-   "count": 16,
-   "growth": 0.9
-  },
-  {
-   "term": "niños",
-   "count": 5,
-   "growth": 2.6
   },
   {
    "term": "ai mode",
@@ -69,11 +57,6 @@
   },
   {
    "term": "wpp",
-   "count": 3,
-   "growth": 4.0
-  },
-  {
-   "term": "vivienda",
    "count": 3,
    "growth": 4.0
   },
@@ -96,9 +79,205 @@
    "term": "antigua",
    "count": 3,
    "growth": 4.0
+  },
+  {
+   "term": "advierte",
+   "count": 3,
+   "growth": 4.0
+  },
+  {
+   "term": "google",
+   "count": 15,
+   "growth": 0.8
+  },
+  {
+   "term": "data",
+   "count": 7,
+   "growth": 1.6
   }
  ],
  "items": [
+  {
+   "title": "El móvil que compraría priorizando batería y precio. Está fabricado por Xiaomi y tiene una pantalla 1,5K",
+   "link": "https://www.xataka.com/seleccion/movil-que-compraria-priorizando-bateria-precio-esta-fabricado-xiaomi-tiene-pantalla-1-5k",
+   "date": "2026-12-07T11:46:20+00:00",
+   "summary": "A la hora de comprar un producto, suelo fijarme mucho en la relación calidad-precio. Cuando hace unos años renové mi móvil, lo hice apostando por el Xiaomi 14T por lo mucho que ofrecía a un precio muy contenido. Hoy la decisión no recaería en esta gama de Xiaomi, sino en la de…",
+   "image": "https://i.blogs.es/fc006a/redmi-note-17-pro-5g/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T11:54:44.498493+00:00",
+   "topics": []
+  },
+  {
+   "title": "Google surpasses 50 billion visual searches per month: images and cameras are gaining ground on the search engine",
+   "link": "https://www.merca20.com/google-surpasses-50-billion-visual-searches-per-month-images-and-cameras-are-gaining-ground-on-the-search-engine/?utm_source=rss&utm_medium=rss&utm_campaign=google-surpasses-50-billion-visual-searches-per-month-images-and-cameras-are-gaining-ground-on-the-search-engine",
+   "date": "2026-12-07T11:43:34+00:00",
+   "summary": "Google aims to turn the growth in visual and multimodal searches into new business opportunities",
+   "image": "https://files.merca20.com/uploads/2026/11/cortesia-google-2.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T11:54:44.498493+00:00",
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "Walmart raises its sales forecasts for 2027 and anticipates a favorable holiday season",
+   "link": "https://www.merca20.com/walmart-raises-its-sales-forecasts-for-2027-and-anticipates-a-favorable-holiday-season/?utm_source=rss&utm_medium=rss&utm_campaign=walmart-raises-its-sales-forecasts-for-2027-and-anticipates-a-favorable-holiday-season",
+   "date": "2026-12-07T11:33:07+00:00",
+   "summary": "Walmart believes that its competitive pricing and e-commerce strategy will be crucial during the holiday season",
+   "image": "https://files.merca20.com/uploads/2026/10/walmart-newsroom-cortesia-3.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T11:54:44.498493+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Marketing that attempts to speak like Generation Z can backfire: one in five young people rejects brands that use their language",
+   "link": "https://www.merca20.com/marketing-that-attempts-to-speak-like-generation-z-can-backfire-one-in-five-young-people-rejects-brands-that-use-their-language/?utm_source=rss&utm_medium=rss&utm_campaign=marketing-that-attempts-to-speak-like-generation-z-can-backfire-one-in-five-young-people-rejects-brands-that-use-their-language",
+   "date": "2026-12-07T11:22:29+00:00",
+   "summary": "Twenty percent of Gen Z members have a less favorable opinion of brands that use expressions and idioms associated with young people.",
+   "image": "https://files.merca20.com/uploads/2026/04/MARKETING-GEMINI-.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T11:54:44.498493+00:00",
+   "topics": []
+  },
+  {
+   "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+   "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "date": "2026-12-07T11:21:08+00:00",
+   "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development…",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg?resize=1200,600",
+   "source": "MIT Technology Review",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-07T11:54:44.498493+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Entre el trabajo y lo personal, tengo media vida en mi portátil y móvil. Estas son las tres herramientas que uso para protegerlos",
+   "link": "https://www.xataka.com/seleccion/trabajo-personal-tengo-media-vida-mi-portatil-movil-estas-tres-herramientas-que-uso-para-protegerlos",
+   "date": "2026-12-07T11:16:24+00:00",
+   "summary": "Entre mi vida personal y lo que manejo a la hora de trabajar, mis dispositivos están llenos de información importante. Es una mezcla curiosa: tengo guardadas desde fotos de mis sobrinos a facturas o datos bancarios. Siempre pienso que esto es bueno y malo a la vez, puesto que es…",
+   "image": "https://i.blogs.es/56dc77/gabriel-weyand-pppucaudt5q-unsplash/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T11:54:44.498493+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mientras Barbie lanza una muñeca de Mariah Carey para Navidad, Mattel transforma a Krampus en una figura Monster High inspirada en el cine de terror.",
+   "link": "https://www.merca20.com/mientras-barbie-lanza-una-muneca-de-mariah-carey-para-navidad-mattel-transforma-a-krampus-en-una-figura-monster-high-inspirada-en-el-cine-de-terror/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-barbie-lanza-una-muneca-de-mariah-carey-para-navidad-mattel-transforma-a-krampus-en-una-figura-monster-high-inspirada-en-el-cine-de-terror",
+   "date": "2026-12-07T11:01:06+00:00",
+   "summary": "Mattel apuesta por Barbie Mariah Carey y Monster High Krampus en Navidad 2026 mientras Barbie pierde 9% de su facturación y crece el negocio de coleccionables",
+   "image": "https://files.merca20.com/uploads/2026/11/monster-high-krampus-cortesia-mattel-.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T11:54:44.498493+00:00",
+   "topics": []
+  },
+  {
+   "title": "GA4 Data For ChatGPT Ads: What OpenAI Imports From Your Property via @sejournal, @MattGSouthern",
+   "link": "https://www.searchenginejournal.com/ga4-data-for-chatgpt-ads-what-openai-imports-from-your-property/600406/",
+   "date": "2026-12-07T11:00:27+00:00",
+   "summary": "A ChatGPT Ads beta links GA4 to Ads Manager for attribution comparisons. Connecting shares aggregate reports, purchase revenue included, across traffic sources.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ga4-chatgpt-ads-cover.jpg",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-07T11:54:44.498493+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo",
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Bill Gates: \"Me sorprendería que haya una semana en los próximos años sin un ciberataque importante en las noticias\"",
+   "link": "https://www.xataka.com/seguridad/bill-gates-me-sorprenderia-que-haya-semana-proximos-anos-ciberataque-importante-noticias",
+   "date": "2026-12-07T11:00:25+00:00",
+   "summary": "Bill Gates, cofundador de Microsoft, ha sido durante décadas uno de los grandes optimistas de la tecnología. Por eso llama la atención el pronóstico que ha dejado durante una cumbre sobre IA organizada por Axios. En su entrevista con la periodista Ina Fried, Gates explicó que le…",
+   "image": "https://i.blogs.es/0c1b38/bill-gates/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T11:54:44.498493+00:00",
+   "topics": []
+  },
+  {
+   "title": "The NSA's quiet brake on frontier AI",
+   "link": "https://therundownai.beehiiv.com/p/the-nsa-quiet-brake-on-frontier-ai",
+   "date": "2026-12-07T11:00:00+00:00",
+   "summary": "PLUS: Find out which Copilot you have at work",
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a6ff7bfd-dc33-44f9-83a7-4cd14d240070/joint.png",
+   "source": "The Rundown AI",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-07T11:54:44.498493+00:00",
+   "topics": []
+  },
+  {
+   "title": "Decathlon transforma el material deportivo dañado durante los disturbios en Milán en obras de arte",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/decathlon-transforma-material-deportivo-danado-disturbios-milan-obras-arte",
+   "date": "2026-12-07T11:00:00+00:00",
+   "summary": "La compañía presenta \"The Restored Collection\", una iniciativa junto a la artista Anita Cerrato que convertirá diez piezas deportivas en obras de arte subastadas con fines benéficos.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/the-restored-collection-decthlon.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T11:54:44.498493+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Robert De Niro sobre el éxito: “Cuando las cosas van bien, mantén la calma. No creas que estás en la cima del mundo; siempre debes ser cauteloso. He visto a muchas personas llegar e irse”",
+   "link": "https://www.merca20.com/robert-de-niro-sobre-el-exito-cuando-las-cosas-van-bien-manten-la-calma-no-creas-que-estas-en-la-cima-del-mundo-siempre-debes-ser-cauteloso-he-visto-a-muchas-personas-llegar-e-irse/?utm_source=rss&utm_medium=rss&utm_campaign=robert-de-niro-sobre-el-exito-cuando-las-cosas-van-bien-manten-la-calma-no-creas-que-estas-en-la-cima-del-mundo-siempre-debes-ser-cauteloso-he-visto-a-muchas-personas-llegar-e-irse",
+   "date": "2026-12-07T10:51:10+00:00",
+   "summary": "La reflexión de Robert De Niro destaca la importancia de conservar la humildad y reconocer que ninguna etapa está asegurada",
+   "image": "https://files.merca20.com/uploads/2026/11/ROBERT-DE-NIRO-CORTESIA-NETFLIX-MEDIA-CENTER.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T11:54:44.498493+00:00",
+   "topics": []
+  },
+  {
+   "title": "Comprar en Japón desde Latinoamérica será más fácil con Doorzo, la plataforma que apuesta por los fanáticos del anime y el K-pop",
+   "link": "https://www.merca20.com/comprar-en-japon-desde-latinoamerica-sera-mas-facil-con-doorzo-la-plataforma-que-apuesta-por-los-fanaticos-del-anime-y-el-k-pop/?utm_source=rss&utm_medium=rss&utm_campaign=comprar-en-japon-desde-latinoamerica-sera-mas-facil-con-doorzo-la-plataforma-que-apuesta-por-los-fanaticos-del-anime-y-el-k-pop",
+   "date": "2026-12-07T10:50:06+00:00",
+   "summary": "Una plataforma japonesa permite adquirir figuras de anime, cartas coleccionables, videojuegos y productos de K-pop en tiendas asiáticas que no realizan envíos internacionales.",
+   "image": "https://files.merca20.com/uploads/2026/10/bigstock-Hands-Of-Man-Using-Tablet-In-B-349563067.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T11:54:44.498493+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
   {
    "title": "Llegan las ofertas en Amazon Echo por Navidad: así son los nuevos precios en la gama de altavoces inteligentes con Alexa",
    "link": "https://www.xataka.com/seleccion/llegan-ofertas-amazon-echo-navidad-asi-nuevos-precios-gama-altavoces-inteligentes-alexa",
@@ -190,8 +369,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-07T10:45:44.479310+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-07T10:45:44.479310+00:00",
    "topics": []
   },
   {
@@ -219,8 +398,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-07T10:45:44.479310+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-07T10:45:44.479310+00:00",
    "topics": [
     "redes"
    ]
@@ -248,8 +427,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-07T10:45:44.479310+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-07T10:45:44.479310+00:00",
    "topics": [
     "seo"
    ]
@@ -264,8 +443,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-07T10:45:44.479310+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-07T10:45:44.479310+00:00",
    "topics": [
     "redes"
    ]
@@ -282,6 +461,21 @@
    "type": "article",
    "first_seen": "2026-12-07T09:07:43.356382+00:00",
    "topics": []
+  },
+  {
+   "title": "El boom de la salud auditiva: cómo vender cuando el cliente no quiere tu producto, con Carlos García Trillo (GAES)",
+   "link": "https://marketing4ecommerce.net/el-boom-de-la-salud-auditiva-como-vender-cuando-el-cliente-no-quiere-tu-producto-con-carlos-garcia-trillo-gaes/",
+   "date": "2026-12-07T08:44:21+00:00",
+   "summary": "Para GAES, la clave está en el que el contenido generado conecte con el cliente, pero también con su entorno para acelerar la toma de decisiones.[…]",
+   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/Copia-de-Articulo-podcast-750x450-5.jpg",
+   "source": "Marketing4eCommerce",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T11:54:44.498493+00:00",
+   "topics": [
+    "ecommerce"
+   ]
   },
   {
    "title": "Las gangas del día hoy (lunes 7 de diciembre) con ofertas top en móviles, teles, videojuegos y más",
@@ -496,6 +690,22 @@
    "type": "article",
    "og_tried": true,
    "first_seen": "2026-12-07T09:07:43.356382+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Dove Returns to Super Bowl 61 With a Message About Real Beauty",
+   "link": "https://www.adweek.com/brand-marketing/dove-returns-to-super-bowl-61-with-a-message-about-real-beauty/",
+   "date": "2026-12-07T06:00:00+00:00",
+   "summary": "The Unilever brand tells ADWEEK its fourth consecutive Big Game ad will feature dozens of real women.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/dove-in-super-bowl.png?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-07T11:54:44.498493+00:00",
+   "og_tried": true,
    "topics": [
     "publicidad"
    ]
@@ -4659,6 +4869,22 @@
    "topics": []
   },
   {
+   "title": "UGC: Cómo el contenido generado por usuarios impulsa las ventas",
+   "link": "https://marketing4ecommerce.net/ugc-contenido-generado-usuarios-ventas/",
+   "date": "2026-12-04T07:00:52+00:00",
+   "summary": "Descubre cómo aprovechar las reseñas, fotografías y vídeos de tus clientes para generar confianza y mejorar tu estrategia digital.[…]",
+   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/ugc-1024x614.jpg",
+   "source": "Marketing4eCommerce",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T11:54:44.498493+00:00",
+   "topics": [
+    "redes",
+    "ecommerce"
+   ]
+  },
+  {
    "title": "Las métricas del 2026 que el marketing debe dejar de presumir y empezar a explicar",
    "link": "https://www.merca20.com/las-metricas-del-2026-que-el-marketing-debe-dejar-de-presumir-y-empezar-a-explicar/?utm_source=rss&utm_medium=rss&utm_campaign=las-metricas-del-2026-que-el-marketing-debe-dejar-de-presumir-y-empezar-a-explicar",
    "date": "2026-12-04T07:00:36+00:00",
@@ -5960,7 +6186,7 @@
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Here are Google’s latest AI updates from November 2026",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12742,231 +12968,6 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-01T19:17:39.854902+00:00",
-   "topics": []
-  },
-  {
-   "title": "Michael Caine dies at 93, What we know about his cause of death and net worth",
-   "link": "https://www.merca20.com/michael-caine-dies-at-93-what-we-know-about-his-cause-of-death-and-net-worth/?utm_source=rss&utm_medium=rss&utm_campaign=michael-caine-dies-at-93-what-we-know-about-his-cause-of-death-and-net-worth",
-   "date": "2026-12-01T17:30:41+00:00",
-   "summary": "Michael Caine died at the age of 93 on December 1, 2026. Here's what we know about his cause of death and estimated net worth.",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T19:17:39.854902+00:00",
-   "og_tried": true,
-   "topics": []
-  },
-  {
-   "title": "Absueltos \"los cuatro de Valladolid\" que saltaron al recorrido de la Vuelta para visibilizar el boicot a Israel",
-   "link": "https://www.xataka.com/magnet/absueltos-cuatro-valladolid-que-saltaron-al-recorrido-vuelta-para-visibilizar-boicot-a-israel",
-   "date": "2026-12-01T17:30:30+00:00",
-   "summary": "Cuando estuvimos hablando del boicot a Israel-Premier Tech en la Vuelta ciclista, el foco estaba en el ruido mediático, en cómo apenas cuatro personas fueron capaces de llevar a los titulares la conversación sobre si dejar participar y financiar a un club patrocinado por un país…",
-   "image": "https://i.blogs.es/541fed/noa_ipt_deccamp5_2024_761-1200x900/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T19:17:39.854902+00:00",
-   "topics": []
-  },
-  {
-   "title": "Mientras los mexicanos compran su despensa en Soriana, Subway quiere que disfruten de un sándwich sin salir del supermercado",
-   "link": "https://www.merca20.com/mientras-los-mexicanos-compran-su-despensa-en-soriana-subway-quiere-que-disfruten-de-un-sandwich-sin-salir-del-supermercado/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-compran-su-despensa-en-soriana-subway-quiere-que-disfruten-de-un-sandwich-sin-salir-del-supermercado",
-   "date": "2026-12-01T17:27:05+00:00",
-   "summary": "Monterrey será la primera ciudad mexicana en contar con este formato comercial, mediante la incorporación de un restaurante Subway dentro de Soriana Híper Cumbres San Agustín",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T19:17:39.854902+00:00",
-   "og_tried": true,
-   "topics": []
-  },
-  {
-   "title": "Por primera vez, los millonarios de la IA copan la lista de los más ricos de China en 2026",
-   "link": "https://www.xataka.com/empresas-y-economia/primera-vez-millonarios-ia-copan-lista-ricos-china-2026",
-   "date": "2026-12-01T17:26:24+00:00",
-   "summary": "Durante años, en China se han amasado enormes fortunas a la sombra de grandes promociones inmobiliarias, vendiendo por internet o fabricando los productos que llenaban las tiendas de todo el mundo. Sin embargo, una nueva generación de millonarios señala otro camino ligado a los…",
-   "image": "https://i.blogs.es/b40a58/millonarios-ia-china/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T19:17:39.854902+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-   "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-   "date": "2026-12-01T17:15:52+00:00",
-   "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
-   "image": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1384240404.jpg?resize=1200,798",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": []
-  },
-  {
-   "title": "Llega el Spotify Wrapped 2026: cómo y cuándo ver tu resumen musical del año",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/spotify-wrapped-2026-resumen-musical-anual",
-   "date": "2026-12-01T17:08:01+00:00",
-   "summary": "La plataforma ultima los detalles de una de sus campañas más esperadas del año, convertida en un auténtico fenómeno de masas anclado en la cultura popular.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/spotify-wrapped-2026-fecha.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-   "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-   "date": "2026-12-01T17:01:46+00:00",
-   "summary": "",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
-   "source": "Google DeepMind",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": []
-  },
-  {
-   "title": "OpenAI ha descubierto que quien paga, manda. Y en la cadena de suministro asiática paga Apple",
-   "link": "https://www.xataka.com/opinion/openai-ha-descubierto-que-quien-paga-manda-cadena-suministro-asiatica-paga-apple",
-   "date": "2026-12-01T17:00:22+00:00",
-   "summary": "OpenAI presentó el viernes doce contrademandas contra Apple en un juzgado de Estados Unidos. Hay acusaciones de secretos robados y de contratos laborales abusivos, pero yo me quedo con un detalle ínfimo que en realidad cuenta media historia: un proveedor de anodizado pasaba…",
-   "image": "https://i.blogs.es/e3907a/fabrica-apple-con-cinta-transportadora-2/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": []
-  },
-  {
-   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-   "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-   "date": "2026-12-01T16:58:29+00:00",
-   "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-   "image": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo",
-   "source": "Google DeepMind",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": []
-  },
-  {
-   "title": "RTVE después de las elecciones: los cambios que puede hacer el nuevo Gobierno y los que no",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/medios/rtve-despues-elecciones-cambios-puede-hacer-nuevo-gobierno-que-no",
-   "date": "2026-12-01T16:57:25+00:00",
-   "summary": "La llegada del PP y Vox abre interrogantes sobre RTVE, aunque los mandatos y acuerdos vigentes limitan los cambios en la televisión pública.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/RTVE-Gobierno-.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": []
-  },
-  {
-   "title": "El futuro del sponsorship pasa por la estrategia, la afinidad y las relaciones a largo plazo",
-   "link": "https://www.marketingdirecto.com/marketing-general/eventos-y-formacion/futuro-sponsorship-pasa-estrategia-afinidad-relaciones-largo-plazo",
-   "date": "2026-12-01T16:54:58+00:00",
-   "summary": "La AMKT y sponso.com reúnen a representantes de marcas y agencias para analizar la evolución del patrocinio y las nuevas oportunidades que abren los datos, la tecnología y los cambios en el consumo.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/AMKT-X-SPONSO.COM_.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Día del Químico 2026, 30 frases bonitas, divertidas e inspiradoras para felicitar este 1 de diciembre a quienes se dedican a la ciencia",
-   "link": "https://www.merca20.com/dia-del-quimico-2026-30-frases-bonitas-divertidas-e-inspiradoras-para-felicitar-este-1-de-diciembre-a-quienes-se-dedican-a-la-ciencia/?utm_source=rss&utm_medium=rss&utm_campaign=dia-del-quimico-2026-30-frases-bonitas-divertidas-e-inspiradoras-para-felicitar-este-1-de-diciembre-a-quienes-se-dedican-a-la-ciencia",
-   "date": "2026-12-01T16:49:45+00:00",
-   "summary": "Celebra el Día del Químico 2026 este 1 de diciembre con 30 frases bonitas, divertidas y originales para felicitar por WhatsApp y redes sociales.",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Real Madrid, Atleti y Barcelona juegan este miércoles: así puedes ver los dos partidazos en Movistar Plus y DAZN",
-   "link": "https://www.xataka.com/seleccion/real-madrid-atleti-barcelona-juegan-jornada-clave-laliga-este-miercoles-asi-puedes-ver-dos-partidazos-movistar-plus-dazn",
-   "date": "2026-12-01T16:46:20+00:00",
-   "summary": "Hemos entrado en el mes de diciembre, pero el fútbol no para. De hecho, esta misma semana se juegan dos partidazos adelantados por la Supercopa de España, competición que es en febrero. Si tienes ganas de verlos, te vamos a contar en qué plataformas se emiten y cuánto cuesta…",
-   "image": "https://i.blogs.es/827f5a/dazn-movistar-plus/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": []
-  },
-  {
-   "title": "50 Líderes de la Comunicación: Marco Wosk, CEO de Estrategia Blue PR",
-   "link": "https://www.merca20.com/50-lideres-de-la-comunicacion-marco-wosk-ceo-de-estrategia-blue-pr/?utm_source=rss&utm_medium=rss&utm_campaign=50-lideres-de-la-comunicacion-marco-wosk-ceo-de-estrategia-blue-pr",
-   "date": "2026-12-01T16:35:18+00:00",
-   "summary": "Con 20 años de experiencia en la industria y formación en la Sloan School of Management, ha construido su carrera a partir de un placer muy concreto: \"conocer industrias y diferentes empresas.\" De sus primeros años recuerda con especial cariño la tarea de \"elevar la reputación…",
-   "image": "https://files.merca20.com/uploads/2026/12/marco-wosk-ipmcb93de6d4da94773b6278fafac52c59a.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T19:17:39.854902+00:00",
-   "topics": []
-  },
-  {
-   "title": "50 Líderes de la Comunicación: Mai Hernández, Directora de Comunicación, Asuntos Públicos y Responsabilidad Social de PPG Comex",
-   "link": "https://www.merca20.com/50-lideres-de-la-comunicacion-mai-hernandez-directora-de-comunicacion-asuntos-publicos-y-responsabilidad-social-de-ppg-comex/?utm_source=rss&utm_medium=rss&utm_campaign=50-lideres-de-la-comunicacion-mai-hernandez-directora-de-comunicacion-asuntos-publicos-y-responsabilidad-social-de-ppg-comex",
-   "date": "2026-12-01T16:30:42+00:00",
-   "summary": "Después de más de 12 años en Comex, Mai Hernández Castro sigue señalando el mismo proyecto como el que más define su carrera: Comex por un México Bien Hecho, el programa que creó en 2016 y que, diez años después, \"ha beneficiado a más de 30 millones de personas\". La convicción…",
-   "image": "https://files.merca20.com/uploads/2026/12/mai-hernandez-ipmd0906133398649c1b0d628e9acc46910.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T19:17:39.854902+00:00",
-   "topics": []
-  },
-  {
-   "title": "OpenAI and AWS expand partnership at re:Invent",
-   "link": "https://openai.com/index/openai-aws-reinvent-2026",
-   "date": "2026-12-01T16:30:00+00:00",
-   "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
    "topics": []
   }
  ]
