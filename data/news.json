@@ -1,10 +1,8 @@
 {
- "updated": "2026-12-07T22:58:19.174297+00:00",
- "sources_ok": 31,
+ "updated": "2026-12-07T23:57:50.677584+00:00",
+ "sources_ok": 32,
  "sources_total": 32,
- "sources_failed": [
-  "Marketing4eCommerce"
- ],
+ "sources_failed": [],
  "count": 900,
  "trends": [
   {
@@ -14,8 +12,8 @@
   },
   {
    "term": "media",
-   "count": 7,
-   "growth": 2.9
+   "count": 8,
+   "growth": 3.3
   },
   {
    "term": "cuáles",
@@ -53,6 +51,11 @@
    "growth": 3.2
   },
   {
+   "term": "team",
+   "count": 4,
+   "growth": 5.0
+  },
+  {
    "term": "star",
    "count": 4,
    "growth": 5.0
@@ -61,6 +64,16 @@
    "term": "joint statement",
    "count": 3,
    "growth": 4.0
+  },
+  {
+   "term": "menos",
+   "count": 6,
+   "growth": 2.6
+  },
+  {
+   "term": "hoy",
+   "count": 6,
+   "growth": 2.6
   },
   {
    "term": "music",
@@ -81,24 +94,64 @@
    "term": "artificial",
    "count": 4,
    "growth": 3.5
-  },
-  {
-   "term": "menos",
-   "count": 6,
-   "growth": 2.2
-  },
-  {
-   "term": "hoy",
-   "count": 6,
-   "growth": 2.2
-  },
-  {
-   "term": "data",
-   "count": 7,
-   "growth": 1.8
   }
  ],
  "items": [
+  {
+   "title": "Media without humans: qué cambia para medios y anunciantes cuando la compra y la optimización las hacen agentes de IA",
+   "link": "https://www.merca20.com/media-without-humans-que-cambia-para-medios-y-anunciantes-cuando-la-compra-y-la-optimizacion-las-hacen-agentes-de-ia/?utm_source=rss&utm_medium=rss&utm_campaign=media-without-humans-que-cambia-para-medios-y-anunciantes-cuando-la-compra-y-la-optimizacion-las-hacen-agentes-de-ia",
+   "date": "2026-12-07T23:24:38+00:00",
+   "summary": "La automatización promete más eficiencia, precisión y escala en la compra de medios.",
+   "image": "https://files.merca20.com/uploads/2026/12/medios-optimizacion-las-hacen-agentes-de-ia-ipm5b0913daa6e3459594ec62c4b4ee02bf.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T23:57:50.677584+00:00",
+   "topics": []
+  },
+  {
+   "title": "Instinct and DoorDash team up for agent-led deliveries",
+   "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+   "date": "2026-12-07T23:21:34+00:00",
+   "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+   "image": "https://techcrunch.com/wp-content/uploads/2022/08/GettyImages-1232015093.jpg?resize=1200,800",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-07T23:57:50.677584+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Ulta Beauty se convierte en el primer socio oficial de belleza de la NFL y llevará su alianza al Super Bowl 2027",
+   "link": "https://www.merca20.com/ulta-beauty-se-convierte-en-el-primer-socio-oficial-de-belleza-de-la-nfl-y-llevara-su-alianza-al-super-bowl-2027/?utm_source=rss&utm_medium=rss&utm_campaign=ulta-beauty-se-convierte-en-el-primer-socio-oficial-de-belleza-de-la-nfl-y-llevara-su-alianza-al-super-bowl-2027",
+   "date": "2026-12-07T23:16:53+00:00",
+   "summary": "Ulta Beauty se convierte en el primer socio oficial de belleza de la NFL y desarrollará productos bajo licencia y activaciones desde el Super Bowl 2027.",
+   "image": "https://files.merca20.com/uploads/2025/12/NFL-Gemini-AI-2.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T23:57:50.677584+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Kpop Demon Hunters: el año en que Mattel y Hasbro lanzaron muñecas que cantan, UNO, Polly Pocket y más",
+   "link": "https://www.merca20.com/kpop-demon-hunters-el-ano-en-que-mattel-y-hasbro-lanzaron-munecas-que-cantan-uno-polly-pocket-y-mas/?utm_source=rss&utm_medium=rss&utm_campaign=kpop-demon-hunters-el-ano-en-que-mattel-y-hasbro-lanzaron-munecas-que-cantan-uno-polly-pocket-y-mas",
+   "date": "2026-12-07T23:00:07+00:00",
+   "summary": "Durante 2026, Mattel y Hasbro apostaron por Kpop Demon Hunters para lanzar una colección de muñecas y juegos inspirados en la película",
+   "image": "https://files.merca20.com/uploads/2025/12/KPop-Demon-Hunters-will-perform-at-the-NFL-Christmas-Gameday-what-time-to-watch-LIVE.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T23:57:50.677584+00:00",
+   "topics": []
+  },
   {
    "title": "Nuevos salarios para empleados de supermercados, cocineros y albañiles en 2027 tras anuncio de Sheinbaum: cuánto deberán ganar",
    "link": "https://www.merca20.com/nuevos-salarios-para-empleados-de-supermercados-cocineros-y-albaniles-en-2027-tras-anuncio-de-sheinbaum-cuanto-deberan-ganar/?utm_source=rss&utm_medium=rss&utm_campaign=nuevos-salarios-para-empleados-de-supermercados-cocineros-y-albaniles-en-2027-tras-anuncio-de-sheinbaum-cuanto-deberan-ganar",
@@ -139,8 +192,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-07T22:58:19.174297+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-07T22:58:19.174297+00:00",
    "topics": []
   },
   {
@@ -342,6 +395,19 @@
    "type": "article",
    "og_tried": true,
    "first_seen": "2026-12-07T20:29:52.592641+00:00",
+   "topics": []
+  },
+  {
+   "title": "ASICS remata tenis Patriot 14, mediasuela acolchada de espuma: brindan amortiguación y estabilidad, ideales para entrenar o caminatas",
+   "link": "https://www.merca20.com/asics-remata-tenis-patriot-14-mediasuela-acolchada-de-espuma-brindan-amortiguacion-y-estabilidad-ideales-para-entrenar-o-caminatas/?utm_source=rss&utm_medium=rss&utm_campaign=asics-remata-tenis-patriot-14-mediasuela-acolchada-de-espuma-brindan-amortiguacion-y-estabilidad-ideales-para-entrenar-o-caminatas",
+   "date": "2026-12-07T19:59:14+00:00",
+   "summary": "Los tenis ASICS Patriot 14 están pensados para quienes buscan un calzado de running que combine amortiguación, comodidad",
+   "image": "https://files.merca20.com/uploads/2026/08/asics-patriot.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T23:57:50.677584+00:00",
    "topics": []
   },
   {
@@ -3076,7 +3142,7 @@
    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
    "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
    "date": "2026-12-06T16:32:36+00:00",
-   "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+   "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”",
    "image": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675",
    "source": "TechCrunch IA",
    "category": "ia",
@@ -12897,80 +12963,6 @@
    "type": "article",
    "first_seen": "2026-12-02T11:47:27.788123+00:00",
    "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "China quiere resolver uno de los límites históricos del tanque con una idea salvaje: un reactor nuclear, un railgun y proyectiles a 12.600 km/h",
-   "link": "https://www.xataka.com/magnet/china-quiere-resolver-uno-limites-historicos-tanque-idea-salvaje-reactor-nuclear-railgun-proyectiles-a-12-600-km-h",
-   "date": "2026-12-02T10:28:20+00:00",
-   "summary": "Durante décadas, hablar de hacer mejores tanques era un debate más centrado en el grosor del blindaje y el calibre de la artillería convencional, pero las nuevas armas están abriendo otras posibilidades, y desde China se han dispuesto explorarlas. En este sentido, investigadores…",
-   "image": "https://i.blogs.es/5c1e00/china-quiere-resolver-uno-de-los-limites-historicos-del-tanque-con-una-idea-salvaje-un-reactor-nuclear-un-railgun-y-proyectiles-a-12.600-km/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T11:47:27.788123+00:00",
-   "topics": []
-  },
-  {
-   "title": "LOLA y su multipremiada campaña «Tiny Coffee Shops» atrapan dos Grand Prix en Eurobest 2026",
-   "link": "https://www.marketingdirecto.com/marketing-general/eventos-y-formacion/lola-multipremiada-campana-tiny-coffee-shops-atrapan-grand-prix-eurobest",
-   "date": "2026-12-02T10:23:30+00:00",
-   "summary": "La multipremiada campaña \"Tiny Coffe Shops\" de LOLA Madrid para D'Longhi ha conquistado dos Grandes Premios en Eurobest 2026.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/eurobest-tiny-coffee-shops.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T11:47:27.788123+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Malcolm X sobre la educación: “La educación es el pasaporte para el futuro, el mañana pertenece a aquellos que se preparan para él hoy”",
-   "link": "https://www.merca20.com/malcolm-x-sobre-la-educacion-la-educacion-es-el-pasaporte-para-el-futuro-el-manana-pertenece-a-aquellos-que-se-preparan-para-el-hoy/?utm_source=rss&utm_medium=rss&utm_campaign=malcolm-x-sobre-la-educacion-la-educacion-es-el-pasaporte-para-el-futuro-el-manana-pertenece-a-aquellos-que-se-preparan-para-el-hoy",
-   "date": "2026-12-02T10:21:58+00:00",
-   "summary": "Para Malcolm X, el conocimiento también representaba un instrumento de emancipación intelectual y una forma de cuestionar las condiciones de desigualdad",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T11:47:27.788123+00:00",
-   "topics": []
-  },
-  {
-   "title": "Dos juegos por menos de 20 euros: así es la Deluxe Edition de una de las sagas más sorprendentes de los últimos años",
-   "link": "https://www.xataka.com/seleccion/dos-juegos-20-euros-asi-deluxe-edition-sagas-sorprendentes-ultimos-anos",
-   "date": "2026-12-02T10:16:23+00:00",
-   "summary": "Ahora que se acerca la Navidad, es un buen momento de ir comprando los regalos. Si tenemos que hacer un regalo a una persona jugona, Amazon tiene uno de los videojuegos más particulares de los últimos años: ' Alan Wake II '. Lo bueno no es solo que su precio haya bajado hasta…",
-   "image": "https://i.blogs.es/134758/alan-wake-ii/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T11:47:27.788123+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Pantone presenta “Aqua Splash”, el color del 2027, en una apuesta por la frescura y la renovación",
-   "link": "https://marketing4ecommerce.net/pantone-presenta-aqua-splash-color-2027/",
-   "date": "2026-12-02T10:12:18+00:00",
-   "summary": "Simboliza la conexión entre la tecnología, la naturaleza y el bienestar emocional, y tendrá gran peso en el diseño y publicidad en 2027.[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/pantone-color-of-the-year-2027-1024x614.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T16:40:24.491829+00:00",
-   "topics": [
-    "publicidad",
     "ecommerce"
    ]
   }
