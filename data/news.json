@@ -1,8 +1,10 @@
 {
- "updated": "2026-12-07T09:07:43.356382+00:00",
- "sources_ok": 32,
+ "updated": "2026-12-07T10:45:44.479310+00:00",
+ "sources_ok": 31,
  "sources_total": 32,
- "sources_failed": [],
+ "sources_failed": [
+  "Marketing4eCommerce"
+ ],
  "count": 900,
  "trends": [
   {
@@ -16,7 +18,7 @@
    "growth": 1.5
   },
   {
-   "term": "videojuegos",
+   "term": "dinero",
    "count": 6,
    "growth": 3.8
   },
@@ -36,44 +38,14 @@
    "growth": 3.1
   },
   {
-   "term": "niños",
-   "count": 5,
-   "growth": 3.2
-  },
-  {
    "term": "invierno",
    "count": 5,
    "growth": 3.2
   },
   {
-   "term": "dinero",
-   "count": 5,
-   "growth": 3.2
-  },
-  {
-   "term": "cambio",
-   "count": 5,
-   "growth": 3.2
-  },
-  {
-   "term": "dunkin",
+   "term": "video",
    "count": 4,
-   "growth": 5.0
-  },
-  {
-   "term": "cerebro",
-   "count": 4,
-   "growth": 5.0
-  },
-  {
-   "term": "burger king",
-   "count": 3,
-   "growth": 4.0
-  },
-  {
-   "term": "regalos",
-   "count": 6,
-   "growth": 2.6
+   "growth": 3.5
   },
   {
    "term": "saber",
@@ -86,6 +58,11 @@
    "growth": 0.9
   },
   {
+   "term": "niños",
+   "count": 5,
+   "growth": 2.6
+  },
+  {
    "term": "ai mode",
    "count": 5,
    "growth": 1.9
@@ -94,9 +71,205 @@
    "term": "wpp",
    "count": 3,
    "growth": 4.0
+  },
+  {
+   "term": "vivienda",
+   "count": 3,
+   "growth": 4.0
+  },
+  {
+   "term": "ulta",
+   "count": 3,
+   "growth": 4.0
+  },
+  {
+   "term": "deben",
+   "count": 3,
+   "growth": 4.0
+  },
+  {
+   "term": "camino",
+   "count": 3,
+   "growth": 4.0
+  },
+  {
+   "term": "antigua",
+   "count": 3,
+   "growth": 4.0
   }
  ],
  "items": [
+  {
+   "title": "Llegan las ofertas en Amazon Echo por Navidad: así son los nuevos precios en la gama de altavoces inteligentes con Alexa",
+   "link": "https://www.xataka.com/seleccion/llegan-ofertas-amazon-echo-navidad-asi-nuevos-precios-gama-altavoces-inteligentes-alexa",
+   "date": "2026-12-07T10:30:30+00:00",
+   "summary": "Amazon ha dado comienzo a su campaña de Navidad con la gama Echo de oferta, y hay bastantes modelos a elegir de la actual y anterior generación. Todas las ofertas estarán disponibles hasta el próximo 29 de diciembre, por lo que si quieres hacer un buen regalo o simplemente…",
+   "image": "https://i.blogs.es/1f547a/amazon-echo/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T10:45:44.479310+00:00",
+   "topics": [
+    "publicidad",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Vincent van Gogh sobre la creatividad: “La normalidad es un camino pavimentado: es cómodo para caminar, pero no crecen flores en él”",
+   "link": "https://www.merca20.com/vincent-van-gogh-sobre-la-creatividad-la-normalidad-es-un-camino-pavimentado-es-comodo-para-caminar-pero-no-crecen-flores-en-el/?utm_source=rss&utm_medium=rss&utm_campaign=vincent-van-gogh-sobre-la-creatividad-la-normalidad-es-un-camino-pavimentado-es-comodo-para-caminar-pero-no-crecen-flores-en-el",
+   "date": "2026-12-07T10:27:14+00:00",
+   "summary": "La frase de Vincent van Gogh plantea que la comodidad no siempre favorece el descubrimiento y que la creatividad requiere cierto grado de apertura hacia lo desconocido",
+   "image": "https://files.merca20.com/uploads/2026/10/vincent-van-gogh-gemini-ai.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T10:45:44.479310+00:00",
+   "topics": []
+  },
+  {
+   "title": "Stephen Hawking sobre la inteligencia: “Las personas que presumen de su coeficiente intelectual son perdedoras”",
+   "link": "https://www.merca20.com/stephen-hawking-sobre-la-inteligencia-las-personas-que-presumen-de-su-coeficiente-intelectual-son-perdedoras/?utm_source=rss&utm_medium=rss&utm_campaign=stephen-hawking-sobre-la-inteligencia-las-personas-que-presumen-de-su-coeficiente-intelectual-son-perdedoras",
+   "date": "2026-12-07T10:21:37+00:00",
+   "summary": "Stephen William Hawking fue un físico teórico y divulgador científico británico, nacido el 8 de enero de 1942 en Oxford",
+   "image": "https://files.merca20.com/uploads/2026/08/stephen-hawkin_2026-24.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T10:45:44.479310+00:00",
+   "topics": []
+  },
+  {
+   "title": "Helen Keller sobre la felicidad: “No existe una manera más segura de mantener encendido el fuego de la felicidad en nuestro corazón que compartir su luz con los demás”",
+   "link": "https://www.merca20.com/helen-keller-sobre-la-felicidad-no-existe-una-manera-mas-segura-de-mantener-encendido-el-fuego-de-la-felicidad-en-nuestro-corazon-que-compartir-su-luz-con-los-demas/?utm_source=rss&utm_medium=rss&utm_campaign=helen-keller-sobre-la-felicidad-no-existe-una-manera-mas-segura-de-mantener-encendido-el-fuego-de-la-felicidad-en-nuestro-corazon-que-compartir-su-luz-con-los-demas",
+   "date": "2026-12-07T10:13:15+00:00",
+   "summary": "Helen Keller, escritora y activista nacida en Estados Unidos, perdió la vista y la audición cuando todavía no había cumplido dos años",
+   "image": "https://files.merca20.com/uploads/2026/09/helen-keller.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T10:45:44.479310+00:00",
+   "topics": []
+  },
+  {
+   "title": "Bridget Plowden, pedagoga británica sobre la escuela: “Los niños presentan diferencias demasiado grandes para clasificarlos rígidamente en grupos”",
+   "link": "https://www.merca20.com/bridget-plowden-pedagoga-britanica-sobre-la-escuela-los-ninos-presentan-diferencias-demasiado-grandes-para-clasificarlos-rigidamente-en-grupos/?utm_source=rss&utm_medium=rss&utm_campaign=bridget-plowden-pedagoga-britanica-sobre-la-escuela-los-ninos-presentan-diferencias-demasiado-grandes-para-clasificarlos-rigidamente-en-grupos",
+   "date": "2026-12-07T10:11:23+00:00",
+   "summary": "Para Bridget Plowden, las diferencias individuales entre los niños debían ser consideradas al momento de diseñar los programas educativos y organizar las actividades escolares",
+   "image": "https://files.merca20.com/uploads/2026/12/lady-bridget-plowden-ipmf1a573d884d54dc0b50c595e41fb2748.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T10:45:44.479310+00:00",
+   "topics": []
+  },
+  {
+   "title": "Virginia Woolf sobre la educación: “La educación no debe juzgarse únicamente por su capacidad para conseguir empleos, obtener honores o ganar dinero”",
+   "link": "https://www.merca20.com/virginia-woolf-sobre-la-educacion-la-educacion-no-debe-juzgarse-unicamente-por-su-capacidad-para-conseguir-empleos-obtener-honores-o-ganar-dinero/?utm_source=rss&utm_medium=rss&utm_campaign=virginia-woolf-sobre-la-educacion-la-educacion-no-debe-juzgarse-unicamente-por-su-capacidad-para-conseguir-empleos-obtener-honores-o-ganar-dinero",
+   "date": "2026-12-07T10:01:09+00:00",
+   "summary": "Virginia Woolf también examinó las contradicciones de las instituciones educativas de su época, particularmente aquellas que restringían el acceso de las mujeres al conocimiento",
+   "image": "https://files.merca20.com/uploads/2026/12/virginia-woolf-ipm9c1a00ba8cbc488dae0268a448929bcc.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T10:45:44.479310+00:00",
+   "topics": []
+  },
+  {
+   "title": "How global brands can balance scale and local relevance in 2027",
+   "link": "https://www.marketingdive.com/spons/how-global-brands-can-balance-scale-and-local-relevance-in-2027/875580/",
+   "date": "2026-12-07T10:00:00+00:00",
+   "summary": "Learn how smart brands are adopting a “glocal” approach that combines a global foundation with local flexibility.",
+   "image": "",
+   "source": "Marketing Dive",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-07T10:45:44.479310+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "How jewelry brands are looking to market diamonds as an everyday accessory",
+   "link": "https://www.marketingbrew.com/stories/diamond-brand-marketing-everyday-wearability-zales-ring-concierge?utm_source=&utm_medium=syndication&utm_campaign=feed",
+   "date": "2026-12-07T10:00:00+00:00",
+   "summary": "Brands like Ring Concierge and Zales recently ran campaigns with marathon runners as part of an effort to position the gemstones as more than a romance milestone.",
+   "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=87;0;87;0/https://storage.morningbrew.com/image/2026-12-03/image-7482a4534b41bbcb324998c577e1f7559b84e091-1540x1040-jpg/MKB-DiamondMarketing-BHB-120326.jpg",
+   "source": "Marketing Brew",
+   "category": "marketing",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-07T10:45:44.479310+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Your 2027 social mantra: Relevance beats reach",
+   "link": "https://www.socialmediatoday.com/spons/your-2027-social-mantra-relevance-beats-reach/875951/",
+   "date": "2026-12-07T10:00:00+00:00",
+   "summary": "The brands that connect culturally on social know their audience, understand what matters to them and use intelligence to create content that feels relevant.",
+   "image": "",
+   "source": "Social Media Today",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-07T10:45:44.479310+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "Satya Nadella, CEO de Microsoft: \"Las empresas que ganen no serán las que usen más IA\"",
+   "link": "https://www.xataka.com/robotica-e-ia/satya-nadella-ceo-microsoft-empresas-que-ganen-no-seran-que-usen-ia",
+   "date": "2026-12-07T09:30:27+00:00",
+   "summary": "Satya Nadella, consejero delegado de Microsoft, ha publicado uno de sus habituales ensayos en su perfil de X titulado \"Las dos fronteras de la inteligencia\". En él hace un interesante análisis sobre la importancia de separar la carrera por construir modelos más capaces de la…",
+   "image": "https://i.blogs.es/691539/satya-nadellla/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T10:45:44.479310+00:00",
+   "topics": []
+  },
+  {
+   "title": "Adding Stats & Quotes Barely Moved AI Citations, Study Finds via @sejournal, @MattGSouthern",
+   "link": "https://www.searchenginejournal.com/adding-stats-quotes-barely-moved-ai-citations-study-finds/600401/",
+   "date": "2026-12-07T09:30:03+00:00",
+   "summary": "Researchers tested common GEO rewrites in a lab version of AI search. Adding statistics or quotes did little for citations, while targeted fixes did more.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ai-citation-study-cover.jpg",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-07T10:45:44.479310+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "El 57% de los usuarios considera que las redes sociales están más polarizadas que hace un año",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/57-usuarios-considera-redes-sociales-estan-polarizadas-hace-ano",
+   "date": "2026-12-07T09:00:00+00:00",
+   "summary": "Good Rebels identifica 24 tendencias que marcarán la evolución de las plataformas digitales, desde la construcción de la identidad hasta el impacto de la IA.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2025/05/tensiones-geopoliticas-marketeros.jpg",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T10:45:44.479310+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
+  },
   {
    "title": "Un ciberataque paraliza la red mundial de fábricas de LG que suministran baterías a Tesla, GM y Hyundai",
    "link": "https://www.xataka.com/seguridad/ciberataque-paraliza-fabricas-mundiales-lg-que-proveen-baterias-a-tesla-gm-hyundai",
@@ -149,8 +322,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-07T09:07:43.356382+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-07T09:07:43.356382+00:00",
    "topics": [
     "seo"
    ]
@@ -165,8 +338,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-07T09:07:43.356382+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-07T09:07:43.356382+00:00",
    "topics": [
     "publicidad"
    ]
@@ -307,8 +480,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-07T09:07:43.356382+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-07T09:07:43.356382+00:00",
    "topics": []
   },
   {
@@ -321,8 +494,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-07T09:07:43.356382+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-07T09:07:43.356382+00:00",
    "topics": [
     "publicidad"
    ]
@@ -455,13 +628,12 @@
    "title": "One-year update on Meta’s compliance with Australia’s social media ban",
    "link": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/",
    "date": "2026-12-07T03:33:51+00:00",
-   "summary": "From December 2025 to 30 November 2026, we removed access to more than 1.5 million Facebook and Instagram accounts in Australia that we assessed as belonging to people under 16. Throughout 2026, we’ve strengthened AI detection, made reporting easier and improved measures to…",
-   "image": "https://about.fb.com/wp-content/uploads/2021/10/meta-social-16x9-1.jpg?w=1200",
+   "summary": "Ahead of the first anniversary of Australia’s social media ban on 10 December, we’re sharing our latest account removal figures and the improvements we’ve made this year. In our January 2026 update, we said that ongoing compliance would be “a multi-layered process that we will…",
+   "image": "https://about.fb.com/wp-content/uploads/2024/01/DM-Teen-Default_Parent-Controls-Bundle_Header.jpg?fit=1920%2C1080",
    "source": "Meta Newsroom",
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "og_tried": true,
    "first_seen": "2026-12-07T04:04:04.234534+00:00",
    "topics": [
     "redes"
@@ -557,7 +729,7 @@
    "title": "YouTube tests Watch With expansion",
    "link": "https://www.socialmediatoday.com/news/youtube-tests-watch-with-expansion/876517/",
    "date": "2026-12-06T21:27:35+00:00",
-   "summary": "The feature enables users to broadcast real-time reactions using their mobile device cameras.",
+   "summary": "The feature enables users to broadcast real-time reactions using the camera on their mobile devices.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -573,7 +745,7 @@
    "title": "LinkedIn teases new posting features",
    "link": "https://www.socialmediatoday.com/news/linkedin-teases-new-posting-features/876516/",
    "date": "2026-12-06T21:25:12+00:00",
-   "summary": "The platform is adding text formatting, post previews and expanded insights as it works to make itself more appealing to creators.",
+   "summary": "The latest tools include text formatting, post previews and expanded insights as it works to make itself more appealing to creators.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -586,10 +758,10 @@
    ]
   },
   {
-   "title": "TikTok shares top trends for 2026",
+   "title": "TikTok looks back on top trends of 2026",
    "link": "https://www.socialmediatoday.com/news/tiktok-shares-top-trends-for-2026/876514/",
    "date": "2026-12-06T21:18:37+00:00",
-   "summary": "The app highlighted videos of the Artemis II shuttle, performances by athlete Alysa Liu and musician Ariana Grande, and an Empire State Building tribute to Dolly Parton.",
+   "summary": "Highlights include videos of the Artemis II shuttle, performances by athlete Alysa Liu and pop-star Ariana Grande, and an Empire State Building tribute to Dolly Parton.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -605,7 +777,7 @@
    "title": "YouTube demonetizes AI-generated music",
    "link": "https://www.socialmediatoday.com/news/youtube-demonetizes-ai-generated-music/876513/",
    "date": "2026-12-06T21:15:42+00:00",
-   "summary": "The platform said it wants to connect fans with “high-quality music made by humans” and also added more likeness detection tools.",
+   "summary": "The platform says it wants to connect fans with “high-quality music made by humans,” and it has added more likeness detection tools to support its efforts.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -618,10 +790,10 @@
    ]
   },
   {
-   "title": "Threads tests auto-translations",
+   "title": "Threads tests automatic post translations",
    "link": "https://www.socialmediatoday.com/news/threads-tests-auto-translations/876512/",
    "date": "2026-12-06T21:13:25+00:00",
-   "summary": "The app will automatically update posts before they’re displayed, with initial trials focused on translating Chinese, Japanese and Korean to English for people in the U.S.",
+   "summary": "Initial trials will focus on translating posts in Chinese, Japanese and Korean to English for the platform’s U.S. audience.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -5788,7 +5960,7 @@
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Here are Google’s latest AI updates from November 2026",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -6820,7 +6992,7 @@
    "link": "https://www.marketingdive.com/news/ai-can-make-retail-media-smarter-but-it-cant-make-customers-care/875254/",
    "date": "2026-12-03T13:00:00+00:00",
    "summary": "Even the most sophisticated prediction model cannot make an uninspiring ad resonate, writes Sam's Club Connect’s Harvey Ma.",
-   "image": "https://imgproxy.divecdn.com/Hey_0JCEus_RARlBKQ6xXOha0O3PnYDW8BLo1oBIYpc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjI0MDE1MjAxLmpwZw==.webp",
+   "image": "https://imgproxy.divecdn.com/D56gvO8jIh5b6U36FLdHngu2NDdrX77Zc0nSq2km05o/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TYW1zX0NsdWJfU3RvcmVmcm9udC5qcGVn.webp",
    "source": "Marketing Dive",
    "category": "marketing",
    "lang": "en",
@@ -12796,175 +12968,6 @@
    "og_tried": true,
    "first_seen": "2026-12-01T17:18:06.237843+00:00",
    "topics": []
-  },
-  {
-   "title": "Character AI está en quiebra y se le ha ocurrido la genial idea de subastar las conversaciones privadas de más de 21 millones de usuarios",
-   "link": "https://www.xataka.com/empresas-y-economia/character-ai-esta-quiebra-se-le-ha-ocurrido-genial-idea-subastar-conversaciones-privadas-21-millones-usuarios",
-   "date": "2026-12-01T16:28:16+00:00",
-   "summary": "Character.ai, una plataforma que ofrece conversaciones con chatbots personalizados con IA, inició en octubre el proceso para entrar en bancarrota. Sin embargo, la compañía también está sacando su plataforma a subasta, lo que implica que las conversaciones privadas de más de 21…",
-   "image": "https://i.blogs.es/b0026a/character-microdramas-asset-16x9--no-titles--1/1024_2000.png",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": []
-  },
-  {
-   "title": "«Aguas Vivas»: el nuevo maridaje de OBA que explora el agua mineral mediante infusiones",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/aguas-vivas-nuevo-maridaje-oba-que-explora-agua-mineral-mediante-infusiones",
-   "date": "2026-12-01T16:26:58+00:00",
-   "summary": "La iniciativa, desarrollada junto a los chefs Javier Sanz y Juan Sahuquillo, propone un maridaje de bebidas fermentadas a partir del agua mineral Font Vella.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/La-omnicanalidad-gana-protagonismo-en-la-publicidad-exterior-de-la-mano-de-Global-y-Appcelerate-1.png",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": []
-  },
-  {
-   "title": "50 Líderes de la Comunicación: Luis Miguel Moreno, Director de Comunicación y Asuntos Corporativos de L’Oréal",
-   "link": "https://www.merca20.com/50-lideres-de-la-comunicacion-luis-miguel-moreno-director-de-comunicacion-y-asuntos-corporativos-de-loreal/?utm_source=rss&utm_medium=rss&utm_campaign=50-lideres-de-la-comunicacion-luis-miguel-moreno-director-de-comunicacion-y-asuntos-corporativos-de-loreal",
-   "date": "2026-12-01T16:25:53+00:00",
-   "summary": "Con 25 años de experiencia en la industria y formado en la Universidad Iberoamericana, asegura que lo que más disfruta de su rol es \"crear conexiones humanas significativas\" que le permiten \"diversificar mi perspectiva de pensamiento, aprender de diferentes realidades y entender…",
-   "image": "https://files.merca20.com/uploads/2026/12/luis-miguel-moreno-ipm8f1dd2a73aa84181b9c7d97873908450.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T19:17:39.854902+00:00",
-   "topics": []
-  },
-  {
-   "title": "50 Líderes de la Comunicación: Luis Herrerías, Director de Comunicación Corporativa y Reputación de HEINEKEN México",
-   "link": "https://www.merca20.com/50-lideres-de-la-comunicacion-luis-herrerias-director-de-comunicacion-corporativa-y-reputacion-de-heineken-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=50-lideres-de-la-comunicacion-luis-herrerias-director-de-comunicacion-corporativa-y-reputacion-de-heineken-mexico",
-   "date": "2026-12-01T16:20:55+00:00",
-   "summary": "Con 20 años de experiencia, recuerda con especial cariño la campaña Pequeño Productor de Walmart, que nació \"incluso antes\" de que ingresara a esa compañía en 2014, como propuesta de su proceso de selección. \"Fue un proyecto muy lindo porque buscaba conectar el trabajo del campo…",
-   "image": "https://files.merca20.com/uploads/2026/12/luis-herrerias-ipm277f3cbe007143c29426813db1e8ea41.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T19:17:39.854902+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Anders Bell, ingeniero de Volvo: “El problema del coche eléctrico no es la autonomía, es la ansiedad del perrito caliente”",
-   "link": "https://www.xataka.com/movilidad/anders-bell-ingeniero-volvo-problema-coche-electrico-no-autonomia-ansiedad-perrito-caliente",
-   "date": "2026-12-01T16:19:49+00:00",
-   "summary": "¿Cuántos kilómetros son suficientes para que, como conductor, dieras por bueno comprar un coche eléctrico? ¿400? ¿500? ¿700? ¿1.000? ¿Y cuántos haces sin parar en el viaje más largo que haces a lo largo de un año? ¿Cuánto tiempo paras en esas ocasiones? Volvo cree tener la…",
-   "image": "https://i.blogs.es/a5e110/perrito-caliente-ansiedad-por-la-autonomia/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": []
-  },
-  {
-   "title": "Si siempre has querido un retrete japonés, una empresa alemana tiene este de oferta que incluye boquilla y calefacción en el asiento",
-   "link": "https://www.xataka.com/seleccion/siempre-has-querido-retrete-japones-empresa-alemana-tiene-este-oferta-que-incluye-boquilla-calefaccion-asiento",
-   "date": "2026-12-01T16:16:20+00:00",
-   "summary": "Siempre he querido un retrete japonés. La mayor parte de conocidos, por no decir todos, me han hablado muy bien de ellos, y siempre me han dado muchísima curiosidad. Afortunadamente desde hace mucho tiempo podemos encontrarlos, adaptados, en España. Los precios varían bastante…",
-   "image": "https://i.blogs.es/ec1eaf/retrete-leeventus-j850r/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": []
-  },
-  {
-   "title": "50 Líderes de la Comunicación: Luciana Herrmann, Directora de Comunicación Corporativa de Nissan América Latina",
-   "link": "https://www.merca20.com/50-lideres-de-la-comunicacion-luciana-herrmann-directora-de-comunicacion-corporativa-de-nissan-america-latina/?utm_source=rss&utm_medium=rss&utm_campaign=50-lideres-de-la-comunicacion-luciana-herrmann-directora-de-comunicacion-corporativa-de-nissan-america-latina",
-   "date": "2026-12-01T16:15:57+00:00",
-   "summary": "Con 24 años de trayectoria y formación en la Universidade Presbiteriana Mackenzie, lo que más disfruta de su rol es “la posibilidad de conectar personas, culturas y perspectivas diferentes”. Trabajar con equipos multiculturales de distintos países le enseñó que “las mejores…",
-   "image": "https://files.merca20.com/uploads/2026/12/luciana-herrmann-ipmb71c52c78ed8429d9b50a8101364db29.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T19:17:39.854902+00:00",
-   "topics": []
-  },
-  {
-   "title": "Quoting Josh Dunsterville",
-   "link": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
-   "date": "2026-12-01T16:10:18+00:00",
-   "summary": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh Dunsterville, responding to Cursor is now Grok…",
-   "image": "",
-   "source": "Simon Willison",
-   "category": "ia",
-   "lang": "en",
-   "type": "newsletter",
-   "og_tried": true,
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "La inversión publicitaria crece un 0,4% en octubre, impulsada por Search y las redes sociales",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/inversion-publicitaria-infoadex-octubre-2026-search",
-   "date": "2026-12-01T16:08:48+00:00",
-   "summary": "El gasto de los anunciantes alcanza los 714,9 millones de euros durante este mes, según los datos de InfoAdex.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/inversion-publicitaria-octubre-2026-infoadex.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": [
-    "redes",
-    "seo",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
-   "link": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
-   "date": "2026-12-01T16:08:37+00:00",
-   "summary": "Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed.",
-   "image": "https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/master/pass/Losing-Our-Greats-Culture.jpg",
-   "source": "Wired IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": []
-  },
-  {
-   "title": "Nvidia ya tiene listo su servidor de IA para el espacio: viajará en un satélite de SpaceX el año que viene",
-   "link": "https://www.xataka.com/empresas-y-economia/nvidia-tiene-listo-su-servidor-ia-para-espacio-viajara-satelite-spacex-ano-que-viene",
-   "date": "2026-12-01T16:07:00+00:00",
-   "summary": "Nvidia ha diseñado una versión de su servidor de IA de próxima generación concebida para operar en órbita, y afirma que la primera unidad se lanzará el año que viene a bordo de un satélite de SpaceX. El sistema, llamado Kyber Galaxy, se ha anunciado este martes en la GTC de…",
-   "image": "https://i.blogs.es/6cb792/l1031167-retouch/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": []
-  },
-  {
-   "title": "50 Líderes de la Comunicación: Lourdes Sánchez, Head of Corporate Communications & Industry Relations de FCB Newlink",
-   "link": "https://www.merca20.com/50-lideres-de-la-comunicacion-lourdes-sanchez-head-of-corporate-communications-industry-relations-de-fcb-newlink/?utm_source=rss&utm_medium=rss&utm_campaign=50-lideres-de-la-comunicacion-lourdes-sanchez-head-of-corporate-communications-industry-relations-de-fcb-newlink",
-   "date": "2026-12-01T16:05:02+00:00",
-   "summary": "Con 37 años en la industria publicitaria, su trabajo fue derivando hacia la consultoría estratégica en comunicación, relaciones públicas, manejo de crisis y reputación. \"Mi formación periodística y mi paso por el área creativa me enseñaron a mirar la comunicación desde varios…",
-   "image": "https://files.merca20.com/uploads/2026/12/lourdes-sanchez-ipm824b4c0233074cec9bceed921156324a.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T19:17:39.854902+00:00",
-   "topics": [
-    "publicidad"
-   ]
   }
  ]
 }
