@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T04:04:04.234534+00:00",
+ "updated": "2026-12-07T05:45:54.629286+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -76,6 +76,11 @@
    "growth": 3.5
   },
   {
+   "term": "media",
+   "count": 5,
+   "growth": 2.6
+  },
+  {
    "term": "ai mode",
    "count": 5,
    "growth": 1.9
@@ -86,17 +91,123 @@
    "growth": 4.0
   },
   {
-   "term": "mesa",
-   "count": 3,
-   "growth": 4.0
-  },
-  {
-   "term": "antigua",
+   "term": "ulta",
    "count": 3,
    "growth": 4.0
   }
  ],
  "items": [
+  {
+   "title": "LLM UI Smells & How to Avoid Them",
+   "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+   "date": "2026-12-07T05:33:18+00:00",
+   "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that…",
+   "image": "",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-07T05:45:54.629286+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Aviso SEP, así quedan clases esta semana del 7 al 11 de diciembre 2026, conoce si habrá puente por el Día de la Virgen de Guadalupe",
+   "link": "https://www.merca20.com/aviso-sep-asi-quedan-clases-esta-semana-del-7-al-11-de-diciembre-2026-conoce-si-habra-puente-por-el-dia-de-la-virgen-de-guadalupe/?utm_source=rss&utm_medium=rss&utm_campaign=aviso-sep-asi-quedan-clases-esta-semana-del-7-al-11-de-diciembre-2026-conoce-si-habra-puente-por-el-dia-de-la-virgen-de-guadalupe",
+   "date": "2026-12-07T05:24:33+00:00",
+   "summary": "Consulta cómo quedan las clases del 7 al 11 de diciembre de 2026, si habrá puente guadalupano y cuándo comienzan las vacaciones de la SEP.",
+   "image": "https://files.merca20.com/uploads/2026/11/Aviso-SEP-asi-quedan-las-clases-de-diciembre-2026-alumnos-tendran-solo-14-dias-de-escuela-antes-de-las-vacaciones-de-invierno-.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T05:45:54.629286+00:00",
+   "topics": []
+  },
+  {
+   "title": "Media Buying Briefing: Social and search are set to rise in 2027 even as global ad spending cools",
+   "link": "https://digiday.com/media-buying/media-buying-briefing-social-and-search-are-set-to-rise-in-2027-even-as-global-ad-spending-cools/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-07T05:01:00+00:00",
+   "summary": "Multiple forecasts suggest global investment in media to grow 7-8.5% next year, as historically high ad spend cools off.",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2023/12/publisher-forecasts-digiday.png",
+   "source": "Digiday",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-07T05:45:54.629286+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo",
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Ulta Beauty signs on as the NFL’s first exclusive beauty retail partner",
+   "link": "https://digiday.com/marketing/ulta-beauty-signs-on-as-the-nfls-first-exclusive-beauty-retail-partner/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-07T05:01:00+00:00",
+   "summary": "Ulta Beauty joins a growing number of retailers and brands with professional sports partnerships.",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2025/02/purse-super-bowl-digiday.jpg",
+   "source": "Digiday",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-07T05:45:54.629286+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "TikTok’s impressions and creator-led sales tell different stories",
+   "link": "https://digiday.com/media/tiktoks-impressions-and-creator-led-sales-tell-different-stories/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-07T05:01:00+00:00",
+   "summary": "Creators and measurement companies are saying impressions are down, but creator sales are up. What odes this mean for the platform's future?",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2024/05/tiktok-stage-digiday.gif",
+   "source": "Digiday",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-07T05:45:54.629286+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes",
+    "publicidad"
+   ]
+  },
+  {
+   "title": "‘Performance CTV is bullshit’: Overheard at the Digiday Programmatic Marketing Summit",
+   "link": "https://digiday.com/media-buying/performance-ctv-is-bullshit-overheard-at-the-digiday-programmatic-marketing-summit/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-07T05:01:00+00:00",
+   "summary": "Return on ad spend has been great for platforms like Google and Facebook, but it’s become a problem for programmatic marketers.",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2024/08/tv-measure-digiday.gif",
+   "source": "Digiday",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-07T05:45:54.629286+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes",
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Velocity Media Group aims to consolidate small DOOH platforms and taps John Partilla as CEO",
+   "link": "https://digiday.com/media-buying/velocity-media-group-aims-to-consolidate-small-dooh-platforms-and-taps-john-partilla-as-ceo/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-07T05:01:00+00:00",
+   "summary": "The new company plans to consolidate and scale several DOOH firms into one sellable option to make it easier for agencies and brands.",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/02/in-housing-digiday.jpg",
+   "source": "Digiday",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-07T05:45:54.629286+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
   {
    "title": "One-year update on Meta’s compliance with Australia’s social media ban",
    "link": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/",
@@ -107,8 +218,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-07T04:04:04.234534+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-07T04:04:04.234534+00:00",
    "topics": [
     "redes"
    ]
@@ -203,14 +314,14 @@
    "title": "YouTube tests Watch With expansion",
    "link": "https://www.socialmediatoday.com/news/youtube-tests-watch-with-expansion/876517/",
    "date": "2026-12-06T21:27:35+00:00",
-   "summary": "The feature enables users to broadcast real-time reactions using their mobile device cameras.",
+   "summary": "The feature enables users to broadcast real-time reactions using the camera on their mobile devices.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-07T04:04:04.234534+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-07T04:04:04.234534+00:00",
    "topics": [
     "redes"
    ]
@@ -219,30 +330,30 @@
    "title": "LinkedIn teases new posting features",
    "link": "https://www.socialmediatoday.com/news/linkedin-teases-new-posting-features/876516/",
    "date": "2026-12-06T21:25:12+00:00",
-   "summary": "The platform is adding text formatting, post previews and expanded insights as it works to make itself more appealing to creators.",
+   "summary": "The latest tools include text formatting, post previews and expanded insights as it works to make itself more appealing to creators.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-07T04:04:04.234534+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-07T04:04:04.234534+00:00",
    "topics": [
     "redes"
    ]
   },
   {
-   "title": "TikTok shares top trends for 2026",
+   "title": "TikTok looks back on top trends of 2026",
    "link": "https://www.socialmediatoday.com/news/tiktok-shares-top-trends-for-2026/876514/",
    "date": "2026-12-06T21:18:37+00:00",
-   "summary": "The app highlighted videos of the Artemis II shuttle, performances by athlete Alysa Liu and musician Ariana Grande, and an Empire State Building tribute to Dolly Parton.",
+   "summary": "Highlights include videos of the Artemis II shuttle, performances by athlete Alysa Liu and pop-star Ariana Grande, and an Empire State Building tribute to Dolly Parton.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-07T04:04:04.234534+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-07T04:04:04.234534+00:00",
    "topics": [
     "redes"
    ]
@@ -251,30 +362,30 @@
    "title": "YouTube demonetizes AI-generated music",
    "link": "https://www.socialmediatoday.com/news/youtube-demonetizes-ai-generated-music/876513/",
    "date": "2026-12-06T21:15:42+00:00",
-   "summary": "The platform said it wants to connect fans with “high-quality music made by humans” and also added more likeness detection tools.",
+   "summary": "The platform says it wants to connect fans with “high-quality music made by humans,” and it has added more likeness detection tools to support its efforts.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-07T04:04:04.234534+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-07T04:04:04.234534+00:00",
    "topics": [
     "redes"
    ]
   },
   {
-   "title": "Threads tests auto-translations",
+   "title": "Threads tests automatic post translations",
    "link": "https://www.socialmediatoday.com/news/threads-tests-auto-translations/876512/",
    "date": "2026-12-06T21:13:25+00:00",
-   "summary": "The app will automatically update posts before they’re displayed, with initial trials focused on translating Chinese, Japanese and Korean to English for people in the U.S.",
+   "summary": "Initial trials will focus on translating posts in Chinese, Japanese and Korean to English for the platform’s U.S. audience.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-07T04:04:04.234534+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-07T04:04:04.234534+00:00",
    "topics": [
     "redes"
    ]
@@ -12848,107 +12959,6 @@
    "lang": "en",
    "type": "article",
    "og_tried": true,
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": []
-  },
-  {
-   "title": "50 Líderes de la Comunicación: Francisco Luis Rodríguez Director de Comunicación de Grupo Coppel",
-   "link": "https://www.merca20.com/50-lideres-de-la-comunicacion-francisco-luis-rodriguez-director-de-comunicacion-de-grupo-coppel/?utm_source=rss&utm_medium=rss&utm_campaign=50-lideres-de-la-comunicacion-francisco-luis-rodriguez-director-de-comunicacion-de-grupo-coppel",
-   "date": "2026-12-01T15:05:02+00:00",
-   "summary": "Con 22 años en la industria, formado entre la Universidad del Valle de México y la Universidad de Buenos Aires, define lo que más disfruta de su trabajo en una frase tuve grandes mentores, amigos y clientes, y donde desarrollé habilidades que aún aplico”.",
-   "image": "https://files.merca20.com/uploads/2026/12/Francisco-Luis-Rodriguez-1.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": []
-  },
-  {
-   "title": "Chris Jansing to Depart MS NOW After Nearly 30 Years",
-   "link": "https://www.adweek.com/tvnewser/chris-jansing-to-depart-ms-now-after-nearly-30-years/",
-   "date": "2026-12-01T15:04:36+00:00",
-   "summary": "MS NOW’s President announced the news to staffers on Tuesday morning.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/1_MSNOW_Chris_Jansing_05112026_-103_RET2-e1796153942982.jpg?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T21:29:56.383926+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Be Careful What You Prompt For: The Risks Of AI-Driven SEO via @sejournal, @cshel",
-   "link": "https://www.searchenginejournal.com/be-careful-what-you-prompt-for-the-risks-of-ai-driven-seo/597885/",
-   "date": "2026-12-01T15:00:58+00:00",
-   "summary": "AI agents can optimize your website, but without clear business objectives, they may perfectly \"optimize\" while delivering results that do nothing for your business.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/ai-letters-featured-595011-1600x840-1.webp",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "New Ways to Find, Start, and Join Communities on Threads",
-   "link": "https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/",
-   "date": "2026-12-01T15:00:37+00:00",
-   "summary": "We’re launching new ways to find, start, and join communities on Threads, making it easier to find your people.",
-   "image": "https://about.fb.com/wp-content/uploads/2026/12/Threads-is-Built-For-Communities_Header.jpg?fit=1920%2C1080",
-   "source": "Meta Newsroom",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Quedan pocas unidades en Lidl de esta tele Philips QLED de 55 pulgadas que viene con Dolby Atmos",
-   "link": "https://www.xataka.com/seleccion/quedan-pocas-unidades-lidl-esta-tele-philips-qled-55-pulgadas-que-viene-dolby-atmos",
-   "date": "2026-12-01T15:00:24+00:00",
-   "summary": "Hay productos que, por tamaño u otras características, Lidl no lleva a sus establecimientos físicos, pero sí a su tienda online. Pasa con los televisores como el Philips 55PQS7801, que lleva estando disponible en la tienda online desde hace unas pocas semanas. Lo bueno es que…",
-   "image": "https://i.blogs.es/509fa4/lidl-y-tv-philips/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T15:03:22.367817+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "50 Líderes de la Comunicación: Fernanda Martínez Directora de Comunicación y Relaciones Públicas de OCESA",
-   "link": "https://www.merca20.com/50-lideres-de-la-comunicacion-fernanda-martinez-directora-de-comunicacion-y-relaciones-publicas-de-ocesa/?utm_source=rss&utm_medium=rss&utm_campaign=50-lideres-de-la-comunicacion-fernanda-martinez-directora-de-comunicacion-y-relaciones-publicas-de-ocesa",
-   "date": "2026-12-01T15:00:10+00:00",
-   "summary": "Con más de diez años de experiencia en la industria, formada en la Escuela de Periodismo Carlos Septién García",
-   "image": "https://files.merca20.com/uploads/2026/12/Fernanda-Martinez.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": []
-  },
-  {
-   "title": "Building the next cognitive network",
-   "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-   "date": "2026-12-01T15:00:00+00:00",
-   "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more…",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg?w=840",
-   "source": "MIT Technology Review",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
    "first_seen": "2026-12-01T17:18:06.237843+00:00",
    "topics": []
   }
