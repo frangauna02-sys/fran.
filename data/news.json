@@ -1,10 +1,8 @@
 {
- "updated": "2026-12-07T07:30:16.900911+00:00",
- "sources_ok": 31,
+ "updated": "2026-12-07T09:07:43.356382+00:00",
+ "sources_ok": 32,
  "sources_total": 32,
- "sources_failed": [
-  "Marketing4eCommerce"
- ],
+ "sources_failed": [],
  "count": 900,
  "trends": [
   {
@@ -15,7 +13,12 @@
   {
    "term": "navidad",
    "count": 16,
-   "growth": 1.6
+   "growth": 1.5
+  },
+  {
+   "term": "videojuegos",
+   "count": 6,
+   "growth": 3.8
   },
   {
    "term": "openai",
@@ -23,19 +26,29 @@
    "growth": 1.6
   },
   {
-   "term": "corte inglés",
-   "count": 4,
-   "growth": 5.0
-  },
-  {
    "term": "cuáles",
    "count": 5,
    "growth": 6.0
   },
   {
-   "term": "regalos",
+   "term": "media",
    "count": 6,
    "growth": 3.1
+  },
+  {
+   "term": "niños",
+   "count": 5,
+   "growth": 3.2
+  },
+  {
+   "term": "invierno",
+   "count": 5,
+   "growth": 3.2
+  },
+  {
+   "term": "dinero",
+   "count": 5,
+   "growth": 3.2
   },
   {
    "term": "cambio",
@@ -53,24 +66,14 @@
    "growth": 5.0
   },
   {
-   "term": "qatar airways",
-   "count": 3,
-   "growth": 4.0
-  },
-  {
    "term": "burger king",
    "count": 3,
    "growth": 4.0
   },
   {
-   "term": "video",
-   "count": 4,
-   "growth": 3.5
-  },
-  {
-   "term": "trabajo",
-   "count": 4,
-   "growth": 3.5
+   "term": "regalos",
+   "count": 6,
+   "growth": 2.6
   },
   {
    "term": "saber",
@@ -78,9 +81,9 @@
    "growth": 3.5
   },
   {
-   "term": "media",
-   "count": 5,
-   "growth": 2.6
+   "term": "google",
+   "count": 16,
+   "growth": 0.9
   },
   {
    "term": "ai mode",
@@ -88,17 +91,129 @@
    "growth": 1.9
   },
   {
-   "term": "vivienda",
-   "count": 3,
-   "growth": 4.0
-  },
-  {
-   "term": "ulta",
+   "term": "wpp",
    "count": 3,
    "growth": 4.0
   }
  ],
  "items": [
+  {
+   "title": "Un ciberataque paraliza la red mundial de fábricas de LG que suministran baterías a Tesla, GM y Hyundai",
+   "link": "https://www.xataka.com/seguridad/ciberataque-paraliza-fabricas-mundiales-lg-que-proveen-baterias-a-tesla-gm-hyundai",
+   "date": "2026-12-07T08:51:00+00:00",
+   "summary": "Cuando pensamos en una fábrica de coches, es fácil que nos vengan a la cabeza enormes instalaciones en las que cientos de robots trabajan de manera coordinada. Pero detrás de cada vehículo hay también una red de proveedores repartidos por distintos países y una infraestructura…",
+   "image": "https://i.blogs.es/73d06d/lges_lg-energy-solution-holland-in-michigan-in-usa-production-line_jpg_653kb/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T09:07:43.356382+00:00",
+   "topics": []
+  },
+  {
+   "title": "Las gangas del día hoy (lunes 7 de diciembre) con ofertas top en móviles, teles, videojuegos y más",
+   "link": "https://www.xataka.com/seleccion/gangas-dia-hoy-lunes-7-diciembre-ofertas-top-moviles-teles-videojuegos",
+   "date": "2026-12-07T08:30:21+00:00",
+   "summary": "Estas son las gangas más potentes que hemos encontrado hoy, 7 de diciembre: Tomb Raider 1-3 Remastered (PS5) 34,99 € -49% 17,96 € Amazon whatsapp facebook twitter Trilogía remasterizada de los tres videojuegos de la saga Tomb Raider para PS5 Redmi Note 17 Pro 5G (12 GB, 256 GB)…",
+   "image": "https://i.blogs.es/3024d5/raton-movil-y-televisor/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T09:07:43.356382+00:00",
+   "topics": [
+    "redes",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Comprar regalos solo para los niños y reutilizar obsequios: las estrategias de las familias para ahorrar dinero en Navidad 2026",
+   "link": "https://www.merca20.com/comprar-regalos-solo-para-los-ninos-y-reutilizar-obsequios-las-estrategias-de-las-familias-para-ahorrar-dinero-en-navidad-2026/?utm_source=rss&utm_medium=rss&utm_campaign=comprar-regalos-solo-para-los-ninos-y-reutilizar-obsequios-las-estrategias-de-las-familias-para-ahorrar-dinero-en-navidad-2026",
+   "date": "2026-12-07T08:00:13+00:00",
+   "summary": "Algunas familias comprarán regalos de Navidad únicamente para los niños en 2026. Statista revela las estrategias de los consumidores para ahorrar.",
+   "image": "https://files.merca20.com/uploads/2026/10/regalos-navidad-gemini-1.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T09:07:43.356382+00:00",
+   "topics": []
+  },
+  {
+   "title": "Google Trends Is Retiring Classic Explore. Here’s What Replaces It via @sejournal, @MattGSouthern",
+   "link": "https://www.searchenginejournal.com/google-trends-retiring-classic-explore/600392/",
+   "date": "2026-12-07T08:00:00+00:00",
+   "summary": "Google says it's gradually sunsetting classic Explore in Google Trends. The new page adds associated topics alongside quick comparisons and interactive maps.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-trends-classic-explore.jpg",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-07T09:07:43.356382+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "Mediaset le planta cara al invierno con su nuevo spot navideño: «La Navidad siempre gana»",
+   "link": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/mediaset-planta-cara-invierno-nuevo-spot-navideno-navidad-siempre-gana",
+   "date": "2026-12-07T07:52:49+00:00",
+   "summary": "La campaña convierte los inconvenientes de la estación más fría del año en una celebración llena de ilusión e imaginación.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Mediaset-spot-navidad-2026_.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T09:07:43.356382+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Gráfica del día: ¿Qué tipos de juguetes prefieren los niños mexicanos?",
+   "link": "https://www.merca20.com/grafica-del-dia-que-tipos-de-juguetes-prefieren-los-ninos-mexicanos/?utm_source=rss&utm_medium=rss&utm_campaign=grafica-del-dia-que-tipos-de-juguetes-prefieren-los-ninos-mexicanos",
+   "date": "2026-12-07T07:50:34+00:00",
+   "summary": "El estudio de U18 Radar identifica lo que más quieren los menores de cara a la Navidad",
+   "image": "https://files.merca20.com/uploads/2026/12/grafica-del-dia-ipmf7a634c112ef4ab186bfcbcbf05ddfc2.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T09:07:43.356382+00:00",
+   "topics": []
+  },
+  {
+   "title": "La carrera secreta de la NSA para frenar a la IA: \"No hay forma de mantener un monopolio sobre las matemáticas\"",
+   "link": "https://www.xataka.com/seguridad/carrera-secreta-nsa-para-frenar-a-ia-no-hay-forma-mantener-monopolio-matematicas",
+   "date": "2026-12-07T07:43:07+00:00",
+   "summary": "Habemus nuevo capítulo en el culebrón que amenaza la seguridad de internet mediante el cifrado criptográfico que hay detrás, esto es, las matemáticas que protegen operaciones como entrar en una cuenta, pagar algo que compras online o mandar un mensaje. Al parecer, la NSA quiere…",
+   "image": "https://i.blogs.es/7f76f9/lupa-iluminando-un-candado-digital/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T09:07:43.356382+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "De Coca-Cola a Nike, así ganan terreno las marcas en la publicidad dentro de los videojuegos",
+   "link": "https://www.merca20.com/de-coca-cola-a-nike-asi-ganan-terreno-las-marcas-en-la-publicidad-dentro-de-los-videojuegos/?utm_source=rss&utm_medium=rss&utm_campaign=de-coca-cola-a-nike-asi-ganan-terreno-las-marcas-en-la-publicidad-dentro-de-los-videojuegos",
+   "date": "2026-12-07T07:40:48+00:00",
+   "summary": "Las estrategias de las compañías van más allá de colocar anuncios tradicionales, ya que algunas integran publicidad en los escenarios virtuales",
+   "image": "https://files.merca20.com/uploads/2026/09/gen-z-podscast-gaming.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T09:07:43.356382+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
   {
    "title": "Criptografía post-cuántica: qué deben migrar ya bancos, retailers y marcas en México antes de que el cifrado actual quede expuesto",
    "link": "https://www.merca20.com/criptografia-post-cuantica-que-deben-migrar-ya-bancos-retailers-y-marcas-en-mexico-antes-de-que-el-cifrado-actual-quede-expuesto/?utm_source=rss&utm_medium=rss&utm_campaign=criptografia-post-cuantica-que-deben-migrar-ya-bancos-retailers-y-marcas-en-mexico-antes-de-que-el-cifrado-actual-quede-expuesto",
@@ -163,8 +278,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-07T07:30:16.900911+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-07T07:30:16.900911+00:00",
    "topics": [
     "seo"
    ]
@@ -181,6 +296,36 @@
    "type": "article",
    "first_seen": "2026-12-07T07:30:16.900911+00:00",
    "topics": []
+  },
+  {
+   "title": "La IA rara vez asoma la pata en las webs de las marcas para aprovisionarse de respuestas",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/ia-rara-vez-asoma-pata-webs-marcas-aprovisionarse-respuestas",
+   "date": "2026-12-07T06:30:00+00:00",
+   "summary": "Las páginas web de las propias marcas reciben tan sólo el 4,8% de las citas por parte de la IA, según un reciente informe de Mencoro.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/ia-webs-marcas.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T09:07:43.356382+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "La publicidad mundial crecerá un 8,5% en 2027, según WPP Media",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/wpp-media-crecimiento-publicidad-mundial-2027",
+   "date": "2026-12-07T06:30:00+00:00",
+   "summary": "El extenso dossier \"This Year Next Year\" recoge una radiografía del estado del sector a cierre de 2026 y pronostica las tendencias del año próximo.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/publicidad-creatividad-wpp-media-previsiones-2027.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-07T09:07:43.356382+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
   },
   {
    "title": "Novedad en Lidl: ya disponible (por 11,99 euros) este calefactor cerámico compacto de bajo consumo que no dispara la factura de la luz",
@@ -5643,7 +5788,7 @@
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Here are Google’s latest AI updates from November 2026",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -6675,7 +6820,7 @@
    "link": "https://www.marketingdive.com/news/ai-can-make-retail-media-smarter-but-it-cant-make-customers-care/875254/",
    "date": "2026-12-03T13:00:00+00:00",
    "summary": "Even the most sophisticated prediction model cannot make an uninspiring ad resonate, writes Sam's Club Connect’s Harvey Ma.",
-   "image": "https://imgproxy.divecdn.com/D56gvO8jIh5b6U36FLdHngu2NDdrX77Zc0nSq2km05o/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TYW1zX0NsdWJfU3RvcmVmcm9udC5qcGVn.webp",
+   "image": "https://imgproxy.divecdn.com/Hey_0JCEus_RARlBKQ6xXOha0O3PnYDW8BLo1oBIYpc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjI0MDE1MjAxLmpwZw==.webp",
    "source": "Marketing Dive",
    "category": "marketing",
    "lang": "en",
@@ -12820,152 +12965,6 @@
    "topics": [
     "publicidad"
    ]
-  },
-  {
-   "title": "Google expands its tools for publishers as search traffic dries up",
-   "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-   "date": "2026-12-01T16:01:24+00:00",
-   "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2206888090.jpg?resize=1200,800",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "50 Líderes de la Comunicación: Loreley Maldonado, Fundadora y CEO de Eje Comunicación",
-   "link": "https://www.merca20.com/50-lideres-de-la-comunicacion-loreley-maldonado-fundadora-y-ceo-de-eje-comunicacion/?utm_source=rss&utm_medium=rss&utm_campaign=50-lideres-de-la-comunicacion-loreley-maldonado-fundadora-y-ceo-de-eje-comunicacion",
-   "date": "2026-12-01T16:00:49+00:00",
-   "summary": "Con 29 años de trayectoria en la industria, Loreley Maldonado Razo pasó por Grupo Posadas, Mexicana, Aeroméxico, Grupo Lala y el Consejo de Promoción Turística antes de fundar, en 2018, su propia consultora. De esos primeros años, dice, \"me dejaron muchos aprendizajes\". Lo que…",
-   "image": "https://files.merca20.com/uploads/2026/12/loreley-maldonado-ipm13464bda4bf24332b470d8cd6c22c251.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T19:17:39.854902+00:00",
-   "topics": []
-  },
-  {
-   "title": "Pablo Acedo (33 años): \"Decidí dejar Sevilla y apostar por la vida en el pueblo. En Vejer he cumplido mi sueño\"",
-   "link": "https://www.xataka.com/magnet/pablo-acedo-33-anos-decidi-dejar-sevilla-apostar-vida-pueblo-vejer-he-cumplido-mi-sueno",
-   "date": "2026-12-01T16:00:25+00:00",
-   "summary": "Pablo Acedo tiene 33 años y nació en La Muela, una pedanía de Vejer de la Frontera. Se crio entre La Muela y Vejer, rodeado de vacas y caballos en el cebadero donde trabajaba su padre. En 2015 se fue a Sevilla a trabajar de camarero. Cuando nació su hijo mayor, buscó algo más…",
-   "image": "https://i.blogs.es/9be30c/original-/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": []
-  },
-  {
-   "title": "La inversión publicitaria en España roza el estancamiento en octubre (+0,4%) pese al impulso de las redes sociales y Search",
-   "link": "https://marketing4ecommerce.net/inversion-publicitaria-espana-octubre-2026/",
-   "date": "2026-12-01T15:53:14+00:00",
-   "summary": "En el acumulado de enero a octubre de 2026, la inversión publicitaria aumentó un 3,5% interanual, hasta alcanzar los 5.121,8M€.[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/inversion-publicitaria-octubre-2026-1024x614.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": [
-    "redes",
-    "seo",
-    "publicidad",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Fuera manos frías en invierno: así son los calentadores con regulador de temperatura que están de oferta",
-   "link": "https://www.xataka.com/seleccion/fuera-manos-frias-invierno-asi-calentadores-regulador-temperatura-que-estan-oferta",
-   "date": "2026-12-01T15:46:21+00:00",
-   "summary": "Ahora que ya ha pasado el Black Friday y que nos encontramos ante la recta final del año, viene bien tener a mano algunos dispositivos que nos permitan evitar el frío, sobre todo cuando salimos de casa. Un buen ejemplo lo tenemos en los calentadores de manos como los de la marca…",
-   "image": "https://i.blogs.es/02d5d2/calentador-de-manos-arbibino/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Cada vez hay menos diagnósticos de VIH, pero cada vez tardamos más en encontrarlos",
-   "link": "https://www.xataka.com/medicina-y-salud/nuevos-diagnosticos-vih-han-descendido-deteccion-tardia-aumenta",
-   "date": "2026-12-01T15:42:00+00:00",
-   "summary": "Hoy conmemoramos el Día Mundial del Sida como una forma de recordarnos la presencia de una enfermedad que en apenas cuatro décadas la ciencia ha logrado transformar de una sentencia de muerte en una condición crónica con una esperanza de vida equiparable a la de la población…",
-   "image": "https://i.blogs.es/4224d6/sida/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": []
-  },
-  {
-   "title": "50 Líderes de la Comunicación: Karla O’Farrill PR Manager de OPPO México",
-   "link": "https://www.merca20.com/50-lideres-de-la-comunicacion-karla-ofarrill-pr-manager-de-oppo-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=50-lideres-de-la-comunicacion-karla-ofarrill-pr-manager-de-oppo-mexico",
-   "date": "2026-12-01T15:35:13+00:00",
-   "summary": "Con 11 años de experiencia en la industria, señala que lo que más disfruta es \"convertir la estrategia global de la marca en historias, campañas y experiencias que conecten con el mercado mexicano\" y ser vocera frente a los medios y distintas audiencias.",
-   "image": "https://files.merca20.com/uploads/2026/12/Karla-Ofarrill.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Google Search Console añade por fin los clics procedentes de sus funciones de IA",
-   "link": "https://marketing4ecommerce.net/google-search-console-anade-por-fin-los-clics-procedentes-de-sus-funciones-de-ia/",
-   "date": "2026-12-01T15:34:13+00:00",
-   "summary": "Google Search Console incorpora clics, CTR y nuevas métricas para analizar la visibilidad y el tráfico procedentes de búsquedas con IA.[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/clics-search-console-3-1-1024x614.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": [
-    "seo",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "50 Líderes de la Comunicación: José Manuel Azpiroz Director Ejecutivo de Comunicación de Grupo Elektra",
-   "link": "https://www.merca20.com/50-lideres-de-la-comunicacion-jose-manuel-azpiroz-director-ejecutivo-de-comunicacion-de-grupo-elektra/?utm_source=rss&utm_medium=rss&utm_campaign=50-lideres-de-la-comunicacion-jose-manuel-azpiroz-director-ejecutivo-de-comunicacion-de-grupo-elektra",
-   "date": "2026-12-01T15:30:17+00:00",
-   "summary": "Con siete años en la industria pero un camino que incluye el servicio público, la academia, los medios y la sociedad civil, asegura que lo que más disfruta de su función es que \"en las empresas de Grupo Salinas",
-   "image": "https://files.merca20.com/uploads/2026/12/Jose-Manuel-Azpiroz.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": []
-  },
-  {
-   "title": "Reconocimiento para Urbaser en los Premios Empresa Banco Sabadell",
-   "link": "https://www.marketingdirecto.com/marketing-general/eventos-y-formacion/reconocimiento-urbaser-premios-empresa-banco-sabadell",
-   "date": "2026-12-01T15:28:07+00:00",
-   "summary": "La compañía líder global en soluciones medioambientales fue distinguida como Empresa del Año Más Sostenible durante una gala de premios celebrada en la Real Fábrica de Tapices de Madrid",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/URBASER-EMPRESA-DEL-ANO-2-1.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-01T17:18:06.237843+00:00",
-   "topics": []
   }
  ]
 }
