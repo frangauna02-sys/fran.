@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:51:44.324359+00:00",
+ "updated": "2026-12-08T21:53:43.805648+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,13 +7,13 @@
  "trends": [
   {
    "term": "google",
-   "count": 35,
-   "growth": 2.2
+   "count": 36,
+   "growth": 2.3
   },
   {
    "term": "search",
-   "count": 19,
-   "growth": 4.5
+   "count": 20,
+   "growth": 4.7
   },
   {
    "term": "media",
@@ -21,14 +21,14 @@
    "growth": 5.7
   },
   {
+   "term": "ads",
+   "count": 14,
+   "growth": 3.4
+  },
+  {
    "term": "nano banana",
    "count": 8,
    "growth": 9.0
-  },
-  {
-   "term": "ads",
-   "count": 12,
-   "growth": 2.9
   },
   {
    "term": "video",
@@ -36,19 +36,24 @@
    "growth": 3.9
   },
   {
+   "term": "marcas",
+   "count": 11,
+   "growth": 2.7
+  },
+  {
    "term": "real",
    "count": 7,
    "growth": 5.6
   },
   {
-   "term": "marcas",
-   "count": 11,
-   "growth": 2.5
-  },
-  {
    "term": "menos",
    "count": 8,
    "growth": 3.3
+  },
+  {
+   "term": "navidad",
+   "count": 17,
+   "growth": 1.4
   },
   {
    "term": "image",
@@ -61,9 +66,14 @@
    "growth": 3.1
   },
   {
-   "term": "navidad",
-   "count": 16,
-   "growth": 1.4
+   "term": "meta",
+   "count": 8,
+   "growth": 2.9
+  },
+  {
+   "term": "mercado",
+   "count": 7,
+   "growth": 2.9
   },
   {
    "term": "china",
@@ -84,19 +94,79 @@
    "term": "pasa",
    "count": 5,
    "growth": 6.0
-  },
-  {
-   "term": "model",
-   "count": 5,
-   "growth": 6.0
-  },
-  {
-   "term": "build",
-   "count": 5,
-   "growth": 4.2
   }
  ],
  "items": [
+  {
+   "title": "Barbie Launches Adidas-Clad Lionel Messi Ken Doll, While Cristiano Ronaldo Has LEGO Sets With Up to 854 Pieces",
+   "link": "https://www.merca20.com/barbie-launches-adidas-clad-lionel-messi-ken-doll-while-cristiano-ronaldo-has-lego-sets-with-up-to-854-pieces/?utm_source=rss&utm_medium=rss&utm_campaign=barbie-launches-adidas-clad-lionel-messi-ken-doll-while-cristiano-ronaldo-has-lego-sets-with-up-to-854-pieces",
+   "date": "2026-12-08T21:50:10+00:00",
+   "summary": "Barbie launches an Adidas-clad Lionel Messi Ken doll for 1,750 Mexican pesos, while Cristiano Ronaldo has two LEGO sets featuring 490 and 854 pieces.",
+   "image": "https://files.merca20.com/uploads/2026/12/mientras-barbie-lanza-un-ken-de-messi-vestido-de-adidas-cristiano-ronaldo-tiene-ipmbdb41ef2911c4a2491b8cc5cb83accad.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T21:53:43.805648+00:00",
+   "topics": []
+  },
+  {
+   "title": "Commerce everywhere: TikTok Shop, Mercado Ads y Uber Advertising, cuando cualquier pantalla y cualquier trayecto venden",
+   "link": "https://www.merca20.com/commerce-everywhere-tiktok-shop-mercado-ads-y-uber-advertising-cuando-cualquier-pantalla-y-cualquier-trayecto-venden/?utm_source=rss&utm_medium=rss&utm_campaign=commerce-everywhere-tiktok-shop-mercado-ads-y-uber-advertising-cuando-cualquier-pantalla-y-cualquier-trayecto-venden",
+   "date": "2026-12-08T21:44:42+00:00",
+   "summary": "El commerce everywhere abre un nuevo escenario para la inversión publicitaria, pero también eleva las exigencias de medición y estrategia.",
+   "image": "https://files.merca20.com/uploads/2015/09/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T21:53:43.805648+00:00",
+   "topics": [
+    "redes",
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Meta lanza en España Muse, su agente de IA gratuito capaz de realizar compras, gestionar correos y reservar viajes",
+   "link": "https://www.xataka.com/robotica-e-ia/meta-lanza-espana-muse-su-agente-ia-gratuito-capaz-realizar-compras-gestionar-correos-reservar-viajes",
+   "date": "2026-12-08T21:40:01+00:00",
+   "summary": "Si seguimos de cerca las novedades en inteligencia artificial desde Europa, probablemente estemos familiarizados con una situación: descubrir un producto interesante y tener que esperar semanas o incluso meses para poder utilizarlo. Lo hemos visto con Apple y también con OpenAI,…",
+   "image": "https://i.blogs.es/c719a6/muse/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T21:53:43.805648+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+   "date": "2026-12-08T21:31:00+00:00",
+   "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "source": "The Verge IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T21:53:43.805648+00:00",
+   "topics": []
+  },
+  {
+   "title": "Ferrero de México emite comunicado oficial tras polémica por exhibidor de chocolates en Farmacias Guadalajara",
+   "link": "https://www.merca20.com/ferrero-de-mexico-emite-comunicado-oficial-tras-polemica-por-exhibidor-de-chocolates-en-farmacias-guadalajara/?utm_source=rss&utm_medium=rss&utm_campaign=ferrero-de-mexico-emite-comunicado-oficial-tras-polemica-por-exhibidor-de-chocolates-en-farmacias-guadalajara",
+   "date": "2026-12-08T20:51:48+00:00",
+   "summary": "Ferrero de México emite un comunicado oficial en el que aclara su postura sobre el caso de una trabajadora de Farmacias Guadalajara.",
+   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipm0c5b44c8cab44efdb4a3275f34bc6345.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T21:53:43.805648+00:00",
+   "topics": []
+  },
   {
    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
    "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
@@ -107,9 +177,26 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T20:51:44.324359+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T20:51:44.324359+00:00",
    "topics": []
+  },
+  {
+   "title": "Nick Fox: Google Is Reinventing Its Search Ads Experience",
+   "link": "https://www.seroundtable.com/google-reinventing-search-ads-42720.html",
+   "date": "2026-12-08T20:15:00+00:00",
+   "summary": "Google is \"reinventing the advertising experience\" within Google Search as it reinvests in the search experience, said Nick Fox, Senior Vice President of Knowledge & Information at Google. Fox said this in an interview with Andrew Nusca, Editorial Director, Brainstorm at Fortune…",
+   "image": "https://images.seroundtable.com/google-ads-logo-exploding-1PPlpwWc.jpg",
+   "source": "Search Engine Roundtable",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T21:53:43.805648+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo",
+    "publicidad"
+   ]
   },
   {
    "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
@@ -121,8 +208,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T20:51:44.324359+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T20:51:44.324359+00:00",
    "topics": []
   },
   {
@@ -135,8 +222,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T20:51:44.324359+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T20:51:44.324359+00:00",
    "topics": [
     "seo"
    ]
@@ -192,8 +279,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T20:51:44.324359+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T20:51:44.324359+00:00",
    "topics": []
   },
   {
@@ -278,6 +365,19 @@
    "topics": []
   },
   {
+   "title": "Feliz Navidad. Rematan caja para moto impermeable, 2 cascos, resistente: se instala fácil y con capacidad de 65 litros",
+   "link": "https://www.merca20.com/feliz-navidad-rematan-caja-para-moto-impermeable-2-cascos-resistente-se-instala-facil-y-con-capacidad-de-65-litros/?utm_source=rss&utm_medium=rss&utm_campaign=feliz-navidad-rematan-caja-para-moto-impermeable-2-cascos-resistente-se-instala-facil-y-con-capacidad-de-65-litros",
+   "date": "2026-12-08T19:11:05+00:00",
+   "summary": "Para quienes utilizan la motocicleta como medio de transporte diario o para realizar viajes largos, contar con suficiente espacio de almacenamiento puede ser complicado",
+   "image": "https://files.merca20.com/uploads/2026/09/CAJA-MOTO.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T21:53:43.805648+00:00",
+   "topics": []
+  },
+  {
    "title": "Mientras Barbie lanza un Ken de Messi vestido de Adidas, Cristiano Ronaldo tiene su propio LEGO de hasta 854 piezas",
    "link": "https://www.merca20.com/mientras-barbie-lanza-un-ken-de-messi-vestido-de-adidas-cristiano-ronaldo-tiene-su-propio-lego-de-hasta-854-piezas/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-barbie-lanza-un-ken-de-messi-vestido-de-adidas-cristiano-ronaldo-tiene-su-propio-lego-de-hasta-854-piezas",
    "date": "2026-12-08T19:06:33+00:00",
@@ -343,6 +443,22 @@
    "topics": []
   },
   {
+   "title": "Instagram for TV llega a México y abre una nueva ventana para el consumo de video de las marcas",
+   "link": "https://www.merca20.com/instagram-for-tv-llega-a-mexico-y-abre-una-nueva-ventana-para-el-consumo-de-video-de-las-marcas/?utm_source=rss&utm_medium=rss&utm_campaign=instagram-for-tv-llega-a-mexico-y-abre-una-nueva-ventana-para-el-consumo-de-video-de-las-marcas",
+   "date": "2026-12-08T18:16:46+00:00",
+   "summary": "La nueva experiencia contempla su llegada a México, Argentina y Brasil, además de la incorporación de funciones compatibles con televisores Samsung, Amazon Fire TV y Google TV.",
+   "image": "https://files.merca20.com/uploads/2026/12/instagram-for-tv-llega-a-mexico-ipm9a26646ba85149e19ab1796ffc4081f6.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T18:18:31.618248+00:00",
+   "topics": [
+    "redes",
+    "ecommerce"
+   ]
+  },
+  {
    "title": "Lidl trae el 11 de diciembre la solución para iluminar caminos y jardines sin enchufes ni obras por menos de 10 euros",
    "link": "https://www.xataka.com/seleccion/lidl-trae-11-diciembre-solucion-para-iluminar-caminos-jardines-enchufes-obras-10-euros",
    "date": "2026-12-08T18:16:17+00:00",
@@ -398,6 +514,19 @@
    "topics": [
     "redes"
    ]
+  },
+  {
+   "title": "Quote of the day by Viktor Frankl: “When we are no longer able to change a situation, we are faced with the challenge of changing ourselves”",
+   "link": "https://www.merca20.com/quote-of-the-day-by-viktor-frankl-when-we-are-no-longer-able-to-change-a-situation-we-are-faced-with-the-challenge-of-changing-ourselves/?utm_source=rss&utm_medium=rss&utm_campaign=quote-of-the-day-by-viktor-frankl-when-we-are-no-longer-able-to-change-a-situation-we-are-faced-with-the-challenge-of-changing-ourselves",
+   "date": "2026-12-08T18:00:54+00:00",
+   "summary": "Viktor Emil Frankl was an Austrian psychiatrist and neurologist, born in Vienna on March 26, 1905. He is recognized as the founder of logotherapy",
+   "image": "https://files.merca20.com/uploads/2026/08/viktor-frankl.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T21:53:43.805648+00:00",
+   "topics": []
   },
   {
    "title": "The Lead Gen Smart Bidding Spectrum: How To Balance Data Density And Lead Quality",
@@ -457,6 +586,20 @@
    "topics": []
   },
   {
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "link": "https://openai.com/index/vulnerability-response-with-ai",
+   "date": "2026-12-08T18:00:00+00:00",
+   "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T21:53:43.805648+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
    "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
    "link": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
    "date": "2026-12-08T17:53:05+00:00",
@@ -468,22 +611,6 @@
    "type": "article",
    "first_seen": "2026-12-08T18:18:31.618248+00:00",
    "topics": []
-  },
-  {
-   "title": "Instagram for TV llega a México y abre una nueva ventana para el consumo de video de las marcas",
-   "link": "https://www.merca20.com/instagram-for-tv-llega-a-mexico-y-abre-una-nueva-ventana-para-el-consumo-de-video-de-las-marcas/?utm_source=rss&utm_medium=rss&utm_campaign=instagram-for-tv-llega-a-mexico-y-abre-una-nueva-ventana-para-el-consumo-de-video-de-las-marcas",
-   "date": "2026-12-08T17:16:46+00:00",
-   "summary": "La nueva experiencia contempla su llegada a México, Argentina y Brasil, además de la incorporación de funciones compatibles con televisores Samsung, Amazon Fire TV y Google TV.",
-   "image": "https://files.merca20.com/uploads/2026/12/instagram-for-tv-llega-a-mexico-ipm9a26646ba85149e19ab1796ffc4081f6.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-08T18:18:31.618248+00:00",
-   "topics": [
-    "redes",
-    "ecommerce"
-   ]
   },
   {
    "title": "Cae de precio el altavoz inteligente de Amazon con Alexa y pantalla para ver Netflix o Prime Video",
@@ -511,6 +638,20 @@
    "lang": "en",
    "type": "article",
    "first_seen": "2026-12-08T18:18:31.618248+00:00",
+   "topics": []
+  },
+  {
+   "title": "Rematan sérum para pestañas y cejas en 134 pesos: tiene Miristoil Pentapéptido-4 y extracto de raíz de ginseng",
+   "link": "https://www.merca20.com/rematan-serum-pestanas-cejas-peptidos-vitamina/?utm_source=rss&utm_medium=rss&utm_campaign=rematan-serum-pestanas-cejas-peptidos-vitamina",
+   "date": "2026-12-08T17:11:13+00:00",
+   "summary": "Para quien ya estaba buscando un sérum para pestañas y cejas, el principal atractivo de esta alternativa es la combinación entre precio, ingredientes cosméticos y valoraciones de compradores",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T21:53:43.805648+00:00",
+   "og_tried": true,
    "topics": []
   },
   {
@@ -795,6 +936,22 @@
    ]
   },
   {
+   "title": "From First Purchase to Lifelong Brand Loyalty: 7 Creative and Marketing Leaders on Building Communities",
+   "link": "https://www.adweek.com/brand-marketing/from-first-purchase-to-lifelong-brand-loyalty-7-creative-and-marketing-leaders-on-building-communities/",
+   "date": "2026-12-08T16:15:51+00:00",
+   "summary": "Plus, how data, AI, and audience segmentation are reshaping customer engagement and repeat purchase strategies.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2025/10/adspeak-article-image-1.webp?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T21:53:43.805648+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
    "title": "Ley de Seguros: Senado de la República prevé aprobar la reforma hasta febrero de 2027",
    "link": "https://www.merca20.com/ley-de-seguros-senado-de-la-republica-preve-aprobar-la-reforma-hasta-febrero-de-2027/?utm_source=rss&utm_medium=rss&utm_campaign=ley-de-seguros-senado-de-la-republica-preve-aprobar-la-reforma-hasta-febrero-de-2027",
    "date": "2026-12-08T16:12:25+00:00",
@@ -806,6 +963,22 @@
    "type": "article",
    "first_seen": "2026-12-08T17:11:41.794770+00:00",
    "topics": []
+  },
+  {
+   "title": "How Bel Turned a Silent Cow Into Over 2 Billion Impressions",
+   "link": "https://www.adweek.com/brand-marketing/how-bel-turned-a-silent-cow-into-over-2-billion-impressions/",
+   "date": "2026-12-08T16:05:27+00:00",
+   "summary": "CEO Peter McGuinness on how culture, snacking trends, and responsible AI use are shaping brand building at Bel North America.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/speed-of-culture-bel-north-america-Peter-McGuinness.png?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T21:53:43.805648+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
   },
   {
    "title": "Qué dicen los centenarios famosos sobre cómo llegar a los 100 años y qué opina la ciencia de sus trucos",
@@ -871,8 +1044,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T20:51:44.324359+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T20:51:44.324359+00:00",
    "topics": []
   },
   {
@@ -928,8 +1101,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T20:51:44.324359+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T20:51:44.324359+00:00",
    "topics": [
     "publicidad"
    ]
@@ -1098,8 +1271,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T20:51:44.324359+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T20:51:44.324359+00:00",
    "topics": [
     "publicidad"
    ]
@@ -1114,8 +1287,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T20:51:44.324359+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T20:51:44.324359+00:00",
    "topics": [
     "publicidad"
    ]
@@ -3313,7 +3486,7 @@
    "date": "2026-12-07T18:00:00+00:00",
    "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -10716,7 +10889,7 @@
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Here are Google’s latest AI updates from November 2026",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12800,183 +12973,6 @@
    "topics": [
     "publicidad"
    ]
-  },
-  {
-   "title": "Soon, No Two People Will See the Same Website",
-   "link": "https://www.adweek.com/media/soon-no-two-people-will-see-the-same-website/",
-   "date": "2026-12-03T08:59:48+00:00",
-   "summary": "A new offering from Firsthand, called Adaptive Sites, is part of a broader shift in how AI is reshaping the website itself.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/Header-art-—-simple.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-03T14:55:07.630205+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Heinz desafía los códigos estéticos de las mesas navideñas para reivindicar el sabor",
-   "link": "https://www.reasonwhy.es/actualidad/heinz-campana-navidad-mayonesa-mesas-josie-the-kitchen",
-   "date": "2026-12-03T08:59:00+00:00",
-   "summary": "“No mejora tu mesa, mejora tu comida” es el concepto creativo de su primera campaña navideña en España y Francia.",
-   "image": "https://www.reasonwhy.es/media/library/anuncio-navidad-heinz-2026.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T09:46:32.534390+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "AVANTE y APD cierran una gira por seis ciudades para impulsar el conocimiento del marketing local",
-   "link": "https://www.marketingdirecto.com/marketing-general/agencias/avante-apd-cierran-gira-seis-ciudades-impulsar-conocimiento-marketing-local",
-   "date": "2026-12-03T08:51:46+00:00",
-   "summary": "La iniciativa ha contado con cerca de 40 ponentes y representantes de 28 empresas y entidades de referencia para analizar cómo la IA, los datos y los nuevos modelos de planificación de medios están transformando la publicidad",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/AVANTE-APD-Valladolid.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-03T09:46:32.534390+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Trasladaron en un camión un árbol de 37 toneladas durante más de 3.200 kilómetros para replantarlo en un parque de Australia",
-   "link": "https://www.xataka.com/ecologia-y-naturaleza/trasladaron-camion-arbol-37-toneladas-durante-3-200-kilometros-para-replantarlo-parque-australia",
-   "date": "2026-12-03T08:43:42+00:00",
-   "summary": "Cuando queremos hacer una nueva obra, hay algunos obstáculos que pueden terminar frenando, como ocurre con los árboles que, a priori, los queremos mucho por el gran trabajo que hacen, pero cuando estorban, no dudamos a la hora de retirarlos. Pero esto no ocurrió en Australia,…",
-   "image": "https://i.blogs.es/e639e6/giant-boab-gija-jumulu-wa-botanic-garden-briar-turner/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T09:46:32.534390+00:00",
-   "topics": []
-  },
-  {
-   "title": "Unibail-Rodamco-Westfield se convierte en Westfield Group",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/unibail-rodamco-westfield-convierte-westfield-group",
-   "date": "2026-12-03T08:40:05+00:00",
-   "summary": "En el marco de su plan A Platform for Growth, el grupo consolida cada vez más su Ecosistema de Rendimiento para lograr un desempeño superior y duradero",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/WESTFIELD_GROUP_LOGOTYPE_RED_BLACK_RGB.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-03T09:46:32.534390+00:00",
-   "topics": []
-  },
-  {
-   "title": "Apple explora el caótico (y también jubiloso) día a día de las madres y los padres con discapacidad",
-   "link": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/apple-explora-caotico-jubiloso-dia-dia-madres-padres-discapacidad",
-   "date": "2026-12-03T08:37:51+00:00",
-   "summary": "El spot de Apple evidencia que los desafíos de las madres y los padres con discapacidad no difieren en realidad demasiado de los que afrontan otros padres y madres",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/apple-all-day-long.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-03T09:46:32.534390+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Las gangas del día hoy (jueves 3 de diciembre) con descuentazos de Lidl, Amazon y más",
-   "link": "https://www.xataka.com/seleccion/gangas-dia-hoy-jueves-3-diciembre-descuentazos-lidl-amazon",
-   "date": "2026-12-03T08:30:24+00:00",
-   "summary": "Las gangas más potentes que encontramos hoy, 3 de diciembre: Freidora de aire Cosori Dual Blaze Twinfry 299,00 € -40% 179,00 € PcComponentes whatsapp facebook twitter 10 litros con revestimiento cerámico libre de PFAS, 6 en 1 TV Philips OLED 55OLED801/12 55\" 1.799,00 € -50%…",
-   "image": "https://i.blogs.es/7d7072/gangas-de-hoy-3-diciembre/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T09:46:32.534390+00:00",
-   "topics": [
-    "redes",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "El PSOE lanza tres días después de perder las elecciones 'Kill Democracy', un videojuego para aprender a destruir la democracia",
-   "link": "https://www.xataka.com/videojuegos/psoe-lanza-tres-dias-despues-perder-elecciones-kill-democracy-videojuego-para-aprender-a-destruir-democracia",
-   "date": "2026-12-03T08:28:45+00:00",
-   "summary": "El PSOE, aún presidiendo en funciones el Gobierno, ha publicado un videojuego para que los jóvenes aprendan a reconocer cómo se desmonta una democracia. Ha llegado tres días después de unas elecciones que mandarán al Congreso a PP y Vox, y eso que estaba listo desde mayo. Sin…",
-   "image": "https://i.blogs.es/0ce678/02spain-game-01-clph-videosixteenbyninejumbo1600/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T09:46:32.534390+00:00",
-   "topics": []
-  },
-  {
-   "title": "Las marcas participantes en el Black Friday LIVE Mania registraron más de 10M de impresiones en TikTok",
-   "link": "https://marketing4ecommerce.net/resultados-black-friday-live-mania/",
-   "date": "2026-12-03T08:21:49+00:00",
-   "summary": "Este maratón de ventas en directo acumuló 300 horas en TikTok Live, impulsando los resultados de Superlativa, Viuty, Monster Audio, Ziaja, etc[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/Black-Friday-LIVE-Mania-by-owl9-1024x614.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T14:55:07.630205+00:00",
-   "topics": [
-    "redes",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Apple rinde homenaje a padres y madres con discapacidad en su nuevo anuncio de accesibilidad",
-   "link": "https://www.reasonwhy.es/actualidad/apple-padres-madres-discapacidad-anuncio-accesibilidad",
-   "date": "2026-12-03T08:01:00+00:00",
-   "summary": "\"All day long” destaca cómo las funcionalidades de los dispositivos de la compañía arropan a madres y padres con discapacidad.",
-   "image": "https://www.reasonwhy.es/media/library/apple-accesibilidad-all-day-long.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T09:46:32.534390+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Liverpool alcanza casi 9 millones de tarjetas de crédito, pero reconoce un aumento en los clientes que dejan de pagar",
-   "link": "https://www.merca20.com/liverpool-alcanza-casi-9-millones-de-tarjetas-de-credito-pero-reconoce-un-aumento-en-los-clientes-que-dejan-de-pagar/?utm_source=rss&utm_medium=rss&utm_campaign=liverpool-alcanza-casi-9-millones-de-tarjetas-de-credito-pero-reconoce-un-aumento-en-los-clientes-que-dejan-de-pagar",
-   "date": "2026-12-03T08:00:53+00:00",
-   "summary": "El aumento de la morosidad llevó a Liverpool a adoptar una postura más prudente en la autorización de financiamiento, particularmente en productos crediticios considerados de mayor riesgo",
-   "image": "https://files.merca20.com/uploads/2026/10/cortesia-liverpool.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T09:46:32.534390+00:00",
-   "topics": []
-  },
-  {
-   "title": "Pillsbury is rethinking access to its collective legal knowledge",
-   "link": "https://openai.com/business/customer-stories/pillsbury",
-   "date": "2026-12-03T08:00:00+00:00",
-   "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/4X6eOKOY9LAkPWQjZz0PaA/e24a32e0928ab017396904c0f0568c7a/og.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-03T21:03:24.290323+00:00",
-   "topics": []
   }
  ]
 }
