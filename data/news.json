@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:58:33.480241+00:00",
+ "updated": "2026-12-08T17:11:41.794770+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,13 +7,13 @@
  "trends": [
   {
    "term": "google",
-   "count": 27,
-   "growth": 1.6
+   "count": 32,
+   "growth": 2.0
   },
   {
    "term": "search",
-   "count": 13,
-   "growth": 3.2
+   "count": 15,
+   "growth": 3.6
   },
   {
    "term": "media",
@@ -21,14 +21,24 @@
    "growth": 4.1
   },
   {
-   "term": "openai",
-   "count": 16,
-   "growth": 2.2
-  },
-  {
    "term": "ads",
    "count": 12,
-   "growth": 2.7
+   "growth": 2.9
+  },
+  {
+   "term": "openai",
+   "count": 15,
+   "growth": 2.0
+  },
+  {
+   "term": "nano banana",
+   "count": 5,
+   "growth": 6.0
+  },
+  {
+   "term": "marcas",
+   "count": 10,
+   "growth": 2.1
   },
   {
    "term": "super bowl",
@@ -56,19 +66,14 @@
    "growth": 4.2
   },
   {
-   "term": "marcas",
-   "count": 10,
-   "growth": 1.9
-  },
-  {
    "term": "navidad",
    "count": 15,
    "growth": 1.2
   },
   {
-   "term": "data",
-   "count": 8,
-   "growth": 2.0
+   "term": "social",
+   "count": 5,
+   "growth": 3.2
   },
   {
    "term": "nfl",
@@ -81,22 +86,279 @@
    "growth": 5.0
   },
   {
-   "term": "star",
-   "count": 4,
-   "growth": 5.0
-  },
-  {
    "term": "music",
    "count": 4,
    "growth": 5.0
   },
   {
-   "term": "fábricas",
+   "term": "model",
    "count": 4,
    "growth": 5.0
   }
  ],
  "items": [
+  {
+   "title": "Bad Bunny demuestra el poder de su marca y es nombrado Ícono del Año por la revista TIME",
+   "link": "https://www.merca20.com/bad-bunny-demuestra-el-poder-de-su-marca-y-es-nombrado-icono-del-ano-por-la-revista-time/?utm_source=rss&utm_medium=rss&utm_campaign=bad-bunny-demuestra-el-poder-de-su-marca-y-es-nombrado-icono-del-ano-por-la-revista-time",
+   "date": "2026-12-08T17:09:43+00:00",
+   "summary": "En la entrevista concedida a la publicación en Miami, el artista resumió su reacción al reconocimiento con una frase directa. \"No voy a mentir, se siente bien\".",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T17:11:41.794770+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "US charges three men with diverting Nvidia GPUs to sell to Megaspeed",
+   "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+   "date": "2026-12-08T17:00:38+00:00",
+   "summary": "The men are charged with violating the Export Control Reform Act, conspiracy to smuggle goods, and conspiracy to defraud the United States.",
+   "image": "https://techcrunch.com/wp-content/uploads/2015/11/nyc_-_new_york_county_supreme_courthouse.jpg?resize=1200,801",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T17:11:41.794770+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Dos amigos buceaban en una cala de Alicante cuando encontraron algo que parecía calderilla. Eran monedas romanas de oro",
+   "link": "https://www.xataka.com/magnet/dos-amigos-buceaban-cala-alicante-cuando-encontraron-algo-que-parecia-calderilla-eran-monedas-romanas-oro",
+   "date": "2026-12-08T17:00:22+00:00",
+   "summary": "Quién tuviera tanta suerte (no es como si te tocara el Gordo de la Navidad, pero la ilusión tiene que ser parecida): dos cuñados que veraneaban en Xàbia (Alicante) salieron en barco un agosto de 2021, echaron el ancla en la bahía del Portitxol y se pusieron a bucear en apnea,…",
+   "image": "https://i.blogs.es/21491d/portitxol-xabia2/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T17:11:41.794770+00:00",
+   "topics": []
+  },
+  {
+   "title": "Google Ads Is Getting Nano Banana 3, Google’s New Image Model via @sejournal, @MattGSouthern",
+   "link": "https://www.searchenginejournal.com/google-ads-nano-banana-3/600633/",
+   "date": "2026-12-08T17:00:22+00:00",
+   "summary": "Google says Nano Banana 3 can edit one object or line of text at a time. It's rolling out across products, including Google Ads.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-nano-banana-3-soap-to-soda.jpg",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T17:11:41.794770+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo",
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+   "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+   "date": "2026-12-08T17:00:00+00:00",
+   "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&strip=all&crop=0,0,100,100",
+   "source": "The Verge IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T17:11:41.794770+00:00",
+   "topics": []
+  },
+  {
+   "title": "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
+   "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+   "date": "2026-12-08T17:00:00+00:00",
+   "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/pdf-page-002-image-01.jpeg?resize=1200,680",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T17:11:41.794770+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+   "link": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+   "date": "2026-12-08T17:00:00+00:00",
+   "summary": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
+   "image": "https://media.wired.com/clips/6b17e36548f713d899154a7e/master/pass/nano-banana__spatial-demo-drag-to-move__16-9%20(1).mp4",
+   "source": "Wired IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T17:11:41.794770+00:00",
+   "topics": []
+  },
+  {
+   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+   "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "date": "2026-12-08T17:00:00+00:00",
+   "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp",
+   "source": "Google AI",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T17:11:41.794770+00:00",
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+   "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "date": "2026-12-08T17:00:00+00:00",
+   "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp",
+   "source": "Google Ads & Commerce",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T17:11:41.794770+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Murió Frank Miller, leyenda del cómic y autor de Sin City; ¿de qué murió y cuál era su fortuna?",
+   "link": "https://www.merca20.com/murio-frank-miller-leyenda-del-comic-y-autor-de-sin-city-de-que-murio-y-cual-era-su-fortuna/?utm_source=rss&utm_medium=rss&utm_campaign=murio-frank-miller-leyenda-del-comic-y-autor-de-sin-city-de-que-murio-y-cual-era-su-fortuna",
+   "date": "2026-12-08T16:51:53+00:00",
+   "summary": "Frank Miller, escritor y dibujante de cómics reconocido por obras como Sin City, 300 y Batman: The Dark Knight Returns, murió a los 69 años",
+   "image": "https://files.merca20.com/uploads/2026/12/lazo-negro-ipm91dbe353f90b445d90a66f9c16761829.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T17:11:41.794770+00:00",
+   "topics": []
+  },
+  {
+   "title": "El altavoz ideal para amantes de la música es de Sonos y tiene doblete de descuentos",
+   "link": "https://www.xataka.com/seleccion/altavoz-ideal-para-amantes-musica-sonos-tiene-doblete-descuentos",
+   "date": "2026-12-08T16:42:44+00:00",
+   "summary": "A la hora de comprar un altavoz es importante tener en cuenta para qué lo vamos a utilizar. Hay muchos que son portátiles y están orientados a utilizarlos en cualquier lugar, mientras que otros son complementos muy interesantes para el televisor o equipos de audio, como es el…",
+   "image": "https://i.blogs.es/496d80/sonos-era-100-sl/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T17:11:41.794770+00:00",
+   "topics": []
+  },
+  {
+   "title": "Loungefly lanza colección de Kpop Demon Hunters: incluye mochilas, llaveros y más",
+   "link": "https://www.merca20.com/loungefly-lanza-coleccion-de-kpop-demon-hunters-incluye-mochilas-llaveros-y-mas/?utm_source=rss&utm_medium=rss&utm_campaign=loungefly-lanza-coleccion-de-kpop-demon-hunters-incluye-mochilas-llaveros-y-mas",
+   "date": "2026-12-08T16:33:52+00:00",
+   "summary": "Los artículos de Loungefly reúnen diseños inspirados en HUNTR/X, los Saja Boys y otros personajes de Kpop Demon Hunters",
+   "image": "https://files.merca20.com/uploads/2025/10/Which-KPop-Demon-Hunters-Toys-Are-Coming-from-Mattel-and-Hasbro.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T17:11:41.794770+00:00",
+   "topics": []
+  },
+  {
+   "title": "Luis Miguel 2027 en el Estadio GNP Seguros: precio de los boletos para sus conciertos en CDMX",
+   "link": "https://www.merca20.com/luis-miguel-2027-en-el-estadio-gnp-seguros-precio-de-los-boletos-para-sus-conciertos-en-cdmx/?utm_source=rss&utm_medium=rss&utm_campaign=luis-miguel-2027-en-el-estadio-gnp-seguros-precio-de-los-boletos-para-sus-conciertos-en-cdmx",
+   "date": "2026-12-08T16:32:37+00:00",
+   "summary": "Luis Miguel regresará a la Ciudad de México los días 3 y 5 de junio de 2027 con dos conciertos en el Estadio GNP Seguros.",
+   "image": "https://files.merca20.com/uploads/2026/11/LUIS-MIGUEL-OCESA-cortesia-4.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T17:11:41.794770+00:00",
+   "topics": []
+  },
+  {
+   "title": "LinkedIn se llena de publicaciones hechas con IA y ni su botón de denuncia parece detenerlas",
+   "link": "https://www.merca20.com/linkedin-se-llena-de-publicaciones-hechas-con-ia-y-ni-su-boton-de-denuncia-parece-detenerlas/?utm_source=rss&utm_medium=rss&utm_campaign=linkedin-se-llena-de-publicaciones-hechas-con-ia-y-ni-su-boton-de-denuncia-parece-detenerlas",
+   "date": "2026-12-08T16:17:59+00:00",
+   "summary": "La inteligencia artificial está ocupando una proporción cada vez mayor de las publicaciones, incluso en un entorno cuyo principal valor debería ser la experiencia y el conocimiento de las personas.",
+   "image": "https://files.merca20.com/uploads/2026/12/foto-antonio-miranda-linkedin-redes-sociales-ipmb167d732a61f4aa497748fe9c7b9e66a.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T17:11:41.794770+00:00",
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "Ley de Seguros: Senado de la República prevé aprobar la reforma hasta febrero de 2027",
+   "link": "https://www.merca20.com/ley-de-seguros-senado-de-la-republica-preve-aprobar-la-reforma-hasta-febrero-de-2027/?utm_source=rss&utm_medium=rss&utm_campaign=ley-de-seguros-senado-de-la-republica-preve-aprobar-la-reforma-hasta-febrero-de-2027",
+   "date": "2026-12-08T16:12:25+00:00",
+   "summary": "La reforma, que ya fue aprobada en la Cámara de Diputados, quedó detenida en el Senado a petición de la presidenta Claudia Sheinbaum",
+   "image": "https://files.merca20.com/uploads/2025/02/SENADO-DE-LA-REPUBLICA-2025.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T17:11:41.794770+00:00",
+   "topics": []
+  },
+  {
+   "title": "Qué dicen los centenarios famosos sobre cómo llegar a los 100 años y qué opina la ciencia de sus trucos",
+   "link": "https://www.xataka.com/medicina-y-salud/que-dicen-centenarios-famosos-como-llegar-a-100-anos-que-opina-ciencia-sus-trucos",
+   "date": "2026-12-08T16:00:28+00:00",
+   "summary": "Llegar a los 90 o los 100 años es el resultado de un cóctel de genética, buenos hábitos y, en muchos casos, bastante suerte. Muchos de esos ingredientes no se pueden controlar, pero la ciencia lleva siglos obsesionada con entender los que sí pueden estar bajo nuestro control.…",
+   "image": "https://i.blogs.es/ba1d38/famosos-longevos/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T17:11:41.794770+00:00",
+   "topics": []
+  },
+  {
+   "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+   "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+   "date": "2026-12-08T16:00:00+00:00",
+   "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "source": "The Verge IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T17:11:41.794770+00:00",
+   "topics": []
+  },
+  {
+   "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+   "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+   "date": "2026-12-08T16:00:00+00:00",
+   "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T17:11:41.794770+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Nori launches an AI agent to help families manage their everyday lives",
+   "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+   "date": "2026-12-08T16:00:00+00:00",
+   "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/dinner-family-cooking-together-desktop-CqjF9EZ0.webp?resize=1200,593",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T17:11:41.794770+00:00",
+   "og_tried": true,
+   "topics": []
+  },
   {
    "title": "Nvidia keeps finding out about chip diversion from journalists",
    "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
@@ -107,8 +369,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T15:58:33.480241+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T15:58:33.480241+00:00",
    "topics": []
   },
   {
@@ -121,8 +383,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T15:58:33.480241+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T15:58:33.480241+00:00",
    "topics": []
   },
   {
@@ -139,6 +401,19 @@
    "topics": [
     "publicidad"
    ]
+  },
+  {
+   "title": "Loungefly Launches KPop Demon Hunters Collection Featuring Backpacks, Keychains, and More",
+   "link": "https://www.merca20.com/loungefly-launches-kpop-demon-hunters-collection-featuring-backpacks-keychains-and-more/?utm_source=rss&utm_medium=rss&utm_campaign=loungefly-launches-kpop-demon-hunters-collection-featuring-backpacks-keychains-and-more",
+   "date": "2026-12-08T15:30:47+00:00",
+   "summary": "Loungefly's collection features designs inspired by HUNTR/X, the Saja Boys, and other KPop Demon Hunters characters",
+   "image": "https://files.merca20.com/uploads/2025/10/When-will-Mattel-and-Hasbros-KPop-Demon-Hunters-toys-come-out.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T17:11:41.794770+00:00",
+   "topics": []
   },
   {
    "title": "No hay rap entre los tops del año de Spotify: más que una decadencia, es la invasión de música pensada solo para tener de fondo",
@@ -158,13 +433,12 @@
    "link": "https://www.merca20.com/american-airlines-conmemora-su-centenario-con-prendas-elaboradas-a-partir-de-materiales-aeronauticos/?utm_source=rss&utm_medium=rss&utm_campaign=american-airlines-conmemora-su-centenario-con-prendas-elaboradas-a-partir-de-materiales-aeronauticos",
    "date": "2026-12-08T15:17:51+00:00",
    "summary": "La colección recupera la silueta clásica de la MA-1, una chaqueta asociada históricamente con la indumentaria militar y aeronáutica.",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "image": "https://files.merca20.com/uploads/2026/12/reutilizar-empaques-de-marcas-ipma6afda28d2684be894ce135d358ebec1.jpg",
    "source": "Merca2.0",
    "category": "marketing",
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-08T15:58:33.480241+00:00",
-   "og_tried": true,
    "topics": []
   },
   {
@@ -218,8 +492,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T15:58:33.480241+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T15:58:33.480241+00:00",
    "topics": [
     "seo"
    ]
@@ -234,8 +508,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T15:58:33.480241+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T15:58:33.480241+00:00",
    "topics": [
     "seo"
    ]
@@ -308,6 +582,20 @@
    "topics": [
     "publicidad"
    ]
+  },
+  {
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "date": "2026-12-08T14:20:38+00:00",
+   "summary": "",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+   "source": "Google DeepMind",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T17:11:41.794770+00:00",
+   "og_tried": true,
+   "topics": []
   },
   {
    "title": "Estos dos accesorios han cambiado mi forma de jugar con Nintendo Switch 2: ya no noto molestia en las manos ni jugando horas",
@@ -854,6 +1142,22 @@
    "topics": []
   },
   {
+   "title": "How Brands and Agencies Can Survive the Megamerger Era",
+   "link": "https://www.adweek.com/brand-marketing/how-brands-and-agencies-can-survive-the-megamerger-era/",
+   "date": "2026-12-08T11:15:52+00:00",
+   "summary": "The business environment for global consumer brands has never been more challenging, thanks to the “bigger-is-better ethos” driving the global economy. The relentless wave of corporate megamergers—Paramount Skydance and Warner […]",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2021/12/media-mergers-2021.jpg?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T17:11:41.794770+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
    "title": "Frases de Navidad para clientes, empresas y compañeros de trabajo",
    "link": "https://www.merca20.com/frases-de-navidad-para-clientes-empresas-y-companeros-de-trabajo/?utm_source=rss&utm_medium=rss&utm_campaign=frases-de-navidad-para-clientes-empresas-y-companeros-de-trabajo",
    "date": "2026-12-08T11:11:44+00:00",
@@ -1104,8 +1408,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T15:58:33.480241+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T15:58:33.480241+00:00",
    "topics": [
     "publicidad"
    ]
@@ -2900,7 +3204,7 @@
    ]
   },
   {
-   "title": "39% Of Advertisers Are Losing Search Query Data – 45% Are Gaining It, IAB Finds via @sejournal, @gregjarboe",
+   "title": "39% Losing Search Query Data, 45% Gaining, IAB Finds – What PPC Teams Can Fix Now via @sejournal, @gregjarboe",
    "link": "https://www.searchenginejournal.com/39-of-advertisers-are-losing-search-query-data-45-are-gaining-it-iab-finds/599927/",
    "date": "2026-12-07T15:00:33+00:00",
    "summary": "Check how much of your Google Ads spend you can tie to search terms as advertisers report both gains and losses in query data.",
@@ -3221,7 +3525,7 @@
    "topics": []
   },
   {
-   "title": "The Week After Christmas Splits Retailers – 2 Years Of Data From 4 Brands",
+   "title": "The Week After Christmas Splits Retailers – When To Cut Or Keep Search Spend",
    "link": "https://www.searchenginejournal.com/the-week-after-christmas-splits-retailers-2-years-of-data-from-4-brands/596276/",
    "date": "2026-12-07T13:00:26+00:00",
    "summary": "Should you cut or keep search spend after Christmas? Store data from four ecommerce brands shows what separates them, and how to set budgets.",
@@ -3729,7 +4033,7 @@
    "topics": []
   },
   {
-   "title": "GA4 Data For ChatGPT Ads: What OpenAI Imports From Your Property via @sejournal, @MattGSouthern",
+   "title": "Your Site-Wide AI CTR May Understate How Content Pages Do via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/ga4-data-for-chatgpt-ads-what-openai-imports-from-your-property/600406/",
    "date": "2026-12-07T11:00:27+00:00",
    "summary": "A ChatGPT Ads beta links GA4 to Ads Manager for attribution comparisons. Connecting shares aggregate reports, purchase revenue included, across traffic sources.",
@@ -4262,22 +4566,6 @@
    "type": "article",
    "first_seen": "2026-12-07T07:30:16.900911+00:00",
    "topics": []
-  },
-  {
-   "title": "Your Site-Wide AI CTR May Understate How Content Pages Do via @sejournal, @MattGSouthern",
-   "link": "https://www.searchenginejournal.com/google-ai-ctr-vs-regular-ctr-by-page-type/600413/",
-   "date": "2026-12-07T06:30:48+00:00",
-   "summary": "AI CTR trailed regular results site-wide but beat them on the same pages for every page type but homepages.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ai-ctr-by-page-type.jpg",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-07T07:30:16.900911+00:00",
-   "topics": [
-    "seo"
-   ]
   },
   {
    "title": "El 2% que anuncias no es el 2% que pagas",
@@ -12698,308 +12986,6 @@
     "publicidad",
     "ecommerce"
    ]
-  },
-  {
-   "title": "Crocs becomes the number one footwear brand on TikTok Shop in four countries as it leans into social commerce",
-   "link": "https://www.merca20.com/crocs-becomes-the-number-one-footwear-brand-on-tiktok-shop-in-four-countries-as-it-leans-into-social-commerce/?utm_source=rss&utm_medium=rss&utm_campaign=crocs-becomes-the-number-one-footwear-brand-on-tiktok-shop-in-four-countries-as-it-leans-into-social-commerce",
-   "date": "2026-12-02T20:21:37+00:00",
-   "summary": "Crocs aims to prepare for a commercial environment where consumers discover products both through social media and via intelligent assistants",
-   "image": "https://files.merca20.com/uploads/2026/09/crocs-cortesia-4.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T23:21:18.038805+00:00",
-   "topics": [
-    "redes",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Mientras los mexicanos esperan la Navidad con posadas, piñatas y ponche, en Alemania las casas de galletas de jengibre se convierten en un negocio para panaderías y marcas",
-   "link": "https://www.merca20.com/mientras-los-mexicanos-esperan-la-navidad-con-posadas-pinatas-y-ponche-en-alemania-las-casas-de-galletas-de-jengibre-se-convierten-en-un-negocio-para-panaderias-y-marcas/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-esperan-la-navidad-con-posadas-pinatas-y-ponche-en-alemania-las-casas-de-galletas-de-jengibre-se-convierten-en-un-negocio-para-panaderias-y-marcas",
-   "date": "2026-12-02T20:21:27+00:00",
-   "summary": "Las casas de galletas de jengibre surgieron en la tradición alemana y hoy también atraen a mexicanos. Conoce su historia y el negocio navideño que generan",
-   "image": "https://files.merca20.com/uploads/2026/12/posadas-en-mexico-y-casas-de-jengibre-en-alemania-ipm33b499576f924c239ce6b03463c1e46b.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T21:00:19.091996+00:00",
-   "topics": []
-  },
-  {
-   "title": "Mientras Liverpool realizará su Venta Nocturna del 11 al 13 de diciembre, Suburbia informa sobre horarios especiales para sus Noches Moradas",
-   "link": "https://www.merca20.com/mientras-liverpool-realizara-su-venta-nocturna-del-11-al-13-de-diciembre-suburbia-informa-sobre-horarios-especiales-para-sus-noches-moradas/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-liverpool-realizara-su-venta-nocturna-del-11-al-13-de-diciembre-suburbia-informa-sobre-horarios-especiales-para-sus-noches-moradas",
-   "date": "2026-12-02T20:09:16+00:00",
-   "summary": "Liverpool prepara su Venta Nocturna del 11 al 13 de diciembre, mientras que Suburbia mantiene su campaña Noches Moradas del 3 al 6 de diciembre",
-   "image": "https://files.merca20.com/uploads/2026/11/promo-buen-fin-liverpool-suburbia.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T21:00:19.091996+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "datasette 1.0a47",
-   "link": "https://simonwillison.net/2026/Dec/2/datasette/",
-   "date": "2026-12-02T20:09:05+00:00",
-   "summary": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046. You can now re-arrange the order in which columns are shown on the table in a…",
-   "image": "https://static.simonwillison.net/static/2026/column-drag-drop.webp",
-   "source": "Simon Willison",
-   "category": "ia",
-   "lang": "en",
-   "type": "newsletter",
-   "og_tried": true,
-   "first_seen": "2026-12-03T01:27:48.185645+00:00",
-   "topics": []
-  },
-  {
-   "title": "Rayman Legends Retold el remake que reta a Silksong y Mario Bros: Las nuevas mejoras que contiene y cuándo sale",
-   "link": "https://www.merca20.com/rayman-legends-retold-el-remake-que-reta-a-silksong-y-mario-bros-las-nuevas-mejoras-que-contiene-y-cuando-sale/?utm_source=rss&utm_medium=rss&utm_campaign=rayman-legends-retold-el-remake-que-reta-a-silksong-y-mario-bros-las-nuevas-mejoras-que-contiene-y-cuando-sale",
-   "date": "2026-12-02T20:08:59+00:00",
-   "summary": "Ubisoft renueva la aventura de Rayman con cambios visuales, nuevos niveles y contenido adicional, además de incluir una versión mejorada de Rayman Origins.",
-   "image": "https://files.merca20.com/uploads/2026/06/Rayman1.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T21:00:19.091996+00:00",
-   "topics": []
-  },
-  {
-   "title": "How Much Should You Spend Defending Your Brand In Google Ads? via @sejournal, @LisaRocksSEM",
-   "link": "https://www.searchenginejournal.com/how-much-should-you-spend-defending-your-brand-in-google-ads/595868/",
-   "date": "2026-12-02T20:00:47+00:00",
-   "summary": "Set your Google Ads brand budget around sales your ads actually add, using lift tests, competitive pressure, and margins to guide spending.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/google-ads-spend-126.png",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T21:00:19.091996+00:00",
-   "topics": [
-    "seo",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "El primer satélite lanzado por Canarias ha finalizado su misión con éxito: ahora sentará las bases de una constelación",
-   "link": "https://www.xataka.com/espacio/primer-satelite-canario-ha-finalizado-su-mision-canarias-va-a-usar-aprendido-para-lanzar-constelacion-grande",
-   "date": "2026-12-02T20:00:22+00:00",
-   "summary": "La tecnología espacial canaria está de enhorabuena. ALISIO-1, el primer satélite del Instituto de Astrofísica de Canarias (IAC), acaba de cumplir 3 años en órbita, justo los que tenía proyectados para su misión. Ha cumplido con sus principales objetivos, pero aún sigue…",
-   "image": "https://i.blogs.es/c6e933/alisio-1-1-/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T21:00:19.091996+00:00",
-   "topics": []
-  },
-  {
-   "title": "The demand for frontier intelligence",
-   "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "date": "2026-12-02T20:00:00+00:00",
-   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T21:00:19.091996+00:00",
-   "topics": []
-  },
-  {
-   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-   "link": "https://openai.com/business/customer-stories/leave-a-nest",
-   "date": "2026-12-02T20:00:00+00:00",
-   "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/CAjwnGJWxQUNX7WtcAUCF/9910cec342fd6396fd1b19cdd28371c6/leave-a-nest-knowledge-seo.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-03T01:27:48.185645+00:00",
-   "topics": []
-  },
-  {
-   "title": "How CPG brands use AI to produce campaign-ready assets at scale",
-   "link": "https://digiday.com/sponsored/how-cpg-brands-use-ai-to-produce-campaign-ready-assets-at-scale/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-12-02T19:44:50+00:00",
-   "summary": "Partner insights from Rocketium Before MegaFood changed its creative production process, making paid-media variations for just 15 products took more than 80 hours. The whole-food supplement brand still needed product detail pages, Amazon content and retailer-specific creative.…",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/12/rmn-creators-digiday.png",
-   "source": "Digiday",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T21:00:19.091996+00:00",
-   "topics": [
-    "publicidad",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Quién está ganando la nueva guerra por la decisión de compra",
-   "link": "https://www.merca20.com/quien-esta-ganando-la-nueva-guerra-por-la-decision-de-compra/?utm_source=rss&utm_medium=rss&utm_campaign=quien-esta-ganando-la-nueva-guerra-por-la-decision-de-compra",
-   "date": "2026-12-02T19:44:07+00:00",
-   "summary": "La influencia también comienza a reflejarse en la decisión final, ya que entre los consumidores que utilizan estas herramientas para comprar, casi uno de cada tres señaló que la búsqueda mediante inteligencia artificial fue la principal influencia en su compra más reciente.",
-   "image": "https://files.merca20.com/uploads/2026/12/el-consumidor-digital-2027-ipmcd5ec1e09e60440fa9e37100bd99f93b.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T23:21:18.038805+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "One-Punch Man temporada 3 parte 2: Fecha de estreno oficial en Crunchyroll",
-   "link": "https://www.merca20.com/one-punch-man-temporada-3-parte-2-fecha-de-estreno-oficial-en-crunchyroll/?utm_source=rss&utm_medium=rss&utm_campaign=one-punch-man-temporada-3-parte-2-fecha-de-estreno-oficial-en-crunchyroll",
-   "date": "2026-12-02T19:41:34+00:00",
-   "summary": "La espera por el regreso de Saitama ya tiene fecha. One-Punch Man estrenará la segunda parte de su tercera temporada el próximo 9 de enero de 2027 en Japón, de acuerdo con el anuncio acompañado por un nuevo tráiler. El avance también confirmó la incorporación de dos actores de…",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T21:00:19.091996+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
-   "link": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
-   "date": "2026-12-02T19:38:13+00:00",
-   "summary": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models",
-   "image": "https://media.wired.com/photos/6b0f408a3c014997828470dd/master/pass/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg",
-   "source": "Wired IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-02T21:00:19.091996+00:00",
-   "topics": []
-  },
-  {
-   "title": "AICM aumenta 3.7% la TUA en 2027; viajar desde CDMX tendrá un nuevo costo para pasajeros nacionales e internacionales",
-   "link": "https://www.merca20.com/aicm-aumenta-3-7-la-tua-en-2027-viajar-desde-cdmx-tendra-un-nuevo-costo-para-pasajeros-nacionales-e-internacionales/?utm_source=rss&utm_medium=rss&utm_campaign=aicm-aumenta-3-7-la-tua-en-2027-viajar-desde-cdmx-tendra-un-nuevo-costo-para-pasajeros-nacionales-e-internacionales",
-   "date": "2026-12-02T19:36:16+00:00",
-   "summary": "Viajar desde el Aeropuerto Internacional Benito Juárez de la Ciudad de México tendrá un nuevo costo a partir del 1 de enero de 2027",
-   "image": "https://files.merca20.com/uploads/2026/05/AICM-NUEVO-MOVIMIENTO.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T21:00:19.091996+00:00",
-   "topics": []
-  },
-  {
-   "title": "Alerta sísmica ya no será la única, Gobierno MX anuncia lista de avisos de fenómenos naturales y así debes actualizar tu celular Android, iOS o HarmonyOS",
-   "link": "https://www.merca20.com/alerta-sismica-ya-no-sera-la-unica-gobierno-mx-anuncia-lista-de-avisos-de-fenomenos-naturales-y-asi-debes-actualizar-tu-celular-android-ios-o-harmonyos/?utm_source=rss&utm_medium=rss&utm_campaign=alerta-sismica-ya-no-sera-la-unica-gobierno-mx-anuncia-lista-de-avisos-de-fenomenos-naturales-y-asi-debes-actualizar-tu-celular-android-ios-o-harmonyos",
-   "date": "2026-12-02T19:35:52+00:00",
-   "summary": "México ampliará su sistema de alertas por fenómenos naturales. Conoce cómo actualizar tu celular Android, iOS o HarmonyOS para recibirlas.",
-   "image": "https://files.merca20.com/uploads/2026/04/alerta-sismica-simulacro-sismo-sismos.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T21:00:19.091996+00:00",
-   "topics": []
-  },
-  {
-   "title": "Ford anuncia el retiro de casi 800 mil camionetas Escape y Bronco Sport tras detectar una falla que puede ser mortal",
-   "link": "https://www.merca20.com/ford-anuncia-el-retiro-de-casi-800-mil-camionetas-escape-y-bronco-sport-tras-detectar-una-falla-que-puede-ser-mortal/?utm_source=rss&utm_medium=rss&utm_campaign=ford-anuncia-el-retiro-de-casi-800-mil-camionetas-escape-y-bronco-sport-tras-detectar-una-falla-que-puede-ser-mortal",
-   "date": "2026-12-02T19:33:50+00:00",
-   "summary": "Ford estima que aproximadamente el 18% de las camionetas incluidas en la campaña de revisión presentan el defecto",
-   "image": "https://files.merca20.com/uploads/2026/10/ford-newsroom.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T21:00:19.091996+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Luz Ma, CEO de Chint Energy: \"España está en una fase que recuerda a China hace 15 años\"",
-   "link": "https://www.xataka.com/energia/luz-ma-ceo-chint-energy-espana-esta-fase-que-recuerda-a-china-hace-15-anos",
-   "date": "2026-12-02T19:32:26+00:00",
-   "summary": "España tiene uno de los mayores potenciales solares de Europa, pero eso no significa que toda la energía que generamos termine aprovechándose. Y es que parte de la electricidad que se produce debe reducirse o acaba por no integrarse en la red: a mediados de octubre de este año,…",
-   "image": "https://i.blogs.es/872a23/foto_1200x900/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T21:00:19.091996+00:00",
-   "topics": []
-  },
-  {
-   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-   "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-   "date": "2026-12-02T19:29:16+00:00",
-   "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg?resize=1200,801",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T21:00:19.091996+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-   "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-   "date": "2026-12-02T19:21:36+00:00",
-   "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
-   "source": "Ars Technica IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-02T21:00:19.091996+00:00",
-   "topics": []
-  },
-  {
-   "title": "Instagram ups enforcement of AI content labeling",
-   "link": "https://www.socialmediatoday.com/news/instagram-expands-enforcement-of-ai-content-labels/876230/",
-   "date": "2026-12-02T19:20:25+00:00",
-   "summary": "The platform is putting more pressure on creators to label their AI-generated images and videos in the app.",
-   "image": "",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-03T06:59:23.099091+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-   "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-   "date": "2026-12-02T19:01:43+00:00",
-   "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "source": "The Verge IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-02T21:00:19.091996+00:00",
-   "topics": []
   }
  ]
 }
