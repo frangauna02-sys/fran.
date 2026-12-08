@@ -1,8 +1,10 @@
 {
- "updated": "2026-12-08T01:12:27.766210+00:00",
- "sources_ok": 32,
+ "updated": "2026-12-08T02:38:14.165535+00:00",
+ "sources_ok": 31,
  "sources_total": 32,
- "sources_failed": [],
+ "sources_failed": [
+  "Xataka"
+ ],
  "count": 900,
  "trends": [
   {
@@ -98,6 +100,19 @@
  ],
  "items": [
   {
+   "title": "Pensión IMSS 2027, así cambia la pensión mínima de Ley 73 tras el aumento al salario mínimo y qué pasa con quienes ya están jubilados",
+   "link": "https://www.merca20.com/pension-imss-2027-asi-cambia-la-pension-minima-de-ley-73-tras-el-aumento-al-salario-minimo-y-que-pasa-con-quienes-ya-estan-jubilados/?utm_source=rss&utm_medium=rss&utm_campaign=pension-imss-2027-asi-cambia-la-pension-minima-de-ley-73-tras-el-aumento-al-salario-minimo-y-que-pasa-con-quienes-ya-estan-jubilados",
+   "date": "2026-12-08T01:28:00+00:00",
+   "summary": "El aumento al salario mínimo de 2027 modifica la referencia de la pensión mínima del IMSS de Ley 73. Conoce cómo impacta a los pensionados.",
+   "image": "https://files.merca20.com/uploads/2026/10/Modalidades-del-IMSS-que-dan-pension-en-2026-conoce-cuales-solo-ofrecen-servicio-medico-.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T02:38:14.165535+00:00",
+   "topics": []
+  },
+  {
    "title": "Gobierno y OXXO firman acuerdo y llevarán 22 productos locales a 31 tiendas con un beneficio especial para los empresarios mexicanos en Chiapas",
    "link": "https://www.merca20.com/gobierno-y-oxxo-firman-acuerdo-y-llevaran-22-productos-locales-a-31-tiendas-con-un-beneficio-especial-para-los-empresarios-mexicanos-en-chiapas/?utm_source=rss&utm_medium=rss&utm_campaign=gobierno-y-oxxo-firman-acuerdo-y-llevaran-22-productos-locales-a-31-tiendas-con-un-beneficio-especial-para-los-empresarios-mexicanos-en-chiapas",
    "date": "2026-12-08T00:58:16+00:00",
@@ -135,8 +150,8 @@
    "category": "ia",
    "lang": "en",
    "type": "newsletter",
-   "first_seen": "2026-12-08T01:12:27.766210+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T01:12:27.766210+00:00",
    "topics": []
   },
   {
@@ -1092,7 +1107,7 @@
    "topics": []
   },
   {
-   "title": "This Robot Punches FOR YOU?!",
+   "title": "Real Steel in Real Life!",
    "link": "https://www.youtube.com/shorts/F3-3L9NtaeY",
    "date": "2026-12-07T15:56:34+00:00",
    "summary": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Instagram: https://instagram.com/mr.eflow 🧵 Threads:…",
@@ -2161,8 +2176,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T01:12:27.766210+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T01:12:27.766210+00:00",
    "topics": [
     "redes",
     "publicidad"
@@ -2533,6 +2548,19 @@
    "topics": [
     "publicidad"
    ]
+  },
+  {
+   "title": "datasette-llm 0.3a0",
+   "link": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+   "date": "2026-12-07T07:03:41+00:00",
+   "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm. Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the…",
+   "image": "https://static.simonwillison.net/static/2026/datasette-llm-ui.webp",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-08T02:38:14.165535+00:00",
+   "topics": []
   },
   {
    "title": "Criptografía post-cuántica: qué deben migrar ya bancos, retailers y marcas en México antes de que el cifrado actual quede expuesto",
@@ -12934,33 +12962,6 @@
    "date": "2026-12-02T10:40:14+00:00",
    "summary": "Félix Mínguez asume la dirección general de la compañía, mientras Sergio Gil Huertas se incorpora como director comercial y Javier Molina como director de Marketing.",
    "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/svenson-rebranding.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T14:02:48.073092+00:00",
-   "topics": []
-  },
-  {
-   "title": "Ikea adapta su catálogo a la IA convirtiéndolo en un único prompt y una experiencia interactiva",
-   "link": "https://www.reasonwhy.es/actualidad/ikea-inteligencia-artificial-catalogo-productos-unico-prompt",
-   "date": "2026-12-02T10:39:00+00:00",
-   "summary": "La compañía ha creado una experiencia interactiva que se activa al introducir una instrucción predefinida en un chatbot.",
-   "image": "https://www.reasonwhy.es/media/library/ikea-the-prompted-catalogue.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T11:47:27.788123+00:00",
-   "topics": []
-  },
-  {
-   "title": "McDonald’s recauda más de 469.000€ para la Casa Ronald McDonald en el McHappy Day 2026",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/mcdonalds-recauda-469-000-casa-ronald-mcdonald-mchappy-day-2026",
-   "date": "2026-12-02T10:36:32+00:00",
-   "summary": "McDonald's ha donado a la entidad el 100 % de las ventas de su icónico Big Mac y de la colección de peluches solidarios el pasado 20 de noviembre.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Casa-Ronald-McDonald.webp",
    "source": "MarketingDirecto",
    "category": "marketing",
    "lang": "es",
