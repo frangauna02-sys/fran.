@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:58:29.584852+00:00",
+ "updated": "2026-12-08T05:08:17.893684+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -16,24 +16,29 @@
    "growth": 2.0
   },
   {
-   "term": "google",
-   "count": 21,
-   "growth": 1.0
-  },
-  {
-   "term": "cuáles",
-   "count": 5,
-   "growth": 6.0
-  },
-  {
    "term": "youtube",
-   "count": 6,
-   "growth": 3.1
+   "count": 7,
+   "growth": 3.5
+  },
+  {
+   "term": "google",
+   "count": 22,
+   "growth": 1.1
   },
   {
    "term": "search",
-   "count": 10,
-   "growth": 1.7
+   "count": 11,
+   "growth": 1.8
+  },
+  {
+   "term": "data",
+   "count": 8,
+   "growth": 2.0
+  },
+  {
+   "term": "nfl",
+   "count": 5,
+   "growth": 3.2
   },
   {
    "term": "dinero",
@@ -56,9 +61,9 @@
    "growth": 2.6
   },
   {
-   "term": "hoy",
-   "count": 6,
-   "growth": 2.6
+   "term": "tests",
+   "count": 4,
+   "growth": 3.5
   },
   {
    "term": "music",
@@ -81,22 +86,95 @@
    "growth": 3.5
   },
   {
-   "term": "data",
-   "count": 7,
-   "growth": 1.8
+   "term": "beauty",
+   "count": 5,
+   "growth": 2.6
   },
   {
    "term": "anthropic",
    "count": 7,
    "growth": 1.8
-  },
-  {
-   "term": "navidad",
-   "count": 13,
-   "growth": 0.9
   }
  ],
  "items": [
+  {
+   "title": "Ad Tech Briefing: How Amazon and Google will rewrite the rules of ad impression counting in 2027",
+   "link": "https://digiday.com/media-buying/ad-tech-briefing-how-amazon-and-google-will-rewrite-the-rules-of-ad-impression-counting-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-08T05:01:00+00:00",
+   "summary": "Nearly a decade after industry measurement standards changed, two of of the industry's largest platforms are overhauling accounting practices, promising better ROAS and viewability.",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2014/07/Celtra_viewability_megabanner.jpg",
+   "source": "Digiday",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T05:08:17.893684+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Brands, publishers see ChatGPT’s Business Hub as a first-party data win shrouded in uncertainty",
+   "link": "https://digiday.com/podcasts/brands-publishers-see-chatgpts-business-hub-as-a-first-party-data-win-shrouded-in-uncertainty/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-08T05:01:00+00:00",
+   "summary": "OpenAI’s Business Hub gives brands first-party ChatGPT visibility, but gaps in metrics, control and ROI keep many waiting.",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/12/Digiday_120726.png",
+   "source": "Digiday",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T05:08:17.893684+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "WTF is ‘Meta Zero’?",
+   "link": "https://digiday.com/media/wtf-is-meta-zero/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-08T05:01:00+00:00",
+   "summary": "Publishers may already be living in an era of “Meta Zero,” but dwindling referral traffic hasn’t loosened Meta’s grip on their businesses.",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2027/01/facebook-hydrant-2.jpeg",
+   "source": "Digiday",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T05:08:17.893684+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Ulta Beauty Becomes the NFL’s First Official Beauty Retail Partner, Set to Debut at the 2027 Super Bowl",
+   "link": "https://www.merca20.com/ulta-beauty-becomes-the-nfls-first-official-beauty-retail-partner-set-to-debut-at-the-2027-super-bowl/?utm_source=rss&utm_medium=rss&utm_campaign=ulta-beauty-becomes-the-nfls-first-official-beauty-retail-partner-set-to-debut-at-the-2027-super-bowl",
+   "date": "2026-12-08T04:59:56+00:00",
+   "summary": "Ulta Beauty becomes the NFL’s first official beauty retail partner and will develop licensed products and brand activations beginning with the 2027 Super Bowl.",
+   "image": "https://files.merca20.com/uploads/2026/09/bigstock-nfl-crocs.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T05:08:17.893684+00:00",
+   "topics": [
+    "publicidad",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Ferrero Rocher México envía mensajes tras polémica por despido de trabajadora de Farmacias Guadalajara que recogió exhibidor de cartón de la basura para sus gatitos",
+   "link": "https://www.merca20.com/ferrero-rocher-mexico-envia-mensajes-tras-polemica-por-despido-de-trabajadora-de-farmacias-guadalajara-que-recogio-exhibidor-de-carton-de-la-basura-para-sus-gatitos/?utm_source=rss&utm_medium=rss&utm_campaign=ferrero-rocher-mexico-envia-mensajes-tras-polemica-por-despido-de-trabajadora-de-farmacias-guadalajara-que-recogio-exhibidor-de-carton-de-la-basura-para-sus-gatitos",
+   "date": "2026-12-08T04:41:20+00:00",
+   "summary": "Ferrero Rocher México responde a la polémica por el presunto despido de una trabajadora de Farmacias Guadalajara tras un video viral sobre sus gatos.",
+   "image": "https://files.merca20.com/uploads/2026/03/profeco-chocolates-2026.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T05:08:17.893684+00:00",
+   "topics": []
+  },
   {
    "title": "Pensión IMSS 2027, así cambia la pensión mínima de Ley 73 tras el aumento al salario mínimo y qué pasa con quienes ya están jubilados",
    "link": "https://www.merca20.com/pension-imss-2027-asi-cambia-la-pension-minima-de-ley-73-tras-el-aumento-al-salario-minimo-y-que-pasa-con-quienes-ya-estan-jubilados/?utm_source=rss&utm_medium=rss&utm_campaign=pension-imss-2027-asi-cambia-la-pension-minima-de-ley-73-tras-el-aumento-al-salario-minimo-y-que-pasa-con-quienes-ya-estan-jubilados",
@@ -208,6 +286,22 @@
    "topics": []
   },
   {
+   "title": "Meta launches Muse in the EU",
+   "link": "https://www.socialmediatoday.com/news/meta-launches-muse-in-the-eu/876634/",
+   "date": "2026-12-07T22:48:31+00:00",
+   "summary": "The rollout comes amid ongoing concerns about privacy and the tool’s access to user data.",
+   "image": "",
+   "source": "Social Media Today",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T05:08:17.893684+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
+  },
+  {
    "title": "Nuevos salarios para empleados de supermercados, cocineros y albañiles en 2027 tras anuncio de Sheinbaum: cuánto deberán ganar",
    "link": "https://www.merca20.com/nuevos-salarios-para-empleados-de-supermercados-cocineros-y-albaniles-en-2027-tras-anuncio-de-sheinbaum-cuanto-deberan-ganar/?utm_source=rss&utm_medium=rss&utm_campaign=nuevos-salarios-para-empleados-de-supermercados-cocineros-y-albaniles-en-2027-tras-anuncio-de-sheinbaum-cuanto-deberan-ganar",
    "date": "2026-12-07T22:47:37+00:00",
@@ -220,6 +314,55 @@
    "first_seen": "2026-12-07T22:58:19.174297+00:00",
    "topics": [
     "publicidad"
+   ]
+  },
+  {
+   "title": "Meta says it has banned more than 1.5M teen accounts in Australia",
+   "link": "https://www.socialmediatoday.com/news/meta-says-it-has-banned-more-than-15m-teen-accounts-in-australia/876633/",
+   "date": "2026-12-07T22:45:09+00:00",
+   "summary": "The new report comes a year after the country enacted its landmark under-16 social media ban.",
+   "image": "",
+   "source": "Social Media Today",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T05:08:17.893684+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "TikTok tests comment search feature",
+   "link": "https://www.socialmediatoday.com/news/tiktok-tests-comment-search-feature/876631/",
+   "date": "2026-12-07T22:41:37+00:00",
+   "summary": "The option may improve discovery and offer an easy way to find out what app users are thinking about a given topic.",
+   "image": "",
+   "source": "Social Media Today",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T05:08:17.893684+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes",
+    "seo"
+   ]
+  },
+  {
+   "title": "YouTube launches platform insights dashboard",
+   "link": "https://www.socialmediatoday.com/news/youtube-launches-platform-insights-dashboard/876629/",
+   "date": "2026-12-07T22:37:53+00:00",
+   "summary": "The updated tool is an expansion of Google’s Insights Finder, and enables brands to get platform-specific information on trends and discussion topics.",
+   "image": "",
+   "source": "Social Media Today",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T05:08:17.893684+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
    ]
   },
   {
@@ -598,6 +741,22 @@
    "type": "article",
    "first_seen": "2026-12-07T20:29:52.592641+00:00",
    "topics": []
+  },
+  {
+   "title": "Threads shares insights into content distribution",
+   "link": "https://www.socialmediatoday.com/news/threads-shares-insights-into-content-distribution/876628/",
+   "date": "2026-12-07T18:52:02+00:00",
+   "summary": "Meta shared an overview of how the app’s algorithm functions, based on follows, topics, engagement and community.",
+   "image": "",
+   "source": "Social Media Today",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T05:08:17.893684+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
   },
   {
    "title": "Dave’s Hot Chicken and Rick and Morty Team Up to Launch New Rickmas Menu: What’s Included",
@@ -2934,7 +3093,7 @@
    "title": "LinkedIn teases new posting features",
    "link": "https://www.socialmediatoday.com/news/linkedin-teases-new-posting-features/876516/",
    "date": "2026-12-06T21:25:12+00:00",
-   "summary": "The latest tools include text formatting, post previews and expanded insights as it works to make itself more appealing to creators.",
+   "summary": "The latest tools include text formatting, post previews and expanded insights as the platform works to make itself more appealing to creators.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -2950,7 +3109,7 @@
    "title": "TikTok looks back on top trends of 2026",
    "link": "https://www.socialmediatoday.com/news/tiktok-shares-top-trends-for-2026/876514/",
    "date": "2026-12-06T21:18:37+00:00",
-   "summary": "Highlights include videos of the Artemis II shuttle, performances by athlete Alysa Liu and pop-star Ariana Grande, and an Empire State Building tribute to Dolly Parton.",
+   "summary": "Highlights include videos of the Artemis II shuttle, performances by athlete Alysa Liu and singer Ariana Grande, and an Empire State Building tribute to Dolly Parton.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -12824,148 +12983,6 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-02T11:47:27.788123+00:00",
-   "topics": []
-  },
-  {
-   "title": "La estrategia omnicanal de StackAdapt incrementa en un 32% las instalaciones de la app de Cabify en España",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/estrategia-omnicanal-stackadapt-incrementa-32-instalaciones-app-cabify-espana",
-   "date": "2026-12-02T11:08:26+00:00",
-   "summary": "La combinación de DOOH, CTV, Display y retargeting móvil permitió a la plataforma de movilidad transformar la notoriedad de marca en resultados medibles en cinco ciudades clave.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/StackAdapt-Cabify-1.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T14:02:48.073092+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Mientras Bisquets Obregón ofrece descuentos a los adultos mayores con INAPAM, Sanborns tiene esta promoción para los militares mexicanos",
-   "link": "https://www.merca20.com/mientras-bisquets-obregon-ofrece-descuentos-a-los-adultos-mayores-con-inapam-sanborns-tiene-esta-promocion-para-los-militares-mexicanos/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-bisquets-obregon-ofrece-descuentos-a-los-adultos-mayores-con-inapam-sanborns-tiene-esta-promocion-para-los-militares-mexicanos",
-   "date": "2026-12-02T11:00:52+00:00",
-   "summary": "Marcas y cadenas de restaurantes como Sanborns y Bisquets Obregón ofrecen descuentos y promociones a adultos mayores o militares mexicanos, en una estrategia de fidelización",
-   "image": "https://files.merca20.com/uploads/2026/12/militares-marinos-foto-laura-islas-1-ipm87260b73db694dbd9d779853a5acac24.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T11:47:27.788123+00:00",
-   "topics": []
-  },
-  {
-   "title": "Este reloj con GPS y botón SOS avisa si hay una caída y no necesita móvil: cuesta 99,99 euros",
-   "link": "https://www.xataka.com/seleccion/este-reloj-gps-boton-sos-avisa-hay-caida-no-necesita-movil-cuesta-99-99-euros",
-   "date": "2026-12-02T11:00:23+00:00",
-   "summary": "Cuando un familiar vive solo o sale a pasar a diario, una de las mayores preocupaciones para los hijos y nietos es no saber qué ocurre si sufre una caída o un mareo sin tener el móvil a mano. En MediaMarkt hemos encontrado este reloj Durcal de teleasistencia por 99,99 euros, una…",
-   "image": "https://i.blogs.es/af50df/reloj-de-teleasistencia-durcal-1-/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T11:47:27.788123+00:00",
-   "topics": []
-  },
-  {
-   "title": "La jota ya es Patrimonio de la Humanidad y ya ocupa el mismo rango cultural del flamenco o el tango",
-   "link": "https://www.xataka.com/magnet/jota-patrimonio-humanidad-ocupa-rango-cultural-flamenco-tango",
-   "date": "2026-12-02T11:00:22+00:00",
-   "summary": "La jota ya es Patrimonio Cultural Inmaterial de la Humanidad. ¡Ojo! Que nadie se pelee: la riojana, la castellana, la aragonesa… hablamos de un género con \"numerosas variantes regionales\". El Comité Intergubernamental de la UNESCO, reunido en la ciudad china de Xiamen, ha…",
-   "image": "https://i.blogs.es/d9e693/jota-aragonesa/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T11:47:27.788123+00:00",
-   "topics": []
-  },
-  {
-   "title": "AI Has So Many Problems. Local AI Might Solve Them All",
-   "link": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
-   "date": "2026-12-02T11:00:00+00:00",
-   "summary": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.",
-   "image": "https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/master/pass/Local-AI-still.jpg",
-   "source": "Wired IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-02T11:47:27.788123+00:00",
-   "topics": []
-  },
-  {
-   "title": "Tras años dependiendo de SpaceX, Europa ya tiene planes para construir su propio “Super Heavy”",
-   "link": "https://www.xataka.com/espacio/anos-dependiendo-spacex-europa-tiene-planes-para-construir-su-propio-super-heavy",
-   "date": "2026-12-02T10:56:52+00:00",
-   "summary": "El pasado mes de septiembre, Isar Aerospace logró poner su cohete Spectrum en órbita terrestre. Era el segundo lanzamiento de esta compañía alemana, que no ha hecho más que crecer en los últimos años. Por eso, ya tienen la vista puesta en su siguiente gran reto: un cohete más…",
-   "image": "https://i.blogs.es/4a8911/spectrum-super-heavy/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T11:47:27.788123+00:00",
-   "topics": []
-  },
-  {
-   "title": "Grupo Social ONCE reivindica el valor transformador de la inclusión en su nueva campaña",
-   "link": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/grupo-social-once-reivindica-valor-transformador-inclusion-nueva-campana",
-   "date": "2026-12-02T10:48:52+00:00",
-   "summary": "Desarrollada junto a Oriol Villar, la iniciativa rompe con los discursos tradicionales y muestra cómo la convivencia transforma positivamente a las personas y su entorno.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/GRUPO-SOCIAL-ONCE-INCLUSION.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T14:02:48.073092+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Mientras las autoridades buscan combatir las estafas telefónicas, WhatsApp en India propone limitar las restricciones a los usuarios de alto riesgo",
-   "link": "https://www.merca20.com/whatsapp-en-india-restricciones-tarjeta-sim-mexico-2027/?utm_source=rss&utm_medium=rss&utm_campaign=whatsapp-en-india-restricciones-tarjeta-sim-mexico-2027",
-   "date": "2026-12-02T10:48:10+00:00",
-   "summary": "Meta propone limitar las nuevas restricciones de WhatsApp en India a entre el 3% y el 4% de sus usuarios, mientras otros países endurecen sus medidas contra el fraude digital.",
-   "image": "https://files.merca20.com/uploads/2026/04/Whatsapp1.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T11:47:27.788123+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "El clásico buscador de Google pasará pronto a mejor vida para mutar en un agente de IA",
-   "link": "https://www.marketingdirecto.com/digital-general/digital/clasico-buscador-google-pasara-pronto-mejor-vida-mutar-agente-ia",
-   "date": "2026-12-02T10:46:29+00:00",
-   "summary": "A partir de 2027 el buscador de Google no se limitará a responder preguntas y será capaz también de ejecutar tareas en nombre del usuario.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/google-buscador-agente.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T14:02:48.073092+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Svenson renueva su equipo directivo e impulsa un rebranding integral para liderar la nueva era de la salud capilar",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/svenson-renueva-equipo-directivo-impulsa-rebranding-integral-liderar-nueva-era-salud-capilar",
-   "date": "2026-12-02T10:40:14+00:00",
-   "summary": "Félix Mínguez asume la dirección general de la compañía, mientras Sergio Gil Huertas se incorpora como director comercial y Javier Molina como director de Marketing.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/svenson-rebranding.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T14:02:48.073092+00:00",
    "topics": []
   }
  ]
