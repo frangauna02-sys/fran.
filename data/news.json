@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:55:19.410801+00:00",
+ "updated": "2026-12-08T23:56:09.200908+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,18 +7,18 @@
  "trends": [
   {
    "term": "google",
-   "count": 37,
-   "growth": 2.4
+   "count": 38,
+   "growth": 2.5
   },
   {
    "term": "search",
    "count": 20,
-   "growth": 4.7
+   "growth": 5.2
   },
   {
    "term": "ads",
-   "count": 14,
-   "growth": 3.8
+   "count": 15,
+   "growth": 4.0
   },
   {
    "term": "media",
@@ -31,6 +31,11 @@
    "growth": 9.0
   },
   {
+   "term": "ai agents",
+   "count": 7,
+   "growth": 4.3
+  },
+  {
    "term": "marcas",
    "count": 12,
    "growth": 2.9
@@ -41,11 +46,6 @@
    "growth": 3.9
   },
   {
-   "term": "ai agents",
-   "count": 6,
-   "growth": 3.8
-  },
-  {
    "term": "real",
    "count": 7,
    "growth": 5.6
@@ -54,6 +54,11 @@
    "term": "super bowl",
    "count": 7,
    "growth": 2.9
+  },
+  {
+   "term": "mercado",
+   "count": 8,
+   "growth": 3.3
   },
   {
    "term": "menos",
@@ -86,17 +91,98 @@
    "growth": 2.9
   },
   {
-   "term": "mercado",
-   "count": 7,
-   "growth": 2.9
-  },
-  {
-   "term": "china",
-   "count": 7,
-   "growth": 2.9
+   "term": "negocio",
+   "count": 6,
+   "growth": 3.8
   }
  ],
  "items": [
+  {
+   "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+   "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+   "date": "2026-12-08T23:54:44+00:00",
+   "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/10/spacex-starman-tesla.jpg?resize=1200,675",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T23:56:09.200908+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Amazon Music transforma tus canciones más escuchadas de 2026 en un festival de música con tus artistas favoritos y videos sorpresa",
+   "link": "https://www.merca20.com/amazon-music-transforma-tus-canciones-mas-escuchadas-de-2026-en-un-festival-de-musica-con-tus-artistas-favoritos-y-videos-sorpresa/?utm_source=rss&utm_medium=rss&utm_campaign=amazon-music-transforma-tus-canciones-mas-escuchadas-de-2026-en-un-festival-de-musica-con-tus-artistas-favoritos-y-videos-sorpresa",
+   "date": "2026-12-08T23:53:51+00:00",
+   "summary": "Amazon Music Delivered 2026 convierte tu historial de escucha en un festival personalizado con tus artistas favoritos. Así puedes consultar tu resumen.",
+   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipm0c5b44c8cab44efdb4a3275f34bc6345.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T23:56:09.200908+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Diego Luna anuncia colaboración con MAJA Sportswear y National Geographic",
+   "link": "https://www.merca20.com/diego-luna-anuncia-colaboracion-con-maja-sportswear-y-national-geographic/?utm_source=rss&utm_medium=rss&utm_campaign=diego-luna-anuncia-colaboracion-con-maja-sportswear-y-national-geographic",
+   "date": "2026-12-08T23:45:21+00:00",
+   "summary": "El actor Diego Luna anunció una colaboración entre MAJA Sportswear y National Geographic que será revelada en enero de 2027",
+   "image": "https://files.merca20.com/uploads/2026/12/foto-diego-luna-maja-sportswear-y-national-geographic-ipma3649cec86074e3e8d0576dfceb725b6.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T23:56:09.200908+00:00",
+   "topics": []
+  },
+  {
+   "title": "Uber diversifica su negocio en México y entra al mercado de reservaciones hoteleras",
+   "link": "https://www.merca20.com/uber-diversifica-su-negocio-en-mexico-y-entra-al-mercado-de-reservaciones-hoteleras/?utm_source=rss&utm_medium=rss&utm_campaign=uber-diversifica-su-negocio-en-mexico-y-entra-al-mercado-de-reservaciones-hoteleras",
+   "date": "2026-12-08T23:11:47+00:00",
+   "summary": "El modelo también refleja una tendencia de las plataformas digitales hacia la construcción de ecosistemas de servicios.",
+   "image": "https://files.merca20.com/uploads/2026/12/uber-ipm5506899321e4494096bd5c254f9d2521.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T23:56:09.200908+00:00",
+   "topics": []
+  },
+  {
+   "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+   "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+   "date": "2026-12-08T23:06:51+00:00",
+   "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+   "image": "https://techcrunch.com/wp-content/uploads/2017/07/gettyimages-644017462.jpg?resize=1200,907",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T23:56:09.200908+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Google’s Nick Fox: Discovery Ads Pilot Is In Its Early Stages via @sejournal, @MattGSouthern",
+   "link": "https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/",
+   "date": "2026-12-08T23:05:08+00:00",
+   "summary": "Google says it's piloting discovery ads for early research questions and that rebuilding ads for AI search will take time.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discovery-ads-pilot.jpg",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T23:56:09.200908+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo",
+    "publicidad"
+   ]
+  },
   {
    "title": "Claude Ship, ¿cómo funciona la nueva IA de Anthropic para automatizar la programación?",
    "link": "https://www.merca20.com/claude-ship-como-funciona-la-nueva-ia-de-anthropic-para-automatizar-la-programacion/?utm_source=rss&utm_medium=rss&utm_campaign=claude-ship-como-funciona-la-nueva-ia-de-anthropic-para-automatizar-la-programacion",
@@ -107,8 +193,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-08T22:55:19.410801+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
    "topics": []
   },
   {
@@ -121,8 +207,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-08T22:55:19.410801+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
    "topics": [
     "redes"
    ]
@@ -137,8 +223,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-08T22:55:19.410801+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
    "topics": []
   },
   {
@@ -151,8 +237,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-08T22:55:19.410801+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
    "topics": [
     "redes"
    ]
@@ -167,8 +253,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-08T22:55:19.410801+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
    "topics": [
     "redes"
    ]
@@ -183,8 +269,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-08T22:55:19.410801+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
    "topics": [
     "publicidad"
    ]
@@ -199,8 +285,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-08T22:55:19.410801+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
    "topics": []
   },
   {
@@ -213,8 +299,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-08T22:55:19.410801+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
    "topics": [
     "redes",
     "ecommerce"
@@ -230,8 +316,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-08T22:55:19.410801+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
    "topics": []
   },
   {
@@ -244,8 +330,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-08T22:55:19.410801+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
    "topics": []
   },
   {
@@ -258,8 +344,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-08T22:55:19.410801+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
    "topics": [
     "redes",
     "seo"
@@ -275,8 +361,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-08T22:55:19.410801+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
    "topics": []
   },
   {
@@ -305,8 +391,8 @@
    "category": "ia",
    "lang": "en",
    "type": "newsletter",
-   "first_seen": "2026-12-08T22:55:19.410801+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
    "topics": []
   },
   {
@@ -1103,8 +1189,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T22:55:19.410801+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
    "topics": [
     "publicidad"
    ]
@@ -3150,7 +3236,7 @@
    "title": "Meta launches Muse in the EU",
    "link": "https://www.socialmediatoday.com/news/meta-launches-muse-in-the-eu/876634/",
    "date": "2026-12-07T22:48:31+00:00",
-   "summary": "The move comes amid ongoing concerns about privacy and the AI tool’s access to user data.",
+   "summary": "The rollout comes amid ongoing concerns about privacy and the tool’s access to user data.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3181,7 +3267,7 @@
    "title": "Meta says it has banned more than 1.5M teen accounts in Australia",
    "link": "https://www.socialmediatoday.com/news/meta-says-it-has-banned-more-than-15m-teen-accounts-in-australia/876633/",
    "date": "2026-12-07T22:45:09+00:00",
-   "summary": "The report comes one year after the country enacted its landmark social media ban for users under the age of 16.",
+   "summary": "The new report comes a year after the country enacted its landmark under-16 social media ban.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3214,7 +3300,7 @@
    "title": "YouTube launches platform insights dashboard",
    "link": "https://www.socialmediatoday.com/news/youtube-launches-platform-insights-dashboard/876629/",
    "date": "2026-12-07T22:37:53+00:00",
-   "summary": "The updated tool is an expansion of Google’s Insights Finder and enables brands to get platform-specific information on trends and discussion topics.",
+   "summary": "The updated tool is an expansion of Google’s Insights Finder, and enables brands to get platform-specific information on trends and discussion topics.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3607,7 +3693,7 @@
    "title": "Threads shares insights into content distribution",
    "link": "https://www.socialmediatoday.com/news/threads-shares-insights-into-content-distribution/876628/",
    "date": "2026-12-07T18:52:02+00:00",
-   "summary": "A new overview breaks down how the Meta-owned app’s algorithm functions based on follows, topics, engagement and community.",
+   "summary": "Meta shared an overview of how the app’s algorithm functions, based on follows, topics, engagement and community.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -12895,94 +12981,6 @@
    "lang": "es",
    "type": "article",
    "og_tried": true,
-   "first_seen": "2026-12-03T12:16:33.277874+00:00",
-   "topics": []
-  },
-  {
-   "title": "Google Updates Guidance On AI SEO With More Actionable Advice via @sejournal, @martinibuster",
-   "link": "https://www.searchenginejournal.com/google-updates-guidance-on-ai-seo-with-more-actionable-advice/600030/",
-   "date": "2026-12-03T10:18:34+00:00",
-   "summary": "Google expands its AI SEO guidance with actionable tips for improving AI search visibility.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ai-seo-258.jpg",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-03T12:16:33.277874+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Así es la Meraki Espresso: una cafetera doméstica con molinillo Timemore y doble báscula",
-   "link": "https://www.xataka.com/seleccion/asi-meraki-espresso-cafetera-domestica-molinillo-timemore-doble-bascula",
-   "date": "2026-12-03T10:16:20+00:00",
-   "summary": "Si estás buscando dar el salto al espresso de especialidad, seguro que te has encontrado ante una duda: elegir una cafetera superautomática cómoda pero limitada en el resultado, o montar una estación por piezas con molinillo independiente, básculas externas y máquina…",
-   "image": "https://i.blogs.es/9564a5/cafetera-espresso-meraki/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T12:16:33.277874+00:00",
-   "topics": []
-  },
-  {
-   "title": "Spotify convierte su “Wrapped” en un fenómeno social con una campaña global centrada la comunidad",
-   "link": "https://www.reasonwhy.es/actualidad/spotify-wrapped-fenomeno-social-campana-global",
-   "date": "2026-12-03T10:12:00+00:00",
-   "summary": "Promociona su “Wrapped” como un fenómeno mundial gracias a una experiencia personalizada y una campaña centrada en la comunidad.",
-   "image": "https://www.reasonwhy.es/media/library/spotify-wrapped-2026.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T12:16:33.277874+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Future Sells B2B Division to Stagwell for $74M as Search Declines Hit Results",
-   "link": "https://www.adweek.com/media/future-sells-b2b-division-to-stagwell-for-74m-as-search-declines-hit-results/",
-   "date": "2026-12-03T10:11:39+00:00",
-   "summary": "The sale comes alongside weaker full-year results from the U.K. publisher, while the agency marks its second publisher-side deal in six weeks.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/8FD34CF8-820B-47AE-B65F-75901B4031FA.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-03T16:56:57.968747+00:00",
-   "topics": [
-    "seo",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Burns transforma los manteles de ocho restaurantes madrileños en obras de arte",
-   "link": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/burns-transforma-manteles-ocho-restaurantes-madrilenos-obras-arte",
-   "date": "2026-12-03T10:11:37+00:00",
-   "summary": "La iniciativa, impulsada junto a la Academia Iberoamericana de Gastronomía, pone el foco en el valor de compartir mesa.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/BURNS-EL-ARTE-DE-JUNTARNOS.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-03T12:16:33.277874+00:00",
-   "topics": []
-  },
-  {
-   "title": "Jean Piaget, pedagogo suizo: “El objetivo de la educación es formar mentes que puedan ser críticas, que puedan verificar y no aceptar todo lo que se les ofrece”",
-   "link": "https://www.merca20.com/jean-piaget-pedagogo-suizo-el-objetivo-de-la-educacion-es-formar-mentes-que-puedan-ser-criticas-que-puedan-verificar-y-no-aceptar-todo-lo-que-se-les-ofrece-2/?utm_source=rss&utm_medium=rss&utm_campaign=jean-piaget-pedagogo-suizo-el-objetivo-de-la-educacion-es-formar-mentes-que-puedan-ser-criticas-que-puedan-verificar-y-no-aceptar-todo-lo-que-se-les-ofrece-2",
-   "date": "2026-12-03T10:11:15+00:00",
-   "summary": "Para Jean Piaget, uno de los principales objetivos de la educación debía ser formar personas capaces de pensar por sí mismas, cuestionar lo establecido y generar nuevos conocimientos",
-   "image": "https://files.merca20.com/uploads/2026/08/jean-piaget.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
    "first_seen": "2026-12-03T12:16:33.277874+00:00",
    "topics": []
   }
