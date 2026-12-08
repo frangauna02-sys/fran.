@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:36:16.266513+00:00",
+ "updated": "2026-12-08T20:51:44.324359+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -31,9 +31,14 @@
    "growth": 2.9
   },
   {
-   "term": "openai",
-   "count": 14,
-   "growth": 2.0
+   "term": "video",
+   "count": 8,
+   "growth": 3.9
+  },
+  {
+   "term": "real",
+   "count": 7,
+   "growth": 5.6
   },
   {
    "term": "marcas",
@@ -41,19 +46,9 @@
    "growth": 2.5
   },
   {
-   "term": "video",
-   "count": 8,
-   "growth": 3.3
-  },
-  {
    "term": "menos",
    "count": 8,
    "growth": 3.3
-  },
-  {
-   "term": "real",
-   "count": 6,
-   "growth": 4.9
   },
   {
    "term": "image",
@@ -61,9 +56,19 @@
    "growth": 7.0
   },
   {
+   "term": "ai agents",
+   "count": 6,
+   "growth": 3.1
+  },
+  {
    "term": "navidad",
    "count": 16,
    "growth": 1.4
+  },
+  {
+   "term": "china",
+   "count": 7,
+   "growth": 2.9
   },
   {
    "term": "super bowl",
@@ -89,16 +94,149 @@
    "term": "build",
    "count": 5,
    "growth": 4.2
-  },
-  {
-   "term": "meta",
-   "count": 7,
-   "growth": 2.5
   }
  ],
  "items": [
   {
-   "title": "Inside ShopMy’s pared-down paid media marketing strategy",
+   "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+   "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+   "date": "2026-12-08T20:32:13+00:00",
+   "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/concept-team.jpg?resize=1200,800",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T20:51:44.324359+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+   "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+   "date": "2026-12-08T20:08:46+00:00",
+   "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T20:51:44.324359+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "How Did My 2026 SEO (AEO/GEO) Predictions Age? via @sejournal, @chrisgreenseo",
+   "link": "https://www.searchenginejournal.com/how-did-my-2026-seo-aeo-geo-predictions-age/600429/",
+   "date": "2026-12-08T20:00:27+00:00",
+   "summary": "Five AI search predictions for 2026, checked against what happened. Fewer clicks was the easy call. Attribution, bots, and feeds proved harder.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/prediction-945.jpeg",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T20:51:44.324359+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "Microsoft pide prohibir por ley los usos más peligrosos de la IA y alerta del riesgo de esperar a una crisis",
+   "link": "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis",
+   "date": "2026-12-08T20:00:26+00:00",
+   "summary": "Cuando ChatGPT llegó al público en noviembre de 2022, era difícil imaginar hasta qué punto la inteligencia artificial iba a cambiar la industria tecnológica en poco más de cuatro años. Hemos visto cómo Nvidia se convertía en uno de los grandes protagonistas del sector, cómo las…",
+   "image": "https://i.blogs.es/f01526/2022_-_press_conferences_sz9_3996_-52473601822-/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T20:51:44.324359+00:00",
+   "topics": []
+  },
+  {
+   "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+   "link": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+   "date": "2026-12-08T19:53:50+00:00",
+   "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-robot-1152x648.jpeg",
+   "source": "Ars Technica IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T20:51:44.324359+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Christmas 2026: What Are the Best Christmas Movies to Watch With Your Family?",
+   "link": "https://www.merca20.com/christmas-2026-what-are-the-best-christmas-movies-to-watch-with-your-family/?utm_source=rss&utm_medium=rss&utm_campaign=christmas-2026-what-are-the-best-christmas-movies-to-watch-with-your-family",
+   "date": "2026-12-08T19:50:26+00:00",
+   "summary": "The film industry offers numerous Christmas movies, from comedies to animated films and classic stories you can enjoy this holiday season",
+   "image": "https://files.merca20.com/uploads/2026/12/foto-bibiana-palacios-peliculas-navidenas-ipm97966151a009429d8f8822224e3e1e2a.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T20:51:44.324359+00:00",
+   "topics": []
+  },
+  {
+   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+   "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+   "date": "2026-12-08T19:45:07+00:00",
+   "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T20:51:44.324359+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+   "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+   "date": "2026-12-08T19:44:47+00:00",
+   "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-1152x648.jpg",
+   "source": "Ars Technica IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T20:51:44.324359+00:00",
+   "topics": []
+  },
+  {
+   "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+   "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+   "date": "2026-12-08T19:40:46+00:00",
+   "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "source": "The Verge IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T20:51:44.324359+00:00",
+   "topics": []
+  },
+  {
+   "title": "Frank Miller, Sin City Author, Dies: Cause of Death and Net Worth",
+   "link": "https://www.merca20.com/frank-miller-sin-city-author-dies-cause-of-death-and-net-worth/?utm_source=rss&utm_medium=rss&utm_campaign=frank-miller-sin-city-author-dies-cause-of-death-and-net-worth",
+   "date": "2026-12-08T19:30:49+00:00",
+   "summary": "Frank Miller was working on a story set in the Sin City universe, through which he sought to explore a different era and genre",
+   "image": "https://files.merca20.com/uploads/2026/12/lazo-negro-ipm91dbe353f90b445d90a66f9c16761829.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T20:51:44.324359+00:00",
+   "topics": []
+  },
+  {
+   "title": "Why ShopMy pared down its paid media strategy",
    "link": "https://www.marketingbrew.com/stories/shopmy-paid-media-strategy-experiential-holiday-market?utm_source=&utm_medium=syndication&utm_campaign=feed",
    "date": "2026-12-08T19:29:45+00:00",
    "summary": "The affiliate marketing platform is hosting a holiday market for the first time as it looks to make inroads with more shoppers, creators, and brands.",
@@ -113,7 +251,7 @@
    ]
   },
   {
-   "title": "NYT lawsuit says Musk designed Grok to steal breaking news, reconstruct stories",
+   "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
    "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
    "date": "2026-12-08T19:22:29+00:00",
    "summary": "NYT wants all Grok models trained on its articles destroyed.",
@@ -135,8 +273,8 @@
    "category": "ia",
    "lang": "en",
    "type": "newsletter",
-   "first_seen": "2026-12-08T19:36:16.266513+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T19:36:16.266513+00:00",
    "topics": []
   },
   {
@@ -230,6 +368,19 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-08T18:18:31.618248+00:00",
+   "topics": []
+  },
+  {
+   "title": "As Hasbro sees a 15% increase in revenue driven by Magic and Marvel, traditional toys are losing ground to collectibles",
+   "link": "https://www.merca20.com/as-hasbro-sees-a-15-increase-in-revenue-driven-by-magic-and-marvel-traditional-toys-are-losing-ground-to-collectibles/?utm_source=rss&utm_medium=rss&utm_campaign=as-hasbro-sees-a-15-increase-in-revenue-driven-by-magic-and-marvel-traditional-toys-are-losing-ground-to-collectibles",
+   "date": "2026-12-08T18:10:37+00:00",
+   "summary": "One of Hasbro’s primary financial drivers is Magic: The Gathering, a franchise that recorded quarterly revenue of $616 million—a 34% year-over-year increase",
+   "image": "https://files.merca20.com/uploads/2026/09/cortesia-hasbro.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T20:51:44.324359+00:00",
    "topics": []
   },
   {
@@ -557,8 +708,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T19:36:16.266513+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T19:36:16.266513+00:00",
    "topics": [
     "seo"
    ]
@@ -711,6 +862,20 @@
    "topics": []
   },
   {
+   "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+   "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+   "date": "2026-12-08T16:00:00+00:00",
+   "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T20:51:44.324359+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
    "title": "Nvidia keeps finding out about chip diversion from journalists",
    "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
    "date": "2026-12-08T15:47:40+00:00",
@@ -749,6 +914,22 @@
    "lang": "en",
    "type": "article",
    "first_seen": "2026-12-08T15:58:33.480241+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Tuesday, Dec. 1 Daily Cable News Ratings: MS NOW Second in Total Viewers, CNN No. 2 in Demo",
+   "link": "https://www.adweek.com/tvnewser/tuesday-dec-1-2026-daily-cable-news-ratings/",
+   "date": "2026-12-08T15:34:34+00:00",
+   "summary": "Fox News remained the No. 1 network in total viewers.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/09/Overnight-Ratings-Tue-e1791240862434.jpg?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T20:51:44.324359+00:00",
+   "og_tried": true,
    "topics": [
     "publicidad"
    ]
@@ -901,10 +1082,42 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T19:36:16.266513+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T19:36:16.266513+00:00",
    "topics": [
     "seo"
+   ]
+  },
+  {
+   "title": "Monday, Nov. 30 Daily Cable News Ratings: The Five is No. 1",
+   "link": "https://www.adweek.com/tvnewser/monday-nov-30-2026-daily-cable-news-ratings/",
+   "date": "2026-12-08T14:49:56+00:00",
+   "summary": "MS NOW's The Rachel Maddow Show won the 9 p.m. ET hour.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/09/Overnight-Ratings-Mon-e1791240687917.jpg?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T20:51:44.324359+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Nov. 28-29 Daily Cable News Ratings: Low Viewership to End Holiday Weekend",
+   "link": "https://www.adweek.com/tvnewser/nov-28-29-2026-daily-cable-news-ratings/",
+   "date": "2026-12-08T14:43:14+00:00",
+   "summary": "Fox News and CNN tie for first in Saturday total day demo.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/09/Overnight-Ratings-Weekend-e1791240737396.jpg?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T20:51:44.324359+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
    ]
   },
   {
@@ -1995,8 +2208,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T19:36:16.266513+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T19:36:16.266513+00:00",
    "topics": [
     "seo"
    ]
@@ -3100,7 +3313,7 @@
    "date": "2026-12-07T18:00:00+00:00",
    "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -10503,7 +10716,7 @@
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Here are Google’s latest AI updates from November 2026",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12763,217 +12976,6 @@
    "type": "article",
    "og_tried": true,
    "first_seen": "2026-12-03T21:03:24.290323+00:00",
-   "topics": []
-  },
-  {
-   "title": "Ya es oficial: el Ministerio de Defensa acaba de enviar tropas y vehículos militares españoles a Mauritania para realizar ejercicios con fuego",
-   "link": "https://www.xataka.com/magnet/oficial-ministerio-defensa-acaba-enviar-tropas-vehiculos-militares-espanoles-a-mauritania-para-realizar-ejercicios-fuego",
-   "date": "2026-12-03T07:54:00+00:00",
-   "summary": "La cooperación militar entre España y Mauritania está ganando mucho protagonismo. Apenas unas semanas después de que Defensa confirmara el adiestramiento de fuerzas especiales mauritanas en el manejo de drones, el Ejército español ha vuelto a desplegar efectivos en un país cuya…",
-   "image": "https://i.blogs.es/eb5fc9/261130-asc-mauritania_x1x/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T09:46:32.534390+00:00",
-   "topics": []
-  },
-  {
-   "title": "Gráfica del día: Los actores más atractivos que han interpretado a James Bond",
-   "link": "https://www.merca20.com/grafica-del-dia-los-actores-mas-atractivos-que-han-interpretado-a-james-bond/?utm_source=rss&utm_medium=rss&utm_campaign=grafica-del-dia-los-actores-mas-atractivos-que-han-interpretado-a-james-bond",
-   "date": "2026-12-03T07:50:19+00:00",
-   "summary": "Robert Pattinson, el próximo agente 007, quedó fuera del top 5",
-   "image": "https://files.merca20.com/uploads/2026/11/Grafica-del-dia-Los-actores-mas-atractivos-que-han-interpretado-a-James-Bond.jpeg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T09:46:32.534390+00:00",
-   "topics": []
-  },
-  {
-   "title": "Mamás en Acción reinterpreta “Solo en casa” para concienciar sobre la soledad de los niños hospitalizados",
-   "link": "https://www.reasonwhy.es/actualidad/mamas-en-accion-campana-navidad-solo-hospital-agencia-kids",
-   "date": "2026-12-03T07:50:00+00:00",
-   "summary": "La ONG recurre a un referente cinematográfico de la Navidad para concienciar sobre la soledad de los niños hospitalizados.",
-   "image": "https://www.reasonwhy.es/media/library/anuncio-navidad-mamas-en-accion.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T09:46:32.534390+00:00",
-   "topics": []
-  },
-  {
-   "title": "ChatGPT podrá hacer compras por ti; OpenAI amplía las funciones de su asistente personal",
-   "link": "https://www.merca20.com/chatgpt-podra-hacer-compras-por-ti-openai-amplia-las-funciones-de-su-asistente-personal/?utm_source=rss&utm_medium=rss&utm_campaign=chatgpt-podra-hacer-compras-por-ti-openai-amplia-las-funciones-de-su-asistente-personal",
-   "date": "2026-12-03T07:40:34+00:00",
-   "summary": "OpenAI busca que ChatGPT deje de ser una herramienta que únicamente responde preguntas y se convierta en un asistente capaz de realizar actividades por sus usuarios",
-   "image": "https://files.merca20.com/uploads/2025/11/openai-chatgpt.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T09:46:32.534390+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Cómo funciona un prompt tracker para medir tu marca en las IAs",
-   "link": "https://marketing4ecommerce.net/prompt-tracker-medir-visibilidad-marca-ia/",
-   "date": "2026-12-03T07:30:34+00:00",
-   "summary": "Monitoriza las menciones, recomendaciones y fuentes citadas en ChatGPT o Gemini para detectar oportunidades de mejora frente a competidores.[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/IA-1024x614.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T14:16:03.504722+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Del B2C al B2A: Los agentes personales de IA abren un nuevo frente para el marketing",
-   "link": "https://www.reasonwhy.es/actualidad/agentes-personales-inteligencia-artificial-relacion-marcas-consumidores-marketing",
-   "date": "2026-12-03T07:10:00+00:00",
-   "summary": "La capacidad de delegar compras y gestiones en agentes de IA cuestiona las formas de influencia de las marcas.",
-   "image": "https://www.reasonwhy.es/media/library/robot-bolsas-compra.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T09:46:32.534390+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Marketing de entretenimiento 2027: conectar con audiencias más allá de las plataformas sociales",
-   "link": "https://www.merca20.com/marketing-de-entretenimiento-2027-conectar-con-audiencias-mas-alla-de-las-plataformas-sociales/?utm_source=rss&utm_medium=rss&utm_campaign=marketing-de-entretenimiento-2027-conectar-con-audiencias-mas-alla-de-las-plataformas-sociales",
-   "date": "2026-12-03T07:00:41+00:00",
-   "summary": "La participación, la afinidad y la capacidad de mantener conversaciones alrededor de un contenido representan oportunidades para desarrollar relaciones más estables.",
-   "image": "https://files.merca20.com/uploads/2026/12/el-consumidor-digital-2027-ipmcd5ec1e09e60440fa9e37100bd99f93b.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T09:46:32.534390+00:00",
-   "topics": []
-  },
-  {
-   "title": "Audi ha reducido la producción en su nueva fábrica china. Todo apunta a pérdidas de unos 500 millones de euros",
-   "link": "https://www.xataka.com/movilidad/audi-ha-reducido-produccion-su-nueva-fabrica-china-todo-apunta-a-perdidas-unos-500-millones-euros",
-   "date": "2026-12-03T07:00:21+00:00",
-   "summary": "Una de las grandes dificultades a las que se enfrenta la industria del automóvil es que las decisiones que toma hoy condicionan su actividad durante muchos años. Entre el momento en el que un fabricante proyecta una nueva fábrica y aquel en el que los primeros coches salen de su…",
-   "image": "https://i.blogs.es/a06dd8/audi-fabrica-china-2/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T09:46:32.534390+00:00",
-   "topics": []
-  },
-  {
-   "title": "La IA pone la zancadilla al talento junior a la hora de abrirse paso en la industria creativa",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/ia-pone-zancadilla-talento-junior-hora-abrirse-paso-industria-creativa",
-   "date": "2026-12-03T06:30:00+00:00",
-   "summary": "La IA se está interponiendo entre los más jóvenes y la industria creativa, pues está propiciando conspicuos cambios en los roles \"entry-level\".",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/talento-junio-industria-creativa.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-03T09:46:32.534390+00:00",
-   "topics": []
-  },
-  {
-   "title": "Warren Buffett y el arte de invertir en reputación",
-   "link": "https://www.merca20.com/warren-buffett-y-el-arte-de-invertir-en-reputacion/?utm_source=rss&utm_medium=rss&utm_campaign=warren-buffett-y-el-arte-de-invertir-en-reputacion",
-   "date": "2026-12-03T06:15:49+00:00",
-   "summary": "Warren Buffett no solamente ha sido uno de los inversionistas más exitosos del mundo, sino también uno de los empresarios que mejor ha sabido construir su reputación. En un entorno en el que las grandes fortunas suelen asociarse con la ostentación, el poder y la distancia…",
-   "image": "https://files.merca20.com/uploads/2021/06/Manuel_Alonso_-sq.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T06:59:23.099091+00:00",
-   "topics": []
-  },
-  {
-   "title": "El PAN y Metallica; más allá de un meme.",
-   "link": "https://www.merca20.com/el-pan-y-metallica-mas-alla-de-un-meme/?utm_source=rss&utm_medium=rss&utm_campaign=el-pan-y-metallica-mas-alla-de-un-meme",
-   "date": "2026-12-03T06:05:46+00:00",
-   "summary": "“Admiro cómo no permites que los limites del conocimiento frenen tus opiniones.”",
-   "image": "https://files.merca20.com/uploads/2026/03/Guillermo_Pous_2026.jpeg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T06:59:23.099091+00:00",
-   "topics": []
-  },
-  {
-   "title": "Trabajar en marketing en diciembre y tener espíritu navideño es una tarea complicada",
-   "link": "https://marketing4ecommerce.net/trabajar-en-marketing-en-diciembre-y-tener-espiritu-navideno-es-una-tarea-complicada/",
-   "date": "2026-12-03T06:00:27+00:00",
-   "summary": "... Read More... […]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/Humor-M4c-articulo-3.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T12:16:33.277874+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Triton Digital Launches Video Podcast Advertising Capabilities",
-   "link": "https://www.adweek.com/programmatic/triton-digital-launches-video-podcast-advertising-capabilities/",
-   "date": "2026-12-03T06:00:00+00:00",
-   "summary": "Sharon Taylor, Triton Digital chief revenue officer, said the sky is the limit on growth of video podcasting.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-2.31.10-PM-e1796239953352.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-03T12:16:33.277874+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Free Agents: Alicia Tillman on the One Word She Sees In Every CMO Job Spec",
-   "link": "https://www.adweek.com/brand-marketing/free-agents-alicia-tillman-on-the-one-word-she-sees-in-every-cmo-job-spec/",
-   "date": "2026-12-03T06:00:00+00:00",
-   "summary": "Plus, the questions the ex-SAP and Delta marketing chief now asks in every job interview.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/alicia-tillman-free-agent-cmos-series.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-03T12:16:33.277874+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Quoting Matthew Prince",
-   "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-   "date": "2026-12-03T05:06:41+00:00",
-   "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince,…",
-   "image": "",
-   "source": "Simon Willison",
-   "category": "ia",
-   "lang": "en",
-   "type": "newsletter",
-   "og_tried": true,
-   "first_seen": "2026-12-03T06:59:23.099091+00:00",
    "topics": []
   }
  ]
