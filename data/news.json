@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:53:43.805648+00:00",
+ "updated": "2026-12-08T22:55:19.410801+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,8 +7,8 @@
  "trends": [
   {
    "term": "google",
-   "count": 36,
-   "growth": 2.3
+   "count": 37,
+   "growth": 2.4
   },
   {
    "term": "search",
@@ -16,14 +16,14 @@
    "growth": 4.7
   },
   {
-   "term": "media",
-   "count": 12,
-   "growth": 5.7
-  },
-  {
    "term": "ads",
    "count": 14,
-   "growth": 3.4
+   "growth": 3.8
+  },
+  {
+   "term": "media",
+   "count": 12,
+   "growth": 7.0
   },
   {
    "term": "nano banana",
@@ -31,19 +31,29 @@
    "growth": 9.0
   },
   {
+   "term": "marcas",
+   "count": 12,
+   "growth": 2.9
+  },
+  {
    "term": "video",
    "count": 8,
    "growth": 3.9
   },
   {
-   "term": "marcas",
-   "count": 11,
-   "growth": 2.7
+   "term": "ai agents",
+   "count": 6,
+   "growth": 3.8
   },
   {
    "term": "real",
    "count": 7,
    "growth": 5.6
+  },
+  {
+   "term": "super bowl",
+   "count": 7,
+   "growth": 2.9
   },
   {
    "term": "menos",
@@ -53,17 +63,22 @@
   {
    "term": "navidad",
    "count": 17,
-   "growth": 1.4
+   "growth": 1.5
+  },
+  {
+   "term": "tiktok",
+   "count": 7,
+   "growth": 3.5
+  },
+  {
+   "term": "openai",
+   "count": 13,
+   "growth": 1.9
   },
   {
    "term": "image",
    "count": 6,
    "growth": 7.0
-  },
-  {
-   "term": "ai agents",
-   "count": 6,
-   "growth": 3.1
   },
   {
    "term": "meta",
@@ -79,24 +94,247 @@
    "term": "china",
    "count": 7,
    "growth": 2.9
-  },
-  {
-   "term": "super bowl",
-   "count": 6,
-   "growth": 2.6
-  },
-  {
-   "term": "tests",
-   "count": 5,
-   "growth": 4.2
-  },
-  {
-   "term": "pasa",
-   "count": 5,
-   "growth": 6.0
   }
  ],
  "items": [
+  {
+   "title": "Claude Ship, ¿cómo funciona la nueva IA de Anthropic para automatizar la programación?",
+   "link": "https://www.merca20.com/claude-ship-como-funciona-la-nueva-ia-de-anthropic-para-automatizar-la-programacion/?utm_source=rss&utm_medium=rss&utm_campaign=claude-ship-como-funciona-la-nueva-ia-de-anthropic-para-automatizar-la-programacion",
+   "date": "2026-12-08T22:47:47+00:00",
+   "summary": "Claude Ship es un conjunto de agentes de IA que trabaja sobre las solicitudes de integración de código, conocidas como pull requests.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "TikTok publica lo más destacado de 2026: tendencias, canciones y videos virales",
+   "link": "https://www.merca20.com/tiktok-publica-lo-mas-destacado-de-2026-tendencias-canciones-y-videos-virales/?utm_source=rss&utm_medium=rss&utm_campaign=tiktok-publica-lo-mas-destacado-de-2026-tendencias-canciones-y-videos-virales",
+   "date": "2026-12-08T22:47:40+00:00",
+   "summary": "TikTok es la plataforma digital más reciente en sumarse a la tendencia de publicar un resumen con lo más destacado del 2026.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "Taylor Swift podría llegar a los Premios Óscar 2027 gracias a Toy Story 5: ¿qué necesita para ser nominada?",
+   "link": "https://www.merca20.com/taylor-swift-podria-llegar-a-los-premios-oscar-2027-gracias-a-toy-story-5-que-necesita-para-ser-nominada/?utm_source=rss&utm_medium=rss&utm_campaign=taylor-swift-podria-llegar-a-los-premios-oscar-2027-gracias-a-toy-story-5-que-necesita-para-ser-nominada",
+   "date": "2026-12-08T22:47:33+00:00",
+   "summary": "Taylor Swift nunca ha sido nominada a los Premios Óscar pero eso podría cambiar en 2027 gracias a su tema \"I Knew It, I Knew You\" para Toy Story 5.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Threads lanza una nueva función para la traducción automática de publicaciones, ¿cuáles son los idiomas disponibles?",
+   "link": "https://www.merca20.com/threads-lanza-una-nueva-funcion-para-la-traduccion-automatica-de-publicaciones-cuales-son-los-idiomas-disponibles/?utm_source=rss&utm_medium=rss&utm_campaign=threads-lanza-una-nueva-funcion-para-la-traduccion-automatica-de-publicaciones-cuales-son-los-idiomas-disponibles",
+   "date": "2026-12-08T22:47:26+00:00",
+   "summary": "Threads agregó una nueva función para la traducción automática de publicaciones aunque de momento sólo hay 3 idiomas disponibles.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "LinkedIn prepara nuevas funciones para publicar contenido: lista con todas las novedades",
+   "link": "https://www.merca20.com/linkedin-prepara-nuevas-funciones-para-publicar-contenido-lista-con-todas-las-novedades/?utm_source=rss&utm_medium=rss&utm_campaign=linkedin-prepara-nuevas-funciones-para-publicar-contenido-lista-con-todas-las-novedades",
+   "date": "2026-12-08T22:47:17+00:00",
+   "summary": "Las nuevas funciones de LinkedIn tienen el objetivo de facilitar la creación y publicación de contenido dentro de la plataforma digital.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "Mariah Carey se suma al Super Bowl 2027: ¿cuánto cobrará por cantar el himno nacional?",
+   "link": "https://www.merca20.com/mariah-carey-se-suma-al-super-bowl-2027-cuanto-cobrara-por-cantar-el-himno-nacional/?utm_source=rss&utm_medium=rss&utm_campaign=mariah-carey-se-suma-al-super-bowl-2027-cuanto-cobrara-por-cantar-el-himno-nacional",
+   "date": "2026-12-08T22:47:09+00:00",
+   "summary": "Mariah Carey tiene un nuevo logro para su carrera musical porque fue elegida por la NFL para cantar el himno nacional en el Super Bowl 2027.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Nvidia, Microsoft y OpenAI se unen para crear un ecosistema de agentes inteligentes: así funcionará la nueva alianza",
+   "link": "https://www.merca20.com/nvidia-microsoft-y-openai-se-unen-para-crear-un-ecosistema-de-agentes-inteligentes-asi-funcionara-la-nueva-alianza/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-microsoft-y-openai-se-unen-para-crear-un-ecosistema-de-agentes-inteligentes-asi-funcionara-la-nueva-alianza",
+   "date": "2026-12-08T22:46:58+00:00",
+   "summary": "La alianza entre Nvidia, Microsoft y OpenAI busca facilitar la comunicación entre agentes de IA de diferentes plataformas para que puedan compartir información.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Spotify Wrapped inspira a Duolingo, Deezer y Netflix para crear sus propios resúmenes personalizados",
+   "link": "https://www.merca20.com/spotify-wrapped-inspira-a-duolingo-deezer-y-netflix-para-crear-sus-propios-resumenes-personalizados/?utm_source=rss&utm_medium=rss&utm_campaign=spotify-wrapped-inspira-a-duolingo-deezer-y-netflix-para-crear-sus-propios-resumenes-personalizados",
+   "date": "2026-12-08T22:46:45+00:00",
+   "summary": "El éxito del Spotify Wrapped ha inspirado a otras plataformas como Duolingo, Deezer, YouTube y Amazon Music para crear resúmenes similares.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Netflix anuncia Motel Transylvania y otras producciones familiares para 2027: así busca competir con Disney+",
+   "link": "https://www.merca20.com/netflix-anuncia-motel-transylvania-y-otras-producciones-familiares-para-2027-asi-busca-competir-con-disney/?utm_source=rss&utm_medium=rss&utm_campaign=netflix-anuncia-motel-transylvania-y-otras-producciones-familiares-para-2027-asi-busca-competir-con-disney",
+   "date": "2026-12-08T22:46:34+00:00",
+   "summary": "Algunos títulos infantiles que prepara Netflix para el 2027 son Motel Transylvania, Eddie and the Beanstalk y Steps: Troll Troubles.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Nathan Fielder es nombrado el Artista del Año por la revista TIME: ¿quién es y por qué podría ganar un Premio Óscar en 2027?",
+   "link": "https://www.merca20.com/nathan-fielder-es-nombrado-el-artista-del-ano-por-la-revista-time-quien-es-y-por-que-podria-ganar-un-premio-oscar-en-2027/?utm_source=rss&utm_medium=rss&utm_campaign=nathan-fielder-es-nombrado-el-artista-del-ano-por-la-revista-time-quien-es-y-por-que-podria-ganar-un-premio-oscar-en-2027",
+   "date": "2026-12-08T22:46:24+00:00",
+   "summary": "Nathan Fielder es un comediante, actor y cineasta que adquirió reconocimiento en 2026 por dirigir el documental You Can See Everything.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Pinterest Predicts 2027: estas son las 21 tendencias de moda y diseño que marcarán a los consumidores el próximo año",
+   "link": "https://www.merca20.com/pinterest-predicts-2027-estas-son-las-21-tendencias-de-moda-y-diseno-que-marcaran-a-los-consumidores-el-proximo-ano/?utm_source=rss&utm_medium=rss&utm_campaign=pinterest-predicts-2027-estas-son-las-21-tendencias-de-moda-y-diseno-que-marcaran-a-los-consumidores-el-proximo-ano",
+   "date": "2026-12-08T22:46:14+00:00",
+   "summary": "Pinterest Predicts 2027 es un reporte que utiliza las búsquedas dentro de la red social para identificar las tendencias que protagonizarán el próximo año.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes",
+    "seo"
+   ]
+  },
+  {
+   "title": "GTA 6 lanza nueva actualización para PS5 y Xbox: estas son las misiones y errores que Rockstar Games corrigió",
+   "link": "https://www.merca20.com/gta-6-lanza-nueva-actualizacion-para-ps5-y-xbox-estas-son-las-misiones-y-errores-que-rockstar-games-corrigio/?utm_source=rss&utm_medium=rss&utm_campaign=gta-6-lanza-nueva-actualizacion-para-ps5-y-xbox-estas-son-las-misiones-y-errores-que-rockstar-games-corrigio",
+   "date": "2026-12-08T22:46:04+00:00",
+   "summary": "Rockstar Games publicó la actualización Title Update 930.087.001 de GTA 6 y ya está disponible para PlayStation 5 y Xbox Series X|S.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Gemini podría mostrar publicidad en 2027: Google prepara un nuevo negocio para las marcas",
+   "link": "https://www.merca20.com/gemini-podria-mostrar-publicidad-en-2027-google-prepara-un-nuevo-negocio-para-las-marcas/?utm_source=rss&utm_medium=rss&utm_campaign=gemini-podria-mostrar-publicidad-en-2027-google-prepara-un-nuevo-negocio-para-las-marcas",
+   "date": "2026-12-08T22:45:54+00:00",
+   "summary": "A partir de la publicación de una vacante laboral surgieron los rumores acerca de la posible llegada de anuncios de publicidad a Gemini.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Earshot: speech to text that stays on your device",
+   "link": "https://simonwillison.net/2026/Dec/8/earshot/",
+   "date": "2026-12-08T22:38:00+00:00",
+   "summary": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser...... or so…",
+   "image": "",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Mientras Nike patrocina a las Chivas, Cruz Azul apuesta por Pirma, una marca 100% mexicana que nació en Guanajuato",
+   "link": "https://www.merca20.com/mientras-nike-patrocina-a-las-chivas-cruz-azul-apuesta-por-pirma-una-marca-100-mexicana-que-nacio-en-guanajuato/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-nike-patrocina-a-las-chivas-cruz-azul-apuesta-por-pirma-una-marca-100-mexicana-que-nacio-en-guanajuato",
+   "date": "2026-12-08T22:37:18+00:00",
+   "summary": "Así, casi cuatro décadas después de que Chivas y Cruz Azul disputaran una final de liga en la temporada 1986-1987, ambos equipos volverán a enfrentarse por el campeonato",
+   "image": "https://files.merca20.com/uploads/2026/12/fotoarte-con-foto-de-laura-islas-cruz-azul-vs-chivas-1-ipm305f9359f55b472e9e4762dcf7e16f01.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
+   "topics": []
+  },
+  {
+   "title": "Taco Bell Adds Nacho Fries to Its Permanent Menu: Here’s When They’re Available",
+   "link": "https://www.merca20.com/taco-bell-adds-nacho-fries-to-its-permanent-menu-heres-when-theyre-available/?utm_source=rss&utm_medium=rss&utm_campaign=taco-bell-adds-nacho-fries-to-its-permanent-menu-heres-when-theyre-available",
+   "date": "2026-12-08T21:55:07+00:00",
+   "summary": "Taco Bell's Nacho Fries will come in a classic version and another topped with meat, vegetables, sour cream, and a blend of cheeses",
+   "image": "https://files.merca20.com/uploads/2026/12/taco-bell-nacho-fries-ipme145a3245fad4205ac4140f5e8c5445d.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
+   "topics": []
+  },
   {
    "title": "Barbie Launches Adidas-Clad Lionel Messi Ken Doll, While Cristiano Ronaldo Has LEGO Sets With Up to 854 Pieces",
    "link": "https://www.merca20.com/barbie-launches-adidas-clad-lionel-messi-ken-doll-while-cristiano-ronaldo-has-lego-sets-with-up-to-854-pieces/?utm_source=rss&utm_medium=rss&utm_campaign=barbie-launches-adidas-clad-lionel-messi-ken-doll-while-cristiano-ronaldo-has-lego-sets-with-up-to-854-pieces",
@@ -191,8 +429,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T21:53:43.805648+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T21:53:43.805648+00:00",
    "topics": [
     "seo",
     "publicidad"
@@ -595,8 +833,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T21:53:43.805648+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T21:53:43.805648+00:00",
    "topics": []
   },
   {
@@ -856,6 +1094,22 @@
    ]
   },
   {
+   "title": "Week of Nov 23 Cable News Ratings: Thanksgiving Holiday Lowers Viewership",
+   "link": "https://www.adweek.com/tvnewser/week-of-nov-23-2026-cable-news-ratings/",
+   "date": "2026-12-08T16:55:55+00:00",
+   "summary": "Fox News remained on top across the board during this slow news period.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2025/11/new-cable-news-ratings-2025.jpg?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T22:55:19.410801+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
    "title": "Murió Frank Miller, leyenda del cómic y autor de Sin City; ¿de qué murió y cuál era su fortuna?",
    "link": "https://www.merca20.com/murio-frank-miller-leyenda-del-comic-y-autor-de-sin-city-de-que-murio-y-cual-era-su-fortuna/?utm_source=rss&utm_medium=rss&utm_campaign=murio-frank-miller-leyenda-del-comic-y-autor-de-sin-city-de-que-murio-y-cual-era-su-fortuna",
    "date": "2026-12-08T16:51:53+00:00",
@@ -945,8 +1199,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T21:53:43.805648+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T21:53:43.805648+00:00",
    "topics": [
     "publicidad"
    ]
@@ -974,8 +1228,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T21:53:43.805648+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T21:53:43.805648+00:00",
    "topics": [
     "publicidad"
    ]
@@ -2896,7 +3150,7 @@
    "title": "Meta launches Muse in the EU",
    "link": "https://www.socialmediatoday.com/news/meta-launches-muse-in-the-eu/876634/",
    "date": "2026-12-07T22:48:31+00:00",
-   "summary": "The rollout comes amid ongoing concerns about privacy and the tool’s access to user data.",
+   "summary": "The move comes amid ongoing concerns about privacy and the AI tool’s access to user data.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -2927,7 +3181,7 @@
    "title": "Meta says it has banned more than 1.5M teen accounts in Australia",
    "link": "https://www.socialmediatoday.com/news/meta-says-it-has-banned-more-than-15m-teen-accounts-in-australia/876633/",
    "date": "2026-12-07T22:45:09+00:00",
-   "summary": "The new report comes a year after the country enacted its landmark under-16 social media ban.",
+   "summary": "The report comes one year after the country enacted its landmark social media ban for users under the age of 16.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -2960,7 +3214,7 @@
    "title": "YouTube launches platform insights dashboard",
    "link": "https://www.socialmediatoday.com/news/youtube-launches-platform-insights-dashboard/876629/",
    "date": "2026-12-07T22:37:53+00:00",
-   "summary": "The updated tool is an expansion of Google’s Insights Finder, and enables brands to get platform-specific information on trends and discussion topics.",
+   "summary": "The updated tool is an expansion of Google’s Insights Finder and enables brands to get platform-specific information on trends and discussion topics.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3353,7 +3607,7 @@
    "title": "Threads shares insights into content distribution",
    "link": "https://www.socialmediatoday.com/news/threads-shares-insights-into-content-distribution/876628/",
    "date": "2026-12-07T18:52:02+00:00",
-   "summary": "Meta shared an overview of how the app’s algorithm functions, based on follows, topics, engagement and community.",
+   "summary": "A new overview breaks down how the Meta-owned app’s algorithm functions based on follows, topics, engagement and community.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -12731,248 +12985,6 @@
    "type": "article",
    "first_seen": "2026-12-03T12:16:33.277874+00:00",
    "topics": []
-  },
-  {
-   "title": "Barbie conmemora el 25º aniversario de ‘Una rubia muy legal’ con un clon de la icónica Elle Woods",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/barbie-conmemora-aniversario-una-rubia-muy-legal-clon-iconica-elle-woods",
-   "date": "2026-12-03T10:11:13+00:00",
-   "summary": "Mattel ha lanzado una Barbie diseñada a imagen y semejanza de Elle Woods, el inolvidable protagonista de Una rubia muy legal.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/barbie-elle-woods-una-rubia-muy-legal.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-03T12:16:33.277874+00:00",
-   "topics": []
-  },
-  {
-   "title": "¿En tu Satis-fryer o en la mía? Fripozo y BOB Agency llevan el placer un paso más allá en su última campaña",
-   "link": "https://www.marketingdirecto.com/creacion/tu-satis-fryer-o-la-mia-fripozo-bob-agency-llevan-placer-paso-mas-alla-ultima-campana",
-   "date": "2026-12-03T10:09:54+00:00",
-   "summary": "La marca da un paso más en su universo creativo, jugando con los dobles sentidos y el humor para explicar el placer generado al comer unos Fripozo, en un tono con mucha picardía",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/unnamed-24-1.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-03T12:16:33.277874+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "El Palacio de Hierro ofrecerá hasta 12 meses sin intereses con BBVA, Banamex, HSBC, Santander, Nu y más hasta el 24 de diciembre de 2026",
-   "link": "https://www.merca20.com/el-palacio-de-hierro-ofrecera-hasta-12-meses-sin-intereses-con-bbva-banamex-hsbc-santander-nu-y-mas-hasta-el-24-de-diciembre-de-2026/?utm_source=rss&utm_medium=rss&utm_campaign=el-palacio-de-hierro-ofrecera-hasta-12-meses-sin-intereses-con-bbva-banamex-hsbc-santander-nu-y-mas-hasta-el-24-de-diciembre-de-2026",
-   "date": "2026-12-03T10:05:43+00:00",
-   "summary": "El Palacio de Hierro ofrece hasta 12 meses sin intereses con BBVA, Banamex, HSBC, Santander, Nu y más hasta el 24 de diciembre de 2026.",
-   "image": "https://files.merca20.com/uploads/2026/11/PALACIO-DE-HIERRO-.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T12:16:33.277874+00:00",
-   "topics": []
-  },
-  {
-   "title": "Albert Einstein sobre la educación: “Es casi un milagro que los métodos modernos de enseñanza no hayan estrangulado por completo la sagrada curiosidad de investigar”",
-   "link": "https://www.merca20.com/albert-einstein-sobre-la-educacion-es-casi-un-milagro-que-los-metodos-modernos-de-ensenanza-no-hayan-estrangulado-por-completo-la-sagrada-curiosidad-de-investigar/?utm_source=rss&utm_medium=rss&utm_campaign=albert-einstein-sobre-la-educacion-es-casi-un-milagro-que-los-metodos-modernos-de-ensenanza-no-hayan-estrangulado-por-completo-la-sagrada-curiosidad-de-investigar",
-   "date": "2026-12-03T10:01:24+00:00",
-   "summary": "La principal enseñanza de esta frase de Albert Einstein es que el éxito de la educación no debería medirse únicamente por la cantidad de conocimientos que adquieren los estudiantes, sino también por su capacidad para conservar el deseo de seguir aprendiendo",
-   "image": "https://files.merca20.com/uploads/2026/11/fotoarte-de-albert-einstein-generado-con-gemini-1.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T12:16:33.277874+00:00",
-   "topics": []
-  },
-  {
-   "title": "Convierte tu móvil, tablet o Nintendo Switch en consola portátil con este mando GameSir rebajado",
-   "link": "https://www.xataka.com/seleccion/convierte-tu-movil-tablet-nintendo-switch-consola-portatil-este-mando-gamesir-rebajado",
-   "date": "2026-12-03T10:00:25+00:00",
-   "summary": "Quienes juegan habitualmente desde el móvil (ya sea a títulos nativos como ' Call of Duty Mobile ', ' Genshin Impact ' o servicios en la nube como Xbox Cloud Gaming y GeForce NOW, suelen toparse con el mismo límite en la mayoría de mandos telescópicos: se quedan pequeños en…",
-   "image": "https://i.blogs.es/14c0cf/mando-para-moviles-gamesir-g8-plus/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T12:16:33.277874+00:00",
-   "topics": []
-  },
-  {
-   "title": "EEUU acaba de inaugurar un puente de 114 millones de dólares situado sobre una autopista de más de 10 carriles. Si eres humano, tienes prohibido cruzarlo",
-   "link": "https://www.xataka.com/ecologia-y-naturaleza/eeuu-acaba-inaugurar-puente-114-millones-dolares-situado-autopista-10-carriles-eres-humano-tienes-prohibido-cruzarlo",
-   "date": "2026-12-03T10:00:25+00:00",
-   "summary": "En California, una de las autopistas más transitadas de Estados Unidos acaba de estrenar una infraestructura que rompe con la lógica habitual de la ingeniería civil. Han hecho falta más de cuatro años de obras, una inversión millonaria y miles de plantas para levantar una…",
-   "image": "https://i.blogs.es/e03693/101-wildlife-crossing-s1000352_55542935063_o-6/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T12:16:33.277874+00:00",
-   "topics": []
-  },
-  {
-   "title": "The Jensen Huang Scandal Has Only Gotten Worse",
-   "link": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
-   "date": "2026-12-03T10:00:00+00:00",
-   "summary": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
-   "image": "https://media.wired.com/photos/6b105c7d70d2e875a96f97b3/master/pass/Damning-Allegations-Against-Jensen-Business-2307762019.jpg",
-   "source": "Wired IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-03T12:16:33.277874+00:00",
-   "topics": []
-  },
-  {
-   "title": "Bernie Sanders declares AI a 'national emergency'",
-   "link": "https://therundownai.beehiiv.com/p/bernie-sanders-declares-ai-a-national-emergency",
-   "date": "2026-12-03T10:00:00+00:00",
-   "summary": "PLUS: Build a hiring kit with AI",
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/ef5b2dac-d390-407d-9409-d1e1c5ad2e66/rnie.png",
-   "source": "The Rundown AI",
-   "category": "ia",
-   "lang": "en",
-   "type": "newsletter",
-   "first_seen": "2026-12-03T12:16:33.277874+00:00",
-   "topics": []
-  },
-  {
-   "title": "What happened when an agency gave AI agents access to a credit card to holiday shop",
-   "link": "https://www.marketingbrew.com/stories/holiday-shopping-agentic-behavior-study-results-dentsu?utm_source=&utm_medium=syndication&utm_campaign=feed",
-   "date": "2026-12-03T10:00:00+00:00",
-   "summary": "A study looked to compare OpenAI’s Dot agent and Meta’s Muse to understand the challenges of “making products not just discoverable, but easy for an agent to verify, buy, and return,” an executive told us.",
-   "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=78;0;78;0/https://storage.morningbrew.com/image/2026-10-06/image-e8db6e8f3452cee396d8d578619c9d06d3875138-1500x1000-jpg/TB_AgenticShopping_SM_100626.jpg",
-   "source": "Marketing Brew",
-   "category": "marketing",
-   "lang": "en",
-   "type": "newsletter",
-   "first_seen": "2026-12-03T12:16:33.277874+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Marta Díaz, Ibai Llanos y Chiara Ferragni se coronan en los Premios Ídolo 2026: conoce a todos los ganadores",
-   "link": "https://marketing4ecommerce.net/ganadores-premios-idolo-2026/",
-   "date": "2026-12-03T09:59:51+00:00",
-   "summary": "En su quinta edición, los Premios Ídolo otorgaron 22 galardones a los creadores y creadoras que han marcado el ritmo de las redes este año.[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/ganadores-premios-idolo-2026-1024x614.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T12:16:33.277874+00:00",
-   "topics": [
-    "redes",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Loquillo y Ruslana ponen ritmo de rock a la Navidad de Aena con una versión de «Salud y rock ‘n’ roll»",
-   "link": "https://www.marketingdirecto.com/campanas-navidenas/loquillo-ruslana-ponen-ritmo-rock-navidad-aena-version-salud-rock-n-roll",
-   "date": "2026-12-03T09:34:32+00:00",
-   "summary": "Loquillo y Ruslana protagonizan el anuncio de Navidad de Aena con una versión especial de \"Salud y rock 'n' roll\" rodada en Málaga.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Aena-campana-de-Navidad.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T12:16:33.277874+00:00",
-   "og_tried": true,
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Borja de Nicolás, Movistar: \"Vamos a empezar a pasar de 1 a 2 Gbps a nuestros clientes\"",
-   "link": "https://www.xataka.com/entrevistas/borja-nicolas-movistar-vamos-a-empezar-a-pasar-1-a-2-gbps-a-nuestros-clientes",
-   "date": "2026-12-03T09:30:00+00:00",
-   "summary": "Pocas veces se tiene la oportunidad de hablar largo y tendido con una figura como Borja de Nicolás, un hombre que, además de ser lector asiduo de Xataka, lleva más de 25 años en Telefónica desempeñando cargos de dirección en áreas tan relevantes como estrategia, atención al…",
-   "image": "https://i.blogs.es/df222b/telefonica-borja-de-nicolas/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T09:46:32.534390+00:00",
-   "topics": []
-  },
-  {
-   "title": "Stay ahead of culture with YouTube Insights.",
-   "link": "https://blog.google/products/ads-commerce/youtube-insights-launch/",
-   "date": "2026-12-03T09:26:00+00:00",
-   "summary": "Uncover real-time trending content, creators, products, and metrics with YouTube Insights—the evolution of Insights Finder.",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/YT_Insights_Social_Share.max-600x600.format-webp.webp",
-   "source": "Google Ads & Commerce",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-03T21:03:24.290323+00:00",
-   "topics": [
-    "redes",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Publicidad en la era de la IA: lo que diferencia a una buena agencia de paid media",
-   "link": "https://www.marketingdirecto.com/marketing-general/agencias/publicidad-era-ia-diferencia-buena-agencia-paid-media",
-   "date": "2026-12-03T09:21:44+00:00",
-   "summary": "Con más del 70% de la inversión digital contratada ya de forma automatizada, el valor de las agencias se desplaza de la gestión de campañas a la estrategia, la marca y la coordinación de canales",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2025/05/inteligencia-artificial-creatividad.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T12:16:33.277874+00:00",
-   "og_tried": true,
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "La NSA pide migrar \"inmediatamente\" a una criptografía poscuántica. Apple, OpenAI, Anthropic y otras tecnológicas están de acuerdo",
-   "link": "https://www.xataka.com/seguridad/nsa-pide-migrar-inmediatamente-a-criptografia-poscuantica-apple-openai-anthropic-otras-tecnologicas-estan-acuerdo",
-   "date": "2026-12-03T09:20:12+00:00",
-   "summary": "Establecer un estándar de cifrado no es algo que se consiga de la noche a la mañana. Sin embargo, la IA está imponiendo su ritmo frenético y, ahora, ha puesto el foco en la criptografía y está haciendo tambalear los cimientos sobre los que se asienta todo el cifrado de internet:…",
-   "image": "https://i.blogs.es/714cc3/criptografia/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T09:46:32.534390+00:00",
-   "topics": []
-  },
-  {
-   "title": "Descubren 80 personas hacinadas en un inmueble en Cartagena. El problema es que los inquilinos hablan de más de 200",
-   "link": "https://www.xataka.com/magnet/descubren-80-personas-hacinadas-inmueble-cartagena-problema-que-inquilinos-hablan-200",
-   "date": "2026-12-03T09:00:22+00:00",
-   "summary": "El número 5 de la calle San Martín de Porres, en el Ensanche de Cartagena, era un antiguo gimnasio. Desde hace años funcionaba como edificio de habitaciones, literalmente junto a los juzgados. El pasado martes entraron técnicos de Urbanismo, Servicios Sociales y agentes de la…",
-   "image": "https://i.blogs.es/0318b3/edificio/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T09:46:32.534390+00:00",
-   "topics": []
-  },
-  {
-   "title": "Instacart Opens Up Ads in AI Assistant Clementine",
-   "link": "https://www.adweek.com/commerce/instacart-opens-up-ads-in-ai-assistant-clementine/",
-   "date": "2026-12-03T09:00:00+00:00",
-   "summary": "Three months into a broad rollout, sponsored products are here.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/instacart.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-03T14:55:07.630205+00:00",
-   "topics": [
-    "publicidad"
-   ]
   }
  ]
 }
