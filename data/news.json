@@ -1,19 +1,24 @@
 {
- "updated": "2026-12-07T23:57:50.677584+00:00",
+ "updated": "2026-12-08T01:12:27.766210+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
  "count": 900,
  "trends": [
   {
-   "term": "openai",
-   "count": 17,
-   "growth": 2.3
+   "term": "media",
+   "count": 9,
+   "growth": 3.7
   },
   {
-   "term": "media",
-   "count": 8,
-   "growth": 3.3
+   "term": "openai",
+   "count": 16,
+   "growth": 2.0
+  },
+  {
+   "term": "google",
+   "count": 21,
+   "growth": 1.0
   },
   {
    "term": "cuáles",
@@ -21,24 +26,9 @@
    "growth": 6.0
   },
   {
-   "term": "cryptography",
-   "count": 5,
-   "growth": 4.2
-  },
-  {
-   "term": "google",
-   "count": 20,
-   "growth": 0.9
-  },
-  {
    "term": "youtube",
    "count": 6,
    "growth": 3.1
-  },
-  {
-   "term": "anthropic",
-   "count": 8,
-   "growth": 2.2
   },
   {
    "term": "search",
@@ -59,11 +49,6 @@
    "term": "star",
    "count": 4,
    "growth": 5.0
-  },
-  {
-   "term": "joint statement",
-   "count": 3,
-   "growth": 4.0
   },
   {
    "term": "menos",
@@ -94,9 +79,66 @@
    "term": "artificial",
    "count": 4,
    "growth": 3.5
+  },
+  {
+   "term": "data",
+   "count": 7,
+   "growth": 1.8
+  },
+  {
+   "term": "anthropic",
+   "count": 7,
+   "growth": 1.8
+  },
+  {
+   "term": "navidad",
+   "count": 13,
+   "growth": 0.9
   }
  ],
  "items": [
+  {
+   "title": "Gobierno y OXXO firman acuerdo y llevarán 22 productos locales a 31 tiendas con un beneficio especial para los empresarios mexicanos en Chiapas",
+   "link": "https://www.merca20.com/gobierno-y-oxxo-firman-acuerdo-y-llevaran-22-productos-locales-a-31-tiendas-con-un-beneficio-especial-para-los-empresarios-mexicanos-en-chiapas/?utm_source=rss&utm_medium=rss&utm_campaign=gobierno-y-oxxo-firman-acuerdo-y-llevaran-22-productos-locales-a-31-tiendas-con-un-beneficio-especial-para-los-empresarios-mexicanos-en-chiapas",
+   "date": "2026-12-08T00:58:16+00:00",
+   "summary": "OXXO incorporará 22 productos de 10 empresas chiapanecas a 31 tiendas y eliminará costos comerciales como parte de su alianza con Marca Chiapas.",
+   "image": "https://files.merca20.com/uploads/2026/12/foto-laura-islas-oxxo-aspectos-cdmx-1-ipm5026dc3d7085408fb6391fe778cf2bc7.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T01:12:27.766210+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "KPop Demon Hunters: The Year Mattel and Hasbro Released Singing Dolls, UNO, Polly Pocket, and More",
+   "link": "https://www.merca20.com/kpop-demon-hunters-the-year-mattel-and-hasbro-released-singing-dolls-uno-polly-pocket-and-more/?utm_source=rss&utm_medium=rss&utm_campaign=kpop-demon-hunters-the-year-mattel-and-hasbro-released-singing-dolls-uno-polly-pocket-and-more",
+   "date": "2026-12-08T00:00:27+00:00",
+   "summary": "Throughout 2026, Mattel and Hasbro tapped into KPop Demon Hunters to release a collection of dolls and games inspired by the movie",
+   "image": "https://files.merca20.com/uploads/2025/10/KPop-Demon-Hunters-Sing-Along-¿cuando-llega-a-cines0A.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T01:12:27.766210+00:00",
+   "topics": []
+  },
+  {
+   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+   "link": "https://simonwillison.net/2026/Dec/7/llm/",
+   "date": "2026-12-07T23:57:32+00:00",
+   "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM. I demonstrate the two…",
+   "image": "https://img.youtube.com/vi/Sseapp4W3yk/maxresdefault.jpg",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-08T01:12:27.766210+00:00",
+   "og_tried": true,
+   "topics": []
+  },
   {
    "title": "Media without humans: qué cambia para medios y anunciantes cuando la compra y la optimización las hacen agentes de IA",
    "link": "https://www.merca20.com/media-without-humans-que-cambia-para-medios-y-anunciantes-cuando-la-compra-y-la-optimizacion-las-hacen-agentes-de-ia/?utm_source=rss&utm_medium=rss&utm_campaign=media-without-humans-que-cambia-para-medios-y-anunciantes-cuando-la-compra-y-la-optimizacion-las-hacen-agentes-de-ia",
@@ -120,8 +162,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-07T23:57:50.677584+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-07T23:57:50.677584+00:00",
    "topics": []
   },
   {
@@ -2110,6 +2152,23 @@
    ]
   },
   {
+   "title": "Creators ARE the Media Now ft. Samantha Maltin",
+   "link": "https://www.adweek.com/brand-marketing/creators-are-the-media-now-ft-samantha-maltin/",
+   "date": "2026-12-07T10:32:00+00:00",
+   "summary": "Stop trying to control creators and learn how to work with them.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/marketing-vanguard-samantha-maltin-st-jude-childrens-hospital.png?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T01:12:27.766210+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes",
+    "publicidad"
+   ]
+  },
+  {
    "title": "Llegan las ofertas en Amazon Echo por Navidad: así son los nuevos precios en la gama de altavoces inteligentes con Alexa",
    "link": "https://www.xataka.com/seleccion/llegan-ofertas-amazon-echo-navidad-asi-nuevos-precios-gama-altavoces-inteligentes-alexa",
    "date": "2026-12-07T10:30:30+00:00",
@@ -2813,7 +2872,7 @@
    "topics": []
   },
   {
-   "title": "Marvin: Smart Bidding Can Learn From Just 10 Closed Deals A Month via @sejournal, @brookeosmundson",
+   "title": "Google Clarifies How Low-Volume B2B Accounts Should Set Smart Bidding Goals via @sejournal, @brookeosmundson",
    "link": "https://www.searchenginejournal.com/marvin-smart-bidding-can-learn-from-just-10-closed-deals-a-month/600389/",
    "date": "2026-12-06T21:33:11+00:00",
    "summary": "Google’s Ginny Marvin explains how low-volume Google Ads accounts can bid toward qualified leads and use closed deals as secondary conversions in Smart Bidding.",
@@ -12909,62 +12968,6 @@
    "og_tried": true,
    "first_seen": "2026-12-02T14:02:48.073092+00:00",
    "topics": []
-  },
-  {
-   "title": "Durante años ningún modelo de IA ha sido capaz de entender qué pasa dentro de las células. CellGemma de Google está a punto de hacerlo y eso cambia todo",
-   "link": "https://www.xataka.com/medicina-y-salud/durante-anos-ningun-modelo-ia-ha-sido-capaz-entender-que-apsa-dentro-celulas-cellgemma-google-esta-a-punto-hacerlo-eso-cambia-todo",
-   "date": "2026-12-02T10:32:00+00:00",
-   "summary": "Esta historia empieza con una línea celular de carcinoma de tiroides (TPC-1) que hace exactamente lo que un modelo de inteligencia artificial había predicho que haría. Ese es el corazón de lo que ha presentado Google DeepMind el 1 de diciembre: CellGemma (el modelo de IA para…",
-   "image": "https://i.blogs.es/26a53a/captura-de-pantalla-2026-12-02-a-las-11.26.41/1024_2000.png",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T11:47:27.788123+00:00",
-   "topics": []
-  },
-  {
-   "title": "Miguel de Cervantes Saavedra sobre la responsabilidad: “Cada uno es hijo de sus obras”",
-   "link": "https://www.merca20.com/miguel-de-cervantes-saavedra-sobre-la-responsabilidad-cada-uno-es-hijo-de-sus-obras/?utm_source=rss&utm_medium=rss&utm_campaign=miguel-de-cervantes-saavedra-sobre-la-responsabilidad-cada-uno-es-hijo-de-sus-obras",
-   "date": "2026-12-02T10:31:32+00:00",
-   "summary": "Más de 400 años después de la publicación de Don Quijote de la Mancha, la frase de Miguel de Cervantes conserva relevancia en el ámbito educativo, profesional y empresarial.",
-   "image": "https://files.merca20.com/uploads/2026/11/miguel-de-cervantes-saavedra-GEMINI-IA.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T11:47:27.788123+00:00",
-   "topics": []
-  },
-  {
-   "title": "El 36% de las compras en comercios de Shopify en España durante el Black Friday y Cyber Monday fueron transfronterizas",
-   "link": "https://marketing4ecommerce.net/comerciantes-shopify-record-black-friday-cyber-monday/",
-   "date": "2026-12-02T10:31:08+00:00",
-   "summary": "Los consumidores globales que compraron en comercios españoles de Shopify durante Black Friday y Cyber Monday aumentaron un 22% interanual.[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/shopify-black-friday-y-cyber-monday-resultados-1024x614.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T16:40:24.491829+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "En MediaMarkt puedes comprar un perro robot con IA. Aguanta hasta 8 kg de peso, es rápido y no es nada barato",
-   "link": "https://www.xataka.com/seleccion/mediamarkt-puedes-comprar-perro-robot-ia-aguanta-8-kg-peso-rapido-no-nada-barato",
-   "date": "2026-12-02T10:30:24+00:00",
-   "summary": "Los marketplace son perfectos para que ciertas marcas vendan productos que no se encuentran en el catálogo de la tienda principal. Lo vemos mucho en Amazon, pero también en otras tantas como MediaMarkt. Esta última, por ejemplo, tiene el Unitree Go2 Pro, un perro robot que se…",
-   "image": "https://i.blogs.es/d06451/unitree-go2-pro/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T11:47:27.788123+00:00",
-   "topics": [
-    "ecommerce"
-   ]
   }
  ]
 }
