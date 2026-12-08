@@ -3,104 +3,205 @@
   "intro": "Los titulares más recientes de IA y marketing.",
   "stories": [
    {
-    "title": "Satya Nadella, CEO de Microsoft: \"Las empresas que ganen no serán las que usen más IA\"",
-    "summary": "Satya Nadella, consejero delegado de Microsoft, ha publicado uno de sus habituales ensayos en su perfil de X titulado \"Las dos fronteras de la inteligencia\". En él hace un interesante análisis sobre la importancia de separar la carrera por construir modelos más capaces de la…",
+    "title": "Los modelos de IA son ya tan buenos que ahora hay otro detalle que importa más que la potencia: el coste por tarea",
+    "summary": "El 22 de septiembre, Anthropic publicó Claude Opus 5.5 a 4 dólares por millón de tokens de entrada y 20 dólares por millón de salida, un 20 % menos que Opus 5. Ese mismo día, OpenAI lanzó GPT-6 Sol y Luna a la mitad o menos del precio promocional de sus predecesores. En…",
     "why": "",
-    "link": "https://www.xataka.com/robotica-e-ia/satya-nadella-ceo-microsoft-empresas-que-ganen-no-seran-que-usen-ia",
+    "link": "https://www.xataka.com/robotica-e-ia/modelos-ia-buenos-que-ahora-hay-otro-detalle-que-importa-que-potencia-coste-tarea",
     "source": "Xataka",
     "category": "ia",
-    "original_title": "Satya Nadella, CEO de Microsoft: \"Las empresas que ganen no serán las que usen más IA\""
+    "original_title": "Los modelos de IA son ya tan buenos que ahora hay otro detalle que importa más que la potencia: el coste por tarea"
    },
    {
-    "title": "Un ciberataque paraliza la red mundial de fábricas de LG que suministran baterías a Tesla, GM y Hyundai",
-    "summary": "Cuando pensamos en una fábrica de coches, es fácil que nos vengan a la cabeza enormes instalaciones en las que cientos de robots trabajan de manera coordinada. Pero detrás de cada vehículo hay también una red de proveedores repartidos por distintos países y una infraestructura…",
+    "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+    "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. He thinks his company White Circle offers an alternative.",
     "why": "",
-    "link": "https://www.xataka.com/seguridad/ciberataque-paraliza-fabricas-mundiales-lg-que-proveen-baterias-a-tesla-gm-hyundai",
+    "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+    "source": "Wired IA",
+    "category": "ia",
+    "original_title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing"
+   },
+   {
+    "title": "Argentina quiere convertir la Patagonia en la nueva capital mundial de la IA. Su arma secreta está enterrada bajo tierra",
+    "summary": "Un cada vez mayor consumo de contenidos en streaming, los servicios en la nube y, sobre todo, el entrenamiento y la ejecución de modelos de IA requiere cada año un mayor número de centros de datos. El problema es dónde instalarlos. En Europa y Estados Unidos existe un debate…",
+    "why": "",
+    "link": "https://www.xataka.com/magnet/argentina-quiere-convertir-patagonia-nueva-capital-mundial-ia-su-arma-secreta-esta-enterrada-tierra",
     "source": "Xataka",
     "category": "ia",
-    "original_title": "Un ciberataque paraliza la red mundial de fábricas de LG que suministran baterías a Tesla, GM y Hyundai"
+    "original_title": "Argentina quiere convertir la Patagonia en la nueva capital mundial de la IA. Su arma secreta está enterrada bajo tierra"
    },
    {
-    "title": "La carrera secreta de la NSA para frenar a la IA: \"No hay forma de mantener un monopolio sobre las matemáticas\"",
-    "summary": "Habemus nuevo capítulo en el culebrón que amenaza la seguridad de internet mediante el cifrado criptográfico que hay detrás, esto es, las matemáticas que protegen operaciones como entrar en una cuenta, pagar algo que compras online o mandar un mensaje. Al parecer, la NSA quiere…",
+    "title": "Instinct and DoorDash team up for agent-led deliveries",
+    "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
     "why": "",
-    "link": "https://www.xataka.com/seguridad/carrera-secreta-nsa-para-frenar-a-ia-no-hay-forma-mantener-monopolio-matematicas",
-    "source": "Xataka",
-    "category": "ia",
-    "original_title": "La carrera secreta de la NSA para frenar a la IA: \"No hay forma de mantener un monopolio sobre las matemáticas\""
-   },
-   {
-    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-    "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-    "why": "",
-    "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
     "source": "TechCrunch IA",
     "category": "ia",
-    "original_title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation"
+    "original_title": "Instinct and DoorDash team up for agent-led deliveries"
    },
    {
-    "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-    "summary": "This was probably inevitable.",
+    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
     "why": "",
-    "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+    "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
     "source": "TechCrunch IA",
     "category": "ia",
-    "original_title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing"
+    "original_title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up"
    },
    {
-    "title": "Vincent van Gogh sobre la creatividad: “La normalidad es un camino pavimentado: es cómodo para caminar, pero no crecen flores en él”",
-    "summary": "La frase de Vincent van Gogh plantea que la comodidad no siempre favorece el descubrimiento y que la creatividad requiere cierto grado de apertura hacia lo desconocido",
+    "title": "Pestalozzi, pedagogo suizo sobre la educación: “La educación no debe buscar hábitos de obediencia ciega, sino preparar para la acción independiente”",
+    "summary": "Pestalozzi invita a reconocer que educar no es conseguir que los niños obedezcan permanentemente, sino prepararlos para actuar de manera responsable cuando los adultos no estén presentes",
     "why": "",
-    "link": "https://www.merca20.com/vincent-van-gogh-sobre-la-creatividad-la-normalidad-es-un-camino-pavimentado-es-comodo-para-caminar-pero-no-crecen-flores-en-el/?utm_source=rss&utm_medium=rss&utm_campaign=vincent-van-gogh-sobre-la-creatividad-la-normalidad-es-un-camino-pavimentado-es-comodo-para-caminar-pero-no-crecen-flores-en-el",
+    "link": "https://www.merca20.com/pestalozzi-pedagogo-suizo-sobre-la-educacion-la-educacion-no-debe-buscar-habitos-de-obediencia-ciega-sino-preparar-para-la-accion-independiente/?utm_source=rss&utm_medium=rss&utm_campaign=pestalozzi-pedagogo-suizo-sobre-la-educacion-la-educacion-no-debe-buscar-habitos-de-obediencia-ciega-sino-preparar-para-la-accion-independiente",
     "source": "Merca2.0",
     "category": "marketing",
-    "original_title": "Vincent van Gogh sobre la creatividad: “La normalidad es un camino pavimentado: es cómodo para caminar, pero no crecen flores en él”"
+    "original_title": "Pestalozzi, pedagogo suizo sobre la educación: “La educación no debe buscar hábitos de obediencia ciega, sino preparar para la acción independiente”"
    },
    {
-    "title": "Stephen Hawking sobre la inteligencia: “Las personas que presumen de su coeficiente intelectual son perdedoras”",
-    "summary": "Stephen William Hawking fue un físico teórico y divulgador científico británico, nacido el 8 de enero de 1942 en Oxford",
+    "title": "Helen Keller sobre la felicidad: “Nunca somos verdaderamente felices hasta que intentamos iluminar la vida de los demás”",
+    "summary": "La reflexión de Helen Keller propone una concepción de la felicidad que trasciende los intereses individuales y la acumulación de bienes materiales",
     "why": "",
-    "link": "https://www.merca20.com/stephen-hawking-sobre-la-inteligencia-las-personas-que-presumen-de-su-coeficiente-intelectual-son-perdedoras/?utm_source=rss&utm_medium=rss&utm_campaign=stephen-hawking-sobre-la-inteligencia-las-personas-que-presumen-de-su-coeficiente-intelectual-son-perdedoras",
+    "link": "https://www.merca20.com/helen-keller-sobre-la-felicidad-nunca-somos-verdaderamente-felices-hasta-que-intentamos-iluminar-la-vida-de-los-demas/?utm_source=rss&utm_medium=rss&utm_campaign=helen-keller-sobre-la-felicidad-nunca-somos-verdaderamente-felices-hasta-que-intentamos-iluminar-la-vida-de-los-demas",
     "source": "Merca2.0",
     "category": "marketing",
-    "original_title": "Stephen Hawking sobre la inteligencia: “Las personas que presumen de su coeficiente intelectual son perdedoras”"
+    "original_title": "Helen Keller sobre la felicidad: “Nunca somos verdaderamente felices hasta que intentamos iluminar la vida de los demás”"
    },
    {
-    "title": "Helen Keller sobre la felicidad: “No existe una manera más segura de mantener encendido el fuego de la felicidad en nuestro corazón que compartir su luz con los demás”",
-    "summary": "Helen Keller, escritora y activista nacida en Estados Unidos, perdió la vista y la audición cuando todavía no había cumplido dos años",
+    "title": "Helene Lange, pedagoga alemana sobre la educación: “Quien enseña es alguien que da; por eso debemos procurar tener algo que ofrecer”",
+    "summary": "La reflexión de Helene Lange plantea que enseñar constituye un acto de generosidad intelectual que requiere preparación, responsabilidad y compromiso.",
     "why": "",
-    "link": "https://www.merca20.com/helen-keller-sobre-la-felicidad-no-existe-una-manera-mas-segura-de-mantener-encendido-el-fuego-de-la-felicidad-en-nuestro-corazon-que-compartir-su-luz-con-los-demas/?utm_source=rss&utm_medium=rss&utm_campaign=helen-keller-sobre-la-felicidad-no-existe-una-manera-mas-segura-de-mantener-encendido-el-fuego-de-la-felicidad-en-nuestro-corazon-que-compartir-su-luz-con-los-demas",
+    "link": "https://www.merca20.com/helene-lange-pedagoga-alemana-sobre-la-educacion-quien-ensena-es-alguien-que-da-por-eso-debemos-procurar-tener-algo-que-ofrecer/?utm_source=rss&utm_medium=rss&utm_campaign=helene-lange-pedagoga-alemana-sobre-la-educacion-quien-ensena-es-alguien-que-da-por-eso-debemos-procurar-tener-algo-que-ofrecer",
     "source": "Merca2.0",
     "category": "marketing",
-    "original_title": "Helen Keller sobre la felicidad: “No existe una manera más segura de mantener encendido el fuego de la felicidad en nuestro corazón que compartir su luz con los demás”"
+    "original_title": "Helene Lange, pedagoga alemana sobre la educación: “Quien enseña es alguien que da; por eso debemos procurar tener algo que ofrecer”"
    },
    {
-    "title": "Bridget Plowden, pedagoga británica sobre la escuela: “Los niños presentan diferencias demasiado grandes para clasificarlos rígidamente en grupos”",
-    "summary": "Para Bridget Plowden, las diferencias individuales entre los niños debían ser consideradas al momento de diseñar los programas educativos y organizar las actividades escolares",
+    "title": "McDonald’s recupera el espíritu de «Solo en casa» en su nueva campaña navideña con Macaulay Culkin",
+    "summary": "La marca se alía con el actor para llevar el universo de la película a sus restaurantes, permitiendo a varios clientes pasar una noche dentro de uno de sus establecimientos.",
     "why": "",
-    "link": "https://www.merca20.com/bridget-plowden-pedagoga-britanica-sobre-la-escuela-los-ninos-presentan-diferencias-demasiado-grandes-para-clasificarlos-rigidamente-en-grupos/?utm_source=rss&utm_medium=rss&utm_campaign=bridget-plowden-pedagoga-britanica-sobre-la-escuela-los-ninos-presentan-diferencias-demasiado-grandes-para-clasificarlos-rigidamente-en-grupos",
-    "source": "Merca2.0",
+    "link": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/mcdonalds-recupera-espiritu-solo-casa-nueva-campana-navidena",
+    "source": "MarketingDirecto",
     "category": "marketing",
-    "original_title": "Bridget Plowden, pedagoga británica sobre la escuela: “Los niños presentan diferencias demasiado grandes para clasificarlos rígidamente en grupos”"
+    "original_title": "McDonald’s recupera el espíritu de «Solo en casa» en su nueva campaña navideña con Macaulay Culkin"
    },
    {
-    "title": "Virginia Woolf sobre la educación: “La educación no debe juzgarse únicamente por su capacidad para conseguir empleos, obtener honores o ganar dinero”",
-    "summary": "Virginia Woolf también examinó las contradicciones de las instituciones educativas de su época, particularmente aquellas que restringían el acceso de las mujeres al conocimiento",
+    "title": "Mientras 8 de cada 10 mexicanos quieren ahorrar, solo 42% logra hacerlo de forma constante",
+    "summary": "Ahorrar sigue siendo una prioridad para la mayoría de los mexicanos, pero convertir esa intención en dinero disponible al final del mes se ha vuelto cada vez más complicado",
     "why": "",
-    "link": "https://www.merca20.com/virginia-woolf-sobre-la-educacion-la-educacion-no-debe-juzgarse-unicamente-por-su-capacidad-para-conseguir-empleos-obtener-honores-o-ganar-dinero/?utm_source=rss&utm_medium=rss&utm_campaign=virginia-woolf-sobre-la-educacion-la-educacion-no-debe-juzgarse-unicamente-por-su-capacidad-para-conseguir-empleos-obtener-honores-o-ganar-dinero",
+    "link": "https://www.merca20.com/mientras-8-de-cada-10-mexicanos-quieren-ahorrar-solo-42-logra-hacerlo-de-forma-constante/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-8-de-cada-10-mexicanos-quieren-ahorrar-solo-42-logra-hacerlo-de-forma-constante",
     "source": "Merca2.0",
     "category": "marketing",
-    "original_title": "Virginia Woolf sobre la educación: “La educación no debe juzgarse únicamente por su capacidad para conseguir empleos, obtener honores o ganar dinero”"
+    "original_title": "Mientras 8 de cada 10 mexicanos quieren ahorrar, solo 42% logra hacerlo de forma constante"
    }
   ],
   "trend_note": "",
   "action_idea": "",
   "ai": false,
-  "date": "2026-12-07",
-  "label": "lunes 7 de diciembre",
-  "created": "2026-12-07T10:45:50.229426+00:00"
+  "date": "2026-12-08",
+  "label": "martes 8 de diciembre",
+  "created": "2026-12-08T10:32:23.081093+00:00"
  },
  "archive": [
+  {
+   "intro": "Los titulares más recientes de IA y marketing.",
+   "stories": [
+    {
+     "title": "Los modelos de IA son ya tan buenos que ahora hay otro detalle que importa más que la potencia: el coste por tarea",
+     "summary": "El 22 de septiembre, Anthropic publicó Claude Opus 5.5 a 4 dólares por millón de tokens de entrada y 20 dólares por millón de salida, un 20 % menos que Opus 5. Ese mismo día, OpenAI lanzó GPT-6 Sol y Luna a la mitad o menos del precio promocional de sus predecesores. En…",
+     "why": "",
+     "link": "https://www.xataka.com/robotica-e-ia/modelos-ia-buenos-que-ahora-hay-otro-detalle-que-importa-que-potencia-coste-tarea",
+     "source": "Xataka",
+     "category": "ia",
+     "original_title": "Los modelos de IA son ya tan buenos que ahora hay otro detalle que importa más que la potencia: el coste por tarea"
+    },
+    {
+     "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+     "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. He thinks his company White Circle offers an alternative.",
+     "why": "",
+     "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+     "source": "Wired IA",
+     "category": "ia",
+     "original_title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing"
+    },
+    {
+     "title": "Argentina quiere convertir la Patagonia en la nueva capital mundial de la IA. Su arma secreta está enterrada bajo tierra",
+     "summary": "Un cada vez mayor consumo de contenidos en streaming, los servicios en la nube y, sobre todo, el entrenamiento y la ejecución de modelos de IA requiere cada año un mayor número de centros de datos. El problema es dónde instalarlos. En Europa y Estados Unidos existe un debate…",
+     "why": "",
+     "link": "https://www.xataka.com/magnet/argentina-quiere-convertir-patagonia-nueva-capital-mundial-ia-su-arma-secreta-esta-enterrada-tierra",
+     "source": "Xataka",
+     "category": "ia",
+     "original_title": "Argentina quiere convertir la Patagonia en la nueva capital mundial de la IA. Su arma secreta está enterrada bajo tierra"
+    },
+    {
+     "title": "Instinct and DoorDash team up for agent-led deliveries",
+     "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+     "why": "",
+     "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+     "source": "TechCrunch IA",
+     "category": "ia",
+     "original_title": "Instinct and DoorDash team up for agent-led deliveries"
+    },
+    {
+     "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+     "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+     "why": "",
+     "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+     "source": "TechCrunch IA",
+     "category": "ia",
+     "original_title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up"
+    },
+    {
+     "title": "Pestalozzi, pedagogo suizo sobre la educación: “La educación no debe buscar hábitos de obediencia ciega, sino preparar para la acción independiente”",
+     "summary": "Pestalozzi invita a reconocer que educar no es conseguir que los niños obedezcan permanentemente, sino prepararlos para actuar de manera responsable cuando los adultos no estén presentes",
+     "why": "",
+     "link": "https://www.merca20.com/pestalozzi-pedagogo-suizo-sobre-la-educacion-la-educacion-no-debe-buscar-habitos-de-obediencia-ciega-sino-preparar-para-la-accion-independiente/?utm_source=rss&utm_medium=rss&utm_campaign=pestalozzi-pedagogo-suizo-sobre-la-educacion-la-educacion-no-debe-buscar-habitos-de-obediencia-ciega-sino-preparar-para-la-accion-independiente",
+     "source": "Merca2.0",
+     "category": "marketing",
+     "original_title": "Pestalozzi, pedagogo suizo sobre la educación: “La educación no debe buscar hábitos de obediencia ciega, sino preparar para la acción independiente”"
+    },
+    {
+     "title": "Helen Keller sobre la felicidad: “Nunca somos verdaderamente felices hasta que intentamos iluminar la vida de los demás”",
+     "summary": "La reflexión de Helen Keller propone una concepción de la felicidad que trasciende los intereses individuales y la acumulación de bienes materiales",
+     "why": "",
+     "link": "https://www.merca20.com/helen-keller-sobre-la-felicidad-nunca-somos-verdaderamente-felices-hasta-que-intentamos-iluminar-la-vida-de-los-demas/?utm_source=rss&utm_medium=rss&utm_campaign=helen-keller-sobre-la-felicidad-nunca-somos-verdaderamente-felices-hasta-que-intentamos-iluminar-la-vida-de-los-demas",
+     "source": "Merca2.0",
+     "category": "marketing",
+     "original_title": "Helen Keller sobre la felicidad: “Nunca somos verdaderamente felices hasta que intentamos iluminar la vida de los demás”"
+    },
+    {
+     "title": "Helene Lange, pedagoga alemana sobre la educación: “Quien enseña es alguien que da; por eso debemos procurar tener algo que ofrecer”",
+     "summary": "La reflexión de Helene Lange plantea que enseñar constituye un acto de generosidad intelectual que requiere preparación, responsabilidad y compromiso.",
+     "why": "",
+     "link": "https://www.merca20.com/helene-lange-pedagoga-alemana-sobre-la-educacion-quien-ensena-es-alguien-que-da-por-eso-debemos-procurar-tener-algo-que-ofrecer/?utm_source=rss&utm_medium=rss&utm_campaign=helene-lange-pedagoga-alemana-sobre-la-educacion-quien-ensena-es-alguien-que-da-por-eso-debemos-procurar-tener-algo-que-ofrecer",
+     "source": "Merca2.0",
+     "category": "marketing",
+     "original_title": "Helene Lange, pedagoga alemana sobre la educación: “Quien enseña es alguien que da; por eso debemos procurar tener algo que ofrecer”"
+    },
+    {
+     "title": "McDonald’s recupera el espíritu de «Solo en casa» en su nueva campaña navideña con Macaulay Culkin",
+     "summary": "La marca se alía con el actor para llevar el universo de la película a sus restaurantes, permitiendo a varios clientes pasar una noche dentro de uno de sus establecimientos.",
+     "why": "",
+     "link": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/mcdonalds-recupera-espiritu-solo-casa-nueva-campana-navidena",
+     "source": "MarketingDirecto",
+     "category": "marketing",
+     "original_title": "McDonald’s recupera el espíritu de «Solo en casa» en su nueva campaña navideña con Macaulay Culkin"
+    },
+    {
+     "title": "Mientras 8 de cada 10 mexicanos quieren ahorrar, solo 42% logra hacerlo de forma constante",
+     "summary": "Ahorrar sigue siendo una prioridad para la mayoría de los mexicanos, pero convertir esa intención en dinero disponible al final del mes se ha vuelto cada vez más complicado",
+     "why": "",
+     "link": "https://www.merca20.com/mientras-8-de-cada-10-mexicanos-quieren-ahorrar-solo-42-logra-hacerlo-de-forma-constante/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-8-de-cada-10-mexicanos-quieren-ahorrar-solo-42-logra-hacerlo-de-forma-constante",
+     "source": "Merca2.0",
+     "category": "marketing",
+     "original_title": "Mientras 8 de cada 10 mexicanos quieren ahorrar, solo 42% logra hacerlo de forma constante"
+    }
+   ],
+   "trend_note": "",
+   "action_idea": "",
+   "ai": false,
+   "date": "2026-12-08",
+   "label": "martes 8 de diciembre",
+   "created": "2026-12-08T10:32:23.081093+00:00"
+  },
   {
    "intro": "Los titulares más recientes de IA y marketing.",
    "stories": [
@@ -1404,107 +1505,6 @@
    "date": "2026-11-25",
    "label": "miércoles 25 de noviembre",
    "created": "2026-11-25T10:32:38.390423+00:00"
-  },
-  {
-   "intro": "Los titulares más recientes de IA y marketing.",
-   "stories": [
-    {
-     "title": "Aprovecha descuentos de hasta el 60% en electrodomésticos gracias al Black Friday de AEG",
-     "summary": "La celebración del Black Friday ya está llegando a su punto álgido, a pesar de que el auténtico viernes negro será el próximo 27 de noviembre. Sin embargo, prácticamente todas las marcas llevan varias semanas con descuentos, como por ejemplo ocurre con AEG y su Black November.…",
-     "why": "",
-     "link": "https://www.xataka.com/seleccion/aprovecha-descuentos-60-electrodomesticos-gracias-al-black-friday-aeg",
-     "source": "Xataka",
-     "category": "ia",
-     "original_title": "Aprovecha descuentos de hasta el 60% en electrodomésticos gracias al Black Friday de AEG"
-    },
-    {
-     "title": "Raising the stakes for enterprise networks with AI modernization",
-     "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more…",
-     "why": "",
-     "link": "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-     "source": "MIT Technology Review",
-     "category": "ia",
-     "original_title": "Raising the stakes for enterprise networks with AI modernization"
-    },
-    {
-     "title": "Este es el smartwatch que me compraría durante el Black Friday: en diseño se parece a un Apple Watch y tiene mucha autonomía",
-     "summary": "Durante el Black Friday 2026 estamos viendo muy buenas ofertas en smartwatches, ya tengan diseños más elegantes o que estén orientados al deporte. El Huawei Watch Fit 4 tiene una de las mejores relaciones calidad-precio, sobre todo ahora que se encuentra en Amazon por 99 euros.…",
-     "why": "",
-     "link": "https://www.xataka.com/seleccion/este-smartwatch-que-me-compraria-durante-black-friday-diseno-se-parece-a-apple-watch-tiene-mucha-autonomia",
-     "source": "Xataka",
-     "category": "ia",
-     "original_title": "Este es el smartwatch que me compraría durante el Black Friday: en diseño se parece a un Apple Watch y tiene mucha autonomía"
-    },
-    {
-     "title": "El mejor televisor de 2026 es MicroRGB y no OLED. La batalla del televisor de gama alta necesita una explicación",
-     "summary": "Con los aplausos de la gala de entrega de los Premios Xataka Verisure 2026 todavía resonando en los oídos, llega el momento de analizar los resultados que llevaron a la Samsung MicroRGB R95H a ser reconocida por nuestros lectores como el Mejor televisor de gama alta de 2026.…",
-     "why": "",
-     "link": "https://www.xataka.com/televisores/mejor-televisor-2026-microrgb-no-oled-batalla-televisor-gama-alta-necesita-explicacion",
-     "source": "Xataka",
-     "category": "ia",
-     "original_title": "El mejor televisor de 2026 es MicroRGB y no OLED. La batalla del televisor de gama alta necesita una explicación"
-    },
-    {
-     "title": "El jefe de IA de Meta duda de que podamos controlar una superinteligencia \"1.000 veces más inteligente\". Hay quien lo llama \"locura de mierda\"",
-     "summary": "Alexandr Wang es uno de los 'Galácticos' de la IA. Es el jefe de IA en Meta y el \"niño prodigio\" que fundó la Scale AI que Zuckerberg adquirió por 14.300 millones de dólares con el único objetivo de que Wang pusiera orden en Meta Superintelligence Labs. Las cosas han ido…",
-     "why": "",
-     "link": "https://www.xataka.com/robotica-e-ia/jefe-ia-meta-duda-que-podamos-controlar-superinteligencia-1-000-veces-inteligente-hay-quien-llama-locura-mierda",
-     "source": "Xataka",
-     "category": "ia",
-     "original_title": "El jefe de IA de Meta duda de que podamos controlar una superinteligencia \"1.000 veces más inteligente\". Hay quien lo llama \"locura de mierda\""
-    },
-    {
-     "title": "Google Announces December 2026 Core Update Ahead Of Rollout via @sejournal, @MattGSouthern",
-     "summary": "Google announced a December core update focused on ranking relevant content for longer questions and improving results when personalization is on.",
-     "why": "",
-     "link": "https://www.searchenginejournal.com/google-december-2026-core-update/598760/",
-     "source": "Search Engine Journal",
-     "category": "marketing",
-     "original_title": "Google Announces December 2026 Core Update Ahead Of Rollout via @sejournal, @MattGSouthern"
-    },
-    {
-     "title": "WordPress Drops To 38.4% Of The Web, Down Nearly 5 Points In A Year via @sejournal, @MattGSouthern",
-     "summary": "WordPress fell to 38.4% of all websites as the share with no detected CMS rose to 33.0%.",
-     "why": "",
-     "link": "https://www.searchenginejournal.com/wordpress-drops-to-38-5-of-the-web-down-nearly-5-points-in-a-year/598175/",
-     "source": "Search Engine Journal",
-     "category": "marketing",
-     "original_title": "WordPress Drops To 38.4% Of The Web, Down Nearly 5 Points In A Year via @sejournal, @MattGSouthern"
-    },
-    {
-     "title": "Domino’s revoluciona a la comunidad gamer en las calles tras el lanzamiento de GTA VI",
-     "summary": "La iniciativa involucró a creadores y jugadores en una experiencia omnicanal que conectó Twitch, redes sociales y las calles de la capital.",
-     "why": "",
-     "link": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/dominos-pizza-gta-vi-calles-lanzamiento-repartidores",
-     "source": "MarketingDirecto",
-     "category": "marketing",
-     "original_title": "Domino’s revoluciona a la comunidad gamer en las calles tras el lanzamiento de GTA VI"
-    },
-    {
-     "title": "Google Confirms November 2026 Core Update Is Complete via @sejournal, @MattGSouthern",
-     "summary": "Google’s November 2026 core update finished Nov. 24, just before a holiday week that could complicate Search Console comparisons for retailers.",
-     "why": "",
-     "link": "https://www.searchenginejournal.com/google-november-2026-core-update-complete/598751/",
-     "source": "Search Engine Journal",
-     "category": "marketing",
-     "original_title": "Google Confirms November 2026 Core Update Is Complete via @sejournal, @MattGSouthern"
-    },
-    {
-     "title": "Así triplicó Fisura sus ingresos en Europa con Geotelecom: del marketplace a la tienda propia",
-     "summary": "La marca leonesa ha aumentado un 290% sus ingresos online en Italia, Alemania y Francia este verano gracias a la estrategia de paid media diseñada por la agencia Geotelecom",
-     "why": "",
-     "link": "https://www.marketingdirecto.com/marketing-general/asi-triplico-fisura-ingresos-europa-geotelecom-marketplace-tienda-propia",
-     "source": "MarketingDirecto",
-     "category": "marketing",
-     "original_title": "Así triplicó Fisura sus ingresos en Europa con Geotelecom: del marketplace a la tienda propia"
-    }
-   ],
-   "trend_note": "",
-   "action_idea": "",
-   "ai": false,
-   "date": "2026-11-24",
-   "label": "martes 24 de noviembre",
-   "created": "2026-11-24T15:23:49.252438+00:00"
   }
  ]
 }
