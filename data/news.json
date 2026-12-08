@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:41:11.018658+00:00",
+ "updated": "2026-12-08T15:58:33.480241+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -8,17 +8,17 @@
   {
    "term": "google",
    "count": 27,
-   "growth": 1.5
+   "growth": 1.6
+  },
+  {
+   "term": "search",
+   "count": 13,
+   "growth": 3.2
   },
   {
    "term": "media",
    "count": 10,
    "growth": 4.1
-  },
-  {
-   "term": "search",
-   "count": 13,
-   "growth": 2.9
   },
   {
    "term": "openai",
@@ -27,8 +27,8 @@
   },
   {
    "term": "ads",
-   "count": 11,
-   "growth": 2.5
+   "count": 12,
+   "growth": 2.7
   },
   {
    "term": "super bowl",
@@ -41,14 +41,29 @@
    "growth": 4.2
   },
   {
+   "term": "real",
+   "count": 5,
+   "growth": 4.2
+  },
+  {
    "term": "pasa",
    "count": 5,
    "growth": 6.0
   },
   {
+   "term": "build",
+   "count": 5,
+   "growth": 4.2
+  },
+  {
    "term": "marcas",
    "count": 10,
    "growth": 1.9
+  },
+  {
+   "term": "navidad",
+   "count": 15,
+   "growth": 1.2
   },
   {
    "term": "data",
@@ -57,11 +72,6 @@
   },
   {
    "term": "nfl",
-   "count": 5,
-   "growth": 3.2
-  },
-  {
-   "term": "invierno",
    "count": 5,
    "growth": 3.2
   },
@@ -84,19 +94,165 @@
    "term": "fábricas",
    "count": 4,
    "growth": 5.0
-  },
-  {
-   "term": "está",
-   "count": 9,
-   "growth": 1.8
-  },
-  {
-   "term": "meta",
-   "count": 7,
-   "growth": 2.2
   }
  ],
  "items": [
+  {
+   "title": "Nvidia keeps finding out about chip diversion from journalists",
+   "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+   "date": "2026-12-08T15:47:40+00:00",
+   "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T15:58:33.480241+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Roblox brings its AI game creation tool Build to the US",
+   "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+   "date": "2026-12-08T15:41:08+00:00",
+   "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/02/roblox-header.jpg?resize=1200,800",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T15:58:33.480241+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Expedia helps ‘Emily in Paris’ tour Europe in whimsical new ads",
+   "link": "https://www.marketingdive.com/news/expedia-helps-emily-in-paris-tour-europe-in-whimsical-new-ads/876656/",
+   "date": "2026-12-08T15:39:00+00:00",
+   "summary": "A co-branded campaign timed to the show’s sixth and final season shows off the travel-booking site’s tools with help from star Lily Collins.",
+   "image": "https://imgproxy.divecdn.com/Xk-IwUpuboEOzwMhm1GXNn7qs6ff3kS40GACvHmj9cA/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS85NDA4ODUyLUJFWDAwMzA3LURHLVBTLUVpUFRodW1ibmFpbC1VU0EtZW4tWW91VHViZS1Zb3VUdWJlLTE2eDktNi0xLmpwZw==.webp",
+   "source": "Marketing Dive",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T15:58:33.480241+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "No hay rap entre los tops del año de Spotify: más que una decadencia, es la invasión de música pensada solo para tener de fondo",
+   "link": "https://www.xataka.com/musica/no-hay-rap-tops-ano-spotify-que-decadencia-invasion-musica-pensada-solo-para-tener-fondo",
+   "date": "2026-12-08T15:30:21+00:00",
+   "summary": "La canción más escuchada del mundo en 2026, según los omnipresentes resultados del Wrapped de Spotify, salió en 2022. A su alrededor hay temas rescatados de 1983 y 1998. Y como anti-dato relevante, y tal y como señalaba la cuenta especializada de X RapTV, ni una sola canción de…",
+   "image": "https://i.blogs.es/0d111f/hyic9ytwyaaqhbs/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T15:58:33.480241+00:00",
+   "topics": []
+  },
+  {
+   "title": "American Airlines conmemora su centenario con prendas elaboradas a partir de materiales aeronáuticos",
+   "link": "https://www.merca20.com/american-airlines-conmemora-su-centenario-con-prendas-elaboradas-a-partir-de-materiales-aeronauticos/?utm_source=rss&utm_medium=rss&utm_campaign=american-airlines-conmemora-su-centenario-con-prendas-elaboradas-a-partir-de-materiales-aeronauticos",
+   "date": "2026-12-08T15:17:51+00:00",
+   "summary": "La colección recupera la silueta clásica de la MA-1, una chaqueta asociada históricamente con la indumentaria militar y aeronáutica.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T15:58:33.480241+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Mientras los mexicanos compran luces chinas para decorar sus árboles de Navidad, en Suiza algunas iglesias mantienen la tradición de iluminarlos con velas de fuego real",
+   "link": "https://www.merca20.com/mientras-los-mexicanos-compran-luces-chinas-para-decorar-sus-arboles-de-navidad-en-suiza-algunas-iglesias-mantienen-la-tradicion-de-iluminarlos-con-velas-de-fuego-real/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-compran-luces-chinas-para-decorar-sus-arboles-de-navidad-en-suiza-algunas-iglesias-mantienen-la-tradicion-de-iluminarlos-con-velas-de-fuego-real",
+   "date": "2026-12-08T15:15:22+00:00",
+   "summary": "Aunque actualmente las luces eléctricas dominan la decoración navideña en numerosos países, la tradición de utilizar velas encendidas en los árboles continúa vigente en Suiza",
+   "image": "https://files.merca20.com/uploads/2026/12/arbol-de-navidad-mexico-vs-suiza-ipmd1c8c4d2c92c44dc83d9189f4d8e05d4.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T15:58:33.480241+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mattel lanza muñeco Ken inspirado en Lionel Messi; así es la nueva pieza de Barbie Signature",
+   "link": "https://www.merca20.com/mattel-lanza-muneco-ken-inspirado-en-lionel-messi-asi-es-la-nueva-pieza-de-barbie-signature/?utm_source=rss&utm_medium=rss&utm_campaign=mattel-lanza-muneco-ken-inspirado-en-lionel-messi-asi-es-la-nueva-pieza-de-barbie-signature",
+   "date": "2026-12-08T15:06:10+00:00",
+   "summary": "Mattel suma a Lionel Messi a su catálogo de figuras coleccionables con el lanzamiento de un muñeco Ken inspirado en el futbolista argentino",
+   "image": "https://files.merca20.com/uploads/2026/12/foto-laura-islas-mattel-messi-ken-1-ipm2f325da7ac9f4ba5901b67d3b22afec7.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T15:58:33.480241+00:00",
+   "topics": []
+  },
+  {
+   "title": "3 campañas navideñas que replantean qué vale la pena regalar, de una carta a Papá Noel a un cálculo del tiempo que nos queda",
+   "link": "https://www.merca20.com/tres-campanas-navidenas-yape-ruavieja-ikea/?utm_source=rss&utm_medium=rss&utm_campaign=tres-campanas-navidenas-yape-ruavieja-ikea",
+   "date": "2026-12-08T15:04:55+00:00",
+   "summary": "Un abuelo consulta su saldo de Navidades, unos niños escriben dos cartas y un algoritmo estima cuánto tiempo veremos a quienes queremos. Así contaron Yape, IKEA y Ruavieja tres historias de fin de año.",
+   "image": "https://files.merca20.com/uploads/2026/11/bigstock-Christmas-Gift-For-You-110331245.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T15:58:33.480241+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+   "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+   "date": "2026-12-08T15:01:22+00:00",
+   "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2198481572.jpg?resize=1200,800",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T15:58:33.480241+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "ChatGPT Business Hub Gives SMBs More Control, But Claiming Doesn’t Guarantee Visibility via @sejournal, @krystal_taing",
+   "link": "https://www.searchenginejournal.com/chatgpt-business-hub-gives-smbs-more-control-but-claiming-doesnt-guarantee-visibility/598193/",
+   "date": "2026-12-08T15:00:46+00:00",
+   "summary": "Small businesses can claim their ChatGPT profiles to manage key details and keep investing in the listings and content that help customers find them.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/smb.webp",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T15:58:33.480241+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "Hace 42.000 años, unos navegantes cruzaron 133 kilómetros de mar abierto cargados de marsupiales salvajes. Tenían un buen motivo",
+   "link": "https://www.xataka.com/ecologia-y-naturaleza/hace-42-000-anos-unos-navegantes-cruzaron-133-kilometros-mar-abierto-cargados-marsupiales-salvajes-tenian-buen-motivo",
+   "date": "2026-12-08T15:00:25+00:00",
+   "summary": "Durante mucho tiempo, la arqueología ha asumido que viajar por mar llevando a los animales a bordo era algo bastante moderno, vinculado sobre todo a la expansión de las sociedades agrícolas del Neolítico, o como mucho, a los últimos compases de la última Edad de Hielo. Sin…",
+   "image": "https://i.blogs.es/f4a058/ualabies/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T15:58:33.480241+00:00",
+   "topics": []
+  },
   {
    "title": "Johnnie Walker amplía la alianza con su embajadora de Blue Label y pone a Gold Label en el centro de su campaña de Año Nuevo",
    "link": "https://www.merca20.com/johnnie-walker-gold-label-silvia-braz-ano-nuevo/?utm_source=rss&utm_medium=rss&utm_campaign=johnnie-walker-gold-label-silvia-braz-ano-nuevo",
@@ -230,8 +386,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T14:41:11.018658+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T14:41:11.018658+00:00",
    "topics": []
   },
   {
@@ -244,8 +400,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T14:41:11.018658+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T14:41:11.018658+00:00",
    "topics": [
     "publicidad"
    ]
@@ -305,6 +461,19 @@
    "topics": [
     "redes"
    ]
+  },
+  {
+   "title": "Mattel launches Lionel Messi Ken doll as Barbie expands its strategy to attract sports fans and adult collectors",
+   "link": "https://www.merca20.com/mattel-launches-lionel-messi-ken-doll-as-barbie-expands-its-strategy-to-attract-sports-fans-and-adult-collectors/?utm_source=rss&utm_medium=rss&utm_campaign=mattel-launches-lionel-messi-ken-doll-as-barbie-expands-its-strategy-to-attract-sports-fans-and-adult-collectors",
+   "date": "2026-12-08T13:03:29+00:00",
+   "summary": "Mattel launches the Lionel Messi Kenbassadors doll as part of its Barbie Signature collection, expanding its strategy to attract soccer fans and adult collectors",
+   "image": "https://files.merca20.com/uploads/2026/12/foto-laura-islas-mattel-messi-ken-1-ipmb43c5c95883049f9b27f9f6a098cda76.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T15:58:33.480241+00:00",
+   "topics": []
   },
   {
    "title": "What Still Works For Brand Discovery As AI Changes Search – Tim Soulo On Being ‘Discoverable’ via @sejournal, @lorenbaker",
@@ -926,6 +1095,22 @@
    "topics": []
   },
   {
+   "title": "So You Want to Be a Human Brand in the Age of AI?",
+   "link": "https://www.adweek.com/brand-marketing/so-you-want-to-be-a-human-brand-in-the-age-of-ai/",
+   "date": "2026-12-08T10:02:12+00:00",
+   "summary": "As we head rapidly towards the end of 2026, it’s clear that one theme has dominated marketing discussions this year; the tension between AI and humans. At Cannes and more […]",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2017/03/ai-robots-CONTENT-2017.jpg?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T15:58:33.480241+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
    "title": "Helene Lange, pedagoga alemana sobre la educación: “Quien enseña es alguien que da; por eso debemos procurar tener algo que ofrecer”",
    "link": "https://www.merca20.com/helene-lange-pedagoga-alemana-sobre-la-educacion-quien-ensena-es-alguien-que-da-por-eso-debemos-procurar-tener-algo-que-ofrecer/?utm_source=rss&utm_medium=rss&utm_campaign=helene-lange-pedagoga-alemana-sobre-la-educacion-quien-ensena-es-alguien-que-da-por-eso-debemos-procurar-tener-algo-que-ofrecer",
    "date": "2026-12-08T10:01:47+00:00",
@@ -1003,8 +1188,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T14:41:11.018658+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T14:41:11.018658+00:00",
    "topics": [
     "publicidad"
    ]
@@ -1019,8 +1204,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T14:41:11.018658+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T14:41:11.018658+00:00",
    "topics": [
     "publicidad"
    ]
@@ -1035,8 +1220,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T14:41:11.018658+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T14:41:11.018658+00:00",
    "topics": [
     "redes",
     "publicidad",
@@ -1460,8 +1645,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T14:41:11.018658+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T14:41:11.018658+00:00",
    "topics": []
   },
   {
@@ -1607,7 +1792,7 @@
    "title": "Meta launches Muse in the EU",
    "link": "https://www.socialmediatoday.com/news/meta-launches-muse-in-the-eu/876634/",
    "date": "2026-12-07T22:48:31+00:00",
-   "summary": "The move comes amid ongoing concerns about privacy and the AI tool’s access to user data.",
+   "summary": "The rollout comes amid ongoing concerns about privacy and the tool’s access to user data.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -1638,7 +1823,7 @@
    "title": "Meta says it has banned more than 1.5M teen accounts in Australia",
    "link": "https://www.socialmediatoday.com/news/meta-says-it-has-banned-more-than-15m-teen-accounts-in-australia/876633/",
    "date": "2026-12-07T22:45:09+00:00",
-   "summary": "The report comes one year after the country enacted its landmark social media ban for users under the age of 16.",
+   "summary": "The new report comes a year after the country enacted its landmark under-16 social media ban.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -1671,7 +1856,7 @@
    "title": "YouTube launches platform insights dashboard",
    "link": "https://www.socialmediatoday.com/news/youtube-launches-platform-insights-dashboard/876629/",
    "date": "2026-12-07T22:37:53+00:00",
-   "summary": "The updated tool is an expansion of Google’s Insights Finder and enables brands to get platform-specific information on trends and discussion topics.",
+   "summary": "The updated tool is an expansion of Google’s Insights Finder, and enables brands to get platform-specific information on trends and discussion topics.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -2064,7 +2249,7 @@
    "title": "Threads shares insights into content distribution",
    "link": "https://www.socialmediatoday.com/news/threads-shares-insights-into-content-distribution/876628/",
    "date": "2026-12-07T18:52:02+00:00",
-   "summary": "A new overview breaks down how the Meta-owned app’s algorithm functions based on follows, topics, engagement and community.",
+   "summary": "Meta shared an overview of how the app’s algorithm functions, based on follows, topics, engagement and community.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -12814,194 +12999,6 @@
    "lang": "en",
    "type": "article",
    "first_seen": "2026-12-02T21:00:19.091996+00:00",
-   "topics": []
-  },
-  {
-   "title": "Spotify Wrapped 2026: álbum del año y artistas mas populares en todo el mundo y México",
-   "link": "https://www.merca20.com/spotify-wrapped-2026-album-del-ano-y-artistas-mas-populares-en-todo-el-mundo-y-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=spotify-wrapped-2026-album-del-ano-y-artistas-mas-populares-en-todo-el-mundo-y-mexico",
-   "date": "2026-12-02T18:52:52+00:00",
-   "summary": "El cantante puertorriqueño encabezó las listas globales y mexicanas de Spotify, mientras Djo y su canción “End of Beginning” lideraron otro de los rankings",
-   "image": "https://files.merca20.com/uploads/2026/11/spotify-wrapped-2026-newsroom-spotify.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T21:00:19.091996+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Panasonic lanza un microondas sin ventana ni plato giratorio que mide la temperatura en 64 puntos",
-   "link": "https://www.xataka.com/seleccion/panasonic-lanza-microondas-ventana-plato-giratorio-que-mide-temperatura-64-puntos",
-   "date": "2026-12-02T18:46:19+00:00",
-   "summary": "Los microondas suelen dividirse entre los modelos básicos que calientan a ojo y los hornos compactos o grill o convección que ocupan más espacio y complican la limpieza. Panasonic acaba de presentar el Zensory (NN-SF59SM), un microondas sin grill de gama alta que apuesta por un…",
-   "image": "https://i.blogs.es/c076e9/microondas-panasonic-zensory/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T18:52:42.637309+00:00",
-   "topics": []
-  },
-  {
-   "title": "Aguinaldo Pensión Bienestar 2026, conoce si es real el apoyo económico para adultos mayores en diciembre",
-   "link": "https://www.merca20.com/aguinaldo-pension-bienestar-2026-conoce-si-es-real-el-apoyo-economico-para-adultos-mayores-en-diciembre/?utm_source=rss&utm_medium=rss&utm_campaign=aguinaldo-pension-bienestar-2026-conoce-si-es-real-el-apoyo-economico-para-adultos-mayores-en-diciembre",
-   "date": "2026-12-02T18:44:52+00:00",
-   "summary": "¿Los adultos mayores recibirán aguinaldo de la Pensión Bienestar en diciembre? Conoce qué establecen las reglas oficiales del programa.",
-   "image": "https://files.merca20.com/uploads/2026/11/IMG_0319.jpeg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T18:52:42.637309+00:00",
-   "topics": []
-  },
-  {
-   "title": "Sam’s Club vs. Costco: cuánto cuesta la Rosca de Reyes 2027 y qué incluye cada una",
-   "link": "https://www.merca20.com/sams-club-vs-costco-cuanto-cuesta-la-rosca-de-reyes-2027-y-que-incluye-cada-una/?utm_source=rss&utm_medium=rss&utm_campaign=sams-club-vs-costco-cuanto-cuesta-la-rosca-de-reyes-2027-y-que-incluye-cada-una",
-   "date": "2026-12-02T18:37:53+00:00",
-   "summary": "La Rosca de Reyes ya aparece entre las compras de temporada y Sam’s Club y Costco tienen propuestas distintas para quienes buscan llevar este tradicional pan a la mesa",
-   "image": "https://files.merca20.com/uploads/2026/11/rosca-reyes-costco-sams-imagen-chatGPT.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T18:52:42.637309+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Maceo Parker died at 83: biography, cause of death and net worth of the brilliant saxophonist",
-   "link": "https://www.merca20.com/maceo-parker-died-at-83-biography-cause-of-death-and-net-worth-of-the-brilliant-saxophonist/?utm_source=rss&utm_medium=rss&utm_campaign=maceo-parker-died-at-83-biography-cause-of-death-and-net-worth-of-the-brilliant-saxophonist",
-   "date": "2026-12-02T18:21:27+00:00",
-   "summary": "Maceo Parker died at 83. Learn about the legendary saxophonist's cause of death, biography, estimated net worth and career with James Brown and Prince",
-   "image": "https://files.merca20.com/uploads/2025/12/LUTO-MUERTE-_2026.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T21:00:19.091996+00:00",
-   "topics": []
-  },
-  {
-   "title": "Javier Gómez Mancera, Known as “El Conejo” on Mexico City’s La Mejor FM, Dies at 29",
-   "link": "https://www.merca20.com/javier-gomez-mancera-known-as-el-conejo-on-mexico-citys-la-mejor-fm-dies-at-29/?utm_source=rss&utm_medium=rss&utm_campaign=javier-gomez-mancera-known-as-el-conejo-on-mexico-citys-la-mejor-fm-dies-at-29",
-   "date": "2026-12-02T18:11:39+00:00",
-   "summary": "La Mejor FM confirmed the death of Javier Gómez Mancera, known as “El Conejo”. Laura G, Rosa Concha, and other colleagues paid tribute to the radio host on social media.",
-   "image": "https://files.merca20.com/uploads/2025/12/LUTO-MUERTE-_2026.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T18:52:42.637309+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Saturday Airing of Macy’s Thanksgiving Day Parade Still Delivered for NBCUniversal",
-   "link": "https://www.adweek.com/convergent-tv/saturday-airing-of-macys-thanksgiving-day-parade-still-delivered-for-nbcuniversal/",
-   "date": "2026-12-02T18:02:44+00:00",
-   "summary": "NBC's linear airing of the Parade on Saturday drew 15.8 million viewers.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-5.34.40-PM-e1796251030424.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T23:21:18.038805+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Build Your Facebook Dating Profile With Instagram",
-   "link": "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/",
-   "date": "2026-12-02T18:00:51+00:00",
-   "summary": "You can now connect Instagram to your Facebook Dating Profile, so your profile represents you even better.",
-   "image": "https://about.fb.com/wp-content/uploads/2026/12/Build-Your-Facebook-Dating-Profile-with-Instagram_Header.jpg?fit=1920%2C1080",
-   "source": "Meta Newsroom",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-02T18:52:42.637309+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "GSC Average Position Dropped On Nov. 28 – Scrapers Are The Likely Cause via @sejournal, @marie_haynes",
-   "link": "https://www.searchenginejournal.com/gsc-average-position-dropped-on-nov-28-scrapers-are-the-likely-cause/599686/",
-   "date": "2026-12-02T18:00:37+00:00",
-   "summary": "Noticed a sudden drop in Google Search Console average ranking position starting Nov. 28, with no drop in clicks?",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ranking-drop-470.webp",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T18:52:42.637309+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Gemini 4 Powers Google Search Live",
-   "link": "https://www.seroundtable.com/google-search-live-gemini-4-42668.html",
-   "date": "2026-12-02T17:49:00+00:00",
-   "summary": "Google announced Gemini 4 Live today and it is already powering Google Search Live. Google said this adds multimodal output to voice conversations, and it will roll out globally over the coming weeks.",
-   "image": "https://images.seroundtable.com/google-search-live-glow-7OAhF7Gh.jpg",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T18:52:42.637309+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Muere a los 29 años Javier Gómez Mancera, “El Conejo”, locutor de La Mejor FM 97.7; Tania Rincón, Laura G y Cynthia Urías lo despiden",
-   "link": "https://www.merca20.com/muere-a-los-29-anos-javier-gomez-mancera-el-conejo-locutor-de-la-mejor-fm-97-7-tania-rincon-laura-g-y-cynthia-urias-lo-despiden/?utm_source=rss&utm_medium=rss&utm_campaign=muere-a-los-29-anos-javier-gomez-mancera-el-conejo-locutor-de-la-mejor-fm-97-7-tania-rincon-laura-g-y-cynthia-urias-lo-despiden",
-   "date": "2026-12-02T17:47:33+00:00",
-   "summary": "La Mejor FM confirmó la muerte de Javier Gómez Mancera, “El Conejo”. Laura G, Rosa Concha y otros colegas despidieron al locutor en redes sociales.",
-   "image": "https://files.merca20.com/uploads/2025/12/LUTO-MUERTE-_2026.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T18:52:42.637309+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Jensen Huang volvió Nvidia de la mano de la Casa Blanca. Su problema es cómo explicar a los políticos su relación con una espía",
-   "link": "https://www.xataka.com/empresas-y-economia/jensen-huang-ha-admitido-infidelidad-no-espionaje-congreso-eeuu-ha-encontrado-otra-grieta-su-relato",
-   "date": "2026-12-02T17:32:44+00:00",
-   "summary": "En el discurso de reincorporación a Nvidia, Jensen Huang dijo que aquella era \"la reunión de empresa más difícil que he tenido\". No sería la última. Durante esta semana, el renovado CEO de Nvidia deberá dar explicaciones ante el Congreso en varias comparecencias tanto a puerta…",
-   "image": "https://i.blogs.es/6a3f94/jensen-huang/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T14:02:48.073092+00:00",
-   "topics": []
-  },
-  {
-   "title": "El secreto para que la cerveza sin alcohol sepa por fin a cerveza estaba en la pimienta negra, la vitamina B3 y una IA",
-   "link": "https://www.xataka.com/investigacion/secreto-cerveza-alcohol-sepa-fin-a-cerveza-estaba-pimienta-negra-vitamina-b3-ia",
-   "date": "2026-12-02T17:30:21+00:00",
-   "summary": "La cerveza sin alcohol ha arrastrado un gran problema durante muchos años y es que no tiene el mismo sabor que la cerveza con alcohol. Pese a que se ha tratado de optimizar la fermentación en muchas ocasiones, casi siempre se suele percibir un sabor más aguado, plano y dulce. Y…",
-   "image": "https://i.blogs.es/7b616a/cerveza/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T18:52:42.637309+00:00",
    "topics": []
   }
  ]
