@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:11:41.794770+00:00",
+ "updated": "2026-12-08T18:18:31.618248+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,18 +7,23 @@
  "trends": [
   {
    "term": "google",
-   "count": 32,
-   "growth": 2.0
+   "count": 34,
+   "growth": 2.1
   },
   {
    "term": "search",
-   "count": 15,
-   "growth": 3.6
+   "count": 16,
+   "growth": 3.8
   },
   {
    "term": "media",
-   "count": 10,
-   "growth": 4.1
+   "count": 11,
+   "growth": 4.4
+  },
+  {
+   "term": "nano banana",
+   "count": 7,
+   "growth": 8.0
   },
   {
    "term": "ads",
@@ -26,19 +31,29 @@
    "growth": 2.9
   },
   {
-   "term": "openai",
-   "count": 15,
-   "growth": 2.0
-  },
-  {
-   "term": "nano banana",
-   "count": 5,
-   "growth": 6.0
-  },
-  {
    "term": "marcas",
-   "count": 10,
-   "growth": 2.1
+   "count": 11,
+   "growth": 2.5
+  },
+  {
+   "term": "video",
+   "count": 8,
+   "growth": 3.3
+  },
+  {
+   "term": "openai",
+   "count": 14,
+   "growth": 1.8
+  },
+  {
+   "term": "real",
+   "count": 6,
+   "growth": 4.9
+  },
+  {
+   "term": "image",
+   "count": 6,
+   "growth": 7.0
   },
   {
    "term": "super bowl",
@@ -51,12 +66,12 @@
    "growth": 4.2
   },
   {
-   "term": "real",
+   "term": "pasa",
    "count": 5,
-   "growth": 4.2
+   "growth": 6.0
   },
   {
-   "term": "pasa",
+   "term": "model",
    "count": 5,
    "growth": 6.0
   },
@@ -68,61 +83,191 @@
   {
    "term": "navidad",
    "count": 15,
-   "growth": 1.2
+   "growth": 1.3
   },
   {
-   "term": "social",
-   "count": 5,
-   "growth": 3.2
+   "term": "china",
+   "count": 7,
+   "growth": 2.5
   },
   {
-   "term": "nfl",
-   "count": 5,
-   "growth": 3.2
-  },
-  {
-   "term": "team",
-   "count": 4,
-   "growth": 5.0
-  },
-  {
-   "term": "music",
-   "count": 4,
-   "growth": 5.0
-  },
-  {
-   "term": "model",
-   "count": 4,
-   "growth": 5.0
+   "term": "data",
+   "count": 8,
+   "growth": 2.0
   }
  ],
  "items": [
+  {
+   "title": "Uber lanza su recap 2026 con cartas del tarot y astrología, y hasta te revela en qué ciudad del mundo pertenece tu alma",
+   "link": "https://www.merca20.com/uber-lanza-su-recap-2026-con-cartas-del-tarot-y-astrologia-y-hasta-te-revela-en-que-ciudad-del-mundo-pertenece-tu-alma/?utm_source=rss&utm_medium=rss&utm_campaign=uber-lanza-su-recap-2026-con-cartas-del-tarot-y-astrologia-y-hasta-te-revela-en-que-ciudad-del-mundo-pertenece-tu-alma",
+   "date": "2026-12-08T18:12:29+00:00",
+   "summary": "Uber lanza YOUBER 2026, su resumen anual personalizado con cartas del tarot, referencias astrológicas, estadísticas de viajes y una ciudad afín a tu personalidad.",
+   "image": "https://files.merca20.com/uploads/2026/12/uber-lanza-su-recap-2026-con-cartas-del-tarot-y-astrologia-ipmd17f68bd2fd74940a23136c0832b707a.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T18:18:31.618248+00:00",
+   "topics": []
+  },
+  {
+   "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+   "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+   "date": "2026-12-08T18:04:02+00:00",
+   "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg?resize=1200,733",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T18:18:31.618248+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "The Lead Gen Smart Bidding Spectrum: How To Balance Data Density And Lead Quality",
+   "link": "https://www.searchenginejournal.com/the-lead-gen-smart-bidding-spectrum-how-to-balance-data-density-and-lead-quality/599337/",
+   "date": "2026-12-08T18:00:40+00:00",
+   "summary": "Use conversion volume and lag to decide when to switch to Target CPA in Google Ads and which lead stages should guide bidding.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/balance.webp",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T18:18:31.618248+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo",
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Solo el asteroide que extinguió a los dinosaurios destruyó la biosfera más rápido que la humanidad",
+   "link": "https://www.xataka.com/ecologia-y-naturaleza/solo-asteroide-que-extinguio-a-dinosaurios-destruyo-biosfera-rapido-que-humanidad",
+   "date": "2026-12-08T18:00:20+00:00",
+   "summary": "Hace 66 millones de años, un asteroide de unos diez kilómetros de diámetro impactó contra la península de Yucatán. En cuestión de semanas, una nube de polvo fino de roca pulverizada envolvió la Tierra, bloqueando la luz solar y deteniendo la fotosíntesis en todo el planeta,…",
+   "image": "https://i.blogs.es/cf6a60/tierraa/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T18:18:31.618248+00:00",
+   "topics": []
+  },
+  {
+   "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+   "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+   "date": "2026-12-08T18:00:00+00:00",
+   "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cora.jpeg?resize=1200,675",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T18:18:31.618248+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+   "link": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+   "date": "2026-12-08T17:53:05+00:00",
+   "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-1152x648.jpg",
+   "source": "Ars Technica IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T18:18:31.618248+00:00",
+   "topics": []
+  },
+  {
+   "title": "Instagram for TV llega a México y abre una nueva ventana para el consumo de video de las marcas",
+   "link": "https://www.merca20.com/instagram-for-tv-llega-a-mexico-y-abre-una-nueva-ventana-para-el-consumo-de-video-de-las-marcas/?utm_source=rss&utm_medium=rss&utm_campaign=instagram-for-tv-llega-a-mexico-y-abre-una-nueva-ventana-para-el-consumo-de-video-de-las-marcas",
+   "date": "2026-12-08T17:16:46+00:00",
+   "summary": "La nueva experiencia contempla su llegada a México, Argentina y Brasil, además de la incorporación de funciones compatibles con televisores Samsung, Amazon Fire TV y Google TV.",
+   "image": "https://files.merca20.com/uploads/2026/12/instagram-for-tv-llega-a-mexico-ipm9a26646ba85149e19ab1796ffc4081f6.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T18:18:31.618248+00:00",
+   "topics": [
+    "redes",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Cae de precio el altavoz inteligente de Amazon con Alexa y pantalla para ver Netflix o Prime Video",
+   "link": "https://www.xataka.com/seleccion/cae-precio-altavoz-inteligente-amazon-alexa-pantalla-para-ver-netflix-prime-video",
+   "date": "2026-12-08T17:15:48+00:00",
+   "summary": "Los Amazon Echo son dispositivos muy útiles para construir una red inteligente en casa. Hay muchos modelos, por lo que puede costar decantarse ante uno u otro. Pero si queremos uno de los más útiles, el Echo Show 8 es ideal por su pantalla. Además, ahora se encuentra de oferta…",
+   "image": "https://i.blogs.es/e8cf07/echo-show-8/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T18:18:31.618248+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+   "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+   "date": "2026-12-08T17:14:00+00:00",
+   "summary": "The new model rolls out across Google's Gemini ecosystem today.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png",
+   "source": "Ars Technica IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T18:18:31.618248+00:00",
+   "topics": []
+  },
   {
    "title": "Bad Bunny demuestra el poder de su marca y es nombrado Ícono del Año por la revista TIME",
    "link": "https://www.merca20.com/bad-bunny-demuestra-el-poder-de-su-marca-y-es-nombrado-icono-del-ano-por-la-revista-time/?utm_source=rss&utm_medium=rss&utm_campaign=bad-bunny-demuestra-el-poder-de-su-marca-y-es-nombrado-icono-del-ano-por-la-revista-time",
    "date": "2026-12-08T17:09:43+00:00",
    "summary": "En la entrevista concedida a la publicación en Miami, el artista resumió su reacción al reconocimiento con una frase directa. \"No voy a mentir, se siente bien\".",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "image": "https://files.merca20.com/uploads/2026/12/bad-bunny-ipmd2ff67d1084b40c5b58d45baf7b432e6.jpg",
    "source": "Merca2.0",
    "category": "marketing",
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-08T17:11:41.794770+00:00",
-   "og_tried": true,
    "topics": []
   },
   {
-   "title": "US charges three men with diverting Nvidia GPUs to sell to Megaspeed",
+   "title": "Google lanza su actualización antispam de diciembre de 2026: el despliegue será global",
+   "link": "https://marketing4ecommerce.net/actualizacion-spam-google-diciembre-2026/",
+   "date": "2026-12-08T17:00:42+00:00",
+   "summary": "Google lanza su actualización de spam de diciembre de 2026. Conoce su alcance global, duración estimada y efectos en el SEO.[…]",
+   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/actualizacion-de-spam-de-google-diciembre-2026-1024x614.jpg",
+   "source": "Marketing4eCommerce",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T18:18:31.618248+00:00",
+   "topics": [
+    "seo",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
    "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
    "date": "2026-12-08T17:00:38+00:00",
-   "summary": "The men are charged with violating the Export Control Reform Act, conspiracy to smuggle goods, and conspiracy to defraud the United States.",
+   "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
    "image": "https://techcrunch.com/wp-content/uploads/2015/11/nyc_-_new_york_county_supreme_courthouse.jpg?resize=1200,801",
    "source": "TechCrunch IA",
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T17:11:41.794770+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T17:11:41.794770+00:00",
    "topics": []
   },
   {
@@ -148,8 +293,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T17:11:41.794770+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T17:11:41.794770+00:00",
    "topics": [
     "seo",
     "publicidad"
@@ -169,7 +314,7 @@
    "topics": []
   },
   {
-   "title": "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
+   "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
    "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
    "date": "2026-12-08T17:00:00+00:00",
    "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
@@ -178,8 +323,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T17:11:41.794770+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T17:11:41.794770+00:00",
    "topics": []
   },
   {
@@ -224,6 +369,35 @@
    "topics": [
     "publicidad"
    ]
+  },
+  {
+   "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+   "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+   "date": "2026-12-08T17:00:00+00:00",
+   "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will…",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/vega_neural-map.png?resize=1200,600",
+   "source": "MIT Technology Review",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T18:18:31.618248+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+   "link": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+   "date": "2026-12-08T17:00:00+00:00",
+   "summary": "Announcing Nano Banana 3 in the Gemini app, bringing style packs and precision editing controls to your visual workflows.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/yt_thumbnail_blur3.max-600x600.format-webp.webp",
+   "source": "Google DeepMind",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T18:18:31.618248+00:00",
+   "topics": []
   },
   {
    "title": "Murió Frank Miller, leyenda del cómic y autor de Sin City; ¿de qué murió y cuál era su fortuna?",
@@ -341,8 +515,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T17:11:41.794770+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T17:11:41.794770+00:00",
    "topics": []
   },
   {
@@ -355,8 +529,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T17:11:41.794770+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T17:11:41.794770+00:00",
    "topics": []
   },
   {
@@ -429,11 +603,24 @@
    "topics": []
   },
   {
+   "title": "La inteligencia artificial se convierte en asunto de seguridad nacional: 69% identifica este factor como motivo para buscar soberanía tecnológica",
+   "link": "https://www.merca20.com/la-inteligencia-artificial-se-convierte-en-asunto-de-seguridad-nacional-69-identifica-este-factor-como-motivo-para-buscar-soberania-tecnologica/?utm_source=rss&utm_medium=rss&utm_campaign=la-inteligencia-artificial-se-convierte-en-asunto-de-seguridad-nacional-69-identifica-este-factor-como-motivo-para-buscar-soberania-tecnologica",
+   "date": "2026-12-08T15:21:31+00:00",
+   "summary": "El 69% identifica la seguridad nacional como motivo para adoptar inteligencia artificial soberana. Statista analiza inversiones, riesgos y control de datos.",
+   "image": "https://files.merca20.com/uploads/2026/12/inteligencia-artificial-en-el-mundo-ipm4ad454e7459742ec80e280558dceaee2.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T18:18:31.618248+00:00",
+   "topics": []
+  },
+  {
    "title": "American Airlines conmemora su centenario con prendas elaboradas a partir de materiales aeronáuticos",
    "link": "https://www.merca20.com/american-airlines-conmemora-su-centenario-con-prendas-elaboradas-a-partir-de-materiales-aeronauticos/?utm_source=rss&utm_medium=rss&utm_campaign=american-airlines-conmemora-su-centenario-con-prendas-elaboradas-a-partir-de-materiales-aeronauticos",
    "date": "2026-12-08T15:17:51+00:00",
    "summary": "La colección recupera la silueta clásica de la MA-1, una chaqueta asociada históricamente con la indumentaria militar y aeronáutica.",
-   "image": "https://files.merca20.com/uploads/2026/12/reutilizar-empaques-de-marcas-ipma6afda28d2684be894ce135d358ebec1.jpg",
+   "image": "https://files.merca20.com/uploads/2026/12/avion-aterrizando-ipmf5e75fa6bd714a26994ed32711f74171.jpg",
    "source": "Merca2.0",
    "category": "marketing",
    "lang": "es",
@@ -824,6 +1011,24 @@
    ]
   },
   {
+   "title": "Search Is Footing Retail Media’s Bill in 2027",
+   "link": "https://www.adweek.com/commerce/search-is-footing-retail-medias-bill-in-2027/",
+   "date": "2026-12-08T13:00:00+00:00",
+   "summary": "59% of buyers feel pressured to buy retail ads, according to a study by NewtonX.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/Checkout-12.7.png?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T18:18:31.618248+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo",
+    "publicidad",
+    "ecommerce"
+   ]
+  },
+  {
    "title": "El móvil top en calidad-precio fabricado por Xiaomi. Tiene batería de 9.000 mAh y ahora es una ganga",
    "link": "https://www.xataka.com/seleccion/movil-top-calidad-precio-fabricado-xiaomi-tiene-bateria-9-000-mah-ahora-ganga",
    "date": "2026-12-08T12:57:17+00:00",
@@ -1048,7 +1253,7 @@
    "link": "https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/",
    "date": "2026-12-08T12:00:20+00:00",
    "summary": "We're introducing new alerts and educational resources to help teens and parents recognize and avoid sextortion scams.",
-   "image": "https://about.fb.com/wp-content/uploads/2026/12/New-Parental-Supervision-Tools-Available-Globally-in-the-Meta-AI-App_Header.jpg?fit=1920%2C1080",
+   "image": "https://about.fb.com/wp-content/uploads/2026/12/New-Parental-Supervision-Tools-Available-Globally-in-the-Meta-AI-App_Header-2.jpg?fit=1920%2C1080",
    "source": "Meta Newsroom",
    "category": "marketing",
    "lang": "en",
@@ -1151,8 +1356,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T17:11:41.794770+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T17:11:41.794770+00:00",
    "topics": [
     "publicidad"
    ]
@@ -2686,7 +2891,7 @@
    "date": "2026-12-07T18:00:00+00:00",
    "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -10089,7 +10294,7 @@
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Here are Google’s latest AI updates from November 2026",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12789,202 +12994,6 @@
    "first_seen": "2026-12-03T06:59:23.099091+00:00",
    "topics": [
     "redes"
-   ]
-  },
-  {
-   "title": "CeraVe y Dune apuestan por el branded entertainment con una campaña global que lleva la hidratación a Arrakis",
-   "link": "https://www.merca20.com/cerave-y-dune-apuestan-por-el-branded-entertainment-con-una-campana-global-que-lleva-la-hidratacion-a-arrakis/?utm_source=rss&utm_medium=rss&utm_campaign=cerave-y-dune-apuestan-por-el-branded-entertainment-con-una-campana-global-que-lleva-la-hidratacion-a-arrakis",
-   "date": "2026-12-02T22:19:17+00:00",
-   "summary": "Bajo el concepto de \"El hidratante oficial de Arrakis\", la marca construye una asociación entre las condiciones extremas del planeta ficticio y la necesidad de preservar la humedad de la piel.",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-03T01:27:48.185645+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "RetroMarketing: What Does Wrapped Mean and How Did Spotify Turn a Word Into a Marketing Strategy That Won Over More Than 300 Million Users?",
-   "link": "https://www.merca20.com/retromarketing-what-does-wrapped-mean-and-how-did-spotify-turn-a-word-into-a-marketing-strategy-that-won-over-more-than-300-million-users/?utm_source=rss&utm_medium=rss&utm_campaign=retromarketing-what-does-wrapped-mean-and-how-did-spotify-turn-a-word-into-a-marketing-strategy-that-won-over-more-than-300-million-users",
-   "date": "2026-12-02T22:13:02+00:00",
-   "summary": "Discover what Wrapped means in Spotify’s marketing strategy, why the company renamed its campaign in 2016, and how it turned user data into a powerful marketing tool.",
-   "image": "https://files.merca20.com/uploads/2026/11/Este-articulo-forma-parte-de-RetroMarketing-una-seccion-que-recupera-campanas.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T23:21:18.038805+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Frío en CDMX activa alertas naranja y amarilla, estas son las alcaldías con temperaturas de hasta 1 grado",
-   "link": "https://www.merca20.com/frio-en-cdmx-activa-alertas-naranja-y-amarilla-estas-son-las-alcaldias-con-temperaturas-de-hasta-1-grado/?utm_source=rss&utm_medium=rss&utm_campaign=frio-en-cdmx-activa-alertas-naranja-y-amarilla-estas-son-las-alcaldias-con-temperaturas-de-hasta-1-grado",
-   "date": "2026-12-02T22:00:48+00:00",
-   "summary": "Protección Civil advirtió sobre bajas temperaturas durante la madrugada del 2 de diciembre. Cuajimalpa, Milpa Alta y Tlalpan están entre las zonas con mayor riesgo.",
-   "image": "https://files.merca20.com/uploads/2026/01/FRIO_CLIMA_2026.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T23:21:18.038805+00:00",
-   "topics": []
-  },
-  {
-   "title": "ÚLTIMA HORA: Activan contingencia ambiental en CDMX y Edomex; estos autos no circulan el jueves 3 de diciembre de 2026",
-   "link": "https://www.merca20.com/ultima-hora-activan-contingencia-ambiental-en-cdmx-y-edomex-estos-autos-no-circulan-el-jueves-3-de-diciembre-de-2026/?utm_source=rss&utm_medium=rss&utm_campaign=ultima-hora-activan-contingencia-ambiental-en-cdmx-y-edomex-estos-autos-no-circulan-el-jueves-3-de-diciembre-de-2026",
-   "date": "2026-12-02T21:37:46+00:00",
-   "summary": "La activación de la Fase 1 de contingencia ambiental no solamente implica restricciones para los automovilistas, sino también para diferentes sectores económicos",
-   "image": "https://files.merca20.com/uploads/2026/10/FOTO-LAURA-ISLAS-TRAFICO-CONGESTION-VEHICULAR-AUTOS-.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T23:21:18.038805+00:00",
-   "topics": []
-  },
-  {
-   "title": "Beca Andrés Molina Enríquez 2026, cómo solicitar los 10 mil pesos paso a paso",
-   "link": "https://www.merca20.com/beca-andres-molina-enriquez-2026-como-solicitar-los-10-mil-pesos-paso-a-paso/?utm_source=rss&utm_medium=rss&utm_campaign=beca-andres-molina-enriquez-2026-como-solicitar-los-10-mil-pesos-paso-a-paso",
-   "date": "2026-12-02T21:33:31+00:00",
-   "summary": "Estudiantes del Estado de México podrán solicitar este apoyo por aprovechamiento académico del 7 al 11 de diciembre. Conoce los requisitos y cómo completar el registro.",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T23:21:18.038805+00:00",
-   "topics": []
-  },
-  {
-   "title": "¿México se está convirtiendo en un mercado demasiado caro para las marcas internacionales?",
-   "link": "https://www.merca20.com/mexico-se-esta-convirtiendo-en-un-mercado-demasiado-caro-para-las-marcas-internacionales/?utm_source=rss&utm_medium=rss&utm_campaign=mexico-se-esta-convirtiendo-en-un-mercado-demasiado-caro-para-las-marcas-internacionales",
-   "date": "2026-12-02T21:29:15+00:00",
-   "summary": "El encarecimiento de operar en México tiene otra dimensión, ya que las marcas no pueden trasladar automáticamente cada incremento de costos al precio final sin arriesgarse a perder competitividad.",
-   "image": "https://files.merca20.com/uploads/2015/09/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T23:21:18.038805+00:00",
-   "topics": []
-  },
-  {
-   "title": "Quote of the day from Bill Bowerman, coach and co-founder of Nike: “If you have a body, you are an athlete. Everything you need, you already have within you”",
-   "link": "https://www.merca20.com/quote-of-the-day-from-bill-bowerman-coach-and-co-founder-of-nike-if-you-have-a-body-you-are-an-athlete-everything-you-need-you-already-have-within-you/?utm_source=rss&utm_medium=rss&utm_campaign=quote-of-the-day-from-bill-bowerman-coach-and-co-founder-of-nike-if-you-have-a-body-you-are-an-athlete-everything-you-need-you-already-have-within-you",
-   "date": "2026-12-02T21:27:34+00:00",
-   "summary": "Bill Bowerman’s phrase, “If you have a body, you are an athlete,” transcended the realm of sports to become one of the cornerstones of Nike’s positioning",
-   "image": "https://files.merca20.com/uploads/2026/11/Bill-Bowerman-cortesia-Nike-pressroom.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T01:27:48.185645+00:00",
-   "topics": []
-  },
-  {
-   "title": "Toluca vs Cruz Azul, horario y dónde ver EN VIVO la semifinal del Apertura 2026",
-   "link": "https://www.merca20.com/toluca-vs-cruz-azul-horario-y-donde-ver-en-vivo-la-semifinal-del-apertura-2026/?utm_source=rss&utm_medium=rss&utm_campaign=toluca-vs-cruz-azul-horario-y-donde-ver-en-vivo-la-semifinal-del-apertura-2026",
-   "date": "2026-12-02T21:09:51+00:00",
-   "summary": "Los Diablos Rojos reciben a La Máquina en el Nemesio Diez para disputar el primer capítulo de una serie que definirá a uno de los finalistas de la Liga MX.",
-   "image": "https://files.merca20.com/uploads/2025/04/FUTBOL-SEMANA-SANTA-2025.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T23:21:18.038805+00:00",
-   "topics": []
-  },
-  {
-   "title": "Europa ha comparado la conducción manual y automática de trenes. Ahora sabemos quién gana en ahorro energético",
-   "link": "https://www.xataka.com/movilidad/europa-ha-comparado-conduccion-manual-automatica-trenes-ahora-sabemos-quien-gana-ahorro-energetico",
-   "date": "2026-12-02T21:00:22+00:00",
-   "summary": "Dos trenes idénticos pueden recorrer la misma distancia, detenerse en las mismas estaciones y llegar a su destino a la hora prevista sin haber consumido necesariamente la misma cantidad de energía. Entre la salida y la llegada hay una sucesión de decisiones sobre cuándo…",
-   "image": "https://i.blogs.es/f7fc2b/ti_htr_412_012_empoli_20260926/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T23:21:18.038805+00:00",
-   "topics": []
-  },
-  {
-   "title": "AI Referrals Generate 2X Non-AI Revenue Per Visit On Cyber Monday via @sejournal, @MattGSouthern",
-   "link": "https://www.searchenginejournal.com/cyber-monday-ai-visits-converted-better-than-other-traffic/599983/",
-   "date": "2026-12-02T20:47:52+00:00",
-   "summary": "Visits from AI tools brought retailers more revenue per visit than other traffic on Cyber Monday, and the gap widened from a year earlier.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/cyber-monday-ai-shopping.jpg",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T21:00:19.091996+00:00",
-   "topics": [
-    "seo",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Mientras Suburbia y Liverpool preparan últimas ventas especiales de 2026, El Palacio de Hierro ofrecerá puntos triples y obsequios hasta Navidad",
-   "link": "https://www.merca20.com/mientras-suburbia-y-liverpool-preparan-ultimas-ventas-especiales-de-2026-el-palacio-de-hierro-ofrecera-puntos-triples-y-obsequios-hasta-navidad/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-suburbia-y-liverpool-preparan-ultimas-ventas-especiales-de-2026-el-palacio-de-hierro-ofrecera-puntos-triples-y-obsequios-hasta-navidad",
-   "date": "2026-12-02T20:47:13+00:00",
-   "summary": "Conoce las promociones de El Palacio de Hierro en diciembre de 2026: puntos triples, hasta 15 meses sin intereses y obsequios antes de Navidad.",
-   "image": "https://files.merca20.com/uploads/2026/11/PALACIO-DE-HIERRO-.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T21:00:19.091996+00:00",
-   "topics": []
-  },
-  {
-   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-   "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-   "date": "2026-12-02T20:46:53+00:00",
-   "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2304067595.jpg?resize=1200,800",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T21:00:19.091996+00:00",
-   "topics": []
-  },
-  {
-   "title": "China acaba de transmitir datos a 125 GB por segundo mediante un láser: el objetivo está mucho más allá de la Tierra",
-   "link": "https://www.xataka.com/espacio/china-acaba-transmitir-datos-a-125-gb-segundo-mediante-laser-objetivo-esta-mucho-alla-tierra",
-   "date": "2026-12-02T20:30:21+00:00",
-   "summary": "Cuando pensamos en los avances que hemos conseguido en la observación de la Tierra desde el espacio, solemos fijarnos en los instrumentos que llevan los satélites a bordo. Hemos desarrollado sistemas capaces de estudiar la superficie de nuestro planeta, seguir la evolución de…",
-   "image": "https://i.blogs.es/dde363/aircas2/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T21:00:19.091996+00:00",
-   "topics": []
-  },
-  {
-   "title": "Cuánto vale realmente la nueva frontera publicitaria en México y Latinoamérica",
-   "link": "https://www.merca20.com/cuanto-vale-realmente-la-nueva-frontera-publicitaria-en-mexico-y-latinoamerica/?utm_source=rss&utm_medium=rss&utm_campaign=cuanto-vale-realmente-la-nueva-frontera-publicitaria-en-mexico-y-latinoamerica",
-   "date": "2026-12-02T20:23:50+00:00",
-   "summary": "El crecimiento de retail media suele presentarse como una oportunidad para mejorar la eficiencia publicitaria, pero su valor no depende únicamente del tamaño de la audiencia o de la cantidad de espacios disponibles.",
-   "image": "https://files.merca20.com/uploads/2015/09/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T23:21:18.038805+00:00",
-   "topics": [
-    "publicidad",
-    "ecommerce"
    ]
   }
  ]
