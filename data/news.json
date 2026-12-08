@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:18:31.618248+00:00",
+ "updated": "2026-12-08T19:36:16.266513+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,28 +7,33 @@
  "trends": [
   {
    "term": "google",
-   "count": 34,
-   "growth": 2.1
+   "count": 35,
+   "growth": 2.2
   },
   {
    "term": "search",
-   "count": 16,
-   "growth": 3.8
+   "count": 19,
+   "growth": 4.5
   },
   {
    "term": "media",
-   "count": 11,
-   "growth": 4.4
+   "count": 12,
+   "growth": 5.7
   },
   {
    "term": "nano banana",
-   "count": 7,
-   "growth": 8.0
+   "count": 8,
+   "growth": 9.0
   },
   {
    "term": "ads",
    "count": 12,
    "growth": 2.9
+  },
+  {
+   "term": "openai",
+   "count": 14,
+   "growth": 2.0
   },
   {
    "term": "marcas",
@@ -41,9 +46,9 @@
    "growth": 3.3
   },
   {
-   "term": "openai",
-   "count": 14,
-   "growth": 1.8
+   "term": "menos",
+   "count": 8,
+   "growth": 3.3
   },
   {
    "term": "real",
@@ -54,6 +59,11 @@
    "term": "image",
    "count": 6,
    "growth": 7.0
+  },
+  {
+   "term": "navidad",
+   "count": 16,
+   "growth": 1.4
   },
   {
    "term": "super bowl",
@@ -81,22 +91,134 @@
    "growth": 4.2
   },
   {
-   "term": "navidad",
-   "count": 15,
-   "growth": 1.3
-  },
-  {
-   "term": "china",
+   "term": "meta",
    "count": 7,
    "growth": 2.5
-  },
-  {
-   "term": "data",
-   "count": 8,
-   "growth": 2.0
   }
  ],
  "items": [
+  {
+   "title": "Inside ShopMy’s pared-down paid media marketing strategy",
+   "link": "https://www.marketingbrew.com/stories/shopmy-paid-media-strategy-experiential-holiday-market?utm_source=&utm_medium=syndication&utm_campaign=feed",
+   "date": "2026-12-08T19:29:45+00:00",
+   "summary": "The affiliate marketing platform is hosting a holiday market for the first time as it looks to make inroads with more shoppers, creators, and brands.",
+   "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=78;0;78;0/https://storage.morningbrew.com/image/2026-08-10/image-3249989d55502bd68d4a6d92aace5999aebbcfe7-1500x1000-png/RTB_GenZShopping_NL_MB_080726_v1.png",
+   "source": "Marketing Brew",
+   "category": "marketing",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-08T19:36:16.266513+00:00",
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "NYT lawsuit says Musk designed Grok to steal breaking news, reconstruct stories",
+   "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+   "date": "2026-12-08T19:22:29+00:00",
+   "summary": "NYT wants all Grok models trained on its articles destroyed.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg",
+   "source": "Ars Technica IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T19:36:16.266513+00:00",
+   "topics": []
+  },
+  {
+   "title": "Quoting Anthropic",
+   "link": "https://simonwillison.net/2026/Dec/8/anthropic/",
+   "date": "2026-12-08T19:17:25+00:00",
+   "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic, Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags:…",
+   "image": "",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-08T19:36:16.266513+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Mientras Barbie lanza un Ken de Messi vestido de Adidas, Cristiano Ronaldo tiene su propio LEGO de hasta 854 piezas",
+   "link": "https://www.merca20.com/mientras-barbie-lanza-un-ken-de-messi-vestido-de-adidas-cristiano-ronaldo-tiene-su-propio-lego-de-hasta-854-piezas/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-barbie-lanza-un-ken-de-messi-vestido-de-adidas-cristiano-ronaldo-tiene-su-propio-lego-de-hasta-854-piezas",
+   "date": "2026-12-08T19:06:33+00:00",
+   "summary": "Barbie lanza un Ken de Lionel Messi vestido de Adidas por 1,750 pesos, mientras Cristiano Ronaldo tiene dos sets de LEGO de 490 y 854 piezas.",
+   "image": "https://files.merca20.com/uploads/2026/12/mientras-barbie-lanza-un-ken-de-messi-vestido-de-adidas-cristiano-ronaldo-tiene-ipmbdb41ef2911c4a2491b8cc5cb83accad.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T19:36:16.266513+00:00",
+   "topics": []
+  },
+  {
+   "title": "En 2016, Suecia trasladó toda una ciudad en lugar de cerrar su mina. Literalmente, levantó sus edificios para colocarlos a tres kilómetros de distancia",
+   "link": "https://www.xataka.com/magnet/2016-suecia-traslado-toda-ciudad-lugar-cerrar-su-mina-literalmente-levanto-sus-edificios-para-colocarlos-a-tres-kilometros-distancia",
+   "date": "2026-12-08T19:02:19+00:00",
+   "summary": "Cuando una explotación minera empieza a resquebrajar los cimientos de tu barrio, las opciones de futuro se reducen drásticamente a irte rápido de ahí o ver cómo el suelo cede bajo tus pies. Algo parecido debió ocurrir con la llegada del siglo XXI a Kiruna, una de las ciudades…",
+   "image": "https://i.blogs.es/0da3e9/en-2016-suecia-traslado-toda-una-ciudad-en-lugar-de-cerrar-su-mina.-literalmente-levanto-sus-edificios-para-colocarlos-a-tres-kilometros-de-distancia/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T19:36:16.266513+00:00",
+   "topics": []
+  },
+  {
+   "title": "Navidad 2026: ¿cuáles son las mejores películas navideñas para ver en familia?",
+   "link": "https://www.merca20.com/navidad-2026-cuales-son-las-mejores-peliculas-navidenas-para-ver-en-familia/?utm_source=rss&utm_medium=rss&utm_campaign=navidad-2026-cuales-son-las-mejores-peliculas-navidenas-para-ver-en-familia",
+   "date": "2026-12-08T18:50:53+00:00",
+   "summary": "El cine ofrece numerosas películas navideñas, desde comedias hasta cintas animadas y relatos clásicos que puedes disfrutar en esta temporada",
+   "image": "https://files.merca20.com/uploads/2026/12/foto-bibiana-palacios-peliculas-navidenas-ipm97966151a009429d8f8822224e3e1e2a.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T19:36:16.266513+00:00",
+   "topics": []
+  },
+  {
+   "title": "Red Lobster Launches New $12.99 Menu: What’s Included and When It Will Be Available",
+   "link": "https://www.merca20.com/red-lobster-launches-new-12-99-menu-whats-included-and-when-it-will-be-available/?utm_source=rss&utm_medium=rss&utm_campaign=red-lobster-launches-new-12-99-menu-whats-included-and-when-it-will-be-available",
+   "date": "2026-12-08T18:44:22+00:00",
+   "summary": "The new Red Lobster Feast FOUR Me includes different shrimp options and a dessert that isn't available on the regular menu",
+   "image": "https://files.merca20.com/uploads/2026/12/red-lobster-12-99-menu-ipm29a9cc1a7a0f4239975be1a01e61a596.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T19:36:16.266513+00:00",
+   "topics": []
+  },
+  {
+   "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+   "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+   "date": "2026-12-08T18:21:20+00:00",
+   "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts.…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "source": "The Verge IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T19:36:16.266513+00:00",
+   "topics": []
+  },
+  {
+   "title": "Lidl trae el 11 de diciembre la solución para iluminar caminos y jardines sin enchufes ni obras por menos de 10 euros",
+   "link": "https://www.xataka.com/seleccion/lidl-trae-11-diciembre-solucion-para-iluminar-caminos-jardines-enchufes-obras-10-euros",
+   "date": "2026-12-08T18:16:17+00:00",
+   "summary": "Iluminar el borde de un camino, una terraza o las jardineras del balcón suele implicar pasar cables por el exterior o depender de enchufes cercanos. Si quieres solventar la señalización de forma sencilla y sin instalaciones eléctricas, Lidl venderá en sus tiendas físicas, a…",
+   "image": "https://i.blogs.es/0e2b3c/lidl-25-/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T19:36:16.266513+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
   {
    "title": "Uber lanza su recap 2026 con cartas del tarot y astrología, y hasta te revela en qué ciudad del mundo pertenece tu alma",
    "link": "https://www.merca20.com/uber-lanza-su-recap-2026-con-cartas-del-tarot-y-astrologia-y-hasta-te-revela-en-que-ciudad-del-mundo-pertenece-tu-alma/?utm_source=rss&utm_medium=rss&utm_campaign=uber-lanza-su-recap-2026-con-cartas-del-tarot-y-astrologia-y-hasta-te-revela-en-que-ciudad-del-mundo-pertenece-tu-alma",
@@ -120,8 +242,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T18:18:31.618248+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T18:18:31.618248+00:00",
    "topics": [
     "redes"
    ]
@@ -136,8 +258,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T18:18:31.618248+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T18:18:31.618248+00:00",
    "topics": [
     "seo",
     "publicidad"
@@ -166,8 +288,21 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T18:18:31.618248+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T18:18:31.618248+00:00",
+   "topics": []
+  },
+  {
+   "title": "Canva’s new AI agent can design across its entire platform",
+   "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+   "date": "2026-12-08T18:00:00+00:00",
+   "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites,…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=0,0,100,100",
+   "source": "The Verge IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T19:36:16.266513+00:00",
    "topics": []
   },
   {
@@ -238,6 +373,19 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-08T17:11:41.794770+00:00",
+   "topics": []
+  },
+  {
+   "title": "Hacienda publica nuevo Código de Conducta en el Diario Oficial de la Federación y ahora todos los trabajadores deberán cumplir estas reglas a partir del 9 de diciembre",
+   "link": "https://www.merca20.com/hacienda-publica-nuevo-codigo-de-conducta-en-el-diario-oficial-de-la-federacion-y-ahora-todos-los-trabajadores-deberan-cumplir-estas-reglas-a-partir-del-9-de-diciembre/?utm_source=rss&utm_medium=rss&utm_campaign=hacienda-publica-nuevo-codigo-de-conducta-en-el-diario-oficial-de-la-federacion-y-ahora-todos-los-trabajadores-deberan-cumplir-estas-reglas-a-partir-del-9-de-diciembre",
+   "date": "2026-12-08T17:01:02+00:00",
+   "summary": "Las denuncias por presuntos incumplimientos al Código de Conducta podrán presentarse ante el Comité de Ética o el Órgano Interno de Control de la Secretaría de Hacienda y Crédito Público",
+   "image": "https://files.merca20.com/uploads/2026/09/bandera-de-mexico-laura-islas-merca20.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T19:36:16.266513+00:00",
    "topics": []
   },
   {
@@ -380,8 +528,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T18:18:31.618248+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T18:18:31.618248+00:00",
    "topics": [
     "redes"
    ]
@@ -398,6 +546,22 @@
    "type": "article",
    "first_seen": "2026-12-08T18:18:31.618248+00:00",
    "topics": []
+  },
+  {
+   "title": "Nano Banana 3 Powering Google Search, AI Mode & Google Lens",
+   "link": "https://www.seroundtable.com/nano-banana-3-google-search-42707.html",
+   "date": "2026-12-08T17:00:00+00:00",
+   "summary": "Google announced its latest AI image model, Nano Banana 3, and there is a little note that this is now in Google Search. Google told me that Nano Banana 3 will power all image creation and editing queries in Search. It is available globally with no subscription required, across…",
+   "image": "https://images.seroundtable.com/google-banana-XH1JpnVa.jpg",
+   "source": "Search Engine Roundtable",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T19:36:16.266513+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
   },
   {
    "title": "Murió Frank Miller, leyenda del cómic y autor de Sin City; ¿de qué murió y cuál era su fortuna?",
@@ -449,6 +613,19 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-08T17:11:41.794770+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mientras Starbucks vende 4.5% menos en tres meses, sus ganancias aumentan 409% y alcanza 41,607 cafeterías en el mundo",
+   "link": "https://www.merca20.com/mientras-starbucks-vende-4-5-menos-en-tres-meses-sus-ganancias-aumentan-409-y-alcanza-41607-cafeterias-en-el-mundo/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-starbucks-vende-4-5-menos-en-tres-meses-sus-ganancias-aumentan-409-y-alcanza-41607-cafeterias-en-el-mundo",
+   "date": "2026-12-08T16:21:53+00:00",
+   "summary": "Para el ejercicio fiscal 2027, Starbucks proyecta aproximadamente 1,200 aperturas netas a escala mundial, de las cuales alrededor de 1,100 corresponderían a mercados internacionales",
+   "image": "https://files.merca20.com/uploads/2026/12/starbucks-logo-ipmc2881b9132b84368a726ab2e15106d75.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T19:36:16.266513+00:00",
    "topics": []
   },
   {
@@ -715,6 +892,22 @@
    "topics": []
   },
   {
+   "title": "Daily Search Forum Recap: December 8, 2026",
+   "link": "https://www.seroundtable.com/recap-12-08-2026-42710.html",
+   "date": "2026-12-08T15:00:00+00:00",
+   "summary": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. Google has released the December 2026 spam update, not the core update yet, this morning...",
+   "image": "https://www.seroundtable.com/images/ser-feature-graphic-recap.png",
+   "source": "Search Engine Roundtable",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T19:36:16.266513+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
    "title": "Johnnie Walker amplía la alianza con su embajadora de Blue Label y pone a Gold Label en el centro de su campaña de Año Nuevo",
    "link": "https://www.merca20.com/johnnie-walker-gold-label-silvia-braz-ano-nuevo/?utm_source=rss&utm_medium=rss&utm_campaign=johnnie-walker-gold-label-silvia-braz-ano-nuevo",
    "date": "2026-12-08T14:35:47+00:00",
@@ -780,8 +973,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T17:11:41.794770+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T17:11:41.794770+00:00",
    "topics": []
   },
   {
@@ -1020,8 +1213,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T18:18:31.618248+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T18:18:31.618248+00:00",
    "topics": [
     "seo",
     "publicidad",
@@ -1791,6 +1984,22 @@
    "type": "article",
    "first_seen": "2026-12-08T09:04:02.131686+00:00",
    "topics": []
+  },
+  {
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "date": "2026-12-08T08:00:00+00:00",
+   "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/wGvW7AaxivnlRvLvZU7CE/146fd791b18b52b67dbb0a3692357a72/square.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T19:36:16.266513+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
   },
   {
    "title": "Gráfica del día: Las mejores películas navideñas de la historia",
@@ -2891,7 +3100,7 @@
    "date": "2026-12-07T18:00:00+00:00",
    "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -10294,7 +10503,7 @@
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Here are Google’s latest AI updates from November 2026",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12766,235 +12975,6 @@
    "og_tried": true,
    "first_seen": "2026-12-03T06:59:23.099091+00:00",
    "topics": []
-  },
-  {
-   "title": "For Geico, the ‘e’ in GEO stands for entertainment",
-   "link": "https://digiday.com/marketing/for-geico-the-e-in-geo-stands-for-entertainment/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-12-03T05:01:00+00:00",
-   "summary": "Geico marketing exec Sialoren Spaulding said the insurer brand hopes to meet zero-click challenges through better brand advertising.",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/12/geico-digiday.jpg",
-   "source": "Digiday",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-03T06:59:23.099091+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Brands and retailers are taking a full-funnel approach to Reddit holiday advertising this BFCM",
-   "link": "https://digiday.com/media/brands-and-retailers-are-taking-a-full-funnel-approach-to-reddit-holiday-advertising-this-bfcm/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-12-03T05:01:00+00:00",
-   "summary": "Advertisers have run ads on Reddit for years, but more and more, they’re using the platform as a full-funnel tool for the holidays.",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2021/01/reddit-revenue.jpg",
-   "source": "Digiday",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-03T06:59:23.099091+00:00",
-   "topics": [
-    "redes",
-    "publicidad",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "GTA 6 is a creator-marketing juggernaut, but brand safety fears keep sponsors cautious",
-   "link": "https://digiday.com/media/gta-6-is-a-creator-marketing-juggernaut-but-brand-safety-fears-keep-sponsors-cautious/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-12-03T05:01:00+00:00",
-   "summary": "GTA 6 is a driving record-breaking organic traffic, but brand safety concerns are making sponsored content more scare.",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/11/GTA_MR_5.jpg",
-   "source": "Digiday",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-03T06:59:23.099091+00:00",
-   "topics": [
-    "redes",
-    "seo",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Media Briefing: The anatomy of publishers’ Google AI click-data dilemma",
-   "link": "https://digiday.com/media/media-briefing-the-anatomy-of-publishers-google-ai-click-data-dilemma/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-12-03T05:01:00+00:00",
-   "summary": "Publishers are assessing Google's new AI search click data to inform traffic forecasts, GEO strategies and AI search opt-out decisions.",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/07/pmax-update-digiday.png",
-   "source": "Digiday",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-03T06:59:23.099091+00:00",
-   "topics": [
-    "seo",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "The case for and against brands blocking AI agents",
-   "link": "https://digiday.com/marketing/the-case-for-and-against-brands-blocking-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-12-03T05:01:00+00:00",
-   "summary": "AI agents drove $67B in Cyber Week sales, forcing brands to weigh access, control and liability.",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/06/ai-analysis-digiday.jpg.webp",
-   "source": "Digiday",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-03T06:59:23.099091+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-   "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-   "date": "2026-12-03T02:10:36+00:00",
-   "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-   "image": "https://techcrunch.com/wp-content/uploads/2024/12/GettyImages-2188228027_e26224.jpg?resize=1200,917",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-03T04:08:43.978406+00:00",
-   "topics": []
-  },
-  {
-   "title": "El Palacio de Hierro regala botellas de champagne Moët & Chandon Impérial, tequila Volcán X.A o Dom Pérignon Vintage 2017, del 3 al 24 de diciembre 2026",
-   "link": "https://www.merca20.com/el-palacio-de-hierro-regala-botellas-de-champagne-moet-chandon-imperial-tequila-volcan-x-a-o-dom-perignon-vintage-2017-del-3-al-24-de-diciembre-2026/?utm_source=rss&utm_medium=rss&utm_campaign=el-palacio-de-hierro-regala-botellas-de-champagne-moet-chandon-imperial-tequila-volcan-x-a-o-dom-perignon-vintage-2017-del-3-al-24-de-diciembre-2026",
-   "date": "2026-12-03T01:05:55+00:00",
-   "summary": "El Palacio de Hierro regala botellas de Moët & Chandon, Volcán X.A y Dom Pérignon del 3 al 24 de diciembre de 2026. Conoce cuánto debes gastar.",
-   "image": "https://files.merca20.com/uploads/2026/11/PALACIO-DE-HIERRO-.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T01:27:48.185645+00:00",
-   "topics": []
-  },
-  {
-   "title": "Además del aumento de febrero de 2027, jubilados del IMSS Ley 73 pueden recibir 15% adicional en su pensión mensual si cumplen estos requisitos",
-   "link": "https://www.merca20.com/ademas-del-aumento-de-febrero-de-2027-jubilados-del-imss-ley-73-pueden-recibir-15-adicional-en-su-pension-mensual-si-cumplen-estos-requisitos/?utm_source=rss&utm_medium=rss&utm_campaign=ademas-del-aumento-de-febrero-de-2027-jubilados-del-imss-ley-73-pueden-recibir-15-adicional-en-su-pension-mensual-si-cumplen-estos-requisitos",
-   "date": "2026-12-03T00:17:00+00:00",
-   "summary": "Jubilados del IMSS Ley 73 pueden aumentar 15% su pensión mensual mediante asignaciones familiares. Conoce cuánto dinero recibirían y cómo solicitarlo.",
-   "image": "https://files.merca20.com/uploads/2026/01/imss-modalidad-40_2026-3.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T01:27:48.185645+00:00",
-   "topics": []
-  },
-  {
-   "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
-   "link": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
-   "date": "2026-12-03T00:00:00+00:00",
-   "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
-   "image": "https://media.wired.com/photos/6b10607c8eb2493e59e273b7/master/pass/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg",
-   "source": "Wired IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-03T01:27:48.185645+00:00",
-   "topics": []
-  },
-  {
-   "title": "Datasette Charts: Datasette Advent Day 2",
-   "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
-   "date": "2026-12-02T23:59:03+00:00",
-   "summary": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line…",
-   "image": "",
-   "source": "Simon Willison",
-   "category": "ia",
-   "lang": "en",
-   "type": "newsletter",
-   "og_tried": true,
-   "first_seen": "2026-12-03T01:27:48.185645+00:00",
-   "topics": []
-  },
-  {
-   "title": "Meta announces AI upgrades to Facebook Dating",
-   "link": "https://www.socialmediatoday.com/news/meta-announces-ai-upgrades-to-facebook-dating/876235/",
-   "date": "2026-12-02T23:52:20+00:00",
-   "summary": "New AI matching, along with Instagram profile integrations, will provide more context for the system to find potential partners.",
-   "image": "",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-03T06:59:23.099091+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Instagram implements algorithm opt-out for US teens",
-   "link": "https://www.socialmediatoday.com/news/instagram-implements-algorithm-opt-out-for-us-teens/876234/",
-   "date": "2026-12-02T23:33:37+00:00",
-   "summary": "The change is the first part of Meta's settlement agreement over social media harms.",
-   "image": "https://imgproxy.divecdn.com/aCerhjVtf0rL9-EBBXJk232O9LhqNmhWaBGoQ_dv1Ms/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzMzNzM1OTk3LmpwZw==.webp",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-03T06:59:23.099091+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Cinemex lanza Cinemex Manía Navideña 2026 con boletos a 45 pesos y combos especiales; estas son las fechas",
-   "link": "https://www.merca20.com/cinemex-lanza-cinemex-mania-navidena-2026-con-boletos-a-45-pesos-y-combos-especiales-estas-son-las-fechas/?utm_source=rss&utm_medium=rss&utm_campaign=cinemex-lanza-cinemex-mania-navidena-2026-con-boletos-a-45-pesos-y-combos-especiales-estas-son-las-fechas",
-   "date": "2026-12-02T23:18:03+00:00",
-   "summary": "Cinemex prepara una nueva promoción para diciembre con su Cinemex Manía Navideña 2026, que permitirá comprar boletos a 45 pesos en salas tradicionales y Premium",
-   "image": "https://files.merca20.com/uploads/2026/12/cinemex-ipm6ac19b5bf13e44f9b63cce4909fe455d.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T23:21:18.038805+00:00",
-   "topics": []
-  },
-  {
-   "title": "Snapchat expands AI-powered bot assistance to all advertisers",
-   "link": "https://www.socialmediatoday.com/news/snapchat-expands-ai-powered-bot-assistance-to-all-advertisers/876233/",
-   "date": "2026-12-02T23:06:06+00:00",
-   "summary": "The tool, located in Snapchat Ads Manager, is designed to offer guidance on campaign set-up and streamline ad creation.",
-   "image": "",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-03T06:59:23.099091+00:00",
-   "topics": [
-    "redes",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Facebook expands AI disclosures",
-   "link": "https://www.socialmediatoday.com/news/facebook-expands-ai-disclosures/876232/",
-   "date": "2026-12-02T22:58:11+00:00",
-   "summary": "Updated rules are meant to limit the reach of unlabeled AI-generated content.",
-   "image": "",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-03T06:59:23.099091+00:00",
-   "topics": [
-    "redes"
-   ]
   }
  ]
 }
