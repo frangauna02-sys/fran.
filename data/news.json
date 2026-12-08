@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:56:45.295529+00:00",
+ "updated": "2026-12-08T09:04:02.131686+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -11,11 +11,6 @@
    "growth": 3.7
   },
   {
-   "term": "openai",
-   "count": 15,
-   "growth": 1.8
-  },
-  {
    "term": "youtube",
    "count": 7,
    "growth": 3.5
@@ -24,6 +19,11 @@
    "term": "google",
    "count": 22,
    "growth": 1.1
+  },
+  {
+   "term": "openai",
+   "count": 14,
+   "growth": 1.6
   },
   {
    "term": "search",
@@ -97,6 +97,61 @@
   }
  ],
  "items": [
+  {
+   "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+   "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+   "date": "2026-12-08T08:53:06+00:00",
+   "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. He thinks his company White Circle offers an alternative.",
+   "image": "https://media.wired.com/photos/6b1742fd2656b6b1127a702a/master/pass/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg",
+   "source": "Wired IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-08T09:04:02.131686+00:00",
+   "topics": []
+  },
+  {
+   "title": "Las gangas del día hoy (martes 8 de diciembre) en gafas AR/XR, tablets, cafeteras superautomáticas y más",
+   "link": "https://www.xataka.com/seleccion/gangas-dia-hoy-martes-8-diciembre-gafas-ar-xr-tablets-cafeteras-superautomaticas",
+   "date": "2026-12-08T08:30:00+00:00",
+   "summary": "Estas son las gangas que hemos encontrado hoy, 8 de diciembre, en móviles, auriculares, tablets y otros dispositivos: Echo Dot Max (última generación) 129,99 € -58% 54,99 € Amazon whatsapp facebook twitter Altavoz inteligente con Alexa, compatible con Alexa+ y con una excelente…",
+   "image": "https://i.blogs.es/1993f0/gangas-del-dia/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T09:04:02.131686+00:00",
+   "topics": [
+    "redes",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Japón lleva años intentando reducir su dependencia de las tierras raras chinas. Su gran apuesta pasa por el refinado",
+   "link": "https://www.xataka.com/materiales/japon-lleva-anos-intentando-reducir-su-dependencia-tierras-raras-chinas-su-gran-apuesta-pasa-refinado",
+   "date": "2026-12-08T08:00:23+00:00",
+   "summary": "Mucho antes de que las tierras raras ocupasen un lugar destacado en las disputas comerciales internacionales, Japón ya contaba con empresas especializadas en estos materiales. El panorama empezó a cambiar profundamente en los años noventa, cuando China apostó por desarrollar su…",
+   "image": "https://i.blogs.es/cc4733/mount-weld/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T09:04:02.131686+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mientras 8 de cada 10 mexicanos quieren ahorrar, solo 42% logra hacerlo de forma constante",
+   "link": "https://www.merca20.com/mientras-8-de-cada-10-mexicanos-quieren-ahorrar-solo-42-logra-hacerlo-de-forma-constante/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-8-de-cada-10-mexicanos-quieren-ahorrar-solo-42-logra-hacerlo-de-forma-constante",
+   "date": "2026-12-08T08:00:20+00:00",
+   "summary": "Ahorrar sigue siendo una prioridad para la mayoría de los mexicanos, pero convertir esa intención en dinero disponible al final del mes se ha vuelto cada vez más complicado",
+   "image": "https://files.merca20.com/uploads/2026/09/AHORRO-IMAGEN-GENERADA-CON-GEMINI-2.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T09:04:02.131686+00:00",
+   "topics": []
+  },
   {
    "title": "Gráfica del día: Las mejores películas navideñas de la historia",
    "link": "https://www.merca20.com/grafica-del-dia-las-mejores-peliculas-navidenas-de-la-historia/?utm_source=rss&utm_medium=rss&utm_campaign=grafica-del-dia-las-mejores-peliculas-navidenas-de-la-historia",
@@ -202,8 +257,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-08T07:56:45.295529+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T07:56:45.295529+00:00",
    "topics": [
     "publicidad"
    ]
@@ -12930,62 +12985,6 @@
    "topics": [
     "seo"
    ]
-  },
-  {
-   "title": "De las operaciones a los clientes: así organiza REMAX el cierre de año de sus franquicias",
-   "link": "https://www.merca20.com/de-las-operaciones-a-los-clientes-asi-organiza-remax-el-cierre-de-ano-de-sus-franquicias/?utm_source=rss&utm_medium=rss&utm_campaign=de-las-operaciones-a-los-clientes-asi-organiza-remax-el-cierre-de-ano-de-sus-franquicias",
-   "date": "2026-12-02T12:10:56+00:00",
-   "summary": "REMAX considera el cierre de año una oportunidad para revisar el funcionamiento de sus franquicias, dar continuidad a los compromisos adquiridos y mantener una operación organizada",
-   "image": "https://files.merca20.com/uploads/2026/10/asesores-franquicia-remax.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T14:02:48.073092+00:00",
-   "topics": []
-  },
-  {
-   "title": "El legendario robo de chocolatinas de KitKat se cuela en GTA VI para dar un respiro a los «gamers»",
-   "link": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/legendario-robo-chocolatinas-kitkat-cuela-gta-vi-dar-respiro-gamers",
-   "date": "2026-12-02T12:08:57+00:00",
-   "summary": "El camión con 400.000 chocolatinas de KitKat que asaltado hace unos meses se ha abierto paso en el universo del videojuego GTA VI.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/kitkat-rested.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T14:02:48.073092+00:00",
-   "topics": []
-  },
-  {
-   "title": "Shopify alcanza los 18.100 millones de dólares en ventas durante Black Friday y Cyber Monday 2026",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/shopify-alcanza-18-100-millones-dolares-ventas-black-friday-cyber-monday-2026",
-   "date": "2026-12-02T12:06:12+00:00",
-   "summary": "Los comercios de la plataforma registran un crecimiento global del 24% respecto a 2025.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Shopify-Sphere_3-BFCM.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T14:02:48.073092+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "La psicología dice que las personas que siempre tienen su habitación desordenada no son vagas: en realidad tratan de eludir un aspecto adulto",
-   "link": "https://www.xataka.com/medicina-y-salud/psicologia-dice-que-personas-que-siempre-tienen-su-habitacion-desordenada-no-vagas-realidad-tratan-eludir-aspecto-adulto",
-   "date": "2026-12-02T12:05:00+00:00",
-   "summary": "Hay habitaciones que parecen una leonera, en las que una silla ha dejado de servir para sentarse, la ropa limpia convive con la sucia y hacer la cama parece una actividad reservada para las visitas. Aunque tradicionalmente hemos asociado estas escenas con la pereza, la…",
-   "image": "https://i.blogs.es/5eb197/3140774470_94704343c0_k/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T14:02:48.073092+00:00",
-   "topics": []
   }
  ]
 }
