@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T06:27:16.951243+00:00",
+ "updated": "2026-12-08T07:56:45.295529+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -12,8 +12,8 @@
   },
   {
    "term": "openai",
-   "count": 16,
-   "growth": 2.0
+   "count": 15,
+   "growth": 1.8
   },
   {
    "term": "youtube",
@@ -29,6 +29,16 @@
    "term": "search",
    "count": 11,
    "growth": 1.8
+  },
+  {
+   "term": "historia",
+   "count": 5,
+   "growth": 4.2
+  },
+  {
+   "term": "marcas",
+   "count": 10,
+   "growth": 1.7
   },
   {
    "term": "data",
@@ -61,6 +71,11 @@
    "growth": 2.6
   },
   {
+   "term": "está",
+   "count": 9,
+   "growth": 1.6
+  },
+  {
    "term": "tests",
    "count": 4,
    "growth": 3.5
@@ -71,7 +86,7 @@
    "growth": 3.5
   },
   {
-   "term": "historia",
+   "term": "deben",
    "count": 4,
    "growth": 3.5
   },
@@ -79,24 +94,120 @@
    "term": "cerebro",
    "count": 4,
    "growth": 3.5
-  },
-  {
-   "term": "artificial",
-   "count": 4,
-   "growth": 3.5
-  },
-  {
-   "term": "beauty",
-   "count": 5,
-   "growth": 2.6
-  },
-  {
-   "term": "anthropic",
-   "count": 7,
-   "growth": 1.8
   }
  ],
  "items": [
+  {
+   "title": "Gráfica del día: Las mejores películas navideñas de la historia",
+   "link": "https://www.merca20.com/grafica-del-dia-las-mejores-peliculas-navidenas-de-la-historia/?utm_source=rss&utm_medium=rss&utm_campaign=grafica-del-dia-las-mejores-peliculas-navidenas-de-la-historia",
+   "date": "2026-12-08T07:50:40+00:00",
+   "summary": "Según las críticas en Rotten Tomatoes, estas cintas están por encima de Mi pobre angelito",
+   "image": "https://files.merca20.com/uploads/2026/12/grafica-del-dia-ipmf460f2ec29f540acb5e3a6a66a835587.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T07:56:45.295529+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mientras Nissan encabeza las ventas, Geely gana terreno en el mercado automotriz mexicano",
+   "link": "https://www.merca20.com/mientras-nissan-encabeza-las-ventas-geely-gana-terreno-en-el-mercado-automotriz-mexicano/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-nissan-encabeza-las-ventas-geely-gana-terreno-en-el-mercado-automotriz-mexicano",
+   "date": "2026-12-08T07:40:11+00:00",
+   "summary": "Así, mientras Nissan conserva el liderazgo comercial y Geely gana terreno con un crecimiento de tres dígitos, la industria enfrenta un escenario distinto en sus operaciones de manufactura y comercio exterior",
+   "image": "https://files.merca20.com/uploads/2026/11/autos-nuevos-chatgpt.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T07:56:45.295529+00:00",
+   "topics": []
+  },
+  {
+   "title": "SYNESYS entiende el valor de las redes sociales para las marcas",
+   "link": "https://www.merca20.com/synesys-entiende-el-valor-de-las-redes-sociales-para-las-marcas/?utm_source=rss&utm_medium=rss&utm_campaign=synesys-entiende-el-valor-de-las-redes-sociales-para-las-marcas",
+   "date": "2026-12-08T07:30:06+00:00",
+   "summary": "Las audiencias cambiaron y SYNESYS apuesta por entenderlas antes de crear contenido para conectar y generar resultados",
+   "image": "https://files.merca20.com/uploads/2026/12/publireportaje-de-synesis-ipm0f54506f8b8c42b2919dfe15d5ab62b0.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T07:56:45.295529+00:00",
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "Regulación de la IA en México rumbo a 2027: qué deben anticipar hoy marcas, agencias y plataformas",
+   "link": "https://www.merca20.com/regulacion-de-la-ia-en-mexico-rumbo-a-2027-que-deben-anticipar-hoy-marcas-agencias-y-plataformas/?utm_source=rss&utm_medium=rss&utm_campaign=regulacion-de-la-ia-en-mexico-rumbo-a-2027-que-deben-anticipar-hoy-marcas-agencias-y-plataformas",
+   "date": "2026-12-08T07:00:59+00:00",
+   "summary": "Rumbo a 2027, el desafío para el marketing no será solamente incorporar más inteligencia artificial, sino demostrar que su utilización puede ser transparente, responsable y compatible con los derechos de los consumidores.",
+   "image": "https://files.merca20.com/uploads/2026/12/inteligencia-artificial-en-el-mundo-ipm4ad454e7459742ec80e280558dceaee2.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T07:56:45.295529+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Argentina quiere convertir la Patagonia en la nueva capital mundial de la IA. Su arma secreta está enterrada bajo tierra",
+   "link": "https://www.xataka.com/magnet/argentina-quiere-convertir-patagonia-nueva-capital-mundial-ia-su-arma-secreta-esta-enterrada-tierra",
+   "date": "2026-12-08T07:00:23+00:00",
+   "summary": "Un cada vez mayor consumo de contenidos en streaming, los servicios en la nube y, sobre todo, el entrenamiento y la ejecución de modelos de IA requiere cada año un mayor número de centros de datos. El problema es dónde instalarlos. En Europa y Estados Unidos existe un debate…",
+   "image": "https://i.blogs.es/5b95e6/argentina-quiere-convertir-la-patagonia-en-la-nueva-capital-mundial-de-la-ia.-su-arma-secreta-esta-enterrada-bajo-tierra/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T07:56:45.295529+00:00",
+   "topics": []
+  },
+  {
+   "title": "2026: La niñez primero. Siempre. Sin excusas",
+   "link": "https://www.merca20.com/2026-la-ninez-primero-siempre-sin-excusas/?utm_source=rss&utm_medium=rss&utm_campaign=2026-la-ninez-primero-siempre-sin-excusas",
+   "date": "2026-12-08T06:35:26+00:00",
+   "summary": "Denunciar las injusticias y las violaciones a los derechos humanos es tan necesario como visibilizar las soluciones, compartir lo que está funcionando y demostrar que es posible transformar realidades",
+   "image": "https://files.merca20.com/uploads/2026/11/IvonnePiedras2026.jpeg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T07:56:45.295529+00:00",
+   "topics": []
+  },
+  {
+   "title": "El salario mínimo sube, ¿quién paga la diferencia?",
+   "link": "https://www.merca20.com/el-salario-minimo-sube-quien-paga-la-diferencia/?utm_source=rss&utm_medium=rss&utm_campaign=el-salario-minimo-sube-quien-paga-la-diferencia",
+   "date": "2026-12-08T06:35:22+00:00",
+   "summary": "El éxito de una política salarial no se mide únicamente por cuánto aumenta el sueldo, sino por cuántas personas tienen la oportunidad de ganarlo",
+   "image": "https://files.merca20.com/uploads/2025/03/Maria-Fernanda-Ramirez-2025.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T07:56:45.295529+00:00",
+   "topics": []
+  },
+  {
+   "title": "Los parones publicitarios se pagan caros y condenan a las marcas a perder cuota de mercado",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/parones-publicitarios-pagan-caros-condenan-marcas-perder-cuota-mercado",
+   "date": "2026-12-08T06:30:00+00:00",
+   "summary": "Después de un parón publicitario de apenas tres meses el índice de cuota de mercado de las marcas se contrae de media un 10%.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/parones-publicitarios.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-08T07:56:45.295529+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
   {
    "title": "Novedad en Aldi: la tienda lanza, el sábado 12 de diciembre, su propia freidora de aire de cristal tipo Ninja Crispi (y cuesta la mitad)",
    "link": "https://www.xataka.com/seleccion/novedad-aldi-tienda-lanza-sabado-12-diciembre-su-propia-freidora-aire-cristal-tipo-ninja-crispi-cuesta-mitad",
@@ -909,7 +1020,7 @@
    "date": "2026-12-07T18:00:00+00:00",
    "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -8341,7 +8452,7 @@
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Here are Google’s latest AI updates from November 2026",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12874,119 +12985,6 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-02T14:02:48.073092+00:00",
-   "topics": []
-  },
-  {
-   "title": "Enlazator destaca que más del 84% de las citas analizadas en respuestas de IA procede de fuentes de terceros",
-   "link": "https://www.marketingdirecto.com/digital-general/digital/enlazator-destaca-mas-84-citas-analizadas-respuestas-ia-procede-fuentes-terceros",
-   "date": "2026-12-02T12:02:56+00:00",
-   "summary": "La agencia de link building, destaca que más del 84% de las citas analizadas en respuestas de ChatGPT, Claude, Gemini y Perplexity procedió de fuentes de terceros",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2025/06/Estudio-LLYC-inteligencia-artificial.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T14:02:48.073092+00:00",
-   "topics": [
-    "seo",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Will Congress hunt Jensen Huang for sport?",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
-   "date": "2026-12-02T12:00:00+00:00",
-   "summary": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307195070.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "source": "The Verge IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-02T14:02:48.073092+00:00",
-   "topics": []
-  },
-  {
-   "title": "Google’s AI Distillation Reports Add New Context To SERP Poisoning via @sejournal, @martinibuster",
-   "link": "https://www.searchenginejournal.com/googles-ai-distillation-reports-add-new-context-to-serp-poisoning/599773/",
-   "date": "2026-12-02T11:52:57+00:00",
-   "summary": "Google's new disclosures about its fight against AI distillation attacks offer context for the emergence of SERP poisoning.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-serp-poisoning-582.jpg",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-02T14:02:48.073092+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Con esta oferta es más fácil decir el \"sí quiero\": un anillo inteligente más preciso y sin protuberancias",
-   "link": "https://www.xataka.com/seleccion/esta-oferta-facil-decir-quiero-anillo-inteligente-preciso-protuberancias",
-   "date": "2026-12-02T11:46:19+00:00",
-   "summary": "Tras el Black Friday estamos encontrando muy buenos precios en dispositivos tecnológicos, algo en cierto modo lógico teniendo en cuenta que queda muy poco para la llegada de la Navidad. Un buen ejemplo lo tenemos en el Oura Ring 4, un anillo inteligente que se encuentra de…",
-   "image": "https://i.blogs.es/5cda53/oura-ring-4/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T14:02:48.073092+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "“Aquí ya no manda un Excel. Mandáis vosotros”. Goiko inicia nueva etapa de marca con una propuesta gastronómica renovada",
-   "link": "https://www.reasonwhy.es/actualidad/goiko-transformacion-nueva-etapa-marca-propuesta-gastronomica",
-   "date": "2026-12-02T11:44:00+00:00",
-   "summary": "La cadena de hamburgueserías asegura que pone fin a una época “marcada por los números y las decisiones financieras”.",
-   "image": "https://www.reasonwhy.es/media/library/goiko-nueva-etapa-excel.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T11:47:27.788123+00:00",
-   "topics": []
-  },
-  {
-   "title": "EEUU ha apretado más las tuercas, así que Tencent, Alibaba y ByteDance empiezan a desviar su presupuesto de Nvidia hacia chips chinos, según Reuters",
-   "link": "https://www.xataka.com/empresas-y-economia/eeuu-ha-apretado-tuercas-asi-que-tencent-alibaba-bytedance-empiezan-a-desviar-su-presupuesto-nvidia-chips-chinos-reuters",
-   "date": "2026-12-02T11:30:53+00:00",
-   "summary": "Tres de los mayores grupos tecnológicos de China están redirigiendo parte de su gasto de 2027 en hardware y servicios de Nvidia y otros proveedores extranjeros hacia empresas nacionales, según Reuters. Y es que el panorama está mucho más negro ahora que se ha aplicado una nueva…",
-   "image": "https://i.blogs.es/76da5e/nvidia-culitho/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T11:47:27.788123+00:00",
-   "topics": []
-  },
-  {
-   "title": "Anthropic no quiere que frenemos la IA: quiere que le tengamos miedo a la suya",
-   "link": "https://www.xataka.com/opinion/anthropic-no-quiere-que-frenemos-ia-quiere-que-le-tengamos-miedo-a-suya",
-   "date": "2026-12-02T11:30:22+00:00",
-   "summary": "Reconozco que siempre que Dario Amodei habla sobre ralentizar la IA frontera, me sale esa media sonrisa del meme de Vegeta. No me lo creo del todo porque, mientras pide echar el freno, Anthropic sigue lanzando modelos avanzados sin parar. Y cuando lo hacen veo siempre el mismo…",
-   "image": "https://i.blogs.es/e1a7d2/xataka-opinion-anthropic-miedo-sombra/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T11:47:27.788123+00:00",
-   "topics": []
-  },
-  {
-   "title": "Una automotriz vietnamita acuerda comprar la planta de Nissan y Mercedes-Benz en México mientras BYD busca expandirse en América Latina",
-   "link": "https://www.merca20.com/automotriz-vietnamita-vinfast-planta-nissan-mercedes-benz-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=automotriz-vietnamita-vinfast-planta-nissan-mercedes-benz-mexico",
-   "date": "2026-12-02T11:25:04+00:00",
-   "summary": "VinFast se adelanta a sus competidores chinos con un acuerdo millonario para adquirir una fábrica en Aguascalientes capaz de producir 200,000 vehículos anuales.",
-   "image": "https://files.merca20.com/uploads/2026/10/bigstock-Shenzhen-China-February-410435266.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-02T11:47:27.788123+00:00",
    "topics": []
   }
  ]
