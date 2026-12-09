@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:38:39.610988+00:00",
+ "updated": "2026-12-09T23:58:08.327570+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,8 +7,8 @@
  "trends": [
   {
    "term": "google",
-   "count": 64,
-   "growth": 8.8
+   "count": 65,
+   "growth": 8.9
   },
   {
    "term": "navidad",
@@ -28,7 +28,7 @@
   {
    "term": "méxico",
    "count": 21,
-   "growth": 4.5
+   "growth": 4.2
   },
   {
    "term": "marketing",
@@ -37,8 +37,18 @@
   },
   {
    "term": "marcas",
-   "count": 15,
-   "growth": 5.1
+   "count": 16,
+   "growth": 5.4
+  },
+  {
+   "term": "openai",
+   "count": 18,
+   "growth": 2.9
+  },
+  {
+   "term": "microsoft",
+   "count": 13,
+   "growth": 7.5
   },
   {
    "term": "media",
@@ -46,19 +56,14 @@
    "growth": 7.5
   },
   {
-   "term": "microsoft",
+   "term": "amazon",
    "count": 12,
-   "growth": 7.0
+   "growth": 4.1
   },
   {
    "term": "nano banana",
    "count": 9,
    "growth": 10.0
-  },
-  {
-   "term": "openai",
-   "count": 17,
-   "growth": 2.7
   },
   {
    "term": "precio",
@@ -71,32 +76,150 @@
    "growth": 4.4
   },
   {
-   "term": "amazon",
+   "term": "chatgpt",
    "count": 11,
-   "growth": 3.8
+   "growth": 6.5
+  },
+  {
+   "term": "video",
+   "count": 10,
+   "growth": 4.1
+  },
+  {
+   "term": "nvidia",
+   "count": 10,
+   "growth": 4.1
   },
   {
    "term": "menos",
    "count": 10,
    "growth": 4.8
-  },
-  {
-   "term": "hoy",
-   "count": 10,
-   "growth": 4.1
-  },
-  {
-   "term": "china",
-   "count": 10,
-   "growth": 5.9
-  },
-  {
-   "term": "chatgpt",
-   "count": 10,
-   "growth": 5.9
   }
  ],
  "items": [
+  {
+   "title": "Avengers Doomsday esconde secretos que ni siquiera sus propios actores conocen y los hermanos Russo se confiesan en una carta",
+   "link": "https://www.merca20.com/avengers-doomsday-esconde-secretos-que-ni-siquiera-sus-propios-actores-conocen-y-los-hermanos-russo-se-confiesan-en-una-carta/?utm_source=rss&utm_medium=rss&utm_campaign=avengers-doomsday-esconde-secretos-que-ni-siquiera-sus-propios-actores-conocen-y-los-hermanos-russo-se-confiesan-en-una-carta",
+   "date": "2026-12-09T23:26:41+00:00",
+   "summary": "Los hermanos Russo piden a los fans de Avengers Doomsday evitar los spoilers y revelan que ocultaron momentos de la película incluso a su elenco.",
+   "image": "https://files.merca20.com/uploads/2026/11/Avengers-Doomsday-cortesia-Disney-Latino.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-09T23:58:08.327570+00:00",
+   "topics": []
+  },
+  {
+   "title": "Coppel alcanza las 2,000 tiendas en México y destina 14,300 millones de pesos a una estrategia que va más allá de abrir sucursales",
+   "link": "https://www.merca20.com/coppel-alcanza-las-2000-tiendas-en-mexico-y-destina-14300-millones-de-pesos-a-una-estrategia-que-va-mas-alla-de-abrir-sucursales/?utm_source=rss&utm_medium=rss&utm_campaign=coppel-alcanza-las-2000-tiendas-en-mexico-y-destina-14300-millones-de-pesos-a-una-estrategia-que-va-mas-alla-de-abrir-sucursales",
+   "date": "2026-12-09T23:21:26+00:00",
+   "summary": "Grupo Coppel alcanzó las 2,000 tiendas en México con la inauguración de una sucursal en San Andrés Cholula, Puebla.",
+   "image": "https://files.merca20.com/uploads/2026/12/foto-coppel-1-ipm2738540e7c6c4183b8bffe73ddcea499.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-09T23:58:08.327570+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+   "date": "2026-12-09T23:19:04+00:00",
+   "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&strip=all&crop=0,0,100,100",
+   "source": "The Verge IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-09T23:58:08.327570+00:00",
+   "topics": []
+  },
+  {
+   "title": "¿Cuándo puedo comprar boletos Luis Miguel 2027? Hora y fecha exacta de venta para el Estadio GNP Seguros CDMX",
+   "link": "https://www.merca20.com/cuando-puedo-comprar-boletos-luis-miguel-2027-hora-y-fecha-exacta-de-venta-para-el-estadio-gnp-seguros-cdmx/?utm_source=rss&utm_medium=rss&utm_campaign=cuando-puedo-comprar-boletos-luis-miguel-2027-hora-y-fecha-exacta-de-venta-para-el-estadio-gnp-seguros-cdmx",
+   "date": "2026-12-09T23:17:24+00:00",
+   "summary": "Luis Miguel regresará a la Ciudad de México en junio de 2027 con tres conciertos en el Estadio GNP Seguros",
+   "image": "https://files.merca20.com/uploads/2026/11/LUIS-MIGUEL-OCESA-cortesia-4.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-09T23:58:08.327570+00:00",
+   "topics": []
+  },
+  {
+   "title": "Lecciones de categoría, live shopping y contenido que convierte para las marcas digitales",
+   "link": "https://www.merca20.com/lecciones-de-categoria-live-shopping-y-contenido-que-convierte-para-las-marcas-digitales/?utm_source=rss&utm_medium=rss&utm_campaign=lecciones-de-categoria-live-shopping-y-contenido-que-convierte-para-las-marcas-digitales",
+   "date": "2026-12-09T23:15:58+00:00",
+   "summary": "Una marca que consigue apropiarse de una necesidad concreta puede dejar de competir únicamente por precio y comenzar a construir reconocimiento alrededor de su especialidad.",
+   "image": "https://files.merca20.com/uploads/2026/12/entretenimiento-ipm0c8789bec8024c6ab023c549b2a3d0ec.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-09T23:58:08.327570+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Europa lleva años intentando limitar el poder de las big tech. Amazon y Microsoft se han hecho con las llaves de su nube",
+   "link": "https://www.xataka.com/empresas-y-economia/europa-lleva-anos-intentando-limitar-poder-big-tech-amazon-microsoft-se-han-hecho-llaves-su-nube",
+   "date": "2026-12-09T23:02:00+00:00",
+   "summary": "Podemos utilizar decenas de servicios digitales a lo largo del día, ofrecidos por empresas de distintos tamaños, países y sectores, sin que necesariamente exista una gran diversidad en la infraestructura que los sostiene. Una entidad bancaria y una plataforma de streaming pueden…",
+   "image": "https://i.blogs.es/ba33c4/microsoft/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-09T23:58:08.327570+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Maxton Hall temporada 3: ¿cuándo se estrenan los últimos capítulos en Prime Video?",
+   "link": "https://www.merca20.com/maxton-hall-temporada-3-cuando-se-estrenan-los-ultimos-capitulos-en-prime-video/?utm_source=rss&utm_medium=rss&utm_campaign=maxton-hall-temporada-3-cuando-se-estrenan-los-ultimos-capitulos-en-prime-video",
+   "date": "2026-12-09T23:00:39+00:00",
+   "summary": "Prime Video seguirá un calendario de lanzamiento semanal para completar la temporada 3 de Maxton Hall, que ya estrenó sus primeros episodios",
+   "image": "https://files.merca20.com/uploads/2026/12/maxton-hall-ipm2f6bd9a252b744a585ff9adf97c69461.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-09T23:58:08.327570+00:00",
+   "topics": []
+  },
+  {
+   "title": "Google actualiza su algoritmo en diciembre 2026, tiene alcance mundial, comprende todos los idiomas y estas páginas web podrían perder posicionamiento",
+   "link": "https://www.merca20.com/google-actualiza-su-algoritmo-en-diciembre-2026-tiene-alcance-mundial-comprende-todos-los-idiomas-y-estas-paginas-web-podrian-perder-posicionamiento/?utm_source=rss&utm_medium=rss&utm_campaign=google-actualiza-su-algoritmo-en-diciembre-2026-tiene-alcance-mundial-comprende-todos-los-idiomas-y-estas-paginas-web-podrian-perder-posicionamiento",
+   "date": "2026-12-09T22:49:59+00:00",
+   "summary": "Google concluyó su Spam Update de diciembre de 2026. Conoce qué prácticas pueden afectar el posicionamiento de una página web y cómo proteger su visibilidad.",
+   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipm0c5b44c8cab44efdb4a3275f34bc6345.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-09T23:58:08.327570+00:00",
+   "topics": []
+  },
+  {
+   "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+   "link": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+   "date": "2026-12-09T22:45:59+00:00",
+   "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
+   "image": "https://media.wired.com/photos/6b183ffc8e1b198b706e2a12/master/pass/NVIDIA-10Q-Business-2307458941.jpg",
+   "source": "Wired IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-09T23:58:08.327570+00:00",
+   "topics": []
+  },
   {
    "title": "Try your Google AI Ultra plan in eligible coding agents",
    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
@@ -120,8 +243,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-09T22:38:39.610988+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-09T22:38:39.610988+00:00",
    "topics": []
   },
   {
@@ -149,8 +272,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-09T22:38:39.610988+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-09T22:38:39.610988+00:00",
    "topics": []
   },
   {
@@ -176,8 +299,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-09T22:38:39.610988+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-09T22:38:39.610988+00:00",
    "topics": []
   },
   {
@@ -218,8 +341,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-09T22:38:39.610988+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-09T22:38:39.610988+00:00",
    "topics": []
   },
   {
@@ -1023,8 +1146,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-09T22:38:39.610988+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-09T22:38:39.610988+00:00",
    "topics": [
     "publicidad",
     "ecommerce"
@@ -2872,8 +2995,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-09T22:38:39.610988+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-09T22:38:39.610988+00:00",
    "topics": []
   },
   {
@@ -12821,125 +12944,6 @@
    "topics": [
     "ecommerce"
    ]
-  },
-  {
-   "title": "Un robot de Mitsubishi resuelve el cubo de Rubik en 0,081 segundos y pulveriza el récord mundial",
-   "link": "https://www.xataka.com/magnet/robot-mitsubishi-resuelve-cubo-rubik-0-081-segundos-pulveriza-record-mundial",
-   "date": "2026-12-04T11:00:00+00:00",
-   "summary": "Resolver un cubo de Rubik es una tarea que puede llevar horas, días o incluso años para alguien poco experimentado. Para los ingenieros de Mitsubishi Electric, sin embargo, el problema se mide ya en milésimas de segundo. La compañía japonesa acaba de recuperar el récord mundial…",
-   "image": "https://i.blogs.es/8df6ab/1201_fa2/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T11:28:54.048721+00:00",
-   "topics": []
-  },
-  {
-   "title": "Cinco muertos y un incendio en el gran centro ruso de armas nucleares: esto es lo que sabemos, lo que intuimos y lo que no podemos saber",
-   "link": "https://www.xataka.com/investigacion/cinco-muertos-incendio-gran-centro-ruso-armas-nucleares-esto-que-sabemos-que-intuimos-que-no-podemos-saber",
-   "date": "2026-12-04T10:52:10+00:00",
-   "summary": "A las 9:01 de la mañana (hora de Moscú) del viernes 4 de diciembre, una de las dos instituciones que diseñan y mantienen las armas nucleares de Rusia publicó un escueto comunicado en VK. Decía que la tarde anterior, durante unos \"trabajos planificados\", se había producido una…",
-   "image": "https://i.blogs.es/5167f9/34750825260_f6af9437ee_k/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T11:28:54.048721+00:00",
-   "topics": []
-  },
-  {
-   "title": "Isaac Asimov sobre la educación: “Recibí las bases de mi educación en la escuela, pero eso no fue suficiente. Mi verdadera educación salió de la biblioteca pública”",
-   "link": "https://www.merca20.com/isaac-asimov-sobre-la-educacion-recibi-las-bases-de-mi-educacion-en-la-escuela-pero-eso-no-fue-suficiente-mi-verdadera-educacion-salio-de-la-biblioteca-publica/?utm_source=rss&utm_medium=rss&utm_campaign=isaac-asimov-sobre-la-educacion-recibi-las-bases-de-mi-educacion-en-la-escuela-pero-eso-no-fue-suficiente-mi-verdadera-educacion-salio-de-la-biblioteca-publica",
-   "date": "2026-12-04T10:43:37+00:00",
-   "summary": "Isaac Asimov plantea que uno de los principales objetivos de la educación debería ser proporcionar las herramientas necesarias para que las personas continúen aprendiendo por iniciativa propia",
-   "image": "https://files.merca20.com/uploads/2026/11/isaac-asimov-by-gemini.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T11:28:54.048721+00:00",
-   "topics": []
-  },
-  {
-   "title": "John F. Kennedy sobre la educación: “El cambio es ley de vida. Cualquiera que solo mire al pasado o al presente, se perderá el futuro”",
-   "link": "https://www.merca20.com/john-f-kennedy-sobre-la-educacion-el-cambio-es-ley-de-vida-cualquiera-que-solo-mire-al-pasado-o-al-presente-se-perdera-el-futuro/?utm_source=rss&utm_medium=rss&utm_campaign=john-f-kennedy-sobre-la-educacion-el-cambio-es-ley-de-vida-cualquiera-que-solo-mire-al-pasado-o-al-presente-se-perdera-el-futuro",
-   "date": "2026-12-04T10:41:52+00:00",
-   "summary": "John F. Kennedy, expresidente de Estados Unidos, es recordado por su liderazgo durante uno de los periodos más tensos de la Guerra Fría",
-   "image": "https://files.merca20.com/uploads/2026/11/kennedy-educacion.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T14:16:03.504722+00:00",
-   "topics": []
-  },
-  {
-   "title": "La psicología dice que el famoso “miedo al cambio” tiene truco: a veces no es pánico a lo nuevo, sino comprobar que no compensa",
-   "link": "https://www.xataka.com/medicina-y-salud/psicologia-dice-que-famoso-miedo-al-cambio-tiene-truco-a-veces-no-panico-a-nuevo-sino-comprobar-que-no-compensa",
-   "date": "2026-12-04T10:40:40+00:00",
-   "summary": "Cada vez que aparece en el mercado un producto que se presenta como \"revolucionario\" y al que nadie le hace caso, aparece una frase bastante clásica: \"La gente se resiste al cambio\". Y es que en la actualidad se asume que los humanos somos criaturas conservadoras por naturaleza…",
-   "image": "https://i.blogs.es/eed15a/skeptical-person-new-technology./1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T11:28:54.048721+00:00",
-   "topics": []
-  },
-  {
-   "title": "Qatar Airways explora nuevas formas de conectar con los viajeros en su primer anime original",
-   "link": "https://www.reasonwhy.es/actualidad/qatar-airways-nuevas-formas-conectar-primer-anime-original",
-   "date": "2026-12-04T10:40:00+00:00",
-   "summary": "La aerolínea trasciende la publicidad tradicional con una apuesta por el entretenimiento y la cultura digital.",
-   "image": "https://www.reasonwhy.es/media/library/qatar-airways-anime.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T11:28:54.048721+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Detenidos Alcasec y Anas Andaloussi, colaborador de ‘El Hormiguero’, en una operación de la Policía Nacional, según El Mundo",
-   "link": "https://www.xataka.com/seguridad/detenidos-alcasec-anas-andaloussi-colaborador-hormiguero-operacion-policia-nacional-mundo",
-   "date": "2026-12-04T10:39:57+00:00",
-   "summary": "La tecnología ha llevado a José Luis Huertas y a Anas Andaloussi por caminos muy diferentes. Al primero, conocido como Alcasec, lo hemos visto protagonizar algunos de los casos de delitos informáticos que han llegado a la Audiencia Nacional en los últimos años. El segundo ha…",
-   "image": "https://i.blogs.es/caa403/anas-andaloussi-/1024_2000.png",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T11:28:54.048721+00:00",
-   "topics": []
-  },
-  {
-   "title": "Una red de control aéreo, un aviso a navegantes y unas restricciones de la FAA: todo apunta a una fecha para el vuelo 16 de Starship",
-   "link": "https://www.xataka.com/espacio/red-control-aereo-aviso-a-navegantes-unas-restricciones-faa-todo-apunta-a-fecha-para-vuelo-16-starship",
-   "date": "2026-12-04T10:37:45+00:00",
-   "summary": "Desde que SpaceX completó el vuelo 15 de Starship con éxito parcial, la siguiente pregunta está clara: ¿para cuándo el 16? De momento, la compañía de Elon Musk no ha hecho ninguna declaración al respecto, por lo que todas las fechas que se han planteado son especulativas. Sin…",
-   "image": "https://i.blogs.es/59c1ae/starship-v15/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T11:28:54.048721+00:00",
-   "topics": []
-  },
-  {
-   "title": "Iris Murdoch sobre la educación: “No somos felices por ser libres, ni por tener educación. Pero la educación puede ser el medio que nos permite descubrir que somos felices”",
-   "link": "https://www.merca20.com/iris-murdoch-sobre-la-educacion-no-somos-felices-por-ser-libres-ni-por-tener-educacion-pero-la-educacion-puede-ser-el-medio-que-nos-permite-descubrir-que-somos-felices/?utm_source=rss&utm_medium=rss&utm_campaign=iris-murdoch-sobre-la-educacion-no-somos-felices-por-ser-libres-ni-por-tener-educacion-pero-la-educacion-puede-ser-el-medio-que-nos-permite-descubrir-que-somos-felices",
-   "date": "2026-12-04T10:31:43+00:00",
-   "summary": "Para Iris Murdoch, la educación no representa una garantía de felicidad, pero puede proporcionar herramientas intelectuales que permitan comprender mejor la realidad y descubrir nuevas formas de disfrutar la vida",
-   "image": "https://files.merca20.com/uploads/2026/11/IRIS-MURDOCH-gemini.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T11:28:54.048721+00:00",
-   "topics": []
   }
  ]
 }
