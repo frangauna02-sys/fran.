@@ -1,8 +1,10 @@
 {
- "updated": "2026-12-08T23:56:09.200908+00:00",
- "sources_ok": 32,
+ "updated": "2026-12-09T01:16:50.802692+00:00",
+ "sources_ok": 31,
  "sources_total": 32,
- "sources_failed": [],
+ "sources_failed": [
+  "Marketing4eCommerce"
+ ],
  "count": 900,
  "trends": [
   {
@@ -12,8 +14,8 @@
   },
   {
    "term": "search",
-   "count": 20,
-   "growth": 5.2
+   "count": 21,
+   "growth": 5.5
   },
   {
    "term": "ads",
@@ -81,6 +83,11 @@
    "growth": 1.9
   },
   {
+   "term": "tests",
+   "count": 6,
+   "growth": 4.9
+  },
+  {
    "term": "image",
    "count": 6,
    "growth": 7.0
@@ -89,14 +96,49 @@
    "term": "meta",
    "count": 8,
    "growth": 2.9
-  },
-  {
-   "term": "negocio",
-   "count": 6,
-   "growth": 3.8
   }
  ],
  "items": [
+  {
+   "title": "The Game Awards 2026: When and Where to Watch Live",
+   "link": "https://www.merca20.com/the-game-awards-2026-when-and-where-to-watch-live/?utm_source=rss&utm_medium=rss&utm_campaign=the-game-awards-2026-when-and-where-to-watch-live",
+   "date": "2026-12-09T00:51:13+00:00",
+   "summary": "The Game Awards will honor this year's standout video games across multiple categories, from new releases to indie titles",
+   "image": "https://files.merca20.com/uploads/2026/12/the-game-awards-ipm594c382738084eb0a7a1bc42e37b67f1.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-09T01:16:50.802692+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mientras adidas presenta sus tenis de Avengers: Doomsday, Crocs apuesta por los Doom Classic Clog inspirados en Doctor Doom",
+   "link": "https://www.merca20.com/mientras-adidas-presenta-sus-tenis-de-avengers-doomsday-crocs-apuesta-por-los-doom-classic-clog-inspirados-en-doctor-doom/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-adidas-presenta-sus-tenis-de-avengers-doomsday-crocs-apuesta-por-los-doom-classic-clog-inspirados-en-doctor-doom",
+   "date": "2026-12-09T00:33:37+00:00",
+   "summary": "Avengers: Doomsday amplía su presencia más allá de la pantalla y llega a dos marcas que desarrollan productos dirigidos a distintos públicos",
+   "image": "https://files.merca20.com/uploads/2026/11/Avengers-Doomsday-cortesia-Disney-Latino.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-09T01:16:50.802692+00:00",
+   "topics": []
+  },
+  {
+   "title": "The Datasette JSON API (Datasette Advent Day 8)",
+   "link": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+   "date": "2026-12-08T23:58:28+00:00",
+   "summary": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API, for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf…",
+   "image": "https://img.youtube.com/vi/bCYrY5N1Rzo/maxresdefault.jpg",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-09T01:16:50.802692+00:00",
+   "og_tried": true,
+   "topics": []
+  },
   {
    "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
    "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
@@ -107,8 +149,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T23:56:09.200908+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T23:56:09.200908+00:00",
    "topics": []
   },
   {
@@ -162,22 +204,22 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T23:56:09.200908+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T23:56:09.200908+00:00",
    "topics": []
   },
   {
-   "title": "Google’s Nick Fox: Discovery Ads Pilot Is In Its Early Stages via @sejournal, @MattGSouthern",
+   "title": "Google Tests Ads For Early Research Questions In Search via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/",
    "date": "2026-12-08T23:05:08+00:00",
-   "summary": "Google says it's piloting discovery ads for early research questions and that rebuilding ads for AI search will take time.",
+   "summary": "Google says it's piloting ads for early research questions and that rebuilding ads for AI search will take time.",
    "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discovery-ads-pilot.jpg",
    "source": "Search Engine Journal",
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T23:56:09.200908+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-08T23:56:09.200908+00:00",
    "topics": [
     "seo",
     "publicidad"
@@ -1403,10 +1445,10 @@
    "topics": []
   },
   {
-   "title": "Roblox brings its AI game creation tool Build to the US",
+   "title": "Roblox brings its AI game-creation tool Build to the US",
    "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
    "date": "2026-12-08T15:41:08+00:00",
-   "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+   "summary": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/02/roblox-header.jpg?resize=1200,800",
    "source": "TechCrunch IA",
    "category": "ia",
@@ -3236,7 +3278,7 @@
    "title": "Meta launches Muse in the EU",
    "link": "https://www.socialmediatoday.com/news/meta-launches-muse-in-the-eu/876634/",
    "date": "2026-12-07T22:48:31+00:00",
-   "summary": "The rollout comes amid ongoing concerns about privacy and the tool’s access to user data.",
+   "summary": "The move comes amid ongoing concerns about privacy and the AI tool’s access to user data.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3267,7 +3309,7 @@
    "title": "Meta says it has banned more than 1.5M teen accounts in Australia",
    "link": "https://www.socialmediatoday.com/news/meta-says-it-has-banned-more-than-15m-teen-accounts-in-australia/876633/",
    "date": "2026-12-07T22:45:09+00:00",
-   "summary": "The new report comes a year after the country enacted its landmark under-16 social media ban.",
+   "summary": "The report comes one year after the country enacted its landmark social media ban for users under the age of 16.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3300,7 +3342,7 @@
    "title": "YouTube launches platform insights dashboard",
    "link": "https://www.socialmediatoday.com/news/youtube-launches-platform-insights-dashboard/876629/",
    "date": "2026-12-07T22:37:53+00:00",
-   "summary": "The updated tool is an expansion of Google’s Insights Finder, and enables brands to get platform-specific information on trends and discussion topics.",
+   "summary": "The updated tool is an expansion of Google’s Insights Finder and enables brands to get platform-specific information on trends and discussion topics.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3693,7 +3735,7 @@
    "title": "Threads shares insights into content distribution",
    "link": "https://www.socialmediatoday.com/news/threads-shares-insights-into-content-distribution/876628/",
    "date": "2026-12-07T18:52:02+00:00",
-   "summary": "Meta shared an overview of how the app’s algorithm functions, based on follows, topics, engagement and community.",
+   "summary": "A new overview breaks down how the Meta-owned app’s algorithm functions based on follows, topics, engagement and community.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3826,7 +3868,7 @@
    "date": "2026-12-07T18:00:00+00:00",
    "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -11229,7 +11271,7 @@
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Here are Google’s latest AI updates from November 2026",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12943,46 +12985,6 @@
    "topics": [
     "ecommerce"
    ]
-  },
-  {
-   "title": "Qué es la criptografía post-cuántica y por qué la IA está acelerando el cambio hacia ella",
-   "link": "https://www.xataka.com/empresas-y-economia/que-criptografia-post-cuantica-que-ia-esta-acelerando-cambio-ella",
-   "date": "2026-12-03T10:24:00+00:00",
-   "summary": "Durante casi medio siglo, la privacidad en internet se ha apoyado en una idea brillante: usar problemas matemáticos muy fáciles de calcular en un sentido, pero prácticamente imposibles de deshacer en sentido contrario. De ello dependen gestos tan cotidianos como pagar con…",
-   "image": "https://i.blogs.es/8f975c/encriptacion-post-cuantica-xtk/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T12:16:33.277874+00:00",
-   "topics": []
-  },
-  {
-   "title": "Rabindranath Tagore sobre la educación: “La educación más elevada es aquella que no se limita a proporcionarnos información, sino que pone nuestra vida en armonía con toda la existencia”",
-   "link": "https://www.merca20.com/rabindranath-tagore-sobre-la-educacion-la-educacion-mas-elevada-es-aquella-que-no-se-limita-a-proporcionarnos-informacion-sino-que-pone-nuestra-vida-en-armonia-con-toda-la-existencia/?utm_source=rss&utm_medium=rss&utm_campaign=rabindranath-tagore-sobre-la-educacion-la-educacion-mas-elevada-es-aquella-que-no-se-limita-a-proporcionarnos-informacion-sino-que-pone-nuestra-vida-en-armonia-con-toda-la-existencia",
-   "date": "2026-12-03T10:21:15+00:00",
-   "summary": "Para Rabindranath Tagore, la educación no debía reducirse a la acumulación de información ni a la adquisición de conocimientos destinados exclusivamente a conseguir un empleo",
-   "image": "https://files.merca20.com/uploads/2026/11/TAGORE-GEMINI.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-03T12:16:33.277874+00:00",
-   "topics": []
-  },
-  {
-   "title": "Mr. Jägger deja a los fotógrafos sin foto en los Premios Ídolo con su «escudo antifotos» de Ron Brugal",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/mr-jagger-deja-fotografos-sin-foto-premios-idolo-escudo-antifotos-ron-brugal",
-   "date": "2026-12-03T10:20:48+00:00",
-   "summary": "Mr. Jägger aparece en los Premios Ídolo con un \"escudo antifotos\" creado junto a Ron Brugal para reivindicar el derecho a disfrutar sin cámaras.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Mr.-Jagger.-Premios-Idolo.-Brugal.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-03T12:16:33.277874+00:00",
-   "topics": []
   }
  ]
 }
