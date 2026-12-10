@@ -1,19 +1,16 @@
 {
- "updated": "2026-12-10T17:28:33.845282+00:00",
- "sources_ok": 32,
+ "updated": "2026-12-10T18:53:51.620597+00:00",
+ "sources_ok": 31,
  "sources_total": 32,
- "sources_failed": [],
+ "sources_failed": [
+  "Marketing4eCommerce"
+ ],
  "count": 900,
  "trends": [
   {
    "term": "google",
-   "count": 67,
-   "growth": 9.2
-  },
-  {
-   "term": "navidad",
-   "count": 25,
-   "growth": 4.9
+   "count": 66,
+   "growth": 8.1
   },
   {
    "term": "méxico",
@@ -22,18 +19,23 @@
   },
   {
    "term": "search",
-   "count": 24,
-   "growth": 5.1
+   "count": 23,
+   "growth": 4.9
   },
   {
-   "term": "marketing",
-   "count": 21,
-   "growth": 8.1
+   "term": "navidad",
+   "count": 23,
+   "growth": 4.2
   },
   {
    "term": "ads",
+   "count": 20,
+   "growth": 5.2
+  },
+  {
+   "term": "marketing",
    "count": 19,
-   "growth": 5.0
+   "growth": 5.6
   },
   {
    "term": "precio",
@@ -43,27 +45,27 @@
   {
    "term": "amazon",
    "count": 17,
-   "growth": 9.7
+   "growth": 12.6
   },
   {
    "term": "nvidia",
-   "count": 16,
-   "growth": 11.9
+   "count": 15,
+   "growth": 8.6
   },
   {
    "term": "marcas",
-   "count": 16,
-   "growth": 7.4
+   "count": 15,
+   "growth": 5.9
   },
   {
    "term": "openai",
-   "count": 15,
-   "growth": 4.0
+   "count": 14,
+   "growth": 4.2
   },
   {
    "term": "microsoft",
-   "count": 14,
-   "growth": 10.5
+   "count": 13,
+   "growth": 7.5
   },
   {
    "term": "menos",
@@ -71,32 +73,214 @@
    "growth": 5.2
   },
   {
+   "term": "españa",
+   "count": 13,
+   "growth": 9.8
+  },
+  {
    "term": "chatgpt",
    "count": 13,
    "growth": 7.5
   },
   {
-   "term": "españa",
-   "count": 12,
-   "growth": 9.1
+   "term": "casa",
+   "count": 13,
+   "growth": 9.8
   },
   {
-   "term": "casa",
+   "term": "news",
    "count": 12,
-   "growth": 9.1
+   "growth": 13.0
   },
   {
    "term": "nano banana",
    "count": 9,
    "growth": 10.0
-  },
-  {
-   "term": "news",
-   "count": 11,
-   "growth": 12.0
   }
  ],
  "items": [
+  {
+   "title": "Gemini in Chrome can now automatically apply saved AI skills",
+   "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+   "date": "2026-12-10T18:49:39+00:00",
+   "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/07/google-chrome-logo-hand.jpg?resize=1200,800",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-10T18:53:51.620597+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "España recortó las ayudas a las renovables hace una década y ahora tres empresas le persiguen para cobrar 49 millones",
+   "link": "https://www.xataka.com/energia/espana-recorto-ayudas-a-renovables-hace-decada-ahora-tres-empresas-persiguen-estados-unidos-para-cobrar-49-millones",
+   "date": "2026-12-10T18:45:25+00:00",
+   "summary": "A principios de los 2000, España tenía un deseo: potenciar el músculo de sus renovables atrayendo inversiones de empresas nacionales y extranjeras. Para fomentarlo, ofreció durante algunos años unos incentivos económicos que convencieron a muchas firmas internacionales. Hicieron…",
+   "image": "https://i.blogs.es/046091/tim-mossholder-3xl3li5gjqg-unsplash/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T18:53:51.620597+00:00",
+   "topics": []
+  },
+  {
+   "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+   "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+   "date": "2026-12-10T18:38:50+00:00",
+   "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
+   "image": "https://media.wired.com/photos/6b18a4fd53fd3609eff7b6a9/master/pass/Neuralese-Isnt-Scary-Business.jpg",
+   "source": "Wired IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-10T18:53:51.620597+00:00",
+   "topics": []
+  },
+  {
+   "title": "La solución barata para automatizar las luces navideñas de casa se instala en segundos, se controla con la voz y sale por menos de 20 euros",
+   "link": "https://www.xataka.com/seleccion/solucion-barata-para-automatizar-luces-navidenas-casa-se-instala-segundos-se-controla-voz-sale-20-euros",
+   "date": "2026-12-10T18:31:23+00:00",
+   "summary": "Ahora que la Navidad está al caer, es momento de decorar el hogar con luces navideñas (si es que no lo hemos hecho ya). Y si este año queremos dar un pasito más allá y automatizar el encendido y apagado tanto de las luces del árbol como de cualquier otro tipo de decoración…",
+   "image": "https://i.blogs.es/56cecf/luces-navidad/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T18:53:51.620597+00:00",
+   "topics": []
+  },
+  {
+   "title": "Cruz Azul vs Chivas, horario y dónde ver EN VIVO la final de ida",
+   "link": "https://www.merca20.com/cruz-azul-vs-chivas-horario-y-donde-ver-en-vivo-la-final-de-ida/?utm_source=rss&utm_medium=rss&utm_campaign=cruz-azul-vs-chivas-horario-y-donde-ver-en-vivo-la-final-de-ida",
+   "date": "2026-12-10T18:13:16+00:00",
+   "summary": "La Máquina recibe al Guadalajara este 10 de diciembre en el primer capítulo de la final del Apertura 2026 de Liga MX",
+   "image": "https://files.merca20.com/uploads/2026/12/fotoarte-con-foto-de-laura-islas-cruz-azul-vs-chivas-1-ipm305f9359f55b472e9e4762dcf7e16f01.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T18:53:51.620597+00:00",
+   "topics": []
+  },
+  {
+   "title": "Creators drive $1B in sales on TikTok Shop during Black Friday campaign",
+   "link": "https://www.marketingdive.com/news/creators-drive-1b-in-sales-on-tiktok-shop-during-black-friday-campaign/876953/",
+   "date": "2026-12-10T18:13:00+00:00",
+   "summary": "Multiple new brands and retailers have flocked to the app this year, including Sephora, Birkenstock and Stanley 1913.",
+   "image": "https://imgproxy.divecdn.com/ZorP87vgYG1dPIDiH8jwNRbvM6Er0ZA4kzQG3N5bhJQ/g:nowe:0:32/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTY4NzczNTI3LmpwZw==.webp",
+   "source": "Marketing Dive",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-10T18:53:51.620597+00:00",
+   "topics": [
+    "redes",
+    "publicidad",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Sociable: YouTube launches platform insights dashboard",
+   "link": "https://www.marketingdive.com/news/youtube-launches-platform-insights-dashboard/876990/",
+   "date": "2026-12-10T18:10:00+00:00",
+   "summary": "The updated tool is an expansion of Google’s Insights Finder and enables brands to get platform-specific information on trends and discussion topics.",
+   "image": "",
+   "source": "Marketing Dive",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-10T18:53:51.620597+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "Google Lets Gemini In Chrome Apply Saved Skills On Its Own via @sejournal, @MattGSouthern",
+   "link": "https://www.searchenginejournal.com/google-gemini-chrome-apply-saved-skills/600939/",
+   "date": "2026-12-10T18:00:19+00:00",
+   "summary": "Google is rolling out skills updates in Gemini in Chrome that add reference files, chat-built skills and automatic use when a skill fits the task.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/editorial-c7c2fbee1dbbebfe3d1ceedffbfc173c.jpg",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-10T18:53:51.620597+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "Los algoritmos ya han llegado a los departamentos de personal. Europa quiere evitar que también firmen los despidos",
+   "link": "https://www.xataka.com/robotica-e-ia/algoritmos-han-llegado-a-departamentos-personal-europa-quiere-evitar-que-tambien-firmen-despidos",
+   "date": "2026-12-10T17:46:03+00:00",
+   "summary": "Las empresas han delegado ya la gestión de muchas áreas de sus departamentos de personal a los algoritmos o agentes de IA, y la experiencia no está siendo buena. Un ejemplo claro lo tenemos en los procesos de selección y contratación: agentes de IA de las empresas intentando…",
+   "image": "https://i.blogs.es/ecf714/gemini_generated_image_rwz0k4rwz0k4rwz0/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T18:53:51.620597+00:00",
+   "topics": []
+  },
+  {
+   "title": "Cecotec se estrena en las torres de lavado con 9 kg de lavado, 8 kg de secado y panel único",
+   "link": "https://www.xataka.com/seleccion/cecotec-se-estrena-torres-lavado-9-kg-lavado-8-kg-secado-panel-unico",
+   "date": "2026-12-10T17:45:28+00:00",
+   "summary": "Si en casa tienes poco espacio en la cocina o el lavadero, sueles enfrentarte a dos alternativas a la hora de montar un rincón para la colada: comprar una lavasecadora todo en uno (con menor capacidad de secado y un único tambor) o apilar una lavadora y una secadora…",
+   "image": "https://i.blogs.es/7e9118/cecotec-bolero-wash-dry-tower-98500-smartduo-1-/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T18:53:51.620597+00:00",
+   "topics": []
+  },
+  {
+   "title": "Cryptography for normies",
+   "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+   "date": "2026-12-10T17:37:01+00:00",
+   "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_C.png?quality=90&strip=all&crop=0,0,100,100",
+   "source": "The Verge IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-10T18:53:51.620597+00:00",
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "La Academia China de Ciencias acaba de presentar una máquina de inspección por rayos X con una precisión de 0,1 nm, el tamaño de un solo átomo de hidrógeno",
+   "link": "https://www.xataka.com/componentes/academia-china-ciencias-acaba-presentar-maquina-inspeccion-rayos-x-precision-0-1-nm-tamano-solo-atomo-hidrogeno",
+   "date": "2026-12-10T17:33:13+00:00",
+   "summary": "En julio de 2026, un panel de expertos del Programa Nacional de I+D Clave de China se presentó en el sincrotrón de Shanghái para cerrar de una vez por todas un proyecto estratégico con el que llevaban dándose cabezazos desde un lustro antes. La precisión que alcanzaron (±0,1…",
+   "image": "https://i.blogs.es/49d333/laura-ockel-niehqgsymru-unsplash/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T18:53:51.620597+00:00",
+   "topics": []
+  },
+  {
+   "title": "Primero pagamos la IA, ahora nos toca pagar sus consecuencias",
+   "link": "https://www.xataka.com/opinion/primero-pagamos-ia-ahora-nos-toca-pagar-sus-consecuencias",
+   "date": "2026-12-10T17:30:00+00:00",
+   "summary": "Pongamos que tienes una barra de pan. Ahora imagina que alguien te la arrebata y dice “está mejor en mis manos”. Y se la come. La devora masticando lascivamente delante de tus narices. Engulle y ves pasar el bolo alimenticio y piensas: “A ver si te ahogas”. Pero tiene un gesto:…",
+   "image": "https://i.blogs.es/7aec58/xataka-opinion-una-barra-de-pan/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T18:53:51.620597+00:00",
+   "topics": []
+  },
   {
    "title": "Walmart Reveals Toy Trends Just in Time for Christmas",
    "link": "https://www.merca20.com/walmart-reveals-toy-trends-just-in-time-for-christmas/?utm_source=rss&utm_medium=rss&utm_campaign=walmart-reveals-toy-trends-just-in-time-for-christmas",
@@ -139,6 +323,23 @@
    ]
   },
   {
+   "title": "Google Ads API Version 26.3 Now Out Available",
+   "link": "https://www.seroundtable.com/google-ads-api-version-262-42739.html",
+   "date": "2026-12-10T17:16:00+00:00",
+   "summary": "Google Ads has just released a minor update to its Google Ads API - version 26.3. This update includes changes to Multi-party approval documentation, the Multi-party approval documentation update, Lift measurement statistical outcome metrics, the Partner Match user list view…",
+   "image": "https://images.seroundtable.com/google-ads-api-v263-R2AEXi0i.png",
+   "source": "Search Engine Roundtable",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-10T18:53:51.620597+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo",
+    "publicidad"
+   ]
+  },
+  {
    "title": "La estufa de gas más vendida en Amazon baja de precio, viene con sistema de seguridad y tiene ruedas para utilizarla donde quieras",
    "link": "https://www.xataka.com/seleccion/estufa-gas-vendida-amazon-baja-precio-viene-sistema-seguridad-tiene-ruedas-para-utilizarla-donde-quieras",
    "date": "2026-12-10T17:15:24+00:00",
@@ -163,8 +364,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "topics": [
     "publicidad"
    ]
@@ -179,8 +380,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "topics": []
   },
   {
@@ -206,8 +407,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "topics": [
     "seo",
     "publicidad"
@@ -223,8 +424,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "topics": [
     "publicidad"
    ]
@@ -265,8 +466,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "topics": [
     "seo"
    ]
@@ -302,6 +503,21 @@
    "topics": [
     "redes",
     "publicidad"
+   ]
+  },
+  {
+   "title": "Search Live adds new visual responses for your voice conversations.",
+   "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "date": "2026-12-10T17:00:00+00:00",
+   "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp",
+   "source": "Google AI",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-10T17:28:33.845282+00:00",
+   "topics": [
+    "seo"
    ]
   },
   {
@@ -357,8 +573,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "topics": [
     "redes"
    ]
@@ -373,8 +589,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "topics": []
   },
   {
@@ -402,8 +618,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "topics": []
   },
   {
@@ -444,8 +660,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "topics": [
     "seo"
    ]
@@ -460,8 +676,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "topics": [
     "seo"
    ]
@@ -476,8 +692,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "topics": [
     "ecommerce"
    ]
@@ -518,8 +734,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "topics": [
     "publicidad"
    ]
@@ -594,8 +810,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "topics": []
   },
   {
@@ -608,8 +824,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "topics": [
     "publicidad"
    ]
@@ -1022,6 +1238,22 @@
    "topics": []
   },
   {
+   "title": "5 Questions For…Fox News’ Lucas Tomlinson, Who Witnessed Fort Hood Shooter Execution",
+   "link": "https://www.adweek.com/tvnewser/5-questions-forfox-news-lucas-tomlinson-who-witnessed-fort-hood-shooter-execution/",
+   "date": "2026-12-10T13:30:45+00:00",
+   "summary": "Tomilson was given disposable earplugs but refused so he wouldn't miss a sound.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-1.08.43-PM-e1796926210782.png?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-10T18:53:51.620597+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
    "title": "El comandante militar de EEUU, sobre China y la isla de Taiwán: “La hora se acerca y su confianza está aumentando\"",
    "link": "https://www.xataka.com/magnet/comandante-militar-eeuu-china-isla-taiwan-hora-se-acerca-su-confianza-esta-aumentando",
    "date": "2026-12-10T13:27:49+00:00",
@@ -1258,6 +1490,22 @@
    ]
   },
   {
+   "title": "Meta’s Nicola Mendelsohn on Ad Pricing, Muse Growth, and Agentic Commerce",
+   "link": "https://www.adweek.com/media/metas-nicola-mendelsohn-on-ads-pricing-muse-growth-and-agentic-commerce/",
+   "date": "2026-12-10T12:33:38+00:00",
+   "summary": "Meta's global business head explained why ads aren't coming to Muse just yet, and WPP Media is projecting a $1.3 trillion year for global advertising.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/nicola-mendelsohn-atm-2026.png?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-10T18:53:51.620597+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
    "title": "Trump quiere 5.000 millones de dólares extra para el Golden Dome, su escudo antimisiles que ya supera los 185.000 millones de presupuesto",
    "link": "https://www.xataka.com/espacio/trump-quiere-5-000-millones-dolares-extra-para-golden-dome-su-escudo-antimisiles-que-supera-185-000-millones-presupuesto",
    "date": "2026-12-10T12:33:14+00:00",
@@ -1413,8 +1661,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "topics": [
     "redes",
     "publicidad"
@@ -1554,8 +1802,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-10T17:28:33.845282+00:00",
    "topics": [
     "publicidad"
    ]
@@ -2740,7 +2988,7 @@
    "title": "Threads simplifies Q&A sessions",
    "link": "https://www.socialmediatoday.com/news/threads-simplifies-qa-sessions/876913/",
    "date": "2026-12-10T00:34:19+00:00",
-   "summary": "The app now lets users type “ask me anything” to automatically turn their post into an interactive format of side-scrolling queries.",
+   "summary": "Users can type “ask me anything” in the app’s post composer to automatically turn the post into an interactive format of side-scrolling queries.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -2753,10 +3001,10 @@
    ]
   },
   {
-   "title": "TikTok showcases top-performing brands of 2026",
+   "title": "TikTok showcases top performing brands of 2026",
    "link": "https://www.socialmediatoday.com/news/tiktok-showcases-top-performing-brands-of-2026/876912/",
    "date": "2026-12-10T00:31:49+00:00",
-   "summary": "Some of the most successful brands on the app included E.l.f. Beauty, Gucci and Deliveroo, each of which found innovative ways to connect with in-app communities.",
+   "summary": "Some of the most successful brands include E.l.f. Beauty, Gucci and Deliveroo, each of which found innovative ways to connect with in-app communities.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3002,10 +3250,10 @@
    "topics": []
   },
   {
-   "title": "TikTok fined for breaches of Australia’s under-16 social media ban",
+   "title": "TikTok fined for breach of Australia’s under-16 social media ban",
    "link": "https://www.socialmediatoday.com/news/tiktok-fined-for-breaches-of-australias-under-16-social-media-ban/876904/",
    "date": "2026-12-09T22:10:00+00:00",
-   "summary": "It’s the first social media platform to be fined under the country’s law, which was enacted last year.",
+   "summary": "The social media platform is the first to be fined under the country’s law, which was enacted last year.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3090,7 +3338,7 @@
    "title": "Meta launches new initiatives to combat scam activity",
    "link": "https://www.socialmediatoday.com/news/meta-launches-new-initiatives-to-combat-scam-activity/876890/",
    "date": "2026-12-09T21:17:06+00:00",
-   "summary": "The platform introduced new sextortion alerts for parents who manage kids’ accounts and posted guides to help older users avoid being taken advantage of.",
+   "summary": "The platform introduced sextortion alerts for parents who manage kids’ accounts and posted guides to help older users avoid being taken advantage of.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3779,21 +4027,6 @@
    "type": "article",
    "first_seen": "2026-12-09T19:38:53.220190+00:00",
    "topics": []
-  },
-  {
-   "title": "Search Live adds new visual responses for your voice conversations.",
-   "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-   "date": "2026-12-09T17:00:00+00:00",
-   "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp",
-   "source": "Google AI",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-10T17:28:33.845282+00:00",
-   "topics": [
-    "seo"
-   ]
   },
   {
    "title": "¿Tienes AMEX? Los negocios en México ya no podrán rechazar tu tarjeta por esta razón",
@@ -12747,224 +12980,6 @@
    "type": "article",
    "first_seen": "2026-12-06T16:43:43.530962+00:00",
    "topics": []
-  },
-  {
-   "title": "Google Search Interview On 2027, Search Console Releases, AI Agents & More",
-   "link": "https://www.seroundtable.com/google-search-interview-2027-42695.html",
-   "date": "2026-12-06T15:55:00+00:00",
-   "summary": "Aleyda Solis sat down with John Mueller, Martin Splitt, and Daniel Waisberg of the Google Search team for an hour-long interview. Aleyda summed up the interview on her blog if you don't want to watch the whole interview, but the key points that I liked were how Google decides…",
-   "image": "https://images.seroundtable.com/google-crystal-ball-Jx89k6HQ.jpg",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-06T16:43:43.530962+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Richard Socher, CEO de Recursive y experto automejora recursiva: \"No hay un camino para que la IA termine con la humanidad\"",
-   "link": "https://www.xataka.com/robotica-e-ia/richard-socher-ceo-recursive-experto-automejora-recursiva-no-hay-camino-ia-termine-humanidad",
-   "date": "2026-12-06T15:30:21+00:00",
-   "summary": "Hace poco que un paper resonó con fuerza en el sector de la IA. Y no es fácil que esto ocurra porque se publican miles de ellos todos los meses. Se trataba de un ensayo en el que una IA (GPT-6 Astra) era capaz de mejorar a otra IA (el modelo Qwen3.5-0.8B, de Alibaba). Para…",
-   "image": "https://i.blogs.es/3687ce/automejora-recursiva-buena/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-06T15:42:25.784924+00:00",
-   "topics": []
-  },
-  {
-   "title": "El enigma más elaborado y misterioso de la historia de internet sigue sin resolverse: la oscura historia de Cicada 3301",
-   "link": "https://www.xataka.com/magnet/enigma-elaborado-misterioso-historia-internet-sigue-resolverse-oscura-historia-cicada-3301",
-   "date": "2026-12-06T15:00:22+00:00",
-   "summary": "Este misterio comienza con una imagen firmada con el número 3301 que buscaba en 4chan \"individuos muy inteligentes\" y prometía un examen para testear a posibles aspirantes. Catorce años después nadie sabe quién publicó aquello, y el único rastro que dejaron sus supuestos autores…",
-   "image": "https://i.blogs.es/93ae75/descarga-4-/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-06T15:42:25.784924+00:00",
-   "topics": []
-  },
-  {
-   "title": "Anthropic y OpenAI dicen haber levantado el pie del acelerador con la IA. China no quiere seguirles",
-   "link": "https://www.xataka.com/robotica-e-ia/anthropic-openai-aseguran-haber-levantado-pie-acelerador-ia-china-no-quiere-seguirles",
-   "date": "2026-12-06T14:30:25+00:00",
-   "summary": "¿Qué tienen en común OpenAI y Anthropic? Pues ambas son dos de las empresas de IA más grandes y avanzadas del mundo, las dos son estadounidenses y sus respectivos CEOs han dicho (y repetido) que están frenando deliberadamente la evolución de sus modelos más potentes de…",
-   "image": "https://i.blogs.es/b9745e/portada/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-06T14:45:52.687210+00:00",
-   "topics": []
-  },
-  {
-   "title": "Galicia quiere producir más energía eólica con un 86% menos de aerogeneradores",
-   "link": "https://www.xataka.com/energia/galicia-quiere-producir-energia-eolica-86-aerogeneradores",
-   "date": "2026-12-06T14:00:27+00:00",
-   "summary": "El desarrollo de la tecnología y la apuesta por las renovables han conseguido que las instalaciones sean cada vez mejores y más eficientes. Es lo que ocurre con los aerogeneradores, cuya potencia actual no tiene nada que ver con la de los primeros parques que empezaron a…",
-   "image": "https://i.blogs.es/a1300b/yoneken-5wpfmb0novy-unsplash/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-06T14:45:52.687210+00:00",
-   "topics": []
-  },
-  {
-   "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
-   "link": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
-   "date": "2026-12-06T13:31:28+00:00",
-   "summary": "Listen now (94 mins) | Jack Gaul on why forward deployed engineering is the fastest-growing role in tech",
-   "image": "https://substackcdn.com/image/fetch/$s_!rsRR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb8be0dc5-8675-4225-b4bf-da5626ce70ee_1920x1080.png",
-   "source": "Lenny's Newsletter",
-   "category": "marketing",
-   "lang": "en",
-   "type": "newsletter",
-   "first_seen": "2026-12-06T13:36:49.536711+00:00",
-   "topics": []
-  },
-  {
-   "title": "A Almería le prometieron un AVE en el año 2005. Ahora sabemos que no llegará antes de 2030",
-   "link": "https://www.xataka.com/movilidad/a-almeria-le-prometieron-ave-ano-2005-ahora-sabemos-que-no-llegara-antes-2030",
-   "date": "2026-12-06T13:30:26+00:00",
-   "summary": "Tres décadas. Es el plazo en el que podría construirse el AVE a Almería. Y, visto lo visto, parece que sus potenciales pasajeros estarían dispuesto a firmarlo. Porque en el año 2000 empezaron los trámites para sacarlo adelante en un lustro. Desde entonces, promesas y fechas…",
-   "image": "https://i.blogs.es/68bbd8/almeria-obras-tren/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-06T13:36:49.536711+00:00",
-   "topics": []
-  },
-  {
-   "title": "Otro año igual: me ha tocado organizar el amigo invisible. Aunque este año tengo ayuda: mi agente de IA",
-   "link": "https://www.xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado",
-   "date": "2026-12-06T13:00:00+00:00",
-   "summary": "Ser el más responsable de los grupos de amigos y familiares suele acarrear la organización de los eventos a futuro. Que si preparar la escapada del finde, encontrar el mejor precio para los vuelos o, algo típico, organizar el amigo invisible de cada año. Y hemos llegado a esa…",
-   "image": "https://i.blogs.es/846c91/dot-amigo-invisible-ia-lab/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-06T13:36:49.536711+00:00",
-   "topics": []
-  },
-  {
-   "title": "Xiaomi cree que seguiremos con el mismo móvil hasta dos años más. La crisis de la memoria tiene mucho que ver",
-   "link": "https://www.xataka.com/empresas-y-economia/xiaomi-cree-que-seguiremos-movil-dos-anos-crisis-memoria-tiene-mucho-que-ver",
-   "date": "2026-12-06T12:30:23+00:00",
-   "summary": "Tal y como están los precios de todo, y en un contexto de crisis de memoria NAND y DRAM que ha puesto en jaque a toda la cadena de suministro de la industria tecnológica, tiene todo el sentido que empecemos a estirar el chicle con nuestros móviles todo lo posible. Sobre esto, Lu…",
-   "image": "https://i.blogs.es/d7c1f6/original/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-06T13:36:49.536711+00:00",
-   "topics": []
-  },
-  {
-   "title": "TikTok borra vídeos que animan a viajar en cayuco a Canarias tras un naufragio con más de 200 migrantes desaparecidos",
-   "link": "https://www.xataka.com/magnet/tiktok-borra-videos-que-animan-a-viajar-cayuco-a-canarias-naufragio-200-migrantes-desaparecidos",
-   "date": "2026-12-06T12:17:00+00:00",
-   "summary": "TikTok ha empezado a retirar contenidos \"que promueven la migración irregular por mar\" después de la que la Policía Nacional de Senegal se lo solicitara, según una carta que las autoridades del país africano han enviado a la red social y a la que Reuters ha tenido acceso. A su…",
-   "image": "https://i.blogs.es/7cca2d/le_eithne_operation_triton/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-06T13:36:49.536711+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "El azafrán es uno de los cultivos más emblemáticos de La Mancha. Ahora afronta su gran crisis existencial",
-   "link": "https://www.xataka.com/magnet/azafran-uno-cultivos-emblematicos-mancha-ahora-afronta-su-gran-crisis-existencial",
-   "date": "2026-12-06T12:00:25+00:00",
-   "summary": "En los campos de Castilla-La Mancha resulta cada vez más fácil encontrarse con pistacheros y almendros, pero hay otro cultivo (mucho más arraigado) que pasa por horas bajas: el azafrán. Tras un 2023 con una cosecha tan baja que hizo saltar las alarmas en el sector y un 2024…",
-   "image": "https://i.blogs.es/9bb150/mohammad-amiri-yrjfootdcfu-unsplash/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-06T12:21:33.770376+00:00",
-   "topics": []
-  },
-  {
-   "title": "Tidal Is Building a Safe Haven From AI Music Slop",
-   "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-   "date": "2026-12-06T12:00:00+00:00",
-   "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
-   "image": "https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/master/pass/GettyImages-1245691514.jpg",
-   "source": "Wired IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-06T12:21:33.770376+00:00",
-   "topics": []
-  },
-  {
-   "title": "Movistar y Vodafone tienen un regalo para sus clientes: canales premium gratis en Navidad",
-   "link": "https://www.xataka.com/telecomunicaciones/movistar-vodafone-tienen-regalo-para-sus-clientes-canales-premium-gratis-navidad",
-   "date": "2026-12-06T11:30:21+00:00",
-   "summary": "Diciembre, mes de la Navidad y mes de los regalos (no sé muy bien en qué orden). Y hace años que los operadores aprovechan estas fechas para obsequiar a sus clientes de diferentes maneras. Algunos, como Lowi o Simyo, optan por regalar bonos de hasta 100 GB de datos, mientras que…",
-   "image": "https://i.blogs.es/991bd5/regalos-navidad-movistar-plus-vodafone-tv/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-06T12:21:33.770376+00:00",
-   "topics": []
-  },
-  {
-   "title": "OpenAI tiene mala pinta",
-   "link": "https://www.xataka.com/opinion/openai-tiene-mala-pinta",
-   "date": "2026-12-06T11:00:23+00:00",
-   "summary": "Un reportaje del Financial Times arroja algo de luz sobre la situación económica de OpenAI. Las conclusiones deberían ser inquietantes para cualquier persona relacionada financieramente con la empresa. El punto de partida es una ronda de 20.000 millones de dólares aún…",
-   "image": "https://i.blogs.es/b1f855/xataka-opinion-openai-mala-pinta-vaca/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-06T11:25:12.996066+00:00",
-   "topics": []
-  },
-  {
-   "title": "De esta llamativa valla publicitaria brota un enjambre de avispas gigantes",
-   "link": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/llamativa-valla-publicitaria-brota-enjambre-avispas-gigantes",
-   "date": "2026-12-06T11:00:00+00:00",
-   "summary": "Paramount+ ha promocionado la cuarta temporada de la serie Yellowjackets con un enjambre de avispas gigantes brotando de una valla publicitaria.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/yellowjackets-valla-publicitaria.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-06T12:21:33.770376+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Amazon quiere triplicar el consumo eléctrico de Aragón con sus centros de datos, pero solo tiene el enchufe del 18%",
-   "link": "https://www.xataka.com/energia/amazon-quiere-triplicar-consumo-electrico-aragon-sus-centros-datos-solo-tiene-enchufe-18",
-   "date": "2026-12-06T10:30:25+00:00",
-   "summary": "El Boletín Oficial de Aragón del 3 de diciembre recogía la luz verde gubernamental a los nuevos centros de datos de Amazon en la comunidad autónoma, que añade tres nuevos campus. Por si había alguna duda, está claro ya que Aragón es el bastión de Amazon Web Services en el sur de…",
-   "image": "https://i.blogs.es/162181/centro-/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-06T11:25:12.996066+00:00",
-   "topics": [
-    "ecommerce"
-   ]
   }
  ]
 }
