@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:25:38.359506+00:00",
+ "updated": "2026-12-10T21:50:18.198574+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,18 +7,18 @@
  "trends": [
   {
    "term": "google",
-   "count": 64,
-   "growth": 6.8
+   "count": 65,
+   "growth": 6.9
   },
   {
    "term": "méxico",
-   "count": 24,
-   "growth": 8.0
+   "count": 25,
+   "growth": 9.6
   },
   {
    "term": "search",
-   "count": 23,
-   "growth": 4.9
+   "count": 24,
+   "growth": 5.1
   },
   {
    "term": "navidad",
@@ -27,8 +27,8 @@
   },
   {
    "term": "ads",
-   "count": 21,
-   "growth": 5.5
+   "count": 20,
+   "growth": 4.7
   },
   {
    "term": "marketing",
@@ -41,14 +41,14 @@
    "growth": 9.7
   },
   {
-   "term": "amazon",
+   "term": "nvidia",
    "count": 17,
    "growth": 9.7
   },
   {
-   "term": "nvidia",
-   "count": 15,
-   "growth": 8.6
+   "term": "amazon",
+   "count": 17,
+   "growth": 9.7
   },
   {
    "term": "openai",
@@ -66,11 +66,6 @@
    "growth": 7.5
   },
   {
-   "term": "menos",
-   "count": 13,
-   "growth": 5.2
-  },
-  {
    "term": "españa",
    "count": 13,
    "growth": 9.8
@@ -83,7 +78,7 @@
   {
    "term": "casa",
    "count": 13,
-   "growth": 9.8
+   "growth": 14.0
   },
   {
    "term": "news",
@@ -91,12 +86,155 @@
    "growth": 13.0
   },
   {
-   "term": "nano banana",
-   "count": 9,
-   "growth": 10.0
+   "term": "meta",
+   "count": 12,
+   "growth": 5.7
+  },
+  {
+   "term": "menos",
+   "count": 12,
+   "growth": 4.1
   }
  ],
  "items": [
+  {
+   "title": "Barbie lanza 6 productos de skincare para adultos en México y apuesta por TikTok Shop, donde los kits de cuidado facial crecieron 955%",
+   "link": "https://www.merca20.com/barbie-lanza-6-productos-de-skincare-para-adultos-en-mexico-y-apuesta-por-tiktok-shop-donde-los-kits-de-cuidado-facial-crecieron-955/?utm_source=rss&utm_medium=rss&utm_campaign=barbie-lanza-6-productos-de-skincare-para-adultos-en-mexico-y-apuesta-por-tiktok-shop-donde-los-kits-de-cuidado-facial-crecieron-955",
+   "date": "2026-12-10T21:46:42+00:00",
+   "summary": "Barbie x ELIXA lanza seis productos de skincare para adultos en México a través de TikTok Shop, donde los kits de cuidado facial crecieron 955 por ciento.",
+   "image": "https://files.merca20.com/uploads/2026/12/barbie-x-elixa-y-tiktok-shop-ipm5b09809c45ce467999e112fcfd1e1a5f.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T21:50:18.198574+00:00",
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+   "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+   "date": "2026-12-10T21:28:16+00:00",
+   "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "source": "The Verge IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-10T21:50:18.198574+00:00",
+   "topics": []
+  },
+  {
+   "title": "Nuevos negocios de medios en América Latina ¿Qué explica el liderazgo regional y qué cuentas están cambiando de manos?",
+   "link": "https://www.merca20.com/nuevos-negocios-de-medios-en-america-latina-que-explica-el-liderazgo-regional-y-que-cuentas-estan-cambiando-de-manos/?utm_source=rss&utm_medium=rss&utm_campaign=nuevos-negocios-de-medios-en-america-latina-que-explica-el-liderazgo-regional-y-que-cuentas-estan-cambiando-de-manos",
+   "date": "2026-12-10T21:21:47+00:00",
+   "summary": "La actividad de 2026 muestra que algunas de las principales marcas de consumo, comercio y tecnología están revisando sus relaciones con las agencias de medios.",
+   "image": "https://files.merca20.com/uploads/2026/12/medios-optimizacion-las-hacen-agentes-de-ia-ipm5b0913daa6e3459594ec62c4b4ee02bf.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T21:50:18.198574+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+   "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+   "date": "2026-12-10T21:20:03+00:00",
+   "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-10T21:50:18.198574+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Luis Miguel anuncia dos nuevas fecha de su Tour 2027: Qué días son y cuándo es la preventa de los boletos",
+   "link": "https://www.merca20.com/luis-miguel-anuncia-dos-nuevas-fecha-de-su-tour-2027-que-dias-son-y-cuando-es-la-preventa-de-los-boletos/?utm_source=rss&utm_medium=rss&utm_campaign=luis-miguel-anuncia-dos-nuevas-fecha-de-su-tour-2027-que-dias-son-y-cuando-es-la-preventa-de-los-boletos",
+   "date": "2026-12-10T21:19:47+00:00",
+   "summary": "El cantante agregó una presentación para el 6 de junio en el Estadio GNP Seguros. La capital mexicana tendrá tres espectáculos como parte de su nueva gira, cuyas entradas comenzarán a venderse esta semana.",
+   "image": "https://files.merca20.com/uploads/2026/11/LUIS-MIGUEL-OCESA-cortesia-4.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T21:50:18.198574+00:00",
+   "topics": []
+  },
+  {
+   "title": "Spotify recortará 400 empleos y reorganizará sus oficinas",
+   "link": "https://www.merca20.com/spotify-recortara-400-empleos-y-reorganizara-sus-oficinas/?utm_source=rss&utm_medium=rss&utm_campaign=spotify-recortara-400-empleos-y-reorganizara-sus-oficinas",
+   "date": "2026-12-10T21:15:18+00:00",
+   "summary": "La plataforma musical ajustará su estructura global y podría afectar otros 250 puestos de trabajo durante 2027.",
+   "image": "https://files.merca20.com/uploads/2026/11/Spotify-Wrapped.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T21:50:18.198574+00:00",
+   "topics": []
+  },
+  {
+   "title": "Google engineer resigns over ‘reckless pace of AI development’",
+   "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+   "date": "2026-12-10T21:14:59+00:00",
+   "summary": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-10T21:50:18.198574+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Linus Torvalds llevaba años sufriendo cortes en el WiFi de su portátil. Lo ha arreglado tocando una línea de código",
+   "link": "https://www.xataka.com/aplicaciones/linus-torvalds-llevaba-anos-sufriendo-cortes-wifi-su-portatil-ha-arreglado-tocando-linea-codigo",
+   "date": "2026-12-10T21:01:20+00:00",
+   "summary": "Hay pocos problemas informáticos tan frustrantes como los que tienen que ver con nuestra conexión a Internet. Podemos tener un ordenador que, en apariencia, funciona perfectamente, una red WiFi con buena cobertura y, aun así, encontrarnos con que una página web no termina de…",
+   "image": "https://i.blogs.es/5f7ede/linux-torvalds/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T21:50:18.198574+00:00",
+   "topics": []
+  },
+  {
+   "title": "La IA de Meta que permite saber quién no te sigue de vuelta en Instagram",
+   "link": "https://www.merca20.com/la-ia-de-meta-que-permite-saber-quien-no-te-sigue-de-vuelta-en-instagram/?utm_source=rss&utm_medium=rss&utm_campaign=la-ia-de-meta-que-permite-saber-quien-no-te-sigue-de-vuelta-en-instagram",
+   "date": "2026-12-10T20:47:38+00:00",
+   "summary": "La propuesta representa un cambio en la manera de utilizar la inteligencia artificial.",
+   "image": "https://files.merca20.com/uploads/2026/12/consumidores-conectados-en-pantalla-ipm61155f296cca48e9b114a0dacc795632.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T21:50:18.198574+00:00",
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+   "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+   "date": "2026-12-10T20:31:32+00:00",
+   "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
+   "image": "https://media.wired.com/photos/6b1afaaa0f41584849e929df/master/pass/GettyImages-2309233877.jpg",
+   "source": "Wired IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-10T21:50:18.198574+00:00",
+   "topics": []
+  },
   {
    "title": "Xbox lanza DOOMBOX, una consola inspirada en Doctor Doom y Avengers Doomsday",
    "link": "https://www.merca20.com/xbox-lanza-doombox-una-consola-inspirada-en-doctor-doom-y-avengers-doomsday/?utm_source=rss&utm_medium=rss&utm_campaign=xbox-lanza-doombox-una-consola-inspirada-en-doctor-doom-y-avengers-doomsday",
@@ -109,6 +247,22 @@
    "type": "article",
    "first_seen": "2026-12-10T20:25:38.359506+00:00",
    "topics": []
+  },
+  {
+   "title": "Google Analytics Now Has Search Console Generative AI Metrics",
+   "link": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-metrics-42740.html",
+   "date": "2026-12-10T20:10:00+00:00",
+   "summary": "Google announced that the Search Console Generative AI metrics in the performance reports are now available within Google Analytics. \"You can now see how your website performs in generative AI features in Google Search (AI Overviews and AI Mode), directly in Google Analytics,\"…",
+   "image": "https://images.seroundtable.com/google-analytics-glow-bULpMTsJ.jpg",
+   "source": "Search Engine Roundtable",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-10T21:50:18.198574+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
   },
   {
    "title": "The Game Awards 2026: What Time Does the Ceremony Start?",
@@ -146,8 +300,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-10T20:25:38.359506+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-10T20:25:38.359506+00:00",
    "topics": [
     "seo"
    ]
@@ -163,6 +317,34 @@
    "lang": "en",
    "type": "article",
    "first_seen": "2026-12-10T20:25:38.359506+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "El nuevo peso del corporate affairs cuando una crisis nace en redes y termina en regulación",
+   "link": "https://www.merca20.com/el-nuevo-peso-del-corporate-affairs-cuando-una-crisis-nace-en-redes-y-termina-en-regulacion/?utm_source=rss&utm_medium=rss&utm_campaign=el-nuevo-peso-del-corporate-affairs-cuando-una-crisis-nace-en-redes-y-termina-en-regulacion",
+   "date": "2026-12-10T19:37:36+00:00",
+   "summary": "La conversación en redes puede funcionar como detonador de una discusión pública, pero la intervención institucional requiere otros elementos, como denuncias formales, evidencia, incumplimientos normativos o presión de distintos grupos de interés.",
+   "image": "https://files.merca20.com/uploads/2026/12/dos-personas-viendo-un-panel-de-big-data-en-una-oficina-ipm681c5ca31dea491aaf07ed1c69c28eee.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T21:50:18.198574+00:00",
+   "topics": []
+  },
+  {
+   "title": "Walmart has now incorporated food deliveries from more than 2,400 restaurants into its app",
+   "link": "https://www.merca20.com/walmart-has-now-incorporated-food-deliveries-from-more-than-2400-restaurants-into-its-app/?utm_source=rss&utm_medium=rss&utm_campaign=walmart-has-now-incorporated-food-deliveries-from-more-than-2400-restaurants-into-its-app",
+   "date": "2026-12-10T19:33:51+00:00",
+   "summary": "Walmart is leveraging its last-mile distribution network to integrate quick-service restaurants into its e-commerce ecosystem",
+   "image": "https://files.merca20.com/uploads/2026/10/walmart-CORTESIA-4.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T21:50:18.198574+00:00",
    "topics": [
     "ecommerce"
    ]
@@ -272,6 +454,47 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-10T18:53:51.620597+00:00",
+   "topics": []
+  },
+  {
+   "title": "Protein, fiber, and less sugar: the trends reshaping the global strategy of PepsiCo and its core brands",
+   "link": "https://www.merca20.com/protein-fiber-and-less-sugar-the-trends-reshaping-the-global-strategy-of-pepsico-and-its-core-brands/?utm_source=rss&utm_medium=rss&utm_campaign=protein-fiber-and-less-sugar-the-trends-reshaping-the-global-strategy-of-pepsico-and-its-core-brands",
+   "date": "2026-12-10T18:30:35+00:00",
+   "summary": "PepsiCo highlighted innovations such as Doritos Protein, Quaker Protein Rice Crisps, and PopCorners Protein",
+   "image": "https://files.merca20.com/uploads/2026/07/pepsico-pepsi-cortesia.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T21:50:18.198574+00:00",
+   "topics": []
+  },
+  {
+   "title": "Transformers turns nostalgia into business: Hasbro revived its 1986 animated film to boost toy sales",
+   "link": "https://www.merca20.com/transformers-turns-nostalgia-into-business-hasbro-revived-its-1986-animated-film-to-boost-toy-sales/?utm_source=rss&utm_medium=rss&utm_campaign=transformers-turns-nostalgia-into-business-hasbro-revived-its-1986-animated-film-to-boost-toy-sales",
+   "date": "2026-12-10T18:27:55+00:00",
+   "summary": "Transformers was not the only entertainment franchise that contributed to Hasbro’s commercial performance",
+   "image": "https://files.merca20.com/uploads/2026/09/transformers-the-movie-cortesia.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T21:50:18.198574+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Packaging y POP: las herramientas que convierten el anaquel en un medio de venta",
+   "link": "https://www.merca20.com/packaging-y-pop-las-herramientas-que-convierten-el-anaquel-en-un-medio-de-venta/?utm_source=rss&utm_medium=rss&utm_campaign=packaging-y-pop-las-herramientas-que-convierten-el-anaquel-en-un-medio-de-venta",
+   "date": "2026-12-10T18:27:50+00:00",
+   "summary": "Un diseño minimalista puede comunicar sofisticación, mientras que una composición más dinámica puede transmitir energía o cercanía.",
+   "image": "https://files.merca20.com/uploads/2026/12/productos-lacteos-supermercado-ipm8d6430c64c2049b48d8ca680fa4d295d.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T21:50:18.198574+00:00",
    "topics": []
   },
   {
@@ -762,7 +985,7 @@
    "link": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
    "date": "2026-12-10T16:00:49+00:00",
    "summary": "Muse for Small Business launches in Australia today bringing connected business tools and Meta activity together to help owners get work done.",
-   "image": "https://about.fb.com/wp-content/uploads/2026/12/SMB.png?fit=1524%2C838",
+   "image": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?fit=1920%2C1080",
    "source": "Meta Newsroom",
    "category": "marketing",
    "lang": "en",
@@ -1114,8 +1337,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-10T20:25:38.359506+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-10T20:25:38.359506+00:00",
    "topics": [
     "publicidad",
     "ecommerce"
@@ -1343,8 +1566,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-10T20:25:38.359506+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-10T20:25:38.359506+00:00",
    "topics": [
     "redes",
     "publicidad",
@@ -1853,6 +2076,20 @@
    "topics": [
     "ecommerce"
    ]
+  },
+  {
+   "title": "Additional privacy information for Australian users",
+   "link": "https://openai.com/policies/au-privacy-information",
+   "date": "2026-12-10T12:00:00+00:00",
+   "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1t85Yg4rJ9rVTzbqKfwkbw/9f15e6f25f6d43706fd5f488d952889b/au-privacy-information-social.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-10T21:50:18.198574+00:00",
+   "og_tried": true,
+   "topics": []
   },
   {
    "title": "OpenAI ha publicado un nuevo estudio midiendo cuánta energía y agua consume cada consulta a ChatGPT",
@@ -2620,6 +2857,20 @@
    "topics": []
   },
   {
+   "title": "Reconstructing molecular structures with AI",
+   "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "date": "2026-12-10T08:00:00+00:00",
+   "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5cpdDuGFAF9RnbxGAmqKTr/daaa9e353a4e501bd6f036d2f6834bab/reconstructing-molecular-structures-with-ai-social.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-10T21:50:18.198574+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
    "title": "Letterboxd ha contenido la respiración esperando a un comprador: con el New York Times, quizá haya encontrado al mal menor",
    "link": "https://www.xataka.com/cine-y-tv/letterboxd-tiene-dueno-new-york-times-compra-330-millones-ultima-red-social-libre-cuotas-algoritmos",
    "date": "2026-12-10T07:57:00+00:00",
@@ -3159,7 +3410,7 @@
    "title": "Threads simplifies Q&A sessions",
    "link": "https://www.socialmediatoday.com/news/threads-simplifies-qa-sessions/876913/",
    "date": "2026-12-10T00:34:19+00:00",
-   "summary": "The app now lets users type “ask me anything” to automatically turn their post into an interactive format of side-scrolling queries.",
+   "summary": "Users can type “ask me anything” in the app’s post composer to automatically turn the post into an interactive format of side-scrolling queries.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3172,10 +3423,10 @@
    ]
   },
   {
-   "title": "TikTok showcases top-performing brands of 2026",
+   "title": "TikTok showcases top performing brands of 2026",
    "link": "https://www.socialmediatoday.com/news/tiktok-showcases-top-performing-brands-of-2026/876912/",
    "date": "2026-12-10T00:31:49+00:00",
-   "summary": "Some of the most successful brands on the app included E.l.f. Beauty, Gucci and Deliveroo, each of which found innovative ways to connect with in-app communities.",
+   "summary": "Some of the most successful brands include E.l.f. Beauty, Gucci and Deliveroo, each of which found innovative ways to connect with in-app communities.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3370,7 +3621,7 @@
    "date": "2026-12-09T22:30:00+00:00",
    "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -3421,10 +3672,10 @@
    "topics": []
   },
   {
-   "title": "TikTok fined for breaches of Australia’s under-16 social media ban",
+   "title": "TikTok fined for breach of Australia’s under-16 social media ban",
    "link": "https://www.socialmediatoday.com/news/tiktok-fined-for-breaches-of-australias-under-16-social-media-ban/876904/",
    "date": "2026-12-09T22:10:00+00:00",
-   "summary": "It’s the first social media platform to be fined under the country’s law, which was enacted last year.",
+   "summary": "The social media platform is the first to be fined under the country’s law, which was enacted last year.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3509,7 +3760,7 @@
    "title": "Meta launches new initiatives to combat scam activity",
    "link": "https://www.socialmediatoday.com/news/meta-launches-new-initiatives-to-combat-scam-activity/876890/",
    "date": "2026-12-09T21:17:06+00:00",
-   "summary": "The platform introduced new sextortion alerts for parents who manage kids’ accounts and posted guides to help older users avoid being taken advantage of.",
+   "summary": "The platform introduced sextortion alerts for parents who manage kids’ accounts and posted guides to help older users avoid being taken advantage of.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -10622,7 +10873,7 @@
    "date": "2026-12-07T18:00:00+00:00",
    "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12729,269 +12980,6 @@
    "type": "article",
    "first_seen": "2026-12-06T23:40:45.514647+00:00",
    "topics": []
-  },
-  {
-   "title": "¿A que hora y donde ver Chivas vs Monterrey EN VIVO?",
-   "link": "https://www.merca20.com/a-que-hora-y-donde-ver-chivas-vs-monterrey-en-vivo/?utm_source=rss&utm_medium=rss&utm_campaign=a-que-hora-y-donde-ver-chivas-vs-monterrey-en-vivo",
-   "date": "2026-12-06T22:56:43+00:00",
-   "summary": "Guadalajara recibe a Rayados en el Estadio Akron para definir al segundo finalista de la Liga MX. El Rebaño tiene la ventaja deportiva tras el empate de la ida, mientras que Monterrey necesita ganar para mantenerse en la pelea por el campeonato.",
-   "image": "https://files.merca20.com/uploads/2026/12/balon-de-futbol-soccer-ipm8c34de6642304f47bfed473ff697afcc.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-06T23:40:45.514647+00:00",
-   "topics": []
-  },
-  {
-   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-   "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-   "date": "2026-12-06T21:42:49+00:00",
-   "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-06T21:44:07.101487+00:00",
-   "topics": []
-  },
-  {
-   "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-   "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
-   "date": "2026-12-06T21:40:29+00:00",
-   "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In…",
-   "image": "https://img.youtube.com/vi/nOL3aDkAjZg/maxresdefault.jpg",
-   "source": "Simon Willison",
-   "category": "ia",
-   "lang": "en",
-   "type": "newsletter",
-   "og_tried": true,
-   "first_seen": "2026-12-06T22:43:33.353449+00:00",
-   "topics": []
-  },
-  {
-   "title": "Google Clarifies How Low-Volume B2B Accounts Should Set Smart Bidding Goals via @sejournal, @brookeosmundson",
-   "link": "https://www.searchenginejournal.com/marvin-smart-bidding-can-learn-from-just-10-closed-deals-a-month/600389/",
-   "date": "2026-12-06T21:33:11+00:00",
-   "summary": "Google’s Ginny Marvin explains how low-volume Google Ads accounts can bid toward qualified leads and use closed deals as secondary conversions in Smart Bidding.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-smart-bidding-1600x840-176.png",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-06T21:44:07.101487+00:00",
-   "topics": [
-    "seo",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "YouTube tests Watch With expansion",
-   "link": "https://www.socialmediatoday.com/news/youtube-tests-watch-with-expansion/876517/",
-   "date": "2026-12-06T21:27:35+00:00",
-   "summary": "The feature enables users to broadcast real-time reactions using the camera on their mobile devices.",
-   "image": "",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-07T04:04:04.234534+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "LinkedIn teases new posting features",
-   "link": "https://www.socialmediatoday.com/news/linkedin-teases-new-posting-features/876516/",
-   "date": "2026-12-06T21:25:12+00:00",
-   "summary": "The latest tools include text formatting, post previews and expanded insights as the platform works to make itself more appealing to creators.",
-   "image": "",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-07T04:04:04.234534+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "TikTok looks back on top trends of 2026",
-   "link": "https://www.socialmediatoday.com/news/tiktok-shares-top-trends-for-2026/876514/",
-   "date": "2026-12-06T21:18:37+00:00",
-   "summary": "Highlights include videos of the Artemis II shuttle, performances by athlete Alysa Liu and singer Ariana Grande, and an Empire State Building tribute to Dolly Parton.",
-   "image": "",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-07T04:04:04.234534+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "YouTube demonetizes AI-generated music",
-   "link": "https://www.socialmediatoday.com/news/youtube-demonetizes-ai-generated-music/876513/",
-   "date": "2026-12-06T21:15:42+00:00",
-   "summary": "The platform says it wants to connect fans with “high-quality music made by humans,” and it has added more likeness detection tools to support its efforts.",
-   "image": "",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-07T04:04:04.234534+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Threads tests automatic post translations",
-   "link": "https://www.socialmediatoday.com/news/threads-tests-auto-translations/876512/",
-   "date": "2026-12-06T21:13:25+00:00",
-   "summary": "Initial trials will focus on translating posts in Chinese, Japanese and Korean to English for the platform’s U.S. audience.",
-   "image": "",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-07T04:04:04.234534+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
-   "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-   "date": "2026-12-06T21:03:40+00:00",
-   "summary": "This was probably inevitable.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/bowen-yang-jensen-huang.jpg?resize=1200,645",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-06T21:44:07.101487+00:00",
-   "topics": []
-  },
-  {
-   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-   "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-   "date": "2026-12-06T20:29:22+00:00",
-   "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2286225221.jpg?w=1024",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-06T20:45:50.866225+00:00",
-   "topics": []
-  },
-  {
-   "title": "Backstreet Boys regresan a México en 2027, ¿cuánto cuesta vivir su espectáculo en el Estadio GNP?",
-   "link": "https://www.merca20.com/backstreet-boys-regresan-a-mexico-en-2027-cuanto-cuesta-vivir-su-espectaculo-en-el-estadio-gnp/?utm_source=rss&utm_medium=rss&utm_campaign=backstreet-boys-regresan-a-mexico-en-2027-cuanto-cuesta-vivir-su-espectaculo-en-el-estadio-gnp",
-   "date": "2026-12-06T20:22:43+00:00",
-   "summary": "La agrupación ofrecerá dos presentaciones en la Ciudad de México en abril de 2027 con su espectáculo Into The Millennium – Homecoming. Los boletos van desde mil 339 pesos hasta más de 24 mil pesos por experiencias VIP.",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-06T20:45:50.866225+00:00",
-   "topics": []
-  },
-  {
-   "title": "Imaginábamos a los robots humanoides trabajando en fábricas. Su mercado está creciendo en tiendas y parques temáticos",
-   "link": "https://www.xataka.com/robotica-e-ia/imaginabamos-a-robots-humanoides-trabajando-fabricas-su-mercado-esta-creciendo-tiendas-parques-tematicos",
-   "date": "2026-12-06T20:00:23+00:00",
-   "summary": "Durante los últimos años hemos visto a robots humanoides caminar por instalaciones industriales, manipular piezas y trasladar cajas de un lugar a otro. Buena parte de las expectativas que rodean a esta tecnología tiene que ver precisamente con su capacidad para desenvolverse en…",
-   "image": "https://i.blogs.es/cb9477/agibot/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-06T20:45:50.866225+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Últimos días en Ikea (rebajada a 19,99 euros) la solución 2 en 1 con la que ganas espacio en la mesa de trabajo a la par que elevas la pantalla del PC",
-   "link": "https://www.xataka.com/seleccion/ultimos-dias-ikea-rebajada-a-19-99-euros-solucion-2-1-que-ganas-espacio-mesa-trabajo-a-par-que-elevas-pantalla-pc",
-   "date": "2026-12-06T19:46:19+00:00",
-   "summary": "Desde finales de verano, Ikea rebajó una amplísima selección de artículos súper ventas, los cuales seguirán a este precio con descuento hasta finales de 2026. Y entre ellos está este elevador para la pantalla del PC que, además, ayuda a ganar espacio en la mesa de trabajo:…",
-   "image": "https://i.blogs.es/628c5c/mesa-monitor-ikea/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-06T19:50:33.610006+00:00",
-   "topics": []
-  },
-  {
-   "title": "Equipa tu Casa Infonavit 2026, cómo solicitar hasta 71 mil pesos para remodelar tu vivienda y cuáles son los requisitos",
-   "link": "https://www.merca20.com/equipa-tu-casa-infonavit-2026-como-solicitar-hasta-71-mil-pesos-para-remodelar-tu-vivienda-y-cuales-son-los-requisitos/?utm_source=rss&utm_medium=rss&utm_campaign=equipa-tu-casa-infonavit-2026-como-solicitar-hasta-71-mil-pesos-para-remodelar-tu-vivienda-y-cuales-son-los-requisitos",
-   "date": "2026-12-06T19:30:00+00:00",
-   "summary": "El programa Equipa tu Casa permite obtener un financiamiento adicional de hasta 71 mil 324 pesos para reparar, remodelar o equipar una vivienda nueva o existente adquirida mediante un crédito Infonavit.",
-   "image": "https://files.merca20.com/uploads/2026/08/infonavit_credito.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-06T19:50:33.610006+00:00",
-   "topics": []
-  },
-  {
-   "title": "Apple could build an App Store for AI agents",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-   "date": "2026-12-06T19:11:59+00:00",
-   "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "source": "The Verge IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-06T19:50:33.610006+00:00",
-   "topics": []
-  },
-  {
-   "title": "GTA 6 tendrá un álbum musical antes de su lanzamiento, CircoLoco Records anuncia Vice City Dreamin’",
-   "link": "https://www.merca20.com/gta-6-tendra-un-album-musical-antes-de-su-lanzamiento-circoloco-records-anuncia-vice-city-dreamin/?utm_source=rss&utm_medium=rss&utm_campaign=gta-6-tendra-un-album-musical-antes-de-su-lanzamiento-circoloco-records-anuncia-vice-city-dreamin",
-   "date": "2026-12-06T19:09:25+00:00",
-   "summary": "CircoLoco Records lanzará en marzo de 2027 Vice City Dreamin’, un recopilatorio con todas las canciones de su estación de radio en Grand Theft Auto VI, cuyo primer sencillo ya está disponible en plataformas digitales.",
-   "image": "https://files.merca20.com/uploads/2026/10/GTA-VI.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-06T19:50:33.610006+00:00",
-   "topics": []
-  },
-  {
-   "title": "WPP Media: Global Ad Growth to Drop 2.5 Points in 2027 Without a Major Tentpole",
-   "link": "https://www.adweek.com/agencies/wpp-media-global-ad-growth-to-drop-25-points-in-2027-without-a-major-tentpole/",
-   "date": "2026-12-06T19:01:00+00:00",
-   "summary": "After recent outages led to system failures and ground stops, a 72-hour outage could cost an estimated 1.2% in lost annual ad revenue.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/WPP-TYNY-report.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-07T01:00:28.255288+00:00",
-   "topics": [
-    "publicidad"
-   ]
   }
  ]
 }
