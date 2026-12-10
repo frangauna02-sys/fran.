@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:39:35.142874+00:00",
+ "updated": "2026-12-10T05:41:07.469980+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,23 +7,23 @@
  "trends": [
   {
    "term": "google",
-   "count": 67,
-   "growth": 9.7
+   "count": 68,
+   "growth": 11.2
   },
   {
    "term": "navidad",
    "count": 26,
-   "growth": 4.4
-  },
-  {
-   "term": "search",
-   "count": 23,
-   "growth": 7.6
+   "growth": 4.7
   },
   {
    "term": "ads",
    "count": 23,
-   "growth": 12.9
+   "growth": 16.8
+  },
+  {
+   "term": "search",
+   "count": 22,
+   "growth": 6.4
   },
   {
    "term": "méxico",
@@ -38,12 +38,12 @@
   {
    "term": "marcas",
    "count": 16,
-   "growth": 5.4
+   "growth": 6.3
   },
   {
    "term": "openai",
    "count": 18,
-   "growth": 2.9
+   "growth": 3.1
   },
   {
    "term": "microsoft",
@@ -51,14 +51,9 @@
    "growth": 7.5
   },
   {
-   "term": "media",
-   "count": 12,
-   "growth": 5.7
-  },
-  {
    "term": "amazon",
    "count": 12,
-   "growth": 4.8
+   "growth": 5.7
   },
   {
    "term": "nano banana",
@@ -78,17 +73,22 @@
   {
    "term": "chatgpt",
    "count": 11,
-   "growth": 6.5
+   "growth": 8.4
+  },
+  {
+   "term": "media",
+   "count": 11,
+   "growth": 3.8
   },
   {
    "term": "video",
    "count": 10,
-   "growth": 4.1
+   "growth": 4.8
   },
   {
    "term": "menos",
    "count": 10,
-   "growth": 4.8
+   "growth": 5.9
   },
   {
    "term": "hoy",
@@ -97,6 +97,154 @@
   }
  ],
  "items": [
+  {
+   "title": "Si te avergüenza el correo de Gmail que creaste hace años o ya no es parte de tu personalidad, Google ya permite cambiarlo sin perder nada",
+   "link": "https://www.merca20.com/si-te-averguenza-el-correo-de-gmail-que-creaste-hace-anos-o-ya-no-es-parte-de-tu-personalidad-google-ya-permite-cambiarlo-sin-perder-nada/?utm_source=rss&utm_medium=rss&utm_campaign=si-te-averguenza-el-correo-de-gmail-que-creaste-hace-anos-o-ya-no-es-parte-de-tu-personalidad-google-ya-permite-cambiarlo-sin-perder-nada",
+   "date": "2026-12-10T05:37:43+00:00",
+   "summary": "Google permite cambiar tu dirección de Gmail sin crear otra cuenta ni perder tus archivos, fotografías o mensajes. Conoce los pasos y las restricciones.",
+   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipm0c5b44c8cab44efdb4a3275f34bc6345.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T05:41:07.469980+00:00",
+   "topics": []
+  },
+  {
+   "title": "Confessions: AI drove my SEO agency out of business, now I’m a pharmacist",
+   "link": "https://digiday.com/marketing/confessions-ai-drove-my-seo-agency-out-of-business-now-im-a-pharmacist/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-10T05:01:00+00:00",
+   "summary": "The SEO sector has been upended by zero-click search. In this candid interview, one ex-agency owner tells how it capsized their business.",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2025/08/confessions-03.jpg",
+   "source": "Digiday",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-10T05:41:07.469980+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo",
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Reuters is building a market for its journalism in enterprise AI",
+   "link": "https://digiday.com/media/reuters-is-building-a-market-for-its-journalism-in-enterprise-ai/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-10T05:01:00+00:00",
+   "summary": "Reuters wants businesses’ AI agents to become a new kind of customer for its journalism, and is exploring how to verify their activity and secure fair compensation.",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/09/congress-bots-digiday.jpg",
+   "source": "Digiday",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-10T05:41:07.469980+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Media Briefing: Publishers made more affiliate revenue from less Black Friday traffic",
+   "link": "https://digiday.com/media/media-briefing-publishers-made-more-affiliate-revenue-from-less-black-friday-traffic/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-10T05:01:00+00:00",
+   "summary": "Publishers grew affiliate commerce revenue over Black Friday and Cyber Monday as conversion rates rose, despite traffic declines.",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2024/11/holiday-shopping-digiday.jpg",
+   "source": "Digiday",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-10T05:41:07.469980+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Watch every session from the Digiday Programmatic Marketing Summit, December 2026",
+   "link": "https://digiday.com/media-buying/watch-every-session-from-the-digiday-programmatic-marketing-summit-december-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-10T05:01:00+00:00",
+   "summary": "Agency executives detailed how they are pulling back control from demand-side platforms, what their agentic ad buying tests have actually shown and how they are writing programmatic roles for the agentic era.",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2022/01/programmatic-people-gif.gif",
+   "source": "Digiday",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-10T05:41:07.469980+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Creators are undervalued by $50 billion, but closing the gap with TV will take time",
+   "link": "https://digiday.com/media/creators-are-undervalued-by-50-billion-but-closing-the-gap-with-tv-will-take-time/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-10T05:01:00+00:00",
+   "summary": "Comscore says creators are undervalued by $50B compared to linear TV. How and when that gap closes is still up in the air.",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/08/fencing-creators-digiday.png",
+   "source": "Digiday",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-10T05:41:07.469980+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes",
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Senado modifica seguros médicos; habrá cambios para mayores de 60 años y atención de urgencias",
+   "link": "https://www.merca20.com/senado-modifica-seguros-medicos-habra-cambios-para-mayores-de-60-anos-y-atencion-de-urgencias/?utm_source=rss&utm_medium=rss&utm_campaign=senado-modifica-seguros-medicos-habra-cambios-para-mayores-de-60-anos-y-atencion-de-urgencias",
+   "date": "2026-12-10T05:00:59+00:00",
+   "summary": "Tras su votación, el proyecto fue devuelto a la Cámara de Diputados para los efectos constitucionales.",
+   "image": "https://files.merca20.com/uploads/2026/02/JORNADA-LABORAL-40HRS-SENADO.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T05:41:07.469980+00:00",
+   "topics": []
+  },
+  {
+   "title": "Héctor González Iñárritu sale del Consejo de Ollamani y estos son los nuevos nombramientos",
+   "link": "https://www.merca20.com/hector-gonzalez-inarritu-sale-del-consejo-de-ollamani-y-estos-son-los-nuevos-nombramientos/?utm_source=rss&utm_medium=rss&utm_campaign=hector-gonzalez-inarritu-sale-del-consejo-de-ollamani-y-estos-son-los-nuevos-nombramientos",
+   "date": "2026-12-10T04:38:51+00:00",
+   "summary": "En un comunicado publicado en la Bolsa Mexicana de Valores (BMV), Ollamani informó que aceptó las renuncias de los tres integrantes de su Consejo de Administración",
+   "image": "https://files.merca20.com/uploads/2026/12/foto-gobierno-cdmx-bmv-aspectos-1-ipm579ae01771c847a7b821521f4b839957.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T05:41:07.469980+00:00",
+   "topics": []
+  },
+  {
+   "title": "Renovación Línea 3 del Metro CDMX, qué se sabe de su supuesto cierre y qué pasará con las 21 estaciones en 2027",
+   "link": "https://www.merca20.com/renovacion-linea-3-del-metro-cdmx-que-se-sabe-de-su-supuesto-cierre-y-que-pasara-con-las-21-estaciones-en-2027/?utm_source=rss&utm_medium=rss&utm_campaign=renovacion-linea-3-del-metro-cdmx-que-se-sabe-de-su-supuesto-cierre-y-que-pasara-con-las-21-estaciones-en-2027",
+   "date": "2026-12-10T04:32:53+00:00",
+   "summary": "¿Cerrará la Línea 3 del Metro CDMX en 2027? El Gobierno capitalino confirmó su renovación integral y explicó cómo se realizarán los trabajos.",
+   "image": "https://files.merca20.com/uploads/2026/10/IMG_9979.jpeg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T05:41:07.469980+00:00",
+   "topics": []
+  },
+  {
+   "title": "Zendaya vuelve a ser tendencia con un look de Lady Gaga de hace 17 años que tomó un año de preparación para Dune Part Three",
+   "link": "https://www.merca20.com/zendaya-vuelve-a-ser-tendencia-con-un-look-de-lady-gaga-de-hace-17-anos-que-tomo-un-ano-de-preparacion-para-dune-part-three/?utm_source=rss&utm_medium=rss&utm_campaign=zendaya-vuelve-a-ser-tendencia-con-un-look-de-lady-gaga-de-hace-17-anos-que-tomo-un-ano-de-preparacion-para-dune-part-three",
+   "date": "2026-12-10T03:45:51+00:00",
+   "summary": "Zendaya revive el icónico look de Lady Gaga en Bad Romance durante el estreno de Dune: Part Three y convierte la moda en una estrategia de marketing cinematográfico.",
+   "image": "https://files.merca20.com/uploads/2026/10/Zendaya-revela-por-que-dejo-de-seguir-las-tendencias-de-moda-Nunca-podras-alcanzarlas-pese-a-ser-referente-de-marcas-de-lujo-.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T05:41:07.469980+00:00",
+   "topics": []
+  },
   {
    "title": "Avengers Doomsday hides secrets even its own cast doesn’t know, and the Russo brothers reveal why in a letter",
    "link": "https://www.merca20.com/avengers-doomsday-hides-secrets-even-its-own-cast-doesnt-know-and-the-russo-brothers-reveal-why-in-a-letter/?utm_source=rss&utm_medium=rss&utm_campaign=avengers-doomsday-hides-secrets-even-its-own-cast-doesnt-know-and-the-russo-brothers-reveal-why-in-a-letter",
@@ -135,9 +283,37 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-10T03:39:35.142874+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-10T03:39:35.142874+00:00",
    "topics": []
+  },
+  {
+   "title": "These organizations are applying AI to climate and nature solutions",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
+   "date": "2026-12-10T02:00:00+00:00",
+   "summary": "From cutting fertilizer use to tracking mangroves, 16 Asia-Pacific teams share climate and nature tools at Google DeepMind Demo Day.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Climate_Nature_hero.max-600x600.format-webp.webp",
+   "source": "Google DeepMind",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-10T05:41:07.469980+00:00",
+   "topics": []
+  },
+  {
+   "title": "PSF Fundraiser campaign for 2026",
+   "link": "https://simonwillison.net/2026/Dec/10/donate/",
+   "date": "2026-12-10T01:39:20+00:00",
+   "summary": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin. You should head…",
+   "image": "https://static.simonwillison.net/static/2026/karaoke-snake.webp",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-10T05:41:07.469980+00:00",
+   "topics": [
+    "publicidad"
+   ]
   },
   {
    "title": "Nvidia just issued a slew of new warnings about problems with its business",
@@ -336,7 +512,7 @@
    "date": "2026-12-09T22:30:00+00:00",
    "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -7539,7 +7715,7 @@
    "date": "2026-12-07T18:00:00+00:00",
    "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12757,184 +12933,6 @@
    "topics": [
     "ecommerce"
    ]
-  },
-  {
-   "title": "Google AI Mode Thumbs Up Emoji Reactions On Queries",
-   "link": "https://www.seroundtable.com/google-ai-mode-thumbs-up-emoji-queries-42675.html",
-   "date": "2026-12-04T12:11:00+00:00",
-   "summary": "Google is testing adding a thumbs-up reaction to your questions on queries within AI Mode. I believe other AI chatbots do this, like Muse from Meta/Facebook. I don't see this from Google on all queries on AI Mode but some are.",
-   "image": "https://images.seroundtable.com/google-ai-mode-thumbsup-emoji-EMeFolOI.webp",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-04T12:40:14.668801+00:00",
-   "topics": [
-    "redes",
-    "seo"
-   ]
-  },
-  {
-   "title": "La inversión publicitaria global se zafa de los vientos huracanados en contra y crece un 6,5% en 2026",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/inversion-publicitaria-global-zafa-huracanados-vientos-contra-crece",
-   "date": "2026-12-04T12:10:39+00:00",
-   "summary": "Dentsu anticipa que el gasto publicitario global crecerá un 6,3% hasta los 1,16 billones de dólares durante el año que viene.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/inversion-publicitaria-global-dentsu.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-04T14:16:03.504722+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Mientras la NFL amplía su público femenino, Ulta Beauty encuentra en el futbol americano un nuevo territorio de marketing",
-   "link": "https://www.merca20.com/ulta-beauty-nfl-marketing-deportivo-super-bowl-2027/?utm_source=rss&utm_medium=rss&utm_campaign=ulta-beauty-nfl-marketing-deportivo-super-bowl-2027",
-   "date": "2026-12-04T12:02:51+00:00",
-   "summary": "Con más de 1,500 tiendas y 47 millones de miembros en su programa de fidelización, Ulta Beauty encuentra en la NFL un nuevo espacio de expansión comercial que podría incluir activaciones en México.",
-   "image": "https://files.merca20.com/uploads/2026/09/bigstock-nfl-crocs.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T12:40:14.668801+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Proteína, fibra y menos azúcar: las tendencias que están cambiando la estrategia global de PepsiCo y sus principales marcas",
-   "link": "https://www.merca20.com/proteina-fibra-y-menos-azucar-las-tendencias-que-estan-cambiando-la-estrategia-global-de-pepsico-y-sus-principales-marcas/?utm_source=rss&utm_medium=rss&utm_campaign=proteina-fibra-y-menos-azucar-las-tendencias-que-estan-cambiando-la-estrategia-global-de-pepsico-y-sus-principales-marcas",
-   "date": "2026-12-04T12:00:49+00:00",
-   "summary": "PepsiCo destacó innovaciones como Doritos Protein, Quaker Protein Rice Crisps y PopCorners Protein",
-   "image": "https://files.merca20.com/uploads/2026/07/pepsico-pepsi-cortesia.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T12:40:14.668801+00:00",
-   "topics": []
-  },
-  {
-   "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-   "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-   "date": "2026-12-04T12:00:00+00:00",
-   "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "source": "The Verge IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-04T12:40:14.668801+00:00",
-   "topics": []
-  },
-  {
-   "title": "\"Es más barato que dar servicio a 6 millones de camiones eléctricos\": Mercedes recorre 600.000 kilómetros con hidrógeno y ya prepara su despliegue",
-   "link": "https://www.xataka.com/movilidad/barato-que-dar-servicio-a-6-millones-camiones-electricos-mercedes-recorre-600-000-kilometros-hidrogeno-prepara-su-despliegue",
-   "date": "2026-12-04T11:56:38+00:00",
-   "summary": "La batalla entre el eléctrico y el hidrógeno gana relevancia en el transporte pesado. Con una Unión Europea decidida a descarbonizar el transporte, pesado y ligero, la duda ahora es qué camino tomar. Hay empresas que tienen claro que el futuro es completamente eléctrico. Otras,…",
-   "image": "https://i.blogs.es/6134f9/25dt240_025/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T12:40:14.668801+00:00",
-   "topics": []
-  },
-  {
-   "title": "Del apagón en Italia al gran cambio en Europa: así será el nuevo Google Shopping en España",
-   "link": "https://marketing4ecommerce.net/asi-sera-el-nuevo-google-shopping-en-espana/",
-   "date": "2026-12-04T11:50:00+00:00",
-   "summary": "Google Shopping cambiará sus subastas en España y Europa: los CSS competirán por ganar carruseles completos de anuncios.[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/nuevo-google-shopping-1024x614.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T12:40:14.668801+00:00",
-   "topics": [
-    "publicidad",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Ya es oficial: el nuevo Motorola Signature 27 sale a la venta en España con dos regalos valorados en más de 600 euros",
-   "link": "https://www.xataka.com/seleccion/oficial-nuevo-motorola-signature-27-sale-a-venta-espana-dos-regalos-valorados-600-euros",
-   "date": "2026-12-04T11:46:19+00:00",
-   "summary": "Los lanzamientos de móviles de gama alta más caros suelen medir su atractivo inicial no solo por sus especificaciones técnicas, sino por el valor añadido que ofrecen en los primeros días frente a rivales directos de precio similar. Con esta idea llega a las tiendas españolas el…",
-   "image": "https://i.blogs.es/944964/motorola-signature-27-1-/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T12:40:14.668801+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "ESIC University pone el foco en la soledad no deseada en su campaña de Navidad con la Fundación Social Padre Ángel",
-   "link": "https://www.marketingdirecto.com/creacion/esic-university-pone-foco-soledad-no-deseada-campana-navidad-fundacion-social-padre-angel",
-   "date": "2026-12-04T11:45:17+00:00",
-   "summary": "La institución reivindica el valor de las conexiones humanas y la importancia de acompañar a las personas que se sienten solas durante unas fechas especialmente significativas",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/IMG_7746.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-04T12:40:14.668801+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "ChatGPT Ads Hit a $3B Run Rate as OpenAI’s Growth Stalls",
-   "link": "https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/",
-   "date": "2026-12-04T11:33:05+00:00",
-   "summary": "OpenAI's ad business has tripled since August, while the company as a whole sits nearly 20% below its fourth-quarter revenue outlook.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2305403158.jpg?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-04T16:57:14.916398+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "El reloj inteligente que entretiene a los niños y mantiene tranquilos a los padres: este es el modelo más vendido en Amazon",
-   "link": "https://www.xataka.com/seleccion/reloj-inteligente-que-entretiene-a-ninos-mantiene-tranquilos-a-padres-este-modelo-vendido-amazon",
-   "date": "2026-12-04T11:30:28+00:00",
-   "summary": "Retrasar todo lo posible la compra del primer smartphone sin renunciar a saber dónde están los niños cuando salen del colegio, van a actividades extraescolares o juegan en el parque es uno de los motivos por los que los relojes inteligentes con conectividad móvil siguen ganando…",
-   "image": "https://i.blogs.es/6fd382/reloj-infantil-savefamily-slim-2/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T12:40:14.668801+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Falabella lleva a Chayanne y al Grinch al Metro de Chile con 10 mil tarjetas coleccionables",
-   "link": "https://www.merca20.com/falabella-chayanne-grinch-tarjetas-coleccionables-metro-chile/?utm_source=rss&utm_medium=rss&utm_campaign=falabella-chayanne-grinch-tarjetas-coleccionables-metro-chile",
-   "date": "2026-12-04T11:26:17+00:00",
-   "summary": "Falabella convierte las tarjetas del transporte público de Santiago de Chile en piezas coleccionables protagonizadas por Chayanne y el Grinch.",
-   "image": "https://files.merca20.com/uploads/2026/10/Grinch_x_Lush_collection.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T11:28:54.048721+00:00",
-   "topics": []
   }
  ]
 }
