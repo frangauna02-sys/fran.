@@ -1,31 +1,29 @@
 {
- "updated": "2026-12-10T07:50:07.633478+00:00",
- "sources_ok": 31,
+ "updated": "2026-12-10T10:00:11.931092+00:00",
+ "sources_ok": 32,
  "sources_total": 32,
- "sources_failed": [
-  "Marketing4eCommerce"
- ],
+ "sources_failed": [],
  "count": 900,
  "trends": [
   {
    "term": "google",
-   "count": 69,
-   "growth": 15.8
+   "count": 68,
+   "growth": 17.2
   },
   {
    "term": "navidad",
-   "count": 25,
-   "growth": 5.4
+   "count": 26,
+   "growth": 5.6
   },
   {
    "term": "search",
    "count": 23,
-   "growth": 7.6
+   "growth": 10.5
   },
   {
    "term": "méxico",
    "count": 23,
-   "growth": 4.9
+   "growth": 5.4
   },
   {
    "term": "ads",
@@ -34,8 +32,8 @@
   },
   {
    "term": "marketing",
-   "count": 19,
-   "growth": 8.8
+   "count": 22,
+   "growth": 12.4
   },
   {
    "term": "marcas",
@@ -43,9 +41,9 @@
    "growth": 4.5
   },
   {
-   "term": "microsoft",
+   "term": "amazon",
    "count": 14,
-   "growth": 10.5
+   "growth": 6.6
   },
   {
    "term": "openai",
@@ -53,14 +51,14 @@
    "growth": 3.1
   },
   {
+   "term": "microsoft",
+   "count": 13,
+   "growth": 7.5
+  },
+  {
    "term": "menos",
    "count": 13,
    "growth": 9.8
-  },
-  {
-   "term": "amazon",
-   "count": 13,
-   "growth": 6.1
   },
   {
    "term": "nano banana",
@@ -75,7 +73,17 @@
   {
    "term": "nvidia",
    "count": 11,
+   "growth": 5.2
+  },
+  {
+   "term": "meta",
+   "count": 11,
    "growth": 4.4
+  },
+  {
+   "term": "china",
+   "count": 11,
+   "growth": 8.4
   },
   {
    "term": "chatgpt",
@@ -83,22 +91,396 @@
    "growth": 8.4
   },
   {
-   "term": "meta",
-   "count": 11,
-   "growth": 3.8
-  },
-  {
    "term": "data",
    "count": 11,
    "growth": 3.8
-  },
-  {
-   "term": "video",
-   "count": 10,
-   "growth": 5.9
   }
  ],
  "items": [
+  {
+   "title": "Jacques Cousteau, oceanógrafo: \"La felicidad de la abeja y la del delfín es existir. La del hombre es descubrir esto y maravillarse por ello\"",
+   "link": "https://www.xataka.com/ecologia-y-naturaleza/jacques-cousteau-oceanografo-felicidad-abeja-delfin-existir-hombre-descubrir-esto-maravillarse-ello",
+   "date": "2026-12-10T09:55:22+00:00",
+   "summary": "En 2027, el próximo mes de junio para ser más exactos, se cumplirán 30 años del fallecimiento de Jacques-Yves Cousteau, el gran defensor de los mares y océanos del siglo XX. Se ganó ese reconocimiento tras dedicar su vida a explorar el mundo submarino, divulgar sus secretos y…",
+   "image": "https://i.blogs.es/d2741d/jacques-cousteau-oceanografo-22la-felicidad-de-la-abeja-y-la-del-delfin-es-existir.-la-del-hombre-es-descubrir-esto-y-maravillarse-por-ello-22/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T10:00:11.931092+00:00",
+   "topics": []
+  },
+  {
+   "title": "\"Entre cientos y miles de millones de dólares\": ya sabemos el coste estimado de Anthropic para romper el cifrado ECC",
+   "link": "https://www.xataka.com/empresas-y-economia/cientos-miles-millones-dolares-sabemos-coste-estimado-anthropic-para-romper-cifrado-ecc",
+   "date": "2026-12-10T09:52:21+00:00",
+   "summary": "Cuando la NSA lanzó la semana pasada una inusual alerta pública y nueve gigantes tecnológicos (de Google y Apple a Microsoft, Meta o Cloudflare) pidieron en bloque migrar cuanto antes al cifrado poscuántico, muchos nos quedamos pensando que nos faltaba por saber mitad de la…",
+   "image": "https://i.blogs.es/f4dbb5/anthropic-ecc-xataka/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T10:00:11.931092+00:00",
+   "topics": []
+  },
+  {
+   "title": "Adissey presenta «Marketing 2027+», diez tendencias que redefinirán los próximos años",
+   "link": "https://www.marketingdirecto.com/marketing-general/adissey-presenta-marketing-2027-diez-tendencias-redefiniran-proximos-anos",
+   "date": "2026-12-10T09:51:01+00:00",
+   "summary": "Adissey analiza en su informe «Marketing 2027+» cómo la IA, la medición del retorno y el contenido humano marcarán la agenda de los CMO",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Adissey_Tendencias_Marketing_2027_asset1-2.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T10:00:11.931092+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Hemos visto por primera vez el interior del misterioso avión espacial chino: esto es lo que esconde su bodega",
+   "link": "https://www.xataka.com/espacio/avion-espacial-chino-no-misterioso-nuevas-imagenes-muestran-su-bodega-placa-solar-componente-identificar",
+   "date": "2026-12-10T09:45:00+00:00",
+   "summary": "Estados Unidos se acerca cada vez más al misterioso avión espacial chino Shenlong. Durante años, se supo de su existencia, pero todas las fotos que había eran imágenes borrosas de la luz reflejada por la aeronave. El pasado mes de octubre de 2026, la Agencia de Inteligencia de…",
+   "image": "https://i.blogs.es/b422e5/shenlong-vantor/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T10:00:11.931092+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Netflix House: la plataforma saltará al mundo real y abrirá un parque de experiencias en Las Vegas en 2027",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/netflix-house-parque-experiencias-vegas-2027",
+   "date": "2026-12-10T09:40:49+00:00",
+   "summary": "El proyecto llegará al famoso Strip en verano de 2027 con atracciones inmersivas, juegos, propuestas gastronómicas y tiendas inspiradas en sus grandes éxitos.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/netflix-house-vegas.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T10:00:11.931092+00:00",
+   "og_tried": true,
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Superstruct Entertainment simplifica su marca y pasa a llamarse Super Entertainment",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/superstruct-entertainment-simplifica-marca-llamarse-super-entertainment",
+   "date": "2026-12-10T09:33:03+00:00",
+   "summary": "El grupo, que reúne más de 80 festivales y eventos en vivo en todo el mundo, estrena nueva identidad para reflejar su apuesta por conectar a las personas a través del entretenimiento.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/super-entertainment-2.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T10:00:11.931092+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Byung-Chul Han, filósofo: \"Somos como aquel esclavo que le arrebata el látigo a su amo y se azota a sí mismo\"",
+   "link": "https://www.xataka.com/magnet/byung-chul-han-filosofo-somos-como-aquel-esclavo-que-le-arrebata-latigo-a-su-amo-se-azota-a",
+   "date": "2026-12-10T09:31:21+00:00",
+   "summary": "Trabajar más horas, responder correos fuera de turno y exprimir cada minuto libre se ha convertido en la norma silenciosa de nuestra rutina laboral. Aunque solemos interpretar este ritmo como una muestra de éxito o autonomía, el filósofo Byung-Chul Han lleva años cuestionando…",
+   "image": "https://i.blogs.es/2185cc/byung-chul-han-filosofo-coreano-22somos-como-aquel-esclavo-que-le-arrebata-el-latigo-a-su-amo-y-se-azota-a-si-mismo-22/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T10:00:11.931092+00:00",
+   "topics": []
+  },
+  {
+   "title": "Un usuario tenía el SSD de su PC a 80 grados. Acaba de resolver el problema del sobrecalentamiento con un disipador que desafía la lógica: almohadillas",
+   "link": "https://www.xataka.com/componentes/usuario-tenia-ssd-su-pc-a-80-grados-acaba-resolver-problema-sobrecalentamiento-disipador-que-desafia-logica-almohadillas",
+   "date": "2026-12-10T09:25:24+00:00",
+   "summary": "Hay pocas cosas más frustrantes que descubrir que uno de los componentes de nuestro ordenador se calienta demasiado. Un usuario cuyo SSD alcanzaba los 80 grados ha decidido solucionar el problema de la manera más insólita posible: apilando almohadillas térmicas hasta construir…",
+   "image": "https://i.blogs.es/6008ff/ssd_almohadillas_horizontal/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T10:00:11.931092+00:00",
+   "topics": []
+  },
+  {
+   "title": "Así es Ser o no ser, la agencia que acerca el marketing digital a las pymes desde 100 € al mes",
+   "link": "https://marketing4ecommerce.net/ser-o-no-ser-agencia-marketing-digital-pymes/",
+   "date": "2026-12-10T09:24:26+00:00",
+   "summary": "Analizamos cómo Ser o no ser adapta su estructura, sus procesos y sus servicios a las necesidades de las pymes.[…]",
+   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/ser-o-no-ser-1024x614.jpg",
+   "source": "Marketing4eCommerce",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T10:00:11.931092+00:00",
+   "topics": [
+    "publicidad",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Tercera ola EGM 2026: Internet sigue al frente mientras la televisión remonta y la radio retrocede",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/medios/tercera-ola-egm-2026-internet-sigue-frente-mientras-television-remonta-radio-retrocede",
+   "date": "2026-12-10T09:20:58+00:00",
+   "summary": "Internet lidera la penetración de medios en España, mientras la televisión remonta, la radio retrocede y el cine gana espectadores.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Tercera-Ola-EGM-2026.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T10:00:11.931092+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Publicis felicita la Navidad con una superproducción creada en una semana gracias a la IA",
+   "link": "https://www.reasonwhy.es/actualidad/superproduccion-inteligencia-artificial-publicis-anuncio-navidad-2026",
+   "date": "2026-12-10T09:09:00+00:00",
+   "summary": "La agencia celebra los logros alcanzados durante el año y rinde homenaje al trabajo realizado por los equipos.",
+   "image": "https://www.reasonwhy.es/media/library/puiblicis-anuncio-navidad-2026.jpg",
+   "source": "Reason Why",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T10:00:11.931092+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Asturias inauguró su temporada de esquí el 26 de noviembre. Sus dos estaciones siguen cerradas por falta de nieve",
+   "link": "https://www.xataka.com/magnet/asturias-inauguro-su-temporada-esqui-26-noviembre-sus-dos-estaciones-siguen-cerradas-falta-nieve",
+   "date": "2026-12-10T09:01:26+00:00",
+   "summary": "Si bien tenemos en España algunas de las mejores pistas de Europa, los asturianos no pueden disfrutar ni presumir de ninguna. La temporada de esquí en Asturias arrancó oficialmente el 26 de noviembre y hoy, dos semanas después, ni Valgrande-Pajares ni Fuentes de Invierno han…",
+   "image": "https://i.blogs.es/f2ae0a/estacion/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T10:00:11.931092+00:00",
+   "topics": []
+  },
+  {
+   "title": "La mayoría de e-bikes plegables pecan de poca batería, pero este modelo alcanza los 140 km",
+   "link": "https://www.xataka.com/seleccion/mayoria-e-bikes-plegables-pecan-poca-bateria-este-modelo-alcanza-140-km",
+   "date": "2026-12-10T09:00:00+00:00",
+   "summary": "Quien busca una bicicleta eléctrica plegable para moverse a diario suele encontrarse con un problema habitual: al reducir el tamaño del cuadro, muchos modelos recortan la capacidad de la batería hasta los 360 o 480 Wh, obligando a enchufarla cada dos o tres trayectos. Para…",
+   "image": "https://i.blogs.es/b99d4e/bicicleta-electrica-engwe-o20-boost/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T10:00:11.931092+00:00",
+   "topics": []
+  },
+  {
+   "title": "HIRU desarrolla una badana menstrual para que la regla no frene a las ciclistas",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/hiru-badana-menstrual-ciclistas-regla-agencia-muy",
+   "date": "2026-12-10T08:59:52+00:00",
+   "summary": "La firma de ropa técnica para ciclistas lanza una innovación que da respuesta a una necesidad real de la mano de la agencia MUY.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/hiru-muy-ride-period-1.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T10:00:11.931092+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "¿Trend or hype? Así se comporta el consumidor actual en la era de la contradicción",
+   "link": "https://www.marketingdirecto.com/especiales/reportajes-a-fondo/trend-or-hype-comportamiento-consumidor-actual",
+   "date": "2026-12-10T08:57:19+00:00",
+   "summary": "Adrián Fohr y Guadalupe González (Publicis Groupe) desmenuzan en el podcast de MarketingDirecto.com las paradojas de un consumidor que busca simplificar sus decisiones, se polariza entre el orgullo low cost y los caprichos a plazos, y exige comodidad sin perder el control.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/¿Por-que-tener-mas-opciones-nos-bloquea-Las-claves-del-consumo-EP.-2-Publicis-Groupe-01.19.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T10:00:11.931092+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "El lobo viral de Intermarché vuelve a casa por Navidad (acompañado en esta ocasión de un voraz lobezno)",
+   "link": "https://www.marketingdirecto.com/campanas-navidenas/lobo-viral-intermarche-vuelve-casa-navidad-acompanado-ocasion-voraz-lobezno",
+   "date": "2026-12-10T08:43:56+00:00",
+   "summary": "En la secuela de \"Unloved\" el lobo protagonista debe bregar con un reto en modo alguno baladí: convertirse en el padre adoptivo de un pequeño lobezno.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/intermarche-unloved-2.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T10:00:11.931092+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Dreame arranca su campaña de Navidad con descuentos de hasta 1.000 €",
+   "link": "https://www.marketingdirecto.com/creacion/dreame-arranca-campana-navidad-descuentos-hasta-1-000",
+   "date": "2026-12-10T08:36:29+00:00",
+   "summary": "Más sobremesas, menos tareas: esta Navidad, el mejor regalo es tiempo",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Dreame_Navidad_1200x675.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T10:00:11.931092+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "OME reabre su Sala y lleva el antojo mexicano a una nueva experiencia gastronómica en Madrid",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/ome-reabre-sala-lleva-el-antojo-mexicano-nueva-experiencia-gastronomica-madrid",
+   "date": "2026-12-10T08:32:02+00:00",
+   "summary": "El restaurante del chef Roberto Ortiz Blanco reabre su Sala OME con una propuesta protagonizada por coctelería, vinos y destilados de agave, acompañados de antojitos y bocados de inspiración mexicana.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/OME-reabre-su-Sala-y-lleva-el-antojo-mexicano-a-una-nueva-experiencia-gastronomica-en-Madrid.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T10:00:11.931092+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Las gangas del día hoy (jueves 10 de diciembre) en MediaMarkt, PcComponentes y Amazon: videojuegos, tablets, monitores y más",
+   "link": "https://www.xataka.com/seleccion/gangas-dia-hoy-jueves-10-diciembre-mediamarkt-pccomponentes-amazon-videojuegos-tablets-monitores",
+   "date": "2026-12-10T08:15:07+00:00",
+   "summary": "Estos son varios de los chollos más interesantes que encontramos hoy, 10 de diciembre: Lefant M3 Ultra 1.099,99 € -74% 289,99 € Amazon whatsapp facebook twitter Robot aspirador y friegasuelos con estación de autolimpieza, 23000 Pa, 220 minutos de autonomía y navegación láser…",
+   "image": "https://i.blogs.es/c0fe59/gangas-hoy-10-diciembre/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T10:00:11.931092+00:00",
+   "topics": [
+    "redes",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Nescafé lanza unos parches para los ojos junto a Grace&Stella como primera incursión en la belleza",
+   "link": "https://www.reasonwhy.es/actualidad/nescafe-grace-stella-parches-ojos-colaboracion-belleza-tiktok-shop",
+   "date": "2026-12-10T08:13:00+00:00",
+   "summary": "La marca ha creado una edición limitada que reivindica el cuidado personal como parte de la rutina matutina.",
+   "image": "https://www.reasonwhy.es/media/library/nescafe-parches-ojos-belleza.jpg",
+   "source": "Reason Why",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T10:00:11.931092+00:00",
+   "topics": []
+  },
+  {
+   "title": "Del briefing a la reserva: cómo la tecnología está simplificando los viajes y eventos de empresa",
+   "link": "https://www.marketingdirecto.com/marketing-general/agencias/del-briefing-reserva-como-tecnologia-esta-simplificando-viajes-eventos-empresa",
+   "date": "2026-12-10T08:05:00+00:00",
+   "summary": "Minor PRO simplifica la organización de viajes corporativos, reuniones y eventos con herramientas digitales que agilizan cada proceso, aportan autonomía a los profesionales y permiten centrarse en lo verdaderamente importante: crear experiencias de valor.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/NH_Collection_Helsinki_Grand_Hansa_Meeting_Rooms_Theater_setup_Ballroom-1.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T10:00:11.931092+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Los jóvenes rechazan la publicidad excesiva: 49% abandona anuncios por saturación y 45% por su duración",
+   "link": "https://www.merca20.com/los-jovenes-rechazan-la-publicidad-excesiva-49-abandona-anuncios-por-saturacion-y-45-por-su-duracion/?utm_source=rss&utm_medium=rss&utm_campaign=los-jovenes-rechazan-la-publicidad-excesiva-49-abandona-anuncios-por-saturacion-y-45-por-su-duracion",
+   "date": "2026-12-10T08:00:51+00:00",
+   "summary": "El marketing y la publicidad digital enfrentan un nuevo desafío entre los consumidores jóvenes pertenecientes a la Generación Z",
+   "image": "https://files.merca20.com/uploads/2026/12/marketing-ipme78271121ac0413cb29dd1f523136c7b.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T10:00:11.931092+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+   "link": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+   "date": "2026-12-10T08:00:00+00:00",
+   "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
+   "image": "https://media.wired.com/photos/6b171f8a7eee16fad0752cbf/master/pass/Ex-Anthropic-Safety-Researcher-AI-Startup-Business-DSC07397_BTS.jpg",
+   "source": "Wired IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-10T10:00:11.931092+00:00",
+   "topics": []
+  },
+  {
+   "title": "Letterboxd ha contenido la respiración esperando a un comprador: con el New York Times, quizá haya encontrado al mal menor",
+   "link": "https://www.xataka.com/cine-y-tv/letterboxd-tiene-dueno-new-york-times-compra-330-millones-ultima-red-social-libre-cuotas-algoritmos",
+   "date": "2026-12-10T07:57:00+00:00",
+   "summary": "El New York Times ha pagado 330 millones de dólares en efectivo por una plataforma que seguirá siendo gratuita, y dirigida por su equipo actual. ¿Despilfarro en momentos de desesperación o hay un plan más cuidadoso detrás? La cifra se entiende mejor si analizamos lo que trae…",
+   "image": "https://i.blogs.es/810ad0/1200_800/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T10:00:11.931092+00:00",
+   "topics": []
+  },
+  {
+   "title": "Por qué Farmacias Guadalajara vende chocolates Ferrero Rocher, leche y hasta pan recién horneado si su negocio nació vendiendo medicamentos",
+   "link": "https://www.merca20.com/por-que-farmacias-guadalajara-vende-chocolates-ferrero-rocher-leche-y-hasta-pan-recien-horneado-si-su-negocio-nacio-vendiendo-medicamentos/?utm_source=rss&utm_medium=rss&utm_campaign=por-que-farmacias-guadalajara-vende-chocolates-ferrero-rocher-leche-y-hasta-pan-recien-horneado-si-su-negocio-nacio-vendiendo-medicamentos",
+   "date": "2026-12-10T07:55:19+00:00",
+   "summary": "Farmacias Guadalajara vende chocolates Ferrero Rocher, leche y hasta pan recién horneado. Así funciona el modelo de negocio que desarrolló en 1989.",
+   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipm1372f51b8ccc4cf89d64f555d859b622.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T10:00:11.931092+00:00",
+   "topics": []
+  },
+  {
+   "title": "Gráfica del día: Las aplicaciones de entretenimiento que consumen más memoria del teléfono",
+   "link": "https://www.merca20.com/grafica-del-dia-las-aplicaciones-de-entretenimiento-que-consumen-mas-memoria-del-telefono/?utm_source=rss&utm_medium=rss&utm_campaign=grafica-del-dia-las-aplicaciones-de-entretenimiento-que-consumen-mas-memoria-del-telefono",
+   "date": "2026-12-10T07:50:57+00:00",
+   "summary": "Estas apps necesitan mucho más espacio en un iPhone que hace diez años",
+   "image": "https://files.merca20.com/uploads/2026/12/grafica-del-dia-10-de-diciembre-ipmaa1b8797e4e34614892394e549bfac78.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T10:00:11.931092+00:00",
+   "topics": []
+  },
+  {
+   "title": "Martin Sorrell: «Hay que ponerse manos a la obra», el marketing ya no puede permitirse esperar",
+   "link": "https://www.marketingdirecto.com/marketing-general/entrevistas/martin-sorrell-hay-que-ponerse-manos-a-la-obra",
+   "date": "2026-12-10T07:45:00+00:00",
+   "summary": "El fundador de S4 Capital, cuya marca operativa global centrada en lo digital es Monks, defiende la agilidad y la rapidez como motores del crecimiento del sector publicitario.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Martin-Sorrell-entrevista-MKD.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T10:00:11.931092+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
   {
    "title": "Freightliner, Foton, International y Kenworth: las marcas que ganan y pierden en México",
    "link": "https://www.merca20.com/freightliner-foton-international-y-kenworth-las-marcas-que-ganan-y-pierden-en-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=freightliner-foton-international-y-kenworth-las-marcas-que-ganan-y-pierden-en-mexico",
@@ -135,8 +517,8 @@
    "category": "ia",
    "lang": "en",
    "type": "newsletter",
-   "first_seen": "2026-12-10T07:50:07.633478+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-10T07:50:07.633478+00:00",
    "topics": []
   },
   {
@@ -166,6 +548,22 @@
    "type": "article",
    "first_seen": "2026-12-10T07:50:07.633478+00:00",
    "topics": []
+  },
+  {
+   "title": "Casa Ronald McDonald y Digital Group presentan «El regalo de estar»",
+   "link": "https://www.marketingdirecto.com/creacion/casa-ronald-mcdonald-digital-group-presentan-regalo-estar",
+   "date": "2026-12-10T07:30:00+00:00",
+   "summary": "El anuncio de Navidad, rodado por Digital Group con una familia real en la Casa Ronald McDonald de Madrid, muestra cómo padres e hijos pueden seguir compartiendo su día a día cerca del hospital",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/1200x675-CTV-Casa-Ronald-McDonald.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T10:00:11.931092+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
   },
   {
    "title": "Fiat y Mercado Libre hacen alianza para lanzar el Grande Panda en México con preventa exclusiva",
@@ -250,7 +648,7 @@
    "topics": []
   },
   {
-   "title": "Llega a Action, por menos de 20 euros, la solución a un problema muy común en casas con chimenea de leña o pellets",
+   "title": "Action tiene la solución para limpiar en segundos las cenizas de la chimenea de leña o pellets por menos de 20 euros",
    "link": "https://www.xataka.com/seleccion/action-tiene-ayer-19-95-euros-solucion-a-problema-muy-comun-casas-chimenea-lena-pellets",
    "date": "2026-12-10T06:15:00+00:00",
    "summary": "Como cada semana, Action acaba de renovar su catálogo de ofertas con un buen puñado de rebajas en toda clase de dispositivos y gadgets. Y entre los de su último folleto encontramos un práctico accesorio con el que se soluciona un problema muy común en casas con chimenea: recoger…",
@@ -543,8 +941,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-10T07:50:07.633478+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-10T07:50:07.633478+00:00",
    "topics": [
     "redes"
    ]
@@ -559,8 +957,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-10T07:50:07.633478+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-10T07:50:07.633478+00:00",
    "topics": [
     "redes"
    ]
@@ -808,8 +1206,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-10T07:50:07.633478+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-10T07:50:07.633478+00:00",
    "topics": [
     "redes"
    ]
@@ -893,8 +1291,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-10T07:50:07.633478+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-10T07:50:07.633478+00:00",
    "topics": [
     "redes"
    ]
@@ -1087,8 +1485,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-10T07:50:07.633478+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-10T07:50:07.633478+00:00",
    "topics": [
     "redes",
     "seo"
@@ -1126,7 +1524,7 @@
    "title": "How Lowe’s is uniting loyalty, retail media and more to spur growth",
    "link": "https://www.marketingdive.com/news/how-lowes-is-uniting-loyalty-retail-media-and-more-to-spur-growth/876848/",
    "date": "2026-12-09T19:40:00+00:00",
-   "summary": "Functions overseen by CMO Jen Wilson are part of the retailer’s efforts to grow share of the $1 trillion U.S. home improvement market.",
+   "summary": "Functions overseen by the CMO are part of the retailer’s efforts to grow share of the $1 trillion U.S. home improvement market.",
    "image": "https://imgproxy.divecdn.com/60FP33pdVcrIP-xSTuYvULjVhhqTpE0bfJUaeaOcDlU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjc3MzQyNTk1LmpwZw==.webp",
    "source": "Marketing Dive",
    "category": "marketing",
@@ -12512,410 +12910,6 @@
    "lang": "en",
    "type": "newsletter",
    "first_seen": "2026-12-04T16:57:14.916398+00:00",
-   "topics": []
-  },
-  {
-   "title": "National Cookie Day: Where to Find the Best Deals",
-   "link": "https://www.merca20.com/national-cookie-day-where-to-find-the-best-deals/?utm_source=rss&utm_medium=rss&utm_campaign=national-cookie-day-where-to-find-the-best-deals",
-   "date": "2026-12-04T15:50:40+00:00",
-   "summary": "Restaurant chains and retailers are rolling out special offers for customers celebrating National Cookie Day",
-   "image": "https://files.merca20.com/uploads/2026/12/galletas-cookie-day-ipm112a45ec7acd4793a0420198e1fcc381.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T16:57:14.916398+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "La mayor rebaja del Galaxy Watch Ultra2 llega justo después del Cyber Monday: es uno de los mejores relojes con Android",
-   "link": "https://www.xataka.com/seleccion/mayor-rebaja-galaxy-watch-ultra2-llega-justo-despues-cyber-monday-uno-mejores-relojes-android",
-   "date": "2026-12-04T15:30:25+00:00",
-   "summary": "Si pensamos en un dispositivo con el apellido Ultra que haya salido hace poco, inevitablemente va a ser caro. Al menos de salida, porque a medida que pasa el tiempo es más probable encontrarlo con una buena oferta. Eso es justo lo que tenemos hoy con este Galaxy Watch Ultra2 de…",
-   "image": "https://i.blogs.es/cf6dac/galaxy-watch-ultra2/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T15:36:39.215561+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Hace un mes un auto de BYD alcanzó 503 kilómetros por hora; ahora la automotriz china anuncia una alianza estratégica con la FIA",
-   "link": "https://www.merca20.com/hace-un-mes-un-auto-de-byd-alcanzo-503-kilometros-por-hora-ahora-la-automotriz-china-anuncia-una-alianza-estrategica-con-la-fia/?utm_source=rss&utm_medium=rss&utm_campaign=hace-un-mes-un-auto-de-byd-alcanzo-503-kilometros-por-hora-ahora-la-automotriz-china-anuncia-una-alianza-estrategica-con-la-fia",
-   "date": "2026-12-04T15:28:59+00:00",
-   "summary": "BYD anuncia una alianza con la FIA y desplegará más de 50 vehículos en Shanghái como parte de su estrategia de movilidad sostenible y posicionamiento global",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T16:57:14.916398+00:00",
-   "og_tried": true,
-   "topics": []
-  },
-  {
-   "title": "Soriana lanza su folleto EN MÉXICO OFERTA SE DICE con descuentos navideños del 50%, 60% y 70% en diversos artículos; estará vigente del 4 al 10 de diciembre",
-   "link": "https://www.merca20.com/soriana-lanza-su-folleto-en-mexico-oferta-se-dice-con-descuentos-navidenos-del-50-60-y-70-en-diversos-articulos-estara-vigente-del-4-al-10-de-diciembre/?utm_source=rss&utm_medium=rss&utm_campaign=soriana-lanza-su-folleto-en-mexico-oferta-se-dice-con-descuentos-navidenos-del-50-60-y-70-en-diversos-articulos-estara-vigente-del-4-al-10-de-diciembre",
-   "date": "2026-12-04T15:28:56+00:00",
-   "summary": "Soriana lanzó su folleto EN MÉXICO OFERTA SE DICE, una campaña comercial con descuentos para la temporada navideña que estará vigente del 4 al 10 de diciembre",
-   "image": "https://files.merca20.com/uploads/2026/09/soriana-folleto-martes.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T15:36:39.215561+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Google Brings Search’s AI Slop Signals To Discover via @sejournal, @MattGSouthern",
-   "link": "https://www.searchenginejournal.com/google-brings-search-ai-slop-signals-to-discover/600238/",
-   "date": "2026-12-04T15:20:38+00:00",
-   "summary": "Google's slides show Discover drawing on Search signals aimed at AI slop, plus an eligibility check that filters policy violations and low-quality content.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discover-ai-slop.jpg",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-04T15:36:39.215561+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "En mitad de la carrera por la IA, Mistral ha pasado 12 millones de horas estrellando coches contra un muro. Y tiene sentido",
-   "link": "https://www.xataka.com/investigacion/mitad-carrera-ia-mistral-ha-pasado-12-millones-horas-estrellando-coches-muro-tiene-sentido",
-   "date": "2026-12-04T15:15:12+00:00",
-   "summary": "Hablemos de un muro, de un coche a 56,3 kilómetros por hora y, como mucho, de 200 milisegundos. El choque, con ligerísimas variaciones, es siempre el mismo y ha ocurrido 55.049 veces, con diez coches distintos. Todas dentro de un ordenador. En cada una el coche cambiaba de…",
-   "image": "https://i.blogs.es/31cb1d/1280px-controlled_impact_demonstration_dummies/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T15:36:39.215561+00:00",
-   "topics": []
-  },
-  {
-   "title": "Tras la polémica, SKIMS de Kim Kardashian lanza un nuevo calendario de adviento",
-   "link": "https://www.merca20.com/tras-la-polemica-skims-de-kim-kardashian-lanza-un-nuevo-calendario-de-adviento/?utm_source=rss&utm_medium=rss&utm_campaign=tras-la-polemica-skims-de-kim-kardashian-lanza-un-nuevo-calendario-de-adviento",
-   "date": "2026-12-04T15:15:06+00:00",
-   "summary": "La marca de Kim Kardashian presentó una segunda versión de su calendario navideño por 148 dólares, luego de recibir quejas por vender accesorios para el cabello y pequeños artículos que decepcionaron a sus compradores.",
-   "image": "https://files.merca20.com/uploads/2026/12/regalos-de-navidad-ipm9a249b06125c4b73b68c79116877097d.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T15:36:39.215561+00:00",
-   "topics": []
-  },
-  {
-   "title": "New Google AI Mode Navigational Site Feature",
-   "link": "https://www.seroundtable.com/google-ai-mode-navigational-site-feature-42688.html",
-   "date": "2026-12-04T15:15:00+00:00",
-   "summary": "Google Search rolled out a new AI Mode navigational site feature that shows a website navigation card that looks like the first search result listing in web search, with site links. In some cases, this only shows the navigational site card and in other cases, it shows an AI…",
-   "image": "https://images.seroundtable.com/google-ai-mode-navigational-site-feature-5WzSfiR1.jpg",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-04T15:36:39.215561+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Ulta deepens ties to sports culture as NFL’s first beauty retail partner",
-   "link": "https://www.marketingdive.com/news/ulta-deepens-ties-to-sports-culture-as-nfls-first-beauty-retail-partner/876400/",
-   "date": "2026-12-04T15:12:00+00:00",
-   "summary": "The beauty and wellness retailer will activate at Super Bowl 61 and other football events as it looks to build its positioning as a lifestyle brand.",
-   "image": "https://imgproxy.divecdn.com/uWEu69Gay2BnYOctJdvC_erAN8BP5ToYbu5p1lHCxjY/g:nowe:0:130/c:1280:723/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9mcnB0Xy1fNS5qcGVn.webp",
-   "source": "Marketing Dive",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-04T15:36:39.215561+00:00",
-   "topics": [
-    "publicidad",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Week of Nov 23 Evening News Ratings: CBS Evening News Makes Gains Thanksgiving Week",
-   "link": "https://www.adweek.com/tvnewser/week-of-nov-23-2026-evening-news-ratings/",
-   "date": "2026-12-04T15:03:48+00:00",
-   "summary": "ABC World News Tonight was the only newscast to lose viewers for the week.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2025/01/evening-news-ratings-2025.jpg?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-04T20:23:25.268986+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Estos auriculares los puedes colgar en el llavero y cuentan con audio espacial y más de 25 horas de batería",
-   "link": "https://www.xataka.com/seleccion/estos-auriculares-puedes-colgar-llavero-cuentan-audio-espacial-25-horas-bateria",
-   "date": "2026-12-04T15:02:23+00:00",
-   "summary": "Si eres de los que le encanta llevarse la música a todas partes pero no llevas bolso o mochila y odias que el estuche de los auriculares no te quepa en el bolsillo del pantalón (o abulte demasiado) o temes perderlo, la firma JLab resuelve esta problemática con los JLab JBuds…",
-   "image": "https://i.blogs.es/a18f5a/jlab-jbuds-mini-anc-1-/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T15:36:39.215561+00:00",
-   "topics": []
-  },
-  {
-   "title": "Only 13% Would Let AI Buy Unchecked – Where PPC Wins The Review Step via @sejournal, @gregjarboe",
-   "link": "https://www.searchenginejournal.com/shoppers-let-ai-shop-but-want-the-final-say-data-shows/599943/",
-   "date": "2026-12-04T15:00:45+00:00",
-   "summary": "PPC teams can win sales at the review step, where a Samsung Ads survey of 1,000 holiday shoppers suggests most want the final say.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ai-shoppers.webp",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-04T15:36:39.215561+00:00",
-   "topics": [
-    "seo",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration",
-   "link": "https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration/",
-   "date": "2026-12-04T15:00:37+00:00",
-   "summary": "Meta worked with law enforcement to remove over 1.8 million suspected sextortion accounts from our platforms in the last three months.",
-   "image": "https://about.fb.com/wp-content/uploads/2026/12/Meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration_Header.jpg?fit=1920%2C1080",
-   "source": "Meta Newsroom",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-04T15:36:39.215561+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "El mundo nunca había tenido tantos multimillonarios ni con tanto dinero. Y es gracias a quienes están heredando fortunas",
-   "link": "https://www.xataka.com/empresas-y-economia/alguien-ha-calculado-cuantos-multimillonarios-hay-mundo-cuanto-patrimonio-manejan-se-ha-encontrado-cifras-record",
-   "date": "2026-12-04T15:00:00+00:00",
-   "summary": "La Real Academia (RAE) define “multimillonario” como aquel que tiene “muchos millones”, una clase de persona con la que no es habitual cruzarse al caminar por la calle o ir a comprar pan al súper. Sin embargo, y a pesar de toda el aura de exclusividad que acompaña a la palabra,…",
-   "image": "https://i.blogs.es/980551/54348704457_ab73799054_k/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T15:36:39.215561+00:00",
-   "topics": []
-  },
-  {
-   "title": "Daily Search Forum Recap: December 4, 2026",
-   "link": "https://www.seroundtable.com/recap-12-04-2026-42684.html",
-   "date": "2026-12-04T15:00:00+00:00",
-   "summary": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. Google Search Central Live was today in Zurich...",
-   "image": "https://www.seroundtable.com/images/ser-feature-graphic-recap.png",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-04T15:36:39.215561+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Mientras Suburbia lanza su última Noche Morada de 2026, Sears tendrá su Gran Venta Nocturna del 4 al 7 de diciembre con descuentos de hasta 55%",
-   "link": "https://www.merca20.com/mientras-suburbia-lanza-su-ultima-noche-morada-de-2026-sears-tendra-su-gran-venta-nocturna-del-4-al-7-de-diciembre-con-descuentos-de-hasta-55/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-suburbia-lanza-su-ultima-noche-morada-de-2026-sears-tendra-su-gran-venta-nocturna-del-4-al-7-de-diciembre-con-descuentos-de-hasta-55",
-   "date": "2026-12-04T14:58:44+00:00",
-   "summary": "La coincidencia de ambas campañas coloca a Sears y Suburbia frente al mismo consumidor durante una temporada importante para el comercio minorista",
-   "image": "https://files.merca20.com/uploads/2026/10/suburbia-sears-noches-moradas.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T15:36:39.215561+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Lidl vende esta freidora de aire Cosori: con doble cesta, capacidad para toda la familia y apta para lavavajillas",
-   "link": "https://www.xataka.com/seleccion/lidl-vende-esta-freidora-aire-cosori-doble-cesta-capacidad-para-toda-familia-apta-para-lavavajillas",
-   "date": "2026-12-04T14:46:19+00:00",
-   "summary": "Quienes cocinan a diario para varias personas suelen encontrarse con el mismo límite en las freidoras de aire convencionales: hacer tandas seguidas o mezclar alimentos con tiempos muy diferentes en una sola cubeta. Pero esto tiene solución con una freidora de aire de doble cesta…",
-   "image": "https://i.blogs.es/ff8ce3/lidl-3-/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T15:36:39.215561+00:00",
-   "topics": []
-  },
-  {
-   "title": "Mientras los mexicanos padecen el frío, llega el Café y Chocolate Fest 2026 a CDMX este fin de semana",
-   "link": "https://www.merca20.com/mientras-los-mexicanos-padecen-el-frio-llega-el-cafe-y-chocolate-fest-2026-a-cdmx-este-fin-de-semana/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-padecen-el-frio-llega-el-cafe-y-chocolate-fest-2026-a-cdmx-este-fin-de-semana",
-   "date": "2026-12-04T14:44:01+00:00",
-   "summary": "El Café y Chocolate Fest 2026 en CDMX se llevará a cabo este sábado 5 y domingo 6 de diciembre",
-   "image": "https://files.merca20.com/uploads/2026/12/foto-laura-islas-chocolate-1-ipm6e7103e1db49490ca138b5aa13983224.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T15:36:39.215561+00:00",
-   "topics": []
-  },
-  {
-   "title": "Influencers are changing holiday marketing: What advertisers need to know",
-   "link": "https://www.marketingdive.com/news/influencers-are-changing-holiday-marketing-what-advertisers-need-to-know/876409/",
-   "date": "2026-12-04T14:18:21+00:00",
-   "summary": "Unilever saw the number of influencers it works with globally jump from 20,000 to 500,000 in just two years.",
-   "image": "https://imgproxy.divecdn.com/aaB7RNcRVvAB1jbR2GP11YataKkcwE0yIovzf-PJx3o/g:nowe:0:13/c:1024:578/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA2NTU0MDM3LmpwZw==.webp",
-   "source": "Marketing Dive",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-04T15:36:39.215561+00:00",
-   "topics": [
-    "redes",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "‘Los juegos del hambre’ y ‘Tierra de mafiosos’, en lo más alto del podio del streaming en noviembre",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/medios/juegos-hambre-tierra-mafiosos-alto-podio-streaming-noviembre",
-   "date": "2026-12-04T14:10:52+00:00",
-   "summary": "'Tierra de mafiosos' fue la serie más popular del streaming en noviembre. Y 'Los juegos del hambre' fue, por su parte, la película más popular.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/juegos-de-hambre-streaming.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-04T16:57:14.916398+00:00",
-   "topics": []
-  },
-  {
-   "title": "Aviso SEP, así quedan las últimas semanas de clases de diciembre en preescolar, primaria y secundaria, antes de los 19 días de descanso por vacaciones de invierno 2026",
-   "link": "https://www.merca20.com/aviso-sep-asi-quedan-las-ultimas-semanas-de-clases-de-diciembre-en-preescolar-primaria-y-secundaria-antes-de-los-19-dias-de-descanso-por-vacaciones-de-invierno-2026/?utm_source=rss&utm_medium=rss&utm_campaign=aviso-sep-asi-quedan-las-ultimas-semanas-de-clases-de-diciembre-en-preescolar-primaria-y-secundaria-antes-de-los-19-dias-de-descanso-por-vacaciones-de-invierno-2026",
-   "date": "2026-12-04T14:09:08+00:00",
-   "summary": "Consulta cómo quedan las últimas dos semanas de clases de diciembre 2026, cuándo inician las vacaciones de la SEP y qué día regresan los alumnos.",
-   "image": "https://files.merca20.com/uploads/2026/11/Aviso-SEP-asi-quedan-las-clases-de-diciembre-2026-alumnos-tendran-solo-14-dias-de-escuela-antes-de-las-vacaciones-de-invierno-.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T14:16:03.504722+00:00",
-   "topics": []
-  },
-  {
-   "title": "El interrogatorio del senado de EEUU a Jensen Huang deja una duda en el aire: en qué posición queda Nvidia ahora",
-   "link": "https://www.xataka.com/empresas-y-economia/interrogatorio-senado-eeuu-a-jensen-huang-deja-duda-aire-que-posicion-queda-nvidia-ahora",
-   "date": "2026-12-04T14:04:56+00:00",
-   "summary": "Jensen Huang no ha pasado el mejor mes de su vida. Ha pasado de ser el directivo con el que todos querían hacerse la foto a una piedra en el zapato para altos cargos políticos de y de seguridad en EEUU. Huang recuperó su puesto al frente de Nvidia, pero ahora toca dar las…",
-   "image": "https://i.blogs.es/1c55de/jensen-huang/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T14:16:03.504722+00:00",
-   "topics": []
-  },
-  {
-   "title": "DoorDash systems were hacked using ‘automated AI tools’",
-   "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-   "date": "2026-12-04T13:57:34+00:00",
-   "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "source": "The Verge IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-04T15:36:39.215561+00:00",
-   "topics": []
-  },
-  {
-   "title": "Cuatro campañas publicitarias que encontraron en la incertidumbre una oportunidad creativa",
-   "link": "https://www.merca20.com/campanas-publicitarias-riesgo-incertidumbre-royal-seguros-columbia/?utm_source=rss&utm_medium=rss&utm_campaign=campanas-publicitarias-riesgo-incertidumbre-royal-seguros-columbia",
-   "date": "2026-12-04T13:52:06+00:00",
-   "summary": "Del automovilismo a la prevención de desastres naturales, cuatro marcas encontraron diferentes maneras de incorporar la incertidumbre a sus estrategias de marketing y publicidad.",
-   "image": "https://files.merca20.com/uploads/2026/09/bigstock-Marketing-concept-torn-newspap-43442689.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T14:16:03.504722+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Sam’s Club vende casitas de chocolate Oreo para armar y decorar en Navidad 2026, tras adelantar rosca gourmet con La Lechera y Philadelphia",
-   "link": "https://www.merca20.com/sams-club-vende-casitas-de-chocolate-oreo-para-armar-y-decorar-en-navidad-2026-tras-adelantar-rosca-gourmet-con-la-lechera-y-philadelphia/?utm_source=rss&utm_medium=rss&utm_campaign=sams-club-vende-casitas-de-chocolate-oreo-para-armar-y-decorar-en-navidad-2026-tras-adelantar-rosca-gourmet-con-la-lechera-y-philadelphia",
-   "date": "2026-12-04T13:48:31+00:00",
-   "summary": "Sam’s Club vende un kit de mini casitas de chocolate Oreo para armar y decorar en Navidad 2026. Conoce su precio, qué incluye y cómo comprarlo.",
-   "image": "https://files.merca20.com/uploads/2026/11/Oreo-campana-de-Navidad.-Foto-Bicstockt-94362044.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T14:16:03.504722+00:00",
-   "topics": []
-  },
-  {
-   "title": "Ticker: Ayman Mohyeldin Re-Ups with MS NOW",
-   "link": "https://www.adweek.com/tvnewser/ticker-ayman-mohyeldin-re-ups-with-ms-now/",
-   "date": "2026-12-04T13:44:07+00:00",
-   "summary": "MS NOW reached a late-night buzzer-beating agreement with the Writers Guild of America East.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2025/11/Door-Image-MS-NOW.jpg-e1763400594111.jpeg?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-04T19:06:17.729398+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "España ya sabe dónde guardará sus residuos nucleares durante décadas. Lo que todavía no sabe es dónde enterrarlos para siempre",
-   "link": "https://www.xataka.com/energia/espana-sabe-donde-guardara-sus-residuos-nucleares-durante-decadas-que-todavia-no-sabe-donde-enterrarlos-para-siempre",
-   "date": "2026-12-04T13:42:25+00:00",
-   "summary": "A pesar de que la Unión Europea la reconoce como una actividad económica medioambientalmente sostenible y la clasifica como verde, la energía nuclear sigue teniendo un enorme problema: sus residuos radiactivos. Los desechos que se generan deben ser correctamente tratados y…",
-   "image": "https://i.blogs.es/175cdf/pexels-distelapparath-3044470/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T14:16:03.504722+00:00",
-   "topics": []
-  },
-  {
-   "title": "El turrón de Fini y Lacasitos que endulzará esta Navidad",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/turron-fini-lacasitos-endulzara-navidad",
-   "date": "2026-12-04T13:24:00+00:00",
-   "summary": "Este cobranding reúne a dos referencias que han acompañado a varias generaciones y aporta un estilo más divertido y colorido al dulce más tradicional de estas fechas",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Fini-Lacasitos-Navidad.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-04T14:16:03.504722+00:00",
    "topics": []
   }
  ]
