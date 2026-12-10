@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:58:08.327570+00:00",
+ "updated": "2026-12-10T01:38:04.116812+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,13 +7,13 @@
  "trends": [
   {
    "term": "google",
-   "count": 65,
-   "growth": 8.9
+   "count": 66,
+   "growth": 9.6
   },
   {
    "term": "navidad",
    "count": 26,
-   "growth": 4.1
+   "growth": 4.4
   },
   {
    "term": "ads",
@@ -23,7 +23,7 @@
   {
    "term": "search",
    "count": 22,
-   "growth": 6.4
+   "growth": 7.3
   },
   {
    "term": "méxico",
@@ -71,6 +71,11 @@
    "growth": 5.2
   },
   {
+   "term": "nvidia",
+   "count": 11,
+   "growth": 4.4
+  },
+  {
    "term": "meta",
    "count": 11,
    "growth": 4.4
@@ -86,17 +91,53 @@
    "growth": 4.1
   },
   {
-   "term": "nvidia",
-   "count": 10,
-   "growth": 4.1
-  },
-  {
    "term": "menos",
    "count": 10,
    "growth": 4.8
   }
  ],
  "items": [
+  {
+   "title": "Nvidia just issued a slew of new warnings about problems with its business",
+   "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+   "date": "2026-12-10T00:38:14+00:00",
+   "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-10T01:38:04.116812+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "P.F. Chang’s Opens New Restaurant in the U.S.: Here’s Where",
+   "link": "https://www.merca20.com/p-f-changs-opens-new-restaurant-in-the-u-s-heres-where/?utm_source=rss&utm_medium=rss&utm_campaign=p-f-changs-opens-new-restaurant-in-the-u-s-heres-where",
+   "date": "2026-12-10T00:24:49+00:00",
+   "summary": "P.F. Chang’s new location south of Indianapolis features facilities designed to accommodate more than 200 guests",
+   "image": "https://files.merca20.com/uploads/2026/12/pf-chang-s-ipm59d4143dbc4c46fda702a3ed77469f56.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T01:38:04.116812+00:00",
+   "topics": []
+  },
+  {
+   "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+   "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+   "date": "2026-12-09T23:56:27+00:00",
+   "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette…",
+   "image": "https://img.youtube.com/vi/_cUd4W6HMXI/maxresdefault.jpg",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-10T01:38:04.116812+00:00",
+   "og_tried": true,
+   "topics": []
+  },
   {
    "title": "Avengers Doomsday esconde secretos que ni siquiera sus propios actores conocen y los hermanos Russo se confiesan en una carta",
    "link": "https://www.merca20.com/avengers-doomsday-esconde-secretos-que-ni-siquiera-sus-propios-actores-conocen-y-los-hermanos-russo-se-confiesan-en-una-carta/?utm_source=rss&utm_medium=rss&utm_campaign=avengers-doomsday-esconde-secretos-que-ni-siquiera-sus-propios-actores-conocen-y-los-hermanos-russo-se-confiesan-en-una-carta",
@@ -195,6 +236,20 @@
    "topics": []
   },
   {
+   "title": "datasette-llama-server-mac 1.1.1a0",
+   "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+   "date": "2026-12-09T22:58:54+00:00",
+   "summary": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent +…",
+   "image": "",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-10T01:38:04.116812+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
    "title": "Google actualiza su algoritmo en diciembre 2026, tiene alcance mundial, comprende todos los idiomas y estas páginas web podrían perder posicionamiento",
    "link": "https://www.merca20.com/google-actualiza-su-algoritmo-en-diciembre-2026-tiene-alcance-mundial-comprende-todos-los-idiomas-y-estas-paginas-web-podrian-perder-posicionamiento/?utm_source=rss&utm_medium=rss&utm_campaign=google-actualiza-su-algoritmo-en-diciembre-2026-tiene-alcance-mundial-comprende-todos-los-idiomas-y-estas-paginas-web-podrian-perder-posicionamiento",
    "date": "2026-12-09T22:49:59+00:00",
@@ -205,6 +260,19 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-09T23:58:08.327570+00:00",
+   "topics": []
+  },
+  {
+   "title": "datasette-llama-server 0.1a0",
+   "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+   "date": "2026-12-09T22:49:53+00:00",
+   "summary": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also…",
+   "image": "https://static.simonwillison.net/static/2026/datasette-llama-server.webp",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-10T01:38:04.116812+00:00",
    "topics": []
   },
   {
@@ -226,7 +294,7 @@
    "date": "2026-12-09T22:30:00+00:00",
    "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -2407,6 +2475,21 @@
    "topics": [
     "seo",
     "publicidad",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Descubre Gemini Minis, los asistentes de IA de Google",
+   "link": "https://marketing4ecommerce.net/gemini-minis-que-son-y-como-funcionan/",
+   "date": "2026-12-09T11:14:38+00:00",
+   "summary": "Qué son los Gemini minis, cómo funcionan en una empresa o ecommerce, quién puede usarlos y qué definir antes de crear el primero.[…]",
+   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/gemini-minis-que-son-y-como-funcionan-1024x614.jpg",
+   "source": "Marketing4eCommerce",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T01:38:04.116812+00:00",
+   "topics": [
     "ecommerce"
    ]
   },
@@ -7414,7 +7497,7 @@
    "date": "2026-12-07T18:00:00+00:00",
    "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12853,95 +12936,6 @@
    "first_seen": "2026-12-04T12:40:14.668801+00:00",
    "topics": [
     "seo",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Heinz reivindica el sabor por encima de la decoración en Navidad: «No mejora tu mesa, mejora tu comida»",
-   "link": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/heinz-reivindica-sabor-decoracion-navidad-mejora-mesa-mejora-comida",
-   "date": "2026-12-04T11:18:35+00:00",
-   "summary": "La marca lanza su primera campaña navideña en España y Francia jugando con el contraste entre las mesas más sofisticadas y su icónico bote de mayonesa.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/HEINZ.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-04T12:40:14.668801+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Posts On Google Search Central Live 2026 Event",
-   "link": "https://www.seroundtable.com/google-search-central-live-2026-42683.html",
-   "date": "2026-12-04T11:12:00+00:00",
-   "summary": "I was not able to make the Google Search Central Live 2026 event in person but there are plenty of SEOs and marketers there who are sharing content from the event. The event is currently underway, it is one day event, today, December 4th, and here are some of the posts I found…",
-   "image": "https://images.seroundtable.com/google-search-central-live-zurich-2026-SYZmA9Jr.jpg",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-04T12:40:14.668801+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Madrid acaba de hacer el negocio del año con una vivienda pública: vende una casa de 90m2 por un 51% más de lo tasado",
-   "link": "https://www.xataka.com/magnet/madrid-acaba-hacer-negocio-ano-vivienda-publica-vende-casa-90m2-51-tasado",
-   "date": "2026-12-04T11:01:25+00:00",
-   "summary": "Te propongo un juego antes de meternos en materia: abre Google Maps, busca la calle de la Atalaya nº20 de Chamartín (Madrid) y echa un ojo a la casa que aparecerá en pantalla. Pequeña. Discreta. El tejado no pasa por su mejor momento, la parte baja de la fachada está ennegrecida…",
-   "image": "https://i.blogs.es/58d8e3/madrid/1024_2000.png",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T11:28:54.048721+00:00",
-   "topics": []
-  },
-  {
-   "title": "MediaMarkt liquida el accesorio más top de PlayStation para disfrutar de tus videojuegos favoritos en (casi) cualquier lugar",
-   "link": "https://www.xataka.com/seleccion/mediamarkt-liquida-accesorio-top-playstation-para-disfrutar-tus-videojuegos-favoritos-casi-cualquier-lugar",
-   "date": "2026-12-04T11:00:23+00:00",
-   "summary": "Ha pasado bastante tiempo desde que se lanzó la PlayStation Portal y hoy en día podemos decir que es un accesorio mucho más completo de lo que era al principio. Desde entonces, hemos encontrado este accesorio de oferta a cuentagotas, y si no llegamos a aprovechar el descuento…",
-   "image": "https://i.blogs.es/534717/playstation-portal/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-04T11:28:54.048721+00:00",
-   "topics": []
-  },
-  {
-   "title": "El Corte Inglés desvela en un mágico spot el recorrido de las cartas a Papá Noel, los Reyes Magos y el Olentzero",
-   "link": "https://www.marketingdirecto.com/campanas-navidenas/corte-ingles-magico-spot-recorrido-cartas-navidad",
-   "date": "2026-12-04T11:00:17+00:00",
-   "summary": "La campaña invita a descubrir el Departamento de Cartas Mágicas, un lugar secreto donde se pone en marcha un engranaje movido por la ilusión.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/corte-ingles-cartas-navidad-2026-3.jpg",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-04T12:40:14.668801+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "AI Kids Toys Are Close to Extinction This Christmas",
-   "link": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
-   "date": "2026-12-04T11:00:00+00:00",
-   "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
-   "image": "https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/master/pass/GettyImages-2244624735.jpg",
-   "source": "Wired IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-04T11:28:54.048721+00:00",
-   "topics": [
     "ecommerce"
    ]
   }
