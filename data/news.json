@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:46:56.713892+00:00",
+ "updated": "2026-12-11T22:01:20.296200+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -8,12 +8,12 @@
   {
    "term": "google",
    "count": 61,
-   "growth": 7.9
+   "growth": 7.5
   },
   {
    "term": "méxico",
-   "count": 28,
-   "growth": 12.7
+   "count": 27,
+   "growth": 12.2
   },
   {
    "term": "navidad",
@@ -38,7 +38,7 @@
   {
    "term": "ads",
    "count": 18,
-   "growth": 5.3
+   "growth": 4.8
   },
   {
    "term": "amazon",
@@ -61,24 +61,24 @@
    "growth": 5.9
   },
   {
-   "term": "españa",
-   "count": 15,
-   "growth": 8.6
-  },
-  {
    "term": "openai",
    "count": 14,
-   "growth": 8.1
+   "growth": 10.5
+  },
+  {
+   "term": "netflix",
+   "count": 14,
+   "growth": 10.5
+  },
+  {
+   "term": "españa",
+   "count": 14,
+   "growth": 6.6
   },
   {
    "term": "business",
    "count": 14,
    "growth": 6.6
-  },
-  {
-   "term": "netflix",
-   "count": 13,
-   "growth": 9.8
   },
   {
    "term": "casa",
@@ -88,7 +88,7 @@
   {
    "term": "meta",
    "count": 11,
-   "growth": 6.5
+   "growth": 5.2
   },
   {
    "term": "huang",
@@ -97,6 +97,67 @@
   }
  ],
  "items": [
+  {
+   "title": "NIVEA Turns a Truck Into a Free Mobile Spa for Holiday Shoppers in New York City",
+   "link": "https://www.merca20.com/nivea-turns-a-truck-into-a-free-mobile-spa-for-holiday-shoppers-in-new-york-city/?utm_source=rss&utm_medium=rss&utm_campaign=nivea-turns-a-truck-into-a-free-mobile-spa-for-holiday-shoppers-in-new-york-city",
+   "date": "2026-12-11T21:40:23+00:00",
+   "summary": "NIVEA partners with Saratoga Spring Water and CVS Pharmacy to launch a free mobile spa and connect with consumers during the holiday shopping season.",
+   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipm0c5b44c8cab44efdb4a3275f34bc6345.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T22:01:20.296200+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Emily en París temporada 6: ¿qué día se estrena en Netflix?",
+   "link": "https://www.merca20.com/emily-en-paris-temporada-6-que-dia-se-estrena-en-netflix/?utm_source=rss&utm_medium=rss&utm_campaign=emily-en-paris-temporada-6-que-dia-se-estrena-en-netflix",
+   "date": "2026-12-11T21:20:51+00:00",
+   "summary": "La temporada 6 de Emily en París combinará el regreso a los escenarios parisinos con viajes a destinos como Grecia y Mónaco",
+   "image": "https://files.merca20.com/uploads/2026/12/emily-en-paris-ipm3bf313dccf224fd8b3381b722220db14.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T22:01:20.296200+00:00",
+   "topics": []
+  },
+  {
+   "title": "Google Expands UCP Checkout To YouTube Ads And More Platforms via @sejournal, @brookeosmundson",
+   "link": "https://www.searchenginejournal.com/google-expands-ucp-checkout-youtube-ads-ecommerce-platforms/601252/",
+   "date": "2026-12-11T21:08:29+00:00",
+   "summary": "Google expands Universal Commerce Protocol (UCP) checkout to YouTube Ads. Learn about campaign eligibility, ecommerce integrations, and conversion tracking implications for advertisers.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/shutterstock_2599513947_1600x840-613.png",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-11T22:01:20.296200+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes",
+    "seo",
+    "publicidad",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+   "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+   "date": "2026-12-11T20:57:05+00:00",
+   "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217198328.jpeg?resize=1200,800",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-11T22:01:20.296200+00:00",
+   "og_tried": true,
+   "topics": []
+  },
   {
    "title": "Spotify despedirá a 400 empleados pese a sus buenos resultados",
    "link": "https://www.merca20.com/spotify-despedira-a-400-empleados-pese-a-sus-buenos-resultados/?utm_source=rss&utm_medium=rss&utm_campaign=spotify-despedira-a-400-empleados-pese-a-sus-buenos-resultados",
@@ -146,8 +207,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T20:46:56.713892+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T20:46:56.713892+00:00",
    "topics": [
     "seo"
    ]
@@ -256,8 +317,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T20:46:56.713892+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T20:46:56.713892+00:00",
    "topics": []
   },
   {
@@ -572,6 +633,22 @@
    "topics": []
   },
   {
+   "title": "Meta Is Spending Big to Market Muse. Growth Has Stalled Anyway",
+   "link": "https://www.adweek.com/media/meta-is-spending-big-to-market-muse-growth-has-stalled-anyway/",
+   "date": "2026-12-11T16:31:03+00:00",
+   "summary": "Meta has dedicated nearly half of its Q4 advertising budget so far to promote the personal AI agent as seeks to maintain early momentum",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/muse-download-image.png?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-11T22:01:20.296200+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
    "title": "Tyson Fury vs. Anthony Joshua: ¿a qué hora y dónde ver la pelea EN VIVO hoy?",
    "link": "https://www.merca20.com/tyson-fury-vs-anthony-joshua-a-que-hora-y-donde-ver-la-pelea-en-vivo-hoy/?utm_source=rss&utm_medium=rss&utm_campaign=tyson-fury-vs-anthony-joshua-a-que-hora-y-donde-ver-la-pelea-en-vivo-hoy",
    "date": "2026-12-11T16:20:42+00:00",
@@ -664,8 +741,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T20:46:56.713892+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T20:46:56.713892+00:00",
    "topics": [
     "publicidad"
    ]
@@ -775,8 +852,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T20:46:56.713892+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T20:46:56.713892+00:00",
    "topics": [
     "publicidad"
    ]
@@ -2765,7 +2842,7 @@
    "title": "LinkedIn adds more event management tools",
    "link": "https://www.socialmediatoday.com/news/linkedin-adds-more-event-management-tools/877037/",
    "date": "2026-12-10T21:56:40+00:00",
-   "summary": "Event organizers can now upload alternative footage after a live event ends without losing any engagement data.",
+   "summary": "The platform is offering organizers the option to upload alternative footage after a live event ends, without losing engagement data.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -2778,10 +2855,10 @@
    ]
   },
   {
-   "title": "Meta adds new partners to Muse for Small Business feature",
+   "title": "Meta adds new connectors to Muse for Small Business",
    "link": "https://www.socialmediatoday.com/news/meta-adds-new-connectors-to-muse-for-small-business/877035/",
    "date": "2026-12-10T21:51:40+00:00",
-   "summary": "SMBs can activate their own Muse agents via seven new partners, including Adobe, Hootsuite, HubSpot and Zendesk.",
+   "summary": "SMBs will now be able to activate their own Muse agents via seven new partners, including Adobe, Hootsuite, HubSpot and Zendesk.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -2812,7 +2889,7 @@
    "title": "YouTube tests conversational AI editing tools",
    "link": "https://www.socialmediatoday.com/news/youtube-tests-conversational-ai-editing-tools/877032/",
    "date": "2026-12-10T21:38:11+00:00",
-   "summary": "The feature can help users organize and edit existing footage, but it isn’t able to generate synthetic visuals.",
+   "summary": "The feature can help users organize and edit existing footage, but isn’t able to generate synthetic visuals.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -2825,10 +2902,10 @@
    ]
   },
   {
-   "title": "Threads expands Close Friends feature to US",
+   "title": "Threads expands Close Friends feature to U.S. users",
    "link": "https://www.socialmediatoday.com/news/threads-expands-close-friends-feature-to-us-users/877031/",
    "date": "2026-12-10T21:35:54+00:00",
-   "summary": "The capability allows for more private sharing, which could encourage posting by avoiding the potential for bot replies and public harassment.",
+   "summary": "The feature allows for more private sharing, which could encourage posting by avoiding the potential for bot replies and public harassment.",
    "image": "https://imgproxy.divecdn.com/4xiraXywmoDHMMunBy7iWpCsn-Gi8Z0s3wVM7v8MjBE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS90aHJlYWRzX2ZyaWVuZHMyLnBuZw==.webp",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3135,7 +3212,7 @@
    "title": "YouTube launches dynamic thumbnails",
    "link": "https://www.socialmediatoday.com/news/youtube-launches-dynamic-thumbnails/877023/",
    "date": "2026-12-10T18:53:29+00:00",
-   "summary": "Creators can display up to three different thumbnail images to different viewers based on engagement history.",
+   "summary": "The feature enables creators to display up to three different thumbnail images to different viewers, based on engagement history.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -6425,7 +6502,7 @@
    "date": "2026-12-09T22:30:00+00:00",
    "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12900,78 +12977,6 @@
    "topics": [
     "publicidad"
    ]
-  },
-  {
-   "title": "Introducing Scam Alert on WhatsApp",
-   "link": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
-   "date": "2026-12-08T05:00:30+00:00",
-   "summary": "We’re adding another layer of protection to WhatsApp with Scam Alert, a feature that warns you when a message may be a scam.",
-   "image": "https://about.fb.com/wp-content/uploads/2026/12/WA-Scam-Alert__Header.jpg?fit=1920%2C1080",
-   "source": "Meta Newsroom",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-08T06:27:16.951243+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Millennium expands access to OpenAI models and expertise",
-   "link": "https://openai.com/index/millennium-expands-openai-access",
-   "date": "2026-12-08T05:00:00+00:00",
-   "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-08T14:41:11.018658+00:00",
-   "topics": []
-  },
-  {
-   "title": "Ulta Beauty Becomes the NFL’s First Official Beauty Retail Partner, Set to Debut at the 2027 Super Bowl",
-   "link": "https://www.merca20.com/ulta-beauty-becomes-the-nfls-first-official-beauty-retail-partner-set-to-debut-at-the-2027-super-bowl/?utm_source=rss&utm_medium=rss&utm_campaign=ulta-beauty-becomes-the-nfls-first-official-beauty-retail-partner-set-to-debut-at-the-2027-super-bowl",
-   "date": "2026-12-08T04:59:56+00:00",
-   "summary": "Ulta Beauty becomes the NFL’s first official beauty retail partner and will develop licensed products and brand activations beginning with the 2027 Super Bowl.",
-   "image": "https://files.merca20.com/uploads/2026/09/bigstock-nfl-crocs.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-08T05:08:17.893684+00:00",
-   "topics": [
-    "publicidad",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Ferrero Rocher México envía mensajes tras polémica por despido de trabajadora de Farmacias Guadalajara que recogió exhibidor de cartón de la basura para sus gatitos",
-   "link": "https://www.merca20.com/ferrero-rocher-mexico-envia-mensajes-tras-polemica-por-despido-de-trabajadora-de-farmacias-guadalajara-que-recogio-exhibidor-de-carton-de-la-basura-para-sus-gatitos/?utm_source=rss&utm_medium=rss&utm_campaign=ferrero-rocher-mexico-envia-mensajes-tras-polemica-por-despido-de-trabajadora-de-farmacias-guadalajara-que-recogio-exhibidor-de-carton-de-la-basura-para-sus-gatitos",
-   "date": "2026-12-08T04:41:20+00:00",
-   "summary": "Ferrero Rocher México responde a la polémica por el presunto despido de una trabajadora de Farmacias Guadalajara tras un video viral sobre sus gatos.",
-   "image": "https://files.merca20.com/uploads/2026/03/profeco-chocolates-2026.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-08T05:08:17.893684+00:00",
-   "topics": []
-  },
-  {
-   "title": "datasette 0.65.7",
-   "link": "https://simonwillison.net/2026/Dec/8/datasette/",
-   "date": "2026-12-08T03:34:43+00:00",
-   "summary": "Release: datasette 0.65.7 Fixed an exception caused by a POST to a non-write canned query. ( #3172 ) Tags: datasette",
-   "image": "",
-   "source": "Simon Willison",
-   "category": "ia",
-   "lang": "en",
-   "type": "newsletter",
-   "og_tried": true,
-   "first_seen": "2026-12-09T08:33:29.907165+00:00",
-   "topics": []
   }
  ]
 }
