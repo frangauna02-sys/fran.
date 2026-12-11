@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:13:16.341463+00:00",
+ "updated": "2026-12-11T20:46:56.713892+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -8,22 +8,17 @@
   {
    "term": "google",
    "count": 61,
-   "growth": 8.3
+   "growth": 7.9
   },
   {
    "term": "méxico",
-   "count": 27,
-   "growth": 12.2
+   "count": 28,
+   "growth": 12.7
   },
   {
    "term": "navidad",
-   "count": 25,
-   "growth": 8.3
-  },
-  {
-   "term": "search",
-   "count": 22,
-   "growth": 5.8
+   "count": 26,
+   "growth": 8.6
   },
   {
    "term": "marketing",
@@ -31,14 +26,9 @@
    "growth": 9.6
   },
   {
-   "term": "ads",
-   "count": 19,
-   "growth": 6.4
-  },
-  {
-   "term": "nvidia",
-   "count": 18,
-   "growth": 10.2
+   "term": "search",
+   "count": 20,
+   "growth": 4.7
   },
   {
    "term": "chatgpt",
@@ -46,9 +36,19 @@
    "growth": 8.3
   },
   {
+   "term": "ads",
+   "count": 18,
+   "growth": 5.3
+  },
+  {
    "term": "amazon",
    "count": 17,
-   "growth": 7.9
+   "growth": 6.6
+  },
+  {
+   "term": "nvidia",
+   "count": 16,
+   "growth": 6.3
   },
   {
    "term": "precio",
@@ -58,7 +58,7 @@
   {
    "term": "marcas",
    "count": 15,
-   "growth": 5.1
+   "growth": 5.9
   },
   {
    "term": "españa",
@@ -68,7 +68,7 @@
   {
    "term": "openai",
    "count": 14,
-   "growth": 6.6
+   "growth": 8.1
   },
   {
    "term": "business",
@@ -76,14 +76,9 @@
    "growth": 6.6
   },
   {
-   "term": "news",
+   "term": "netflix",
    "count": 13,
-   "growth": 3.9
-  },
-  {
-   "term": "microsoft",
-   "count": 12,
-   "growth": 9.1
+   "growth": 9.8
   },
   {
    "term": "casa",
@@ -93,10 +88,138 @@
   {
    "term": "meta",
    "count": 11,
-   "growth": 4.4
+   "growth": 6.5
+  },
+  {
+   "term": "huang",
+   "count": 11,
+   "growth": 12.0
   }
  ],
  "items": [
+  {
+   "title": "Spotify despedirá a 400 empleados pese a sus buenos resultados",
+   "link": "https://www.merca20.com/spotify-despedira-a-400-empleados-pese-a-sus-buenos-resultados/?utm_source=rss&utm_medium=rss&utm_campaign=spotify-despedira-a-400-empleados-pese-a-sus-buenos-resultados",
+   "date": "2026-12-11T20:30:30+00:00",
+   "summary": "En un comunicado dirigido a sus trabajadores, los codirectores ejecutivos Alex Norström y Gustav Söderström explicaron que la empresa necesita adaptar su estructura para aprovechar las oportunidades que están surgiendo en la industria del entretenimiento digital.",
+   "image": "https://files.merca20.com/uploads/2026/12/despidos-ipm5c36d58f14224ebaad419d68e666aeac.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T20:46:56.713892+00:00",
+   "topics": []
+  },
+  {
+   "title": "Emily in Paris Season 6: When Does It Premiere on Netflix?",
+   "link": "https://www.merca20.com/emily-in-paris-season-6-when-does-it-premiere-on-netflix/?utm_source=rss&utm_medium=rss&utm_campaign=emily-in-paris-season-6-when-does-it-premiere-on-netflix",
+   "date": "2026-12-11T20:26:22+00:00",
+   "summary": "Season 6 of Emily in Paris will head back to Paris while also taking viewers to new destinations, including Greece and Monaco",
+   "image": "https://files.merca20.com/uploads/2026/12/emily-in-paris-ipmbc78ea16b00848b39c8d43916b52784e.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T20:46:56.713892+00:00",
+   "topics": []
+  },
+  {
+   "title": "Netflix le arrebata a Fox los derechos del Mundial 2030 y 2034 en Estados Unidos por hasta 4 mil millones de dólares",
+   "link": "https://www.merca20.com/netflix-le-arrebata-a-fox-los-derechos-del-mundial-2030-y-2034-en-estados-unidos-por-hasta-4-mil-millones-de-dolares/?utm_source=rss&utm_medium=rss&utm_campaign=netflix-le-arrebata-a-fox-los-derechos-del-mundial-2030-y-2034-en-estados-unidos-por-hasta-4-mil-millones-de-dolares",
+   "date": "2026-12-11T20:06:59+00:00",
+   "summary": "Netflix amplía su apuesta por las transmisiones deportivas y se prepara para llevar a su plataforma dos de los torneos más importantes del futbol internacional",
+   "image": "https://files.merca20.com/uploads/2026/12/netflix-mundial-futbol-ipm30bbddfe352f40a1899687faabf8337f.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T20:46:56.713892+00:00",
+   "topics": []
+  },
+  {
+   "title": "Publisher Traffic During Google’s November Core Update – U.K. State Of Publishing 2026",
+   "link": "https://www.searchenginejournal.com/publisher-traffic-during-googles-november-core-update-u-k-state-of-publishing-2026/600763/",
+   "date": "2026-12-11T20:00:51+00:00",
+   "summary": "Fifty-two U.K. publishers recorded 972 million visits in November. Regional news sites fell 7.4%, digital publishers rose 8.2%, and Google's core update rolled out mid-month.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/uk-publishing-state-of-play-november-2026-featured.webp",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-11T20:46:56.713892+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "ALDI to Open New Stores Across the U.S.: Full List of Locations",
+   "link": "https://www.merca20.com/aldi-to-open-new-stores-across-the-u-s-full-list-of-locations/?utm_source=rss&utm_medium=rss&utm_campaign=aldi-to-open-new-stores-across-the-u-s-full-list-of-locations",
+   "date": "2026-12-11T19:51:09+00:00",
+   "summary": "ALDI has announced an expansion that will reach communities along Florida's Gulf Coast and in Central Florida",
+   "image": "https://files.merca20.com/uploads/2026/12/open-stores-ipm7d8e2ac85adf4b1ca11746e43fbe6eb2.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T20:46:56.713892+00:00",
+   "topics": []
+  },
+  {
+   "title": "A quién llamar si encuentras un perrito abandonado o herido en Peregrinaciones Basílica de Guadalupe 2026, no tienes que adoptarlo solo hacer esto",
+   "link": "https://www.merca20.com/a-quien-llamar-si-encuentras-un-perrito-abandonado-o-herido-en-peregrinaciones-basilica-de-guadalupe-2026-no-tienes-que-adoptarlo-solo-hacer-esto/?utm_source=rss&utm_medium=rss&utm_campaign=a-quien-llamar-si-encuentras-un-perrito-abandonado-o-herido-en-peregrinaciones-basilica-de-guadalupe-2026-no-tienes-que-adoptarlo-solo-hacer-esto",
+   "date": "2026-12-11T19:39:04+00:00",
+   "summary": "Conoce los teléfonos de refugios y organizaciones de protección animal en CDMX donde puedes solicitar ayuda si encuentras un perrito abandonado o herido.",
+   "image": "https://files.merca20.com/uploads/2026/12/peregrinaciones-a-la-basilica-de-guadalupe-2026-a-quien-llamar-si-encuentras-un-ipm1ad7874e645547fea8763e69d623468a.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T20:46:56.713892+00:00",
+   "topics": []
+  },
+  {
+   "title": "Outlook 2027 para los CMO en México: presupuesto, IA, retail media y confianza, las decisiones que se toman en diciembre",
+   "link": "https://www.merca20.com/outlook-2027-para-los-cmo-en-mexico-presupuesto-ia-retail-media-y-confianza-las-decisiones-que-se-toman-en-diciembre/?utm_source=rss&utm_medium=rss&utm_campaign=outlook-2027-para-los-cmo-en-mexico-presupuesto-ia-retail-media-y-confianza-las-decisiones-que-se-toman-en-diciembre",
+   "date": "2026-12-11T19:26:03+00:00",
+   "summary": "La expansión abre oportunidades para los anunciantes, especialmente en categorías de consumo, comercio electrónico y productos de alta rotación.",
+   "image": "https://files.merca20.com/uploads/2026/12/tendencias-marketing-2027-ipm0330ef22a1ad44f99f1c962b3e8f15ac.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T20:46:56.713892+00:00",
+   "topics": [
+    "publicidad",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "La UE da luz verde al euro digital y prepara el camino para su entrada en vigor",
+   "link": "https://www.xataka.com/empresas-y-economia/ue-da-luz-verde-al-euro-digital-prepara-camino-para-su-entrada-vigor",
+   "date": "2026-12-11T19:17:50+00:00",
+   "summary": "Tras más de tres años de tramitación, los negociadores del Consejo de Europa y del Parlamento han cerrado, ya de madrugada y tras una larga negociación, un acuerdo vinculante sobre la implantación del euro digital. Esta nueva figura financiera busca convertirse en la versión…",
+   "image": "https://i.blogs.es/ec6c34/gemini_generated_image_k5y73dk5y73dk5y7/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T20:46:56.713892+00:00",
+   "topics": []
+  },
+  {
+   "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+   "link": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+   "date": "2026-12-11T19:15:38+00:00",
+   "summary": "Watch now (34 mins) | 🎙️ My hands-on GPT-6.3 Astra review: Codex Persistent Mode, 70 subagents deleting nearly 250,000 lines of code overnight, Blender animations made entirely with code, and why OpenAI won me back.",
+   "image": "https://substackcdn.com/image/fetch/$s_!Jalg!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb6e666b8-55e0-41ff-b070-6d064d27c798_1600x114.png",
+   "source": "Lenny's Newsletter",
+   "category": "marketing",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-11T20:46:56.713892+00:00",
+   "topics": []
+  },
   {
    "title": "Escocia quiere construir el mayor parque eólico flotante del mundo: 265 aerogeneradores en mitad del mar",
    "link": "https://www.xataka.com/energia/escocia-quiere-construir-mayor-parque-eolico-flotante-mundo-265-aerogeneradores-mitad-mar-electricidad-para-seis-millones-hogares",
@@ -121,6 +244,20 @@
    "lang": "en",
    "type": "article",
    "first_seen": "2026-12-11T19:13:16.341463+00:00",
+   "topics": []
+  },
+  {
+   "title": "Introducing GPT‑6.3 Astra",
+   "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "date": "2026-12-11T19:00:00+00:00",
+   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg",
+   "source": "OpenAI",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-11T20:46:56.713892+00:00",
+   "og_tried": true,
    "topics": []
   },
   {
@@ -176,6 +313,21 @@
    "topics": []
   },
   {
+   "title": "Amazon casi regala este cemento plástico impermeable para reparar grietas y fisuras que solo cuesta 260 pesos y sirve en interiores y exteriores",
+   "link": "https://www.merca20.com/amazon-casi-regala-este-cemento-plastico-impermeable-para-reparar-grietas-y-fisuras-que-solo-cuesta-260-pesos-y-sirve-en-interiores-y-exteriores/?utm_source=rss&utm_medium=rss&utm_campaign=amazon-casi-regala-este-cemento-plastico-impermeable-para-reparar-grietas-y-fisuras-que-solo-cuesta-260-pesos-y-sirve-en-interiores-y-exteriores",
+   "date": "2026-12-11T18:15:59+00:00",
+   "summary": "Este cemento plástico es un excelente resanador, diseñado para reparar y sellar grietas y fisuras, además, es fácil de aplicar",
+   "image": "https://files.merca20.com/uploads/2026/09/cemento-plastico-amazon.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T20:46:56.713892+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
    "title": "San Rafael hackeó el unboxing navideño convirtiendo su calendario de adviento en una instalación de arte",
    "link": "https://www.merca20.com/san-rafael-hackeo-el-unboxing-navideno-convirtiendo-su-calendario-de-adviento-en-una-instalacion-de-arte/?utm_source=rss&utm_medium=rss&utm_campaign=san-rafael-hackeo-el-unboxing-navideno-convirtiendo-su-calendario-de-adviento-en-una-instalacion-de-arte",
    "date": "2026-12-11T18:14:53+00:00",
@@ -185,8 +337,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-11T19:13:16.341463+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T19:13:16.341463+00:00",
    "topics": [
     "redes"
    ]
@@ -214,12 +366,25 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T19:13:16.341463+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T19:13:16.341463+00:00",
    "topics": [
     "redes",
     "seo"
    ]
+  },
+  {
+   "title": "Gobierno refuerza el alcoholímetro en CDMX hasta el 10 de enero de 2027: lo que deben saber los automovilistas durante Navidad y Año Nuevo",
+   "link": "https://www.merca20.com/gobierno-refuerza-el-alcoholimetro-en-cdmx-hasta-el-10-de-enero-de-2027-lo-que-deben-saber-los-automovilistas-durante-navidad-y-ano-nuevo/?utm_source=rss&utm_medium=rss&utm_campaign=gobierno-refuerza-el-alcoholimetro-en-cdmx-hasta-el-10-de-enero-de-2027-lo-que-deben-saber-los-automovilistas-durante-navidad-y-ano-nuevo",
+   "date": "2026-12-11T17:57:13+00:00",
+   "summary": "A diferencia de los horarios habituales del programa, el alcoholímetro decembrino funcionará de manera continua durante el día, la tarde, la noche y la madrugada",
+   "image": "https://files.merca20.com/uploads/2026/12/foto-alcoholimetro-gobierno-de-la-cdmx-1-ipm3486e227c72a44e7908400ec864efa00.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T20:46:56.713892+00:00",
+   "topics": []
   },
   {
    "title": "Marina forma a 25 nuevos manejadores caninos: así son las 10 semanas de entrenamiento para trabajar con los perros de la Armada de México",
@@ -254,7 +419,7 @@
    "link": "https://www.merca20.com/profeco-realiza-operativo-especial-por-llegada-de-peregrinos-a-la-basilica-de-guadalupe-estos-son-los-negocios-que-estaran-bajo-vigilancia/?utm_source=rss&utm_medium=rss&utm_campaign=profeco-realiza-operativo-especial-por-llegada-de-peregrinos-a-la-basilica-de-guadalupe-estos-son-los-negocios-que-estaran-bajo-vigilancia",
    "date": "2026-12-11T17:31:31+00:00",
    "summary": "Como parte del Programa de Verificación y Vigilancia “Fiestas Guadalupanas 2026”, la Profeco desplegará personal durante el 11 y 12 de diciembre para realizar inspecciones en los negocios relacionados con una de las celebraciones religiosas más importantes de México.",
-   "image": "https://files.merca20.com/uploads/2026/12/foto-bibiana-palacios-basilica-virgen-de-guadalupe-1-ipmce564cbdd4604f20b23087eced88ea16.jpg",
+   "image": "https://files.merca20.com/uploads/2026/12/foto-profeco-operativo-guadalupano-1-ipme13c29f298564f43ab0e41d59f9c673a.jpg",
    "source": "Merca2.0",
    "category": "marketing",
    "lang": "es",
@@ -490,6 +655,22 @@
    ]
   },
   {
+   "title": "Netflix Wins World Cup Rights from FIFA, Drawing Fox Rebuke",
+   "link": "https://www.adweek.com/convergent-tv/netflix-wins-world-cup-rights-from-fifa-drawing-fox-rebuke/",
+   "date": "2026-12-11T15:41:50+00:00",
+   "summary": "Fox Sports says World Cup momentum is now \"in jeopardy\"",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/07/fifa-worldcup-marketing.jpeg?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-11T20:46:56.713892+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
    "title": "Little Caesars deepens NFL sponsorship as it builds global brand platform",
    "link": "https://www.marketingdive.com/news/little-caesars-deepens-nfl-sponsorship-as-it-builds-global-brand-platform/877055/",
    "date": "2026-12-11T15:41:00+00:00",
@@ -585,6 +766,22 @@
    "topics": []
   },
   {
+   "title": "Callen’s Renan Molin Designs Campaigns and Backpacks",
+   "link": "https://www.adweek.com/agencies/callens-renan-molin-designs-campaigns-and-backpacks/",
+   "date": "2026-12-11T15:02:29+00:00",
+   "summary": "The Austin agency's head of art also designs the accessories and clothes of his atelier Beatnik & Sons.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/off-the-clock-callen-renan-molin-beatnik-and-sons.png?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-11T20:46:56.713892+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
    "title": "Castilla y León ha encontrado la solución al problema del lobo: matar 2.000 ejemplares y esperar que funcione",
    "link": "https://www.xataka.com/magnet/plan-para-abatir-cerca-2-000-ejemplares-cuatro-anos-enfrenta-a-castilla-leon-organizaciones-agrarias-cientificos-colectivos-ecologistas",
    "date": "2026-12-11T15:01:25+00:00",
@@ -656,9 +853,9 @@
    "topics": []
   },
   {
-   "title": "\"Un proveedor de nube no puede revender lo que no posee\": el radical plan de Huang para que los chips de Nvidia no acaben en China",
+   "title": "Nvidia tiene un problema con el contrabando de chips en China. Huang tiene una solución radical: no venderlos",
    "link": "https://www.xataka.com/empresas-y-economia/nvidia-no-quiere-vender-chips-para-ia-quiere-pasar-vender-palas-a-ser-casero-ia",
-   "date": "2026-12-11T14:31:21+00:00",
+   "date": "2026-12-11T14:30:00+00:00",
    "summary": "Nvidia se ha convertido en la principal proveedora de chips para entrenar y ejecutar la IA en los centros de datos. El problema es que, una vez vendidos, la empresa pierde todo el control sobre su destino final y, tal y como se ha descubierto, algunos de esos chips han terminado…",
    "image": "https://i.blogs.es/6fb3e8/nvidia-quiere-ser-el-casero-de-la-ia/1024_2000.jpeg",
    "source": "Xataka",
@@ -776,8 +973,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T19:13:16.341463+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T19:13:16.341463+00:00",
    "topics": [
     "publicidad"
    ]
@@ -944,8 +1141,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T19:13:16.341463+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T19:13:16.341463+00:00",
    "topics": [
     "publicidad"
    ]
@@ -1020,8 +1217,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T19:13:16.341463+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T19:13:16.341463+00:00",
    "topics": [
     "redes",
     "publicidad"
@@ -2301,8 +2498,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T19:13:16.341463+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T19:13:16.341463+00:00",
    "topics": []
   },
   {
@@ -2568,7 +2765,7 @@
    "title": "LinkedIn adds more event management tools",
    "link": "https://www.socialmediatoday.com/news/linkedin-adds-more-event-management-tools/877037/",
    "date": "2026-12-10T21:56:40+00:00",
-   "summary": "The platform is offering organizers the option to upload alternative footage after a live event ends, without losing engagement data.",
+   "summary": "Event organizers can now upload alternative footage after a live event ends without losing any engagement data.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -2581,10 +2778,10 @@
    ]
   },
   {
-   "title": "Meta adds new connectors to Muse for Small Business",
+   "title": "Meta adds new partners to Muse for Small Business feature",
    "link": "https://www.socialmediatoday.com/news/meta-adds-new-connectors-to-muse-for-small-business/877035/",
    "date": "2026-12-10T21:51:40+00:00",
-   "summary": "SMBs will now be able to activate their own Muse agents via seven new partners, including Adobe, Hootsuite, HubSpot and Zendesk.",
+   "summary": "SMBs can activate their own Muse agents via seven new partners, including Adobe, Hootsuite, HubSpot and Zendesk.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -2615,7 +2812,7 @@
    "title": "YouTube tests conversational AI editing tools",
    "link": "https://www.socialmediatoday.com/news/youtube-tests-conversational-ai-editing-tools/877032/",
    "date": "2026-12-10T21:38:11+00:00",
-   "summary": "The feature can help users organize and edit existing footage, but isn’t able to generate synthetic visuals.",
+   "summary": "The feature can help users organize and edit existing footage, but it isn’t able to generate synthetic visuals.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -2628,10 +2825,10 @@
    ]
   },
   {
-   "title": "Threads expands Close Friends feature to U.S. users",
+   "title": "Threads expands Close Friends feature to US",
    "link": "https://www.socialmediatoday.com/news/threads-expands-close-friends-feature-to-us-users/877031/",
    "date": "2026-12-10T21:35:54+00:00",
-   "summary": "The feature allows for more private sharing, which could encourage posting by avoiding the potential for bot replies and public harassment.",
+   "summary": "The capability allows for more private sharing, which could encourage posting by avoiding the potential for bot replies and public harassment.",
    "image": "https://imgproxy.divecdn.com/4xiraXywmoDHMMunBy7iWpCsn-Gi8Z0s3wVM7v8MjBE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS90aHJlYWRzX2ZyaWVuZHMyLnBuZw==.webp",
    "source": "Social Media Today",
    "category": "marketing",
@@ -2938,7 +3135,7 @@
    "title": "YouTube launches dynamic thumbnails",
    "link": "https://www.socialmediatoday.com/news/youtube-launches-dynamic-thumbnails/877023/",
    "date": "2026-12-10T18:53:29+00:00",
-   "summary": "The feature enables creators to display up to three different thumbnail images to different viewers, based on engagement history.",
+   "summary": "Creators can display up to three different thumbnail images to different viewers based on engagement history.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -12775,211 +12972,6 @@
    "og_tried": true,
    "first_seen": "2026-12-09T08:33:29.907165+00:00",
    "topics": []
-  },
-  {
-   "title": "Pensión IMSS 2027, así cambia la pensión mínima de Ley 73 tras el aumento al salario mínimo y qué pasa con quienes ya están jubilados",
-   "link": "https://www.merca20.com/pension-imss-2027-asi-cambia-la-pension-minima-de-ley-73-tras-el-aumento-al-salario-minimo-y-que-pasa-con-quienes-ya-estan-jubilados/?utm_source=rss&utm_medium=rss&utm_campaign=pension-imss-2027-asi-cambia-la-pension-minima-de-ley-73-tras-el-aumento-al-salario-minimo-y-que-pasa-con-quienes-ya-estan-jubilados",
-   "date": "2026-12-08T01:28:00+00:00",
-   "summary": "El aumento al salario mínimo de 2027 modifica la referencia de la pensión mínima del IMSS de Ley 73. Conoce cómo impacta a los pensionados.",
-   "image": "https://files.merca20.com/uploads/2026/10/Modalidades-del-IMSS-que-dan-pension-en-2026-conoce-cuales-solo-ofrecen-servicio-medico-.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-08T02:38:14.165535+00:00",
-   "topics": []
-  },
-  {
-   "title": "Gobierno y OXXO firman acuerdo y llevarán 22 productos locales a 31 tiendas con un beneficio especial para los empresarios mexicanos en Chiapas",
-   "link": "https://www.merca20.com/gobierno-y-oxxo-firman-acuerdo-y-llevaran-22-productos-locales-a-31-tiendas-con-un-beneficio-especial-para-los-empresarios-mexicanos-en-chiapas/?utm_source=rss&utm_medium=rss&utm_campaign=gobierno-y-oxxo-firman-acuerdo-y-llevaran-22-productos-locales-a-31-tiendas-con-un-beneficio-especial-para-los-empresarios-mexicanos-en-chiapas",
-   "date": "2026-12-08T00:58:16+00:00",
-   "summary": "OXXO incorporará 22 productos de 10 empresas chiapanecas a 31 tiendas y eliminará costos comerciales como parte de su alianza con Marca Chiapas.",
-   "image": "https://files.merca20.com/uploads/2026/12/foto-laura-islas-oxxo-aspectos-cdmx-1-ipm5026dc3d7085408fb6391fe778cf2bc7.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-08T01:12:27.766210+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "KPop Demon Hunters: The Year Mattel and Hasbro Released Singing Dolls, UNO, Polly Pocket, and More",
-   "link": "https://www.merca20.com/kpop-demon-hunters-the-year-mattel-and-hasbro-released-singing-dolls-uno-polly-pocket-and-more/?utm_source=rss&utm_medium=rss&utm_campaign=kpop-demon-hunters-the-year-mattel-and-hasbro-released-singing-dolls-uno-polly-pocket-and-more",
-   "date": "2026-12-08T00:00:27+00:00",
-   "summary": "Throughout 2026, Mattel and Hasbro tapped into KPop Demon Hunters to release a collection of dolls and games inspired by the movie",
-   "image": "https://files.merca20.com/uploads/2025/10/KPop-Demon-Hunters-Sing-Along-¿cuando-llega-a-cines0A.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-08T01:12:27.766210+00:00",
-   "topics": []
-  },
-  {
-   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-   "link": "https://simonwillison.net/2026/Dec/7/llm/",
-   "date": "2026-12-07T23:57:32+00:00",
-   "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM. I demonstrate the two…",
-   "image": "https://img.youtube.com/vi/Sseapp4W3yk/maxresdefault.jpg",
-   "source": "Simon Willison",
-   "category": "ia",
-   "lang": "en",
-   "type": "newsletter",
-   "og_tried": true,
-   "first_seen": "2026-12-08T01:12:27.766210+00:00",
-   "topics": []
-  },
-  {
-   "title": "Media without humans: qué cambia para medios y anunciantes cuando la compra y la optimización las hacen agentes de IA",
-   "link": "https://www.merca20.com/media-without-humans-que-cambia-para-medios-y-anunciantes-cuando-la-compra-y-la-optimizacion-las-hacen-agentes-de-ia/?utm_source=rss&utm_medium=rss&utm_campaign=media-without-humans-que-cambia-para-medios-y-anunciantes-cuando-la-compra-y-la-optimizacion-las-hacen-agentes-de-ia",
-   "date": "2026-12-07T23:24:38+00:00",
-   "summary": "La automatización promete más eficiencia, precisión y escala en la compra de medios.",
-   "image": "https://files.merca20.com/uploads/2026/12/medios-optimizacion-las-hacen-agentes-de-ia-ipm5b0913daa6e3459594ec62c4b4ee02bf.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T23:57:50.677584+00:00",
-   "topics": []
-  },
-  {
-   "title": "Instinct and DoorDash team up for agent-led deliveries",
-   "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-   "date": "2026-12-07T23:21:34+00:00",
-   "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-   "image": "https://techcrunch.com/wp-content/uploads/2022/08/GettyImages-1232015093.jpg?resize=1200,800",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-07T23:57:50.677584+00:00",
-   "topics": []
-  },
-  {
-   "title": "Ulta Beauty se convierte en el primer socio oficial de belleza de la NFL y llevará su alianza al Super Bowl 2027",
-   "link": "https://www.merca20.com/ulta-beauty-se-convierte-en-el-primer-socio-oficial-de-belleza-de-la-nfl-y-llevara-su-alianza-al-super-bowl-2027/?utm_source=rss&utm_medium=rss&utm_campaign=ulta-beauty-se-convierte-en-el-primer-socio-oficial-de-belleza-de-la-nfl-y-llevara-su-alianza-al-super-bowl-2027",
-   "date": "2026-12-07T23:16:53+00:00",
-   "summary": "Ulta Beauty se convierte en el primer socio oficial de belleza de la NFL y desarrollará productos bajo licencia y activaciones desde el Super Bowl 2027.",
-   "image": "https://files.merca20.com/uploads/2025/12/NFL-Gemini-AI-2.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T23:57:50.677584+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Kpop Demon Hunters: el año en que Mattel y Hasbro lanzaron muñecas que cantan, UNO, Polly Pocket y más",
-   "link": "https://www.merca20.com/kpop-demon-hunters-el-ano-en-que-mattel-y-hasbro-lanzaron-munecas-que-cantan-uno-polly-pocket-y-mas/?utm_source=rss&utm_medium=rss&utm_campaign=kpop-demon-hunters-el-ano-en-que-mattel-y-hasbro-lanzaron-munecas-que-cantan-uno-polly-pocket-y-mas",
-   "date": "2026-12-07T23:00:07+00:00",
-   "summary": "Durante 2026, Mattel y Hasbro apostaron por Kpop Demon Hunters para lanzar una colección de muñecas y juegos inspirados en la película",
-   "image": "https://files.merca20.com/uploads/2025/12/KPop-Demon-Hunters-will-perform-at-the-NFL-Christmas-Gameday-what-time-to-watch-LIVE.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T23:57:50.677584+00:00",
-   "topics": []
-  },
-  {
-   "title": "Meta launches Muse in the EU",
-   "link": "https://www.socialmediatoday.com/news/meta-launches-muse-in-the-eu/876634/",
-   "date": "2026-12-07T22:48:31+00:00",
-   "summary": "The move comes amid ongoing concerns about privacy and the AI tool’s access to user data.",
-   "image": "",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-08T05:08:17.893684+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Nuevos salarios para empleados de supermercados, cocineros y albañiles en 2027 tras anuncio de Sheinbaum: cuánto deberán ganar",
-   "link": "https://www.merca20.com/nuevos-salarios-para-empleados-de-supermercados-cocineros-y-albaniles-en-2027-tras-anuncio-de-sheinbaum-cuanto-deberan-ganar/?utm_source=rss&utm_medium=rss&utm_campaign=nuevos-salarios-para-empleados-de-supermercados-cocineros-y-albaniles-en-2027-tras-anuncio-de-sheinbaum-cuanto-deberan-ganar",
-   "date": "2026-12-07T22:47:37+00:00",
-   "summary": "Empleados de supermercados, cajeros, cocineros y albañiles tendrán nuevos salarios mínimos en 2027. Conoce cuánto deberán ganar desde el 1 de enero.",
-   "image": "https://files.merca20.com/uploads/2026/11/dinero-billetes-aguinaldo-salario-minimo-gemini.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T22:58:19.174297+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Meta says it has banned more than 1.5M teen accounts in Australia",
-   "link": "https://www.socialmediatoday.com/news/meta-says-it-has-banned-more-than-15m-teen-accounts-in-australia/876633/",
-   "date": "2026-12-07T22:45:09+00:00",
-   "summary": "The report comes one year after the country enacted its landmark social media ban for users under the age of 16.",
-   "image": "",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-08T05:08:17.893684+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "TikTok tests comment search feature",
-   "link": "https://www.socialmediatoday.com/news/tiktok-tests-comment-search-feature/876631/",
-   "date": "2026-12-07T22:41:37+00:00",
-   "summary": "The option may improve discovery and offer an easy way to find out what app users are thinking about a given topic.",
-   "image": "",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-08T05:08:17.893684+00:00",
-   "topics": [
-    "redes",
-    "seo"
-   ]
-  },
-  {
-   "title": "YouTube launches platform insights dashboard",
-   "link": "https://www.socialmediatoday.com/news/youtube-launches-platform-insights-dashboard/876629/",
-   "date": "2026-12-07T22:37:53+00:00",
-   "summary": "The updated tool is an expansion of Google’s Insights Finder and enables brands to get platform-specific information on trends and discussion topics.",
-   "image": "",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-08T05:08:17.893684+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Audiencias sintéticas, el nuevo laboratorio de las marcas para probar campañas y precios",
-   "link": "https://www.merca20.com/audiencias-sinteticas-el-nuevo-laboratorio-de-las-marcas-para-probar-campanas-y-precios/?utm_source=rss&utm_medium=rss&utm_campaign=audiencias-sinteticas-el-nuevo-laboratorio-de-las-marcas-para-probar-campanas-y-precios",
-   "date": "2026-12-07T22:31:48+00:00",
-   "summary": "La utilidad para las marcas es evidente, ya que una campaña puede someterse a distintas pruebas, un mensaje puede ajustarse para diferentes segmentos y una estrategia de precios puede evaluarse antes de comprometer presupuesto.",
-   "image": "https://files.merca20.com/uploads/2026/12/consumidores-sinteticos-ipm79edccdbfb744aa5ac3c03dcb546d2f1.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T22:58:19.174297+00:00",
-   "topics": [
-    "publicidad"
-   ]
   }
  ]
 }
