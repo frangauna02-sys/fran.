@@ -1,46 +1,44 @@
 {
- "updated": "2026-12-11T15:59:42.453274+00:00",
- "sources_ok": 31,
+ "updated": "2026-12-11T17:31:58.597779+00:00",
+ "sources_ok": 32,
  "sources_total": 32,
- "sources_failed": [
-  "Marketing4eCommerce"
- ],
+ "sources_failed": [],
  "count": 900,
  "trends": [
   {
    "term": "google",
-   "count": 69,
-   "growth": 12.2
+   "count": 61,
+   "growth": 6.8
   },
   {
    "term": "navidad",
    "count": 27,
-   "growth": 10.3
+   "growth": 12.2
   },
   {
    "term": "méxico",
-   "count": 25,
-   "growth": 9.6
+   "count": 26,
+   "growth": 11.8
   },
   {
    "term": "search",
-   "count": 22,
-   "growth": 7.3
+   "count": 21,
+   "growth": 5.5
   },
   {
    "term": "marketing",
-   "count": 22,
-   "growth": 10.1
-  },
-  {
-   "term": "nvidia",
-   "count": 19,
-   "growth": 8.8
+   "count": 21,
+   "growth": 9.6
   },
   {
    "term": "ads",
    "count": 19,
    "growth": 5.6
+  },
+  {
+   "term": "nvidia",
+   "count": 18,
+   "growth": 8.3
   },
   {
    "term": "chatgpt",
@@ -49,18 +47,18 @@
   },
   {
    "term": "amazon",
-   "count": 18,
-   "growth": 8.3
-  },
-  {
-   "term": "precio",
    "count": 17,
-   "growth": 9.7
+   "growth": 7.9
   },
   {
    "term": "marcas",
+   "count": 16,
+   "growth": 6.3
+  },
+  {
+   "term": "precio",
    "count": 15,
-   "growth": 5.1
+   "growth": 5.9
   },
   {
    "term": "españa",
@@ -70,17 +68,12 @@
   {
    "term": "openai",
    "count": 13,
-   "growth": 5.2
-  },
-  {
-   "term": "news",
-   "count": 13,
-   "growth": 4.5
+   "growth": 6.1
   },
   {
    "term": "microsoft",
    "count": 13,
-   "growth": 9.8
+   "growth": 14.0
   },
   {
    "term": "business",
@@ -88,7 +81,7 @@
    "growth": 6.1
   },
   {
-   "term": "menos",
+   "term": "data",
    "count": 12,
    "growth": 7.0
   },
@@ -96,9 +89,173 @@
    "term": "casa",
    "count": 12,
    "growth": 5.7
+  },
+  {
+   "term": "meta",
+   "count": 11,
+   "growth": 4.4
   }
  ],
  "items": [
+  {
+   "title": "¿Quién tiene el poder? Medios, plataformas, anunciantes y audiencia en la conversación pública de México",
+   "link": "https://www.merca20.com/quien-tiene-el-poder-medios-plataformas-anunciantes-y-audiencia-en-la-conversacion-publica-de-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=quien-tiene-el-poder-medios-plataformas-anunciantes-y-audiencia-en-la-conversacion-publica-de-mexico",
+   "date": "2026-12-11T17:19:56+00:00",
+   "summary": "La verdadera disputa está en quién decide qué se ve, qué se comparte, qué se financia y qué termina convirtiéndose en un tema de interés público.",
+   "image": "https://files.merca20.com/uploads/2026/12/tecnologia-ipm6bc469a884e042e093ebe50ea2745d2e.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T17:31:58.597779+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mientras millones de mexicanos caminan hacia la Basílica de Guadalupe, los rescatistas se preparan para salvar a los perritos peregrinos del abandono",
+   "link": "https://www.merca20.com/mientras-millones-de-mexicanos-caminan-hacia-la-basilica-de-guadalupe-los-rescatistas-se-preparan-para-salvar-a-los-perritos-peregrinos-del-abandono/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-millones-de-mexicanos-caminan-hacia-la-basilica-de-guadalupe-los-rescatistas-se-preparan-para-salvar-a-los-perritos-peregrinos-del-abandono",
+   "date": "2026-12-11T17:11:31+00:00",
+   "summary": "La Basílica de Guadalupe espera 13 millones de peregrinos este 12 de diciembre. Vecinos y rescatistas piden evitar el abandono de perritos durante las peregrinaciones",
+   "image": "https://files.merca20.com/uploads/2026/12/foto-laura-islas-perrito-peregrino-1-ipmf57b2460845843fb8f907c2bf890efb1.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T17:31:58.597779+00:00",
+   "topics": []
+  },
+  {
+   "title": "Inside Ritual’s push into perimenopause products",
+   "link": "https://www.marketingbrew.com/stories/ritual-perimenopause-products-marketing-strategy?utm_source=&utm_medium=syndication&utm_campaign=feed",
+   "date": "2026-12-11T17:10:43+00:00",
+   "summary": "The brand estimates that 40% of the brand’s customers are going through perimenopause and is looking to address that with new supplements.",
+   "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80/https://storage.morningbrew.com/image/2026-12-11/image-b7a7d48a4a4ca5d7d97ffe062b254960cb24f974-1920x1080-jpg/slide_04.jpg",
+   "source": "Marketing Brew",
+   "category": "marketing",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-11T17:31:58.597779+00:00",
+   "topics": []
+  },
+  {
+   "title": "Unos investigadores andaluces han desarrollado un fluido derivado de cáscaras de cítricos para mejorar los sistemas de refrigeración",
+   "link": "https://www.xataka.com/investigacion/unos-investigadores-andaluces-han-desarrollado-fluido-derivado-cascaras-citricos-para-mejorar-sistemas-refrigeracion",
+   "date": "2026-12-11T17:03:20+00:00",
+   "summary": "Un equipo andaluz de ingenieros químicos ha formulado un líquido sin agua, construido en torno a un compuesto presente en la cáscara de los cítricos, que puede tanto transportar el frío a través de un sistema de refrigeración como almacenarlo para su uso posterior. El fluido fue…",
+   "image": "https://i.blogs.es/9de122/cientifico/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T17:31:58.597779+00:00",
+   "topics": []
+  },
+  {
+   "title": "El poder de las comunidades que hacen crecer a las marcas",
+   "link": "https://www.merca20.com/el-poder-de-las-comunidades-que-hacen-crecer-a-las-marcas/?utm_source=rss&utm_medium=rss&utm_campaign=el-poder-de-las-comunidades-que-hacen-crecer-a-las-marcas",
+   "date": "2026-12-11T16:50:15+00:00",
+   "summary": "Una comunidad activa puede convertirse en un espacio donde los consumidores intercambian recomendaciones, resuelven dudas y comparten experiencias sin depender exclusivamente de los mensajes corporativos.",
+   "image": "https://files.merca20.com/uploads/2015/09/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T17:31:58.597779+00:00",
+   "topics": []
+  },
+  {
+   "title": "Netflix cambiaría su modelo de estrenos en 2027: su nueva apuesta son las salas de cine",
+   "link": "https://www.merca20.com/netflix-cambiaria-su-modelo-de-estrenos-en-2027-su-nueva-apuesta-son-las-salas-de-cine/?utm_source=rss&utm_medium=rss&utm_campaign=netflix-cambiaria-su-modelo-de-estrenos-en-2027-su-nueva-apuesta-son-las-salas-de-cine",
+   "date": "2026-12-11T16:33:24+00:00",
+   "summary": "El nuevo plan de Netflix es estrenar películas de alto presupuesto en cines y después integrarlas a su catálogo de streaming.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T17:31:58.597779+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "IKEA vende en 299 pesos el peluche que acompañó al monito Punch hasta su muerte, también hay versión miniatura en 79 pesos",
+   "link": "https://www.merca20.com/ikea-vende-en-299-pesos-el-peluche-que-acompano-al-monito-punch-hasta-su-muerte-tambien-hay-version-miniatura-en-79-pesos/?utm_source=rss&utm_medium=rss&utm_campaign=ikea-vende-en-299-pesos-el-peluche-que-acompano-al-monito-punch-hasta-su-muerte-tambien-hay-version-miniatura-en-79-pesos",
+   "date": "2026-12-11T16:33:08+00:00",
+   "summary": "IKEA vende el peluche del mono Punch en México por 299 pesos, pero limita su compra a tres unidades por cliente al día. Conoce sus características.",
+   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipm961b0c7b4c2e49bdae9f1f2efdba66bb.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T17:31:58.597779+00:00",
+   "topics": []
+  },
+  {
+   "title": "Coworking with Jonathan Chanti",
+   "link": "https://www.marketingbrew.com/stories/coworking-with-jonathan-chanti?utm_source=&utm_medium=syndication&utm_campaign=feed",
+   "date": "2026-12-11T16:32:30+00:00",
+   "summary": "He’s CEO and co-founder of Reign Maker Group.",
+   "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=78;0;78;0/https://storage.morningbrew.com/image/2026-12-09/image-74f2b35a36c0df5bce9be818c6a55307f724a7c6-1500x1000-jpg/MKB_Coworking_Jonathan-Chanti_SM_120926.jpg",
+   "source": "Marketing Brew",
+   "category": "marketing",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-11T17:31:58.597779+00:00",
+   "topics": []
+  },
+  {
+   "title": "Tyson Fury vs. Anthony Joshua: ¿a qué hora y dónde ver la pelea EN VIVO hoy?",
+   "link": "https://www.merca20.com/tyson-fury-vs-anthony-joshua-a-que-hora-y-donde-ver-la-pelea-en-vivo-hoy/?utm_source=rss&utm_medium=rss&utm_campaign=tyson-fury-vs-anthony-joshua-a-que-hora-y-donde-ver-la-pelea-en-vivo-hoy",
+   "date": "2026-12-11T16:20:42+00:00",
+   "summary": "Tyson Fury y Anthony Joshua protagonizarán un combate que ha generado gran expectativa entre los aficionados de este deporte",
+   "image": "https://files.merca20.com/uploads/2026/12/pelea-de-box-ipm65920359faf9459d9255ca23fdac7914.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T17:31:58.597779+00:00",
+   "topics": []
+  },
+  {
+   "title": "Ya está en Leroy Merlin este potente foco solar de 1.000 lúmenes con detector de movimiento por 19,99 euros",
+   "link": "https://www.xataka.com/seleccion/esta-leroy-merlin-este-potente-foco-solar-1-000-lumenes-detector-movimiento-19-99-euros",
+   "date": "2026-12-11T16:17:30+00:00",
+   "summary": "Normalmente, a la hora de iluminar una zona de paso, la entrada del garaje, un patio o un rincón del jardín sin tener que tirar cables, obliga a conformarse con balizas solares muy tenues. Aunque, ahora, en Leroy Merlin, hemos descubierto una opción más potente en su catálogo.…",
+   "image": "https://i.blogs.es/778b14/leroy-merlin-5-/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T17:31:58.597779+00:00",
+   "topics": []
+  },
+  {
+   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+   "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+   "date": "2026-12-11T16:10:27+00:00",
+   "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/karman-industries-hpu.jpg?resize=1200,675",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-11T17:31:58.597779+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+   "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+   "date": "2026-12-11T16:05:06+00:00",
+   "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1158432130.jpg?w=1024",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-11T17:31:58.597779+00:00",
+   "og_tried": true,
+   "topics": []
+  },
   {
    "title": "Jensen Huang had another bad day in Congress",
    "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
@@ -109,9 +266,24 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T15:59:42.453274+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T15:59:42.453274+00:00",
    "topics": []
+  },
+  {
+   "title": "Agentic shopping accounted for a tiny percentage of sales in 2026. How big could it get in 2027?",
+   "link": "https://www.marketingbrew.com/stories/agentic-shopping-growth-obstacles-to-adoption?utm_source=&utm_medium=syndication&utm_campaign=feed",
+   "date": "2026-12-11T15:45:52+00:00",
+   "summary": "While some experts are bullish on the potential, plenty of obstacles to growth remain.",
+   "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=78;0;78;0/https://storage.morningbrew.com/image/2026-11-16/image-0d0f1da69671804bc51b8c83d93e0eed6b0b4f76-1500x1000-jpg/MKB-AI-Shopping-BlackFriday-BHB-111626.jpg",
+   "source": "Marketing Brew",
+   "category": "marketing",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-11T17:31:58.597779+00:00",
+   "topics": [
+    "ecommerce"
+   ]
   },
   {
    "title": "Little Caesars deepens NFL sponsorship as it builds global brand platform",
@@ -123,8 +295,21 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T15:59:42.453274+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T15:59:42.453274+00:00",
+   "topics": []
+  },
+  {
+   "title": "Tyson Fury vs. Anthony Joshua: When and Where to Watch the Fight LIVE Today?",
+   "link": "https://www.merca20.com/tyson-fury-vs-anthony-joshua-when-and-where-to-watch-the-fight-live-today/?utm_source=rss&utm_medium=rss&utm_campaign=tyson-fury-vs-anthony-joshua-when-and-where-to-watch-the-fight-live-today",
+   "date": "2026-12-11T15:40:16+00:00",
+   "summary": "Tyson Fury and Anthony Joshua will face off in a fight that has generated considerable excitement among boxing fans",
+   "image": "https://files.merca20.com/uploads/2026/12/pelea-de-box-ipm65920359faf9459d9255ca23fdac7914.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T17:31:58.597779+00:00",
    "topics": []
   },
   {
@@ -150,8 +335,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-11T15:59:42.453274+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T15:59:42.453274+00:00",
    "topics": []
   },
   {
@@ -181,6 +366,19 @@
    "topics": [
     "publicidad"
    ]
+  },
+  {
+   "title": "Starbucks lanza una cafetería en miniatura para coleccionistas",
+   "link": "https://www.merca20.com/starbucks-lanza-una-cafeteria-en-miniatura-para-coleccionistas/?utm_source=rss&utm_medium=rss&utm_campaign=starbucks-lanza-una-cafeteria-en-miniatura-para-coleccionistas",
+   "date": "2026-12-11T15:05:14+00:00",
+   "summary": "El producto, llamado Starbucks Mini Store Set, estará disponible a partir del 14 de diciembre de 2026.",
+   "image": "https://files.merca20.com/uploads/2026/12/starbucks-logo-ipmc2881b9132b84368a726ab2e15106d75.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-10T23:14:17.295729+00:00",
+   "topics": []
   },
   {
    "title": "Castilla y León ha encontrado la solución al problema del lobo: matar 2.000 ejemplares y esperar que funcione",
@@ -218,7 +416,23 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
+   "og_tried": true,
    "first_seen": "2026-12-11T15:59:42.453274+00:00",
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "Daily Search Forum Recap: December 11, 2026",
+   "link": "https://www.seroundtable.com/recap-12-11-2026-42745.html",
+   "date": "2026-12-11T15:00:00+00:00",
+   "summary": "Here is a recap of what happened in the search forums today...",
+   "image": "https://www.seroundtable.com/images/ser-feature-graphic-recap.png",
+   "source": "Search Engine Roundtable",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-11T17:31:58.597779+00:00",
    "og_tried": true,
    "topics": [
     "seo"
@@ -301,8 +515,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-11T15:59:42.453274+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T15:59:42.453274+00:00",
    "topics": [
     "publicidad"
    ]
@@ -622,19 +836,6 @@
    "topics": []
   },
   {
-   "title": "SpaceX sigue sin fecha definitiva para el vuelo 16 de Starship, pero ya está llevando a Florida el 17",
-   "link": "https://www.xataka.com/espacio/spacex-sigue-fecha-definitiva-para-vuelo-16-starship-esta-llevando-a-florida-17",
-   "date": "2026-12-11T12:01:21+00:00",
-   "summary": "Tras el éxito parcial del vuelo 15 de Starship, todos nos preguntamos para cuándo el 16. A falta de confirmación por parte de SpaceX, una nota de la FAA sitúa el lanzamiento entre el 16 y el 22 de diciembre. Anteriormente se había hablado más específicamente del 16, sobre todo…",
-   "image": "https://i.blogs.es/6aa0e8/mudanza-vuelo-17-spacex/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-11T12:22:05.467262+00:00",
-   "topics": []
-  },
-  {
    "title": "Mientras Tesla, Toyota y Volkswagen compiten por los autos autónomos, el gran negocio podría quedar en manos de las empresas de chips y software",
    "link": "https://www.merca20.com/mientras-tesla-toyota-y-volkswagen-compiten-por-los-autos-autonomos-el-gran-negocio-podria-quedar-en-manos-de-las-empresas-de-chips-y-software/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-tesla-toyota-y-volkswagen-compiten-por-los-autos-autonomos-el-gran-negocio-podria-quedar-en-manos-de-las-empresas-de-chips-y-software",
    "date": "2026-12-11T12:00:18+00:00",
@@ -642,6 +843,19 @@
    "image": "https://files.merca20.com/uploads/2026/11/TESLA-CYBERTRUCK-CORTESIA.jpg",
    "source": "Merca2.0",
    "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T12:22:05.467262+00:00",
+   "topics": []
+  },
+  {
+   "title": "El vuelo 16 de Starship sigue sin fecha oficial, pero el 17 ya ha empezado su mudanza a Florida",
+   "link": "https://www.xataka.com/espacio/spacex-sigue-fecha-definitiva-para-vuelo-16-starship-esta-llevando-a-florida-17",
+   "date": "2026-12-11T12:00:00+00:00",
+   "summary": "Tras el éxito parcial del vuelo 15 de Starship, todos nos preguntamos para cuándo el 16. A falta de confirmación por parte de SpaceX, una nota de la FAA sitúa el lanzamiento entre el 16 y el 22 de diciembre. Anteriormente se había hablado más específicamente del 16, sobre todo…",
+   "image": "https://i.blogs.es/6aa0e8/mudanza-vuelo-17-spacex/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-11T12:22:05.467262+00:00",
@@ -756,6 +970,22 @@
    "og_tried": true,
    "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "topics": []
+  },
+  {
+   "title": "Mythical’s Jacob Moncrief: ‘We’re Getting the Same RFPs as Major Digital Publishers’",
+   "link": "https://www.adweek.com/media/mythicals-jacob-moncrief-were-getting-the-same-rfps-as-major-digital-publishers/",
+   "date": "2026-12-11T11:25:18+00:00",
+   "summary": "A version of this story was originally published in On Background with Mark Stenberg, a free weekly newsletter that explores the key themes shaping the media industry. You can sign […]",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2230544922.jpg?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-11T17:31:58.597779+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
   },
   {
    "title": "Samsung ha dado un paso inédito en el hardware de sus televisores: montar procesadores de Amlogic que no fabrican ellos",
@@ -1003,8 +1233,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T15:59:42.453274+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T15:59:42.453274+00:00",
    "topics": [
     "publicidad"
    ]
@@ -1101,8 +1331,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T15:59:42.453274+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T15:59:42.453274+00:00",
    "topics": [
     "publicidad"
    ]
@@ -1117,8 +1347,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T15:59:42.453274+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T15:59:42.453274+00:00",
    "topics": [
     "publicidad"
    ]
@@ -1904,19 +2134,6 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-11T00:38:06.042639+00:00",
-   "topics": []
-  },
-  {
-   "title": "Starbucks lanza una cafetería en miniatura para coleccionistas",
-   "link": "https://www.merca20.com/starbucks-lanza-una-cafeteria-en-miniatura-para-coleccionistas/?utm_source=rss&utm_medium=rss&utm_campaign=starbucks-lanza-una-cafeteria-en-miniatura-para-coleccionistas",
-   "date": "2026-12-10T23:05:14+00:00",
-   "summary": "El producto, llamado Starbucks Mini Store Set, estará disponible a partir del 14 de diciembre de 2026.",
-   "image": "https://files.merca20.com/uploads/2026/12/starbucks-logo-ipmc2881b9132b84368a726ab2e15106d75.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-10T23:14:17.295729+00:00",
    "topics": []
   },
   {
@@ -3119,7 +3336,7 @@
    ]
   },
   {
-   "title": "Cloudflare Will Extend Page Data Sharing For AI To Every Site via @sejournal, @MattGSouthern",
+   "title": "Cloudflare Will Share Page Data With AI Services By Default via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/cloudflare-will-extend-page-data-sharing-for-ai-to-every-site/601028/",
    "date": "2026-12-10T16:00:01+00:00",
    "summary": "Cloudflare will share customers' page data with participating search and AI services by default. Here's what's shared, what isn't and how to turn it off.",
@@ -12762,228 +12979,6 @@
    "lang": "en",
    "type": "newsletter",
    "first_seen": "2026-12-07T20:29:52.592641+00:00",
-   "topics": []
-  },
-  {
-   "title": "Jeff Bezos y Amazon entran al negocio del Liverpool; así cambia la propiedad del club",
-   "link": "https://www.merca20.com/jeff-bezos-y-amazon-entran-al-negocio-del-liverpool-asi-cambia-la-propiedad-del-club/?utm_source=rss&utm_medium=rss&utm_campaign=jeff-bezos-y-amazon-entran-al-negocio-del-liverpool-asi-cambia-la-propiedad-del-club",
-   "date": "2026-12-07T19:51:00+00:00",
-   "summary": "El Liverpool confirmó la aprobación regulatoria para concretar la venta del 38% de su propiedad a un consorcio de inversionistas en el que participa Jeff Bezos, fundador de Amazon",
-   "image": "https://files.merca20.com/uploads/2026/12/balon-de-futbol-soccer-ipm8c34de6642304f47bfed473ff697afcc.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T20:29:52.592641+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "¿Homero y Bart en Avengers: Doomsday? Este tráiler desata la curiosidad de los fans | VIDEO",
-   "link": "https://www.merca20.com/homero-y-bart-en-avengers-doomsday-este-trailer-desata-la-curiosidad-de-los-fans-video/?utm_source=rss&utm_medium=rss&utm_campaign=homero-y-bart-en-avengers-doomsday-este-trailer-desata-la-curiosidad-de-los-fans-video",
-   "date": "2026-12-07T19:25:40+00:00",
-   "summary": "La nueva película de Los Simpsons ya tiene título y fecha de estreno; además, traerá de regreso a un querido personaje",
-   "image": "https://files.merca20.com/uploads/2025/10/¿De-que-tratara-la-nueva-pelicula-de-Los-Simpson-Esto-sabemos0A.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T20:29:52.592641+00:00",
-   "topics": []
-  },
-  {
-   "title": "Delia Casanova, Ariel Award-winning actress and Televisa telenovela star, dies at 78",
-   "link": "https://www.merca20.com/delia-casanova-ariel-award-winning-actress-and-televisa-telenovela-star-dies-at-78/?utm_source=rss&utm_medium=rss&utm_campaign=delia-casanova-ariel-award-winning-actress-and-televisa-telenovela-star-dies-at-78",
-   "date": "2026-12-07T19:17:33+00:00",
-   "summary": "Delia Casanova has died at the age of 78. The Mexican actress won an Ariel Award in 1989 and brought to life one of Televisa’s most memorable characters.",
-   "image": "https://files.merca20.com/uploads/2026/06/luto-Gemini-AI.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T20:29:52.592641+00:00",
-   "topics": []
-  },
-  {
-   "title": "Acast revela las nuevas tendencias de consumo de podcasts en México",
-   "link": "https://www.merca20.com/acast-revela-las-nuevas-tendencias-de-consumo-de-podcasts-en-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=acast-revela-las-nuevas-tendencias-de-consumo-de-podcasts-en-mexico",
-   "date": "2026-12-07T19:16:39+00:00",
-   "summary": "A través de su reporte Made for the Moment, la compañía documenta cómo las audiencias combinan plataformas y formatos para seguir a sus creadores favoritos.",
-   "image": "https://files.merca20.com/uploads/2026/12/publireportaje-acast-ipmde8d9a7f7c75401bb7f22fbe1a529538.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T20:29:52.592641+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "¿La era cuántica obliga a replantear la confianza en las finanzas digitales de las marcas?",
-   "link": "https://www.merca20.com/la-era-cuantica-obliga-a-replantear-la-confianza-en-las-finanzas-digitales-de-las-marcas/?utm_source=rss&utm_medium=rss&utm_campaign=la-era-cuantica-obliga-a-replantear-la-confianza-en-las-finanzas-digitales-de-las-marcas",
-   "date": "2026-12-07T19:05:38+00:00",
-   "summary": "La alerta cuántica significa que la seguridad digital debe comenzar a prepararse para una capacidad de procesamiento que podría modificar las reglas actuales.",
-   "image": "https://files.merca20.com/uploads/2026/12/ia-en-publicidad-sin-perder-confianza-ipme6a13bc528f945bd815c8a3933445c8d.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T21:35:29.016960+00:00",
-   "topics": []
-  },
-  {
-   "title": "Muere Delia Casanova, la actriz que ganó un Ariel y protagonizó una de las telenovelas más recordadas de Televisa",
-   "link": "https://www.merca20.com/muere-delia-casanova-la-actriz-que-gano-un-ariel-y-protagonizo-una-de-las-telenovelas-mas-recordadas-de-televisa/?utm_source=rss&utm_medium=rss&utm_campaign=muere-delia-casanova-la-actriz-que-gano-un-ariel-y-protagonizo-una-de-las-telenovelas-mas-recordadas-de-televisa",
-   "date": "2026-12-07T19:03:28+00:00",
-   "summary": "Delia Casanova murió a los 78 años. La actriz mexicana ganó un Premio Ariel en 1989 y dio vida a uno de los personajes más recordados de Televisa.",
-   "image": "https://files.merca20.com/uploads/2025/12/LUTO-MUERTE-_2026.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T20:29:52.592641+00:00",
-   "topics": []
-  },
-  {
-   "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-   "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
-   "date": "2026-12-07T19:02:43+00:00",
-   "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Saronic_Corsair-1152x648.jpg",
-   "source": "Ars Technica IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-07T20:29:52.592641+00:00",
-   "topics": []
-  },
-  {
-   "title": "China ha entregado un barco con seis velas que parecen chimeneas. Es una forma muy ingeniosa de aprovechar el viento",
-   "link": "https://www.xataka.com/movilidad/china-ha-entregado-barco-seis-velas-que-parecen-chimeneas-forma-muy-ingeniosa-aprovechar-viento",
-   "date": "2026-12-07T19:00:24+00:00",
-   "summary": "Si algo estamos viendo en los últimos años es que el interés por reducir el consumo de combustible de los grandes barcos ha vuelto a poner el viento sobre la mesa. No se trata de recuperar los veleros de hace dos siglos, sino de aprovechar los recursos de los que dispone la…",
-   "image": "https://i.blogs.es/9b6230/spirit-of-toulouse/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T20:29:52.592641+00:00",
-   "topics": []
-  },
-  {
-   "title": "Threads shares insights into content distribution",
-   "link": "https://www.socialmediatoday.com/news/threads-shares-insights-into-content-distribution/876628/",
-   "date": "2026-12-07T18:52:02+00:00",
-   "summary": "A new overview breaks down how the Meta-owned app’s algorithm functions based on follows, topics, engagement and community.",
-   "image": "",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-08T05:08:17.893684+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Dave’s Hot Chicken and Rick and Morty Team Up to Launch New Rickmas Menu: What’s Included",
-   "link": "https://www.merca20.com/daves-hot-chicken-and-rick-and-morty-team-up-to-launch-new-rickmas-menu-whats-included/?utm_source=rss&utm_medium=rss&utm_campaign=daves-hot-chicken-and-rick-and-morty-team-up-to-launch-new-rickmas-menu-whats-included",
-   "date": "2026-12-07T18:45:15+00:00",
-   "summary": "Each Dave's Hot Chicken Rickmas meal comes in a themed box and includes a mystery bag with a collectible holiday figure",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-07T20:29:52.592641+00:00",
-   "topics": []
-  },
-  {
-   "title": "C&A revive el recuerdo de sus famosas Papas y convierte la nostalgia en una apuesta de marketing que hasta Chumel Torres celebra",
-   "link": "https://www.merca20.com/ca-revive-el-recuerdo-de-sus-famosas-papas-y-convierte-la-nostalgia-en-una-apuesta-de-marketing-que-hasta-chumel-torres-celebra/?utm_source=rss&utm_medium=rss&utm_campaign=ca-revive-el-recuerdo-de-sus-famosas-papas-y-convierte-la-nostalgia-en-una-apuesta-de-marketing-que-hasta-chumel-torres-celebra",
-   "date": "2026-12-07T18:37:56+00:00",
-   "summary": "La marca prepara el regreso de sus icónicas papas este 10 de diciembre, una apuesta que recupera uno de los recuerdos más queridos de sus tiendas y convierte la nostalgia de sus consumidores en una oportunidad de marketing.",
-   "image": "https://files.merca20.com/uploads/2026/12/papas-botanas-ipm02fc67ef693c4160b393548800042df4.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T20:29:52.592641+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-   "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-   "date": "2026-12-07T18:28:21+00:00",
-   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely…",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/communicators3.jpg?resize=1200,600",
-   "source": "MIT Technology Review",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-07T20:29:52.592641+00:00",
-   "topics": []
-  },
-  {
-   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-   "date": "2026-12-07T18:26:12+00:00",
-   "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "source": "The Verge IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-07T18:31:28.681036+00:00",
-   "topics": []
-  },
-  {
-   "title": "Mientras los mexicanos buscan regalos de Navidad, Mercado Libre rebaja esta chamarra para hombre que es muy elegante y cuesta menos de 300 pesos",
-   "link": "https://www.merca20.com/mientras-los-mexicanos-buscan-regalos-de-navidad-mercado-libre-rebaja-esta-chamarra-para-hombre-que-es-muy-elegante-y-cuesta-menos-de-300-pesos/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-buscan-regalos-de-navidad-mercado-libre-rebaja-esta-chamarra-para-hombre-que-es-muy-elegante-y-cuesta-menos-de-300-pesos",
-   "date": "2026-12-07T18:21:22+00:00",
-   "summary": "Esta chamarra se comercializa a través de la tienda oficial de ABUBILLA en Mercado Libre y cuenta con un diseño en color negro",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-07T20:29:52.592641+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Aldi trae, el miércoles 9 de diciembre, una mochila de cabina de 27,5 litros por 14,99 euros pensada para viajar sin facturar",
-   "link": "https://www.xataka.com/seleccion/aldi-trae-miercoles-9-diciembre-mochila-cabina-27-5-litros-14-99-euros-pensada-para-viajar-facturar",
-   "date": "2026-12-07T18:16:20+00:00",
-   "summary": "Las aerolíneas low cost cada vez son más estrictas respecto al equipaje de mano en cabina. Las mochilas dimensionadas específicamente para colocarse bajo el asiento se han convertido en el recurso habitual para escapadas cortas sin pagar suplementos. En el folleto de Aldi, hemos…",
-   "image": "https://i.blogs.es/9e23e3/aldi-5-/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T18:31:28.681036+00:00",
-   "topics": []
-  },
-  {
-   "title": "El problema de los ultraprocesados no es solo lo que llevan, sino cómo se fabrican: así es como engañan al cerebro",
-   "link": "https://www.xataka.com/medicina-y-salud/problema-ultraprocesados-no-solo-que-llevan-sino-como-se-fabrican-asi-como-enganan-al-cerebro",
-   "date": "2026-12-07T18:04:20+00:00",
-   "summary": "Algo que no hemos parado de escuchar es que los alimentos ultraprocesados empujan a comer más, pero la pregunta que debemos hacernos es por qué. En este caso, los sospechosos que tenemos encima de la mesa son los azúcares añadidos, las grasas saturadas, el sodio o una escasez de…",
-   "image": "https://i.blogs.es/ffeef4/ultraprocesados/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T18:31:28.681036+00:00",
    "topics": []
   }
  ]
