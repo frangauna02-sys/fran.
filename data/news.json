@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:31:58.597779+00:00",
+ "updated": "2026-12-11T19:13:16.341463+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -8,22 +8,22 @@
   {
    "term": "google",
    "count": 61,
-   "growth": 6.8
+   "growth": 8.3
   },
   {
-   "term": "navidad",
+   "term": "méxico",
    "count": 27,
    "growth": 12.2
   },
   {
-   "term": "méxico",
-   "count": 26,
-   "growth": 11.8
+   "term": "navidad",
+   "count": 25,
+   "growth": 8.3
   },
   {
    "term": "search",
-   "count": 21,
-   "growth": 5.5
+   "count": 22,
+   "growth": 5.8
   },
   {
    "term": "marketing",
@@ -33,12 +33,12 @@
   {
    "term": "ads",
    "count": 19,
-   "growth": 5.6
+   "growth": 6.4
   },
   {
    "term": "nvidia",
    "count": 18,
-   "growth": 8.3
+   "growth": 10.2
   },
   {
    "term": "chatgpt",
@@ -51,14 +51,14 @@
    "growth": 7.9
   },
   {
-   "term": "marcas",
-   "count": 16,
-   "growth": 6.3
-  },
-  {
    "term": "precio",
    "count": 15,
    "growth": 5.9
+  },
+  {
+   "term": "marcas",
+   "count": 15,
+   "growth": 5.1
   },
   {
    "term": "españa",
@@ -67,23 +67,23 @@
   },
   {
    "term": "openai",
-   "count": 13,
-   "growth": 6.1
-  },
-  {
-   "term": "microsoft",
-   "count": 13,
-   "growth": 14.0
+   "count": 14,
+   "growth": 6.6
   },
   {
    "term": "business",
-   "count": 13,
-   "growth": 6.1
+   "count": 14,
+   "growth": 6.6
   },
   {
-   "term": "data",
+   "term": "news",
+   "count": 13,
+   "growth": 3.9
+  },
+  {
+   "term": "microsoft",
    "count": 12,
-   "growth": 7.0
+   "growth": 9.1
   },
   {
    "term": "casa",
@@ -97,6 +97,197 @@
   }
  ],
  "items": [
+  {
+   "title": "Escocia quiere construir el mayor parque eólico flotante del mundo: 265 aerogeneradores en mitad del mar",
+   "link": "https://www.xataka.com/energia/escocia-quiere-construir-mayor-parque-eolico-flotante-mundo-265-aerogeneradores-mitad-mar-electricidad-para-seis-millones-hogares",
+   "date": "2026-12-11T19:01:20+00:00",
+   "summary": "La energía eólica marina acaba de alcanzar un nuevo hito en nuestro continente. En Escocia, el Gobierno ha dado luz verde a la construcción del proyecto Ossian, una gigantesca instalación que se levantará en el mar del Norte y que podrá convertirse en la mayor de su categoría en…",
+   "image": "https://i.blogs.es/69e74c/tim-van-der-kuip-8gvj_nyycww-unsplash/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T19:13:16.341463+00:00",
+   "topics": []
+  },
+  {
+   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "date": "2026-12-11T19:00:00+00:00",
+   "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0,0,100,100",
+   "source": "The Verge IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-11T19:13:16.341463+00:00",
+   "topics": []
+  },
+  {
+   "title": "Encontrar una consola para jugar a ‘GTA VI’ es misión (casi) imposible, pero no la necesitas si tienes una tele compatible",
+   "link": "https://www.xataka.com/seleccion/encontrar-consola-para-jugar-a-gta-vi-mision-casi-imposible-no-necesitas-tienes-tele-compatible",
+   "date": "2026-12-11T18:31:23+00:00",
+   "summary": "Sin noticias del lanzamiento de 'GTA VI' en PC, solo hay tres consolas donde se puede jugar al GOTY de 2026: PlayStation 5, Xbox Series X y Xbox Series S. ¿Dónde está el problema? Que encontrar ahora mismo una de estas consolas se ha vuelto muy complicado. No hablamos de…",
+   "image": "https://i.blogs.es/151c12/gta-vi-portada-teles-samsung/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T19:13:16.341463+00:00",
+   "topics": []
+  },
+  {
+   "title": "Why dim software factories are the way forward",
+   "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+   "date": "2026-12-11T18:23:07+00:00",
+   "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s…",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?w=840",
+   "source": "MIT Technology Review",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-11T19:13:16.341463+00:00",
+   "topics": []
+  },
+  {
+   "title": "What Does DJUNGELSKOG Mean? The Story Behind the IKEA Plush Toy That Stayed With Punch the Monkey Until His Death in December 2026",
+   "link": "https://www.merca20.com/what-does-djungelskog-mean-the-story-behind-the-ikea-plush-toy-that-stayed-with-punch-the-monkey-until-his-death-in-december-2026/?utm_source=rss&utm_medium=rss&utm_campaign=what-does-djungelskog-mean-the-story-behind-the-ikea-plush-toy-that-stayed-with-punch-the-monkey-until-his-death-in-december-2026",
+   "date": "2026-12-11T18:21:19+00:00",
+   "summary": "Discover what DJUNGELSKOG means in Swedish, the origins of Punch the monkey’s plush toy, and the story behind IKEA’s product names.",
+   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipm961b0c7b4c2e49bdae9f1f2efdba66bb.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T19:13:16.341463+00:00",
+   "topics": []
+  },
+  {
+   "title": "Juguetes de Kpop Demon Hunters: ¿cuánto cuesta y dónde comprar el Furby de los Saja Boys?",
+   "link": "https://www.merca20.com/juguetes-de-kpop-demon-hunters-cuanto-cuesta-y-donde-comprar-el-furby-de-los-saja-boys/?utm_source=rss&utm_medium=rss&utm_campaign=juguetes-de-kpop-demon-hunters-cuanto-cuesta-y-donde-comprar-el-furby-de-los-saja-boys",
+   "date": "2026-12-11T18:20:57+00:00",
+   "summary": "El Furby de los Saja Boys incluye sombrero tradicional coreano, sonidos y accesorios para llevarlo colgado de una mochila o un bolso",
+   "image": "https://files.merca20.com/uploads/2025/10/KPop-Demon-Hunters-Sing-Along-¿cuando-llega-a-cines0A.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T19:13:16.341463+00:00",
+   "topics": []
+  },
+  {
+   "title": "San Rafael hackeó el unboxing navideño convirtiendo su calendario de adviento en una instalación de arte",
+   "link": "https://www.merca20.com/san-rafael-hackeo-el-unboxing-navideno-convirtiendo-su-calendario-de-adviento-en-una-instalacion-de-arte/?utm_source=rss&utm_medium=rss&utm_campaign=san-rafael-hackeo-el-unboxing-navideno-convirtiendo-su-calendario-de-adviento-en-una-instalacion-de-arte",
+   "date": "2026-12-11T18:14:53+00:00",
+   "summary": "Con una edición limitada de 15 piezas de colección y una estrategia que combinó influencer marketing, exclusividad y storytelling, la marca convirtió la espera en un recurso de comunicación.",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T19:13:16.341463+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "Qué dejan los ganadores Effie México y Cannes Lions sobre creatividad que sí mueve el negocio este 2026",
+   "link": "https://www.merca20.com/que-dejan-los-ganadores-effie-mexico-y-cannes-lions-sobre-creatividad-que-si-mueve-el-negocio-este-2026/?utm_source=rss&utm_medium=rss&utm_campaign=que-dejan-los-ganadores-effie-mexico-y-cannes-lions-sobre-creatividad-que-si-mueve-el-negocio-este-2026",
+   "date": "2026-12-11T18:08:33+00:00",
+   "summary": "La creatividad sobresaliente tiene mayores posibilidades de convertirse en efectividad, aunque ganar reconocimiento creativo no garantiza por sí mismo resultados comerciales.",
+   "image": "https://files.merca20.com/uploads/2026/12/ia-en-publicidad-sin-perder-confianza-ipme6a13bc528f945bd815c8a3933445c8d.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T19:13:16.341463+00:00",
+   "topics": []
+  },
+  {
+   "title": "YouTube Says Culture Starts Online – Paid Search Teams Hear About It Last via @sejournal, @gregjarboe",
+   "link": "https://www.searchenginejournal.com/youtube-says-culture-starts-online-paid-search-teams-hear-about-it-last/600507/",
+   "date": "2026-12-11T18:00:06+00:00",
+   "summary": "YouTube's Culture & Trends report maps where demand builds before it becomes a keyword. Here's how PPC teams use it, and which numbers to check.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/youtube-230.jpeg",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-11T19:13:16.341463+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes",
+    "seo"
+   ]
+  },
+  {
+   "title": "Marina forma a 25 nuevos manejadores caninos: así son las 10 semanas de entrenamiento para trabajar con los perros de la Armada de México",
+   "link": "https://www.merca20.com/marina-forma-a-25-nuevos-manejadores-caninos-asi-son-las-10-semanas-de-entrenamiento-para-trabajar-con-los-perros-de-la-armada-de-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=marina-forma-a-25-nuevos-manejadores-caninos-asi-son-las-10-semanas-de-entrenamiento-para-trabajar-con-los-perros-de-la-armada-de-mexico",
+   "date": "2026-12-11T17:45:54+00:00",
+   "summary": "La Secretaría de Marina (Semar) anunció la incorporación de 25 nuevos manejadores caninos especializados en labores de seguridad, búsqueda y rescate de personas, detección de sustancias ilícitas y explosivos",
+   "image": "https://files.merca20.com/uploads/2026/12/secretaria-de-marina-binomios-1-ipm2d728e7f46694d13bd86e408670d724a.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T19:13:16.341463+00:00",
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "Cerveza Corona gratis si eres aficionado de Chivas o Cruz Azul y tu equipo gana la final de la Liga MX, conoce cómo registrarte",
+   "link": "https://www.merca20.com/cerveza-corona-gratis-si-eres-aficionado-de-chivas-o-cruz-azul-y-tu-equipo-gana-la-final-de-la-liga-mx-conoce-como-registrarte/?utm_source=rss&utm_medium=rss&utm_campaign=cerveza-corona-gratis-si-eres-aficionado-de-chivas-o-cruz-azul-y-tu-equipo-gana-la-final-de-la-liga-mx-conoce-como-registrarte",
+   "date": "2026-12-11T17:40:49+00:00",
+   "summary": "Corona regalará cerveza a los aficionados de Chivas o Cruz Azul que celebren el campeonato de la Liga MX 2026. Conoce cómo participar y dónde ver la final.",
+   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipmf4b45a3644bd44b18e90980e4731e6f2.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T19:13:16.341463+00:00",
+   "topics": []
+  },
+  {
+   "title": "Profeco realiza operativo especial por llegada de peregrinos a la Basílica de Guadalupe: estos son los negocios que estarán bajo vigilancia",
+   "link": "https://www.merca20.com/profeco-realiza-operativo-especial-por-llegada-de-peregrinos-a-la-basilica-de-guadalupe-estos-son-los-negocios-que-estaran-bajo-vigilancia/?utm_source=rss&utm_medium=rss&utm_campaign=profeco-realiza-operativo-especial-por-llegada-de-peregrinos-a-la-basilica-de-guadalupe-estos-son-los-negocios-que-estaran-bajo-vigilancia",
+   "date": "2026-12-11T17:31:31+00:00",
+   "summary": "Como parte del Programa de Verificación y Vigilancia “Fiestas Guadalupanas 2026”, la Profeco desplegará personal durante el 11 y 12 de diciembre para realizar inspecciones en los negocios relacionados con una de las celebraciones religiosas más importantes de México.",
+   "image": "https://files.merca20.com/uploads/2026/12/foto-bibiana-palacios-basilica-virgen-de-guadalupe-1-ipmce564cbdd4604f20b23087eced88ea16.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T19:13:16.341463+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mejores tarjetas gráficas gaming 2026: Cuál comprar y 6 modelos recomendados",
+   "link": "https://www.xataka.com/seleccion/mejores-tarjetas-graficas-gaming",
+   "date": "2026-12-11T17:31:27+00:00",
+   "summary": "Montar un PC gaming se ha convertido en una auténtica odisea este último año. La crisis de memoria provocada por la inteligencia artificial ha encarecido el precio de casi todos los componentes clave de este tipo de configuraciones. Sin embargo, aun con todo eso, todavía hay…",
+   "image": "https://i.blogs.es/32b4ef/tarjeta-grafica-en-un-pc/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T19:13:16.341463+00:00",
+   "topics": []
+  },
+  {
+   "title": "KPop Demon Hunters Toys: How Much Does the Saja Boys Furby Cost and Where Can You Buy It?",
+   "link": "https://www.merca20.com/kpop-demon-hunters-toys-how-much-does-the-saja-boys-furby-cost-and-where-can-you-buy-it/?utm_source=rss&utm_medium=rss&utm_campaign=kpop-demon-hunters-toys-how-much-does-the-saja-boys-furby-cost-and-where-can-you-buy-it",
+   "date": "2026-12-11T17:20:30+00:00",
+   "summary": "The Saja Boys Furby comes with a traditional Korean hat, sound effects, and a clip so you can hang it from a backpack or purse",
+   "image": "https://files.merca20.com/uploads/2025/10/KPop-Demon-Hunters-Sing-Along-When-is-it-coming-to-theaters0A.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T19:13:16.341463+00:00",
+   "topics": []
+  },
   {
    "title": "¿Quién tiene el poder? Medios, plataformas, anunciantes y audiencia en la conversación pública de México",
    "link": "https://www.merca20.com/quien-tiene-el-poder-medios-plataformas-anunciantes-y-audiencia-en-la-conversacion-publica-de-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=quien-tiene-el-poder-medios-plataformas-anunciantes-y-audiencia-en-la-conversacion-publica-de-mexico",
@@ -121,6 +312,19 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-11T17:31:58.597779+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mientras el Ejército Mexicano tiene a los Murciélagos del Cuerpo de Fuerzas Especiales, la Guardia Nacional tiene a los Lobos de la FERI y la Marina cuenta con los Boinas Negras de UNOPES",
+   "link": "https://www.merca20.com/mientras-el-ejercito-mexicano-tiene-a-los-murcielagos-del-cuerpo-de-fuerzas-especiales-la-guardia-nacional-tiene-a-los-lobos-de-la-feri-y-la-marina-cuenta-con-los-boinas-negras-de-unopes/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-el-ejercito-mexicano-tiene-a-los-murcielagos-del-cuerpo-de-fuerzas-especiales-la-guardia-nacional-tiene-a-los-lobos-de-la-feri-y-la-marina-cuenta-con-los-boinas-negras-de-unopes",
+   "date": "2026-12-11T17:11:25+00:00",
+   "summary": "Conoce quiénes son los Murciélagos del Ejército Mexicano, los Lobos de la Guardia Nacional y las UNOPES de Marina que entrenan con los Navy SEALs",
+   "image": "https://files.merca20.com/uploads/2026/12/foto-laura-islas-fuerzas-especiales-ejercito-marina-1-ipmb51a5e47915d4d5aad892a158f4d5b20.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T00:38:06.042639+00:00",
    "topics": []
   },
   {
@@ -154,7 +358,7 @@
    "link": "https://www.merca20.com/el-poder-de-las-comunidades-que-hacen-crecer-a-las-marcas/?utm_source=rss&utm_medium=rss&utm_campaign=el-poder-de-las-comunidades-que-hacen-crecer-a-las-marcas",
    "date": "2026-12-11T16:50:15+00:00",
    "summary": "Una comunidad activa puede convertirse en un espacio donde los consumidores intercambian recomendaciones, resuelven dudas y comparten experiencias sin depender exclusivamente de los mensajes corporativos.",
-   "image": "https://files.merca20.com/uploads/2015/09/logo_merca20_2x1_low.png",
+   "image": "https://files.merca20.com/uploads/2026/12/el-poder-de-la-comunidad-ipm22ed0695dd284841b17ce5a854ed8e27.jpg",
    "source": "Merca2.0",
    "category": "marketing",
    "lang": "es",
@@ -172,8 +376,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-11T17:31:58.597779+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T17:31:58.597779+00:00",
    "topics": []
   },
   {
@@ -238,8 +442,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T17:31:58.597779+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T17:31:58.597779+00:00",
    "topics": []
   },
   {
@@ -252,8 +456,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T17:31:58.597779+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T17:31:58.597779+00:00",
    "topics": []
   },
   {
@@ -432,8 +636,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T17:31:58.597779+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T17:31:58.597779+00:00",
    "topics": [
     "seo"
    ]
@@ -558,6 +762,22 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-11T14:16:08.433058+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Tuesday, Dec. 8 Daily Cable News Ratings: Gutfeld! Takes Primetime Demo",
+   "link": "https://www.adweek.com/tvnewser/tuesday-dec-8-2026-daily-cable-news-ratings/",
+   "date": "2026-12-11T13:31:21+00:00",
+   "summary": "CNN's The Source with Kaitlan Collins won the 9 p.m. ET hour in the demo.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/09/Overnight-Ratings-Tue-e1791240862434.jpg?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-11T19:13:16.341463+00:00",
+   "og_tried": true,
    "topics": [
     "publicidad"
    ]
@@ -715,6 +935,22 @@
    ]
   },
   {
+   "title": "Lowe’s Is Targeting a $1 Billion Ad Business",
+   "link": "https://www.adweek.com/commerce/lowes-is-targeting-a-1-billion-ad-business/",
+   "date": "2026-12-11T12:47:23+00:00",
+   "summary": "Lowe’s Media Network will surpass $500 million this year.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/Lowes.jpg?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-11T19:13:16.341463+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
    "title": "Regalos misteriosos y descuentazos de hasta el 75%: así son las ofertas navideñas 2026 de Epic Games en videojuegos para PC",
    "link": "https://www.xataka.com/seleccion/regalos-misteriosos-descuentazos-75-asi-ofertas-navidenas-2026-epic-games-videojuegos-para-pc",
    "date": "2026-12-11T12:45:21+00:00",
@@ -772,6 +1008,23 @@
    "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "topics": [
     "seo"
+   ]
+  },
+  {
+   "title": "Why Ulta Beauty Is Leading With a Human AI Strategy ft. Kelly Mahoney",
+   "link": "https://www.adweek.com/brand-marketing/why-ulta-beauty-is-leading-with-a-human-ai-strategy-ft-kelly-mahoney/",
+   "date": "2026-12-11T12:30:38+00:00",
+   "summary": "Plus, why TikTok Shop made more sense when Ulta stopped treating it like a distribution channel.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/marketing-vanguard-ulta-beauty-kelly-mahoney.png?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-11T19:13:16.341463+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes",
+    "publicidad"
    ]
   },
   {
@@ -981,8 +1234,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T17:31:58.597779+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T17:31:58.597779+00:00",
    "topics": [
     "publicidad"
    ]
@@ -1986,7 +2239,7 @@
    "title": "Nvidia’s stock gives back its Huang bump entirely",
    "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
    "date": "2026-12-11T00:55:42+00:00",
-   "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+   "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-4.42.12-PM.png?resize=1200,448",
    "source": "TechCrunch IA",
    "category": "ia",
@@ -2036,6 +2289,20 @@
    "lang": "en",
    "type": "article",
    "first_seen": "2026-12-11T00:38:06.042639+00:00",
+   "topics": []
+  },
+  {
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "date": "2026-12-11T00:00:00+00:00",
+   "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-11T19:13:16.341463+00:00",
+   "og_tried": true,
    "topics": []
   },
   {
@@ -2120,19 +2387,6 @@
    "lang": "en",
    "type": "newsletter",
    "og_tried": true,
-   "first_seen": "2026-12-11T00:38:06.042639+00:00",
-   "topics": []
-  },
-  {
-   "title": "Mientras el Ejército Mexicano tiene a los Murciélagos del Cuerpo de Fuerzas Especiales, la Guardia Nacional tiene a los Lobos de la FERI y la Marina cuenta con los Boinas Negras de UNOPES",
-   "link": "https://www.merca20.com/mientras-el-ejercito-mexicano-tiene-a-los-murcielagos-del-cuerpo-de-fuerzas-especiales-la-guardia-nacional-tiene-a-los-lobos-de-la-feri-y-la-marina-cuenta-con-los-boinas-negras-de-unopes/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-el-ejercito-mexicano-tiene-a-los-murcielagos-del-cuerpo-de-fuerzas-especiales-la-guardia-nacional-tiene-a-los-lobos-de-la-feri-y-la-marina-cuenta-con-los-boinas-negras-de-unopes",
-   "date": "2026-12-10T23:11:25+00:00",
-   "summary": "Conoce quiénes son los Murciélagos del Ejército Mexicano, los Lobos de la Guardia Nacional y las UNOPES de Marina que entrenan con los Navy SEALs",
-   "image": "https://files.merca20.com/uploads/2026/12/foto-laura-islas-fuerzas-especiales-ejercito-marina-1-ipmb51a5e47915d4d5aad892a158f4d5b20.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
    "first_seen": "2026-12-11T00:38:06.042639+00:00",
    "topics": []
   },
@@ -2314,7 +2568,7 @@
    "title": "LinkedIn adds more event management tools",
    "link": "https://www.socialmediatoday.com/news/linkedin-adds-more-event-management-tools/877037/",
    "date": "2026-12-10T21:56:40+00:00",
-   "summary": "Event organizers can now upload alternative footage after a live event ends without losing any engagement data.",
+   "summary": "The platform is offering organizers the option to upload alternative footage after a live event ends, without losing engagement data.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -2327,10 +2581,10 @@
    ]
   },
   {
-   "title": "Meta adds new partners to Muse for Small Business feature",
+   "title": "Meta adds new connectors to Muse for Small Business",
    "link": "https://www.socialmediatoday.com/news/meta-adds-new-connectors-to-muse-for-small-business/877035/",
    "date": "2026-12-10T21:51:40+00:00",
-   "summary": "SMBs can activate their own Muse agents via seven new partners, including Adobe, Hootsuite, HubSpot and Zendesk.",
+   "summary": "SMBs will now be able to activate their own Muse agents via seven new partners, including Adobe, Hootsuite, HubSpot and Zendesk.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -2361,7 +2615,7 @@
    "title": "YouTube tests conversational AI editing tools",
    "link": "https://www.socialmediatoday.com/news/youtube-tests-conversational-ai-editing-tools/877032/",
    "date": "2026-12-10T21:38:11+00:00",
-   "summary": "The feature can help users organize and edit existing footage, but it isn’t able to generate synthetic visuals.",
+   "summary": "The feature can help users organize and edit existing footage, but isn’t able to generate synthetic visuals.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -2374,10 +2628,10 @@
    ]
   },
   {
-   "title": "Threads expands Close Friends feature to US",
+   "title": "Threads expands Close Friends feature to U.S. users",
    "link": "https://www.socialmediatoday.com/news/threads-expands-close-friends-feature-to-us-users/877031/",
    "date": "2026-12-10T21:35:54+00:00",
-   "summary": "The capability allows for more private sharing, which could encourage posting by avoiding the potential for bot replies and public harassment.",
+   "summary": "The feature allows for more private sharing, which could encourage posting by avoiding the potential for bot replies and public harassment.",
    "image": "https://imgproxy.divecdn.com/4xiraXywmoDHMMunBy7iWpCsn-Gi8Z0s3wVM7v8MjBE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS90aHJlYWRzX2ZyaWVuZHMyLnBuZw==.webp",
    "source": "Social Media Today",
    "category": "marketing",
@@ -2684,7 +2938,7 @@
    "title": "YouTube launches dynamic thumbnails",
    "link": "https://www.socialmediatoday.com/news/youtube-launches-dynamic-thumbnails/877023/",
    "date": "2026-12-10T18:53:29+00:00",
-   "summary": "Creators can display up to three different thumbnail images to different viewers based on engagement history.",
+   "summary": "The feature enables creators to display up to three different thumbnail images to different viewers, based on engagement history.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3067,7 +3321,7 @@
    "topics": []
   },
   {
-   "title": "How Do You Make Value-Based Bidding Work For Lead Gen? via @sejournal, @navahf",
+   "title": "Can Lead Gen Brands Use Value-Based Bidding Without A Sale Value? – Ask A PPC via @sejournal, @navahf",
    "link": "https://www.searchenginejournal.com/ask-a-ppc-how-do-you-make-value-based-bidding-work-for-lead-gen/599397/",
    "date": "2026-12-10T17:00:42+00:00",
    "summary": "Lead gen advertisers can use value-based bidding to prioritize qualified leads even when they have no immediate sales revenue to report.",
@@ -12726,260 +12980,6 @@
    "topics": [
     "publicidad"
    ]
-  },
-  {
-   "title": "Email won’t tell you when it breaks. But your missed targets will.",
-   "link": "https://www.marketingdive.com/spons/email-wont-tell-you-when-it-breaks-but-your-missed-targets-will/876338/",
-   "date": "2026-12-07T22:00:00+00:00",
-   "summary": "36% of email senders track a metric that doesn't exist. What else are they missing?",
-   "image": "",
-   "source": "Marketing Dive",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-07T22:58:19.174297+00:00",
-   "topics": []
-  },
-  {
-   "title": "Activan contingencia ambiental en CDMX y Edomex; estos autos no circulan el martes 8 de diciembre",
-   "link": "https://www.merca20.com/activan-contingencia-ambiental-en-cdmx-y-edomex-estos-autos-no-circulan-el-martes-8-de-diciembre/?utm_source=rss&utm_medium=rss&utm_campaign=activan-contingencia-ambiental-en-cdmx-y-edomex-estos-autos-no-circulan-el-martes-8-de-diciembre",
-   "date": "2026-12-07T21:47:38+00:00",
-   "summary": "La Comisión Ambiental de la Megalópolis (CAMe) activó la Fase 1 de contingencia ambiental por ozono en la Zona Metropolitana del Valle de México",
-   "image": "https://files.merca20.com/uploads/2024/03/suspenden-contingencia-ambiental.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T22:58:19.174297+00:00",
-   "topics": []
-  },
-  {
-   "title": "A web app for running live transcription through Cohere Transcribe 2",
-   "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-   "date": "2026-12-07T21:46:56+00:00",
-   "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live…",
-   "image": "https://static.simonwillison.net/static/2026/cohere-transcribe-basic.webp",
-   "source": "Simon Willison",
-   "category": "ia",
-   "lang": "en",
-   "type": "newsletter",
-   "first_seen": "2026-12-07T22:58:19.174297+00:00",
-   "topics": []
-  },
-  {
-   "title": "Starbucks ofrece bebidas y panadería gratis a clientes Gold; estos son los requisitos",
-   "link": "https://www.merca20.com/starbucks-ofrece-bebidas-y-panaderia-gratis-a-clientes-gold-estos-son-los-requisitos/?utm_source=rss&utm_medium=rss&utm_campaign=starbucks-ofrece-bebidas-y-panaderia-gratis-a-clientes-gold-estos-son-los-requisitos",
-   "date": "2026-12-07T21:39:42+00:00",
-   "summary": "Starbucks ofrece bebidas y productos de panadería sin costo adicional a los integrantes de su programa de lealtad que alcanzan el Nivel Gold",
-   "image": "https://files.merca20.com/uploads/2026/08/starbucks_cafeterias_foto_laura_islas.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T22:58:19.174297+00:00",
-   "topics": []
-  },
-  {
-   "title": "Mientras Ferrero Rocher genera conversación negativa, Huevo San Juan convierte la reutilización de sus empaques en valor de marca",
-   "link": "https://www.merca20.com/mientras-ferrero-rocher-genera-conversacion-negativa-huevo-san-juan-convierte-la-reutilizacion-de-sus-empaques-en-valor-de-marca/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-ferrero-rocher-genera-conversacion-negativa-huevo-san-juan-convierte-la-reutilizacion-de-sus-empaques-en-valor-de-marca",
-   "date": "2026-12-07T21:32:17+00:00",
-   "summary": "Una caja puede influir más de lo que parece en la percepción de una marca, los casos de Ferrero Rocher y Huevo San Juan muestran cómo la relación de los consumidores con los empaques, su reutilización y su valor funcional pueden convertirse en factores clave para construir o…",
-   "image": "https://files.merca20.com/uploads/2026/12/empaques-sustentables-ipm2b4243ca31ed452cbfd8701d8bffc3bc.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T21:35:29.016960+00:00",
-   "topics": []
-  },
-  {
-   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-   "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-   "date": "2026-12-07T21:23:35+00:00",
-   "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-07T21:35:29.016960+00:00",
-   "topics": []
-  },
-  {
-   "title": "¿Un anuncio hecho con IA puede hacer que los consumidores confíen menos en una marca?",
-   "link": "https://www.merca20.com/un-anuncio-hecho-con-ia-puede-hacer-que-los-consumidores-confien-menos-en-una-marca/?utm_source=rss&utm_medium=rss&utm_campaign=un-anuncio-hecho-con-ia-puede-hacer-que-los-consumidores-confien-menos-en-una-marca",
-   "date": "2026-12-07T20:58:58+00:00",
-   "summary": "El debate ya no se limita a la eficiencia tecnológica, ya que la percepción de autenticidad, la credibilidad del mensaje y la confianza en las empresas comienzan a ocupar un lugar central en la conversación sobre el futuro de la publicidad.",
-   "image": "https://files.merca20.com/uploads/2026/12/industria-publicitaria-ipm44282c7c046f45fe9fb411f8284c1dfa.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T22:58:19.174297+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Google Ads To Pause Shopping Ads In Italy On December 16 via @sejournal, @brookeosmundson",
-   "link": "https://www.searchenginejournal.com/google-ads-to-pause-shopping-ads-in-italy-on-december-16/600529/",
-   "date": "2026-12-07T20:58:04+00:00",
-   "summary": "Google will pause Shopping ads in Italy on December 16. See which placements are affected and what retailers can still run before Christmas.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/shutterstock_2712867723_1600x840-133.png",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-07T21:35:29.016960+00:00",
-   "topics": [
-    "seo",
-    "publicidad",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Mientras el salario mínimo general subirá a 348.12 pesos en 2027, las trabajadoras del hogar deberán ganar más en México",
-   "link": "https://www.merca20.com/mientras-el-salario-minimo-general-subira-a-348-12-pesos-en-2027-las-trabajadoras-del-hogar-deberan-ganar-mas-en-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-el-salario-minimo-general-subira-a-348-12-pesos-en-2027-las-trabajadoras-del-hogar-deberan-ganar-mas-en-mexico",
-   "date": "2026-12-07T20:22:32+00:00",
-   "summary": "Las trabajadoras del hogar tendrán un nuevo salario mínimo a partir del 1 de enero de 2027. Conoce cuánto deberán ganar al día y al mes en México.",
-   "image": "https://files.merca20.com/uploads/2026/10/CLAUDIA-SHEINBAUM-PARDO-CORTESIA-PRESIDENCIA.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T20:29:52.592641+00:00",
-   "topics": []
-  },
-  {
-   "title": "Unified Pricing View In Google Merchant Center",
-   "link": "https://www.seroundtable.com/google-merchant-center-unified-pricing-view-42706.html",
-   "date": "2026-12-07T20:22:00+00:00",
-   "summary": "Google Merchant Center is rolling out a new Unified Pricing View that shows you a centralized dashboard pricing strategy across Google. Google said this allows \"you to evaluate your overall pricing impact at a glance without having to switch between multiple reports.\"",
-   "image": "https://images.seroundtable.com/google-merchant-center-unified-pricing-view-doc-TYWWuqcW.png",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-07T21:35:29.016960+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Surcheros Rolls Out Holiday Deals: Here Are the Promotions",
-   "link": "https://www.merca20.com/surcheros-rolls-out-holiday-deals-here-are-the-promotions/?utm_source=rss&utm_medium=rss&utm_campaign=surcheros-rolls-out-holiday-deals-here-are-the-promotions",
-   "date": "2026-12-07T20:20:52+00:00",
-   "summary": "Surcheros' holiday deals include everything from savings on burritos and taco kits to discounts on entire orders",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-07T20:29:52.592641+00:00",
-   "topics": []
-  },
-  {
-   "title": "Google Shares A Notification Over Blocking Googlebot With HTTP 403",
-   "link": "https://www.seroundtable.com/google-notification-blocking-googlebot-http-403-42705.html",
-   "date": "2026-12-07T20:05:00+00:00",
-   "summary": "John Mueller from Google shared an example notification his team may send a site that is blocking Google, specifically blocking Googlebot with HTTP 403 headers. I believe this would be manually sent but through Google Search Console for some sites that may not know they are…",
-   "image": "https://images.seroundtable.com/johnmu-message-or8xepcS.png",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-07T21:35:29.016960+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Luis Miguel anuncia gira para 2027; CDMX será el punto de partida y Chile el cierre",
-   "link": "https://www.merca20.com/luis-miguel-anuncia-gira-para-2027-cdmx-sera-el-punto-de-partida-y-chile-el-cierre/?utm_source=rss&utm_medium=rss&utm_campaign=luis-miguel-anuncia-gira-para-2027-cdmx-sera-el-punto-de-partida-y-chile-el-cierre",
-   "date": "2026-12-07T20:01:54+00:00",
-   "summary": "El recorrido contempla presentaciones en México, Estados Unidos, Puerto Rico, Centroamérica y Sudamérica, con fechas distribuidas entre junio y diciembre",
-   "image": "https://files.merca20.com/uploads/2026/11/LUIS-MIGUEL-OCESA-cortesia-4.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T20:29:52.592641+00:00",
-   "topics": []
-  },
-  {
-   "title": "Forget Google Zero, The Real Threat Is Discover Zero",
-   "link": "https://www.searchenginejournal.com/forget-google-zero-the-real-threat-is-discover-zero/600114/",
-   "date": "2026-12-07T20:00:30+00:00",
-   "summary": "Discover traffic is diminishing in mature markets, and AI will take most of what's left. Treat it as bonus traffic and build reader loyalty instead.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/zero.webp",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-07T20:29:52.592641+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Suno wants to redefine what counts as AI-generated music with new label",
-   "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-   "date": "2026-12-07T20:00:00+00:00",
-   "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?resize=1200,600",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-07T20:29:52.592641+00:00",
-   "topics": []
-  },
-  {
-   "title": "ASICS remata tenis Patriot 14, mediasuela acolchada de espuma: brindan amortiguación y estabilidad, ideales para entrenar o caminatas",
-   "link": "https://www.merca20.com/asics-remata-tenis-patriot-14-mediasuela-acolchada-de-espuma-brindan-amortiguacion-y-estabilidad-ideales-para-entrenar-o-caminatas/?utm_source=rss&utm_medium=rss&utm_campaign=asics-remata-tenis-patriot-14-mediasuela-acolchada-de-espuma-brindan-amortiguacion-y-estabilidad-ideales-para-entrenar-o-caminatas",
-   "date": "2026-12-07T19:59:14+00:00",
-   "summary": "Los tenis ASICS Patriot 14 están pensados para quienes buscan un calzado de running que combine amortiguación, comodidad",
-   "image": "https://files.merca20.com/uploads/2026/08/asics-patriot.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T23:57:50.677584+00:00",
-   "topics": []
-  },
-  {
-   "title": "Salario mínimo 2027, los 61 oficios y profesiones que tendrán sueldo mínimo de hasta 779.53 pesos diarios por orden de Sheinbaum",
-   "link": "https://www.merca20.com/salario-minimo-2027-los-61-oficios-y-profesiones-que-tendran-sueldo-minimo-de-hasta-779-53-pesos-diarios-por-orden-de-sheinbaum/?utm_source=rss&utm_medium=rss&utm_campaign=salario-minimo-2027-los-61-oficios-y-profesiones-que-tendran-sueldo-minimo-de-hasta-779-53-pesos-diarios-por-orden-de-sheinbaum",
-   "date": "2026-12-07T19:56:41+00:00",
-   "summary": "La Conasami dio a conocer los salarios mínimos de 2027 para 61 profesiones y oficios en México. Consulta cuánto deberás ganar según tu trabajo.",
-   "image": "https://files.merca20.com/uploads/2026/11/Aguinaldo-2026-como-calcular-cuanto-dinero-te-toca-de-forma-facil-y-rapida-si-llevas-menos-de-un-ano-trabajando-o-tienes-mas-antiguedad-.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T20:29:52.592641+00:00",
-   "topics": []
-  },
-  {
-   "title": "Coworking with Cristina Tazza",
-   "link": "https://www.marketingbrew.com/stories/coworking-with-cristina-tazza?utm_source=&utm_medium=syndication&utm_campaign=feed",
-   "date": "2026-12-07T19:52:42+00:00",
-   "summary": "She’s global chief strategy officer and managing director for North America, Design Bridge and Partners.",
-   "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=78;0;78;0/https://storage.morningbrew.com/image/2026-12-01/image-99fdc0c873abe87ea31f70d617c9f7781cbc04dd-1500x1000-jpg/MKB-CristinaTazza-DesignBridge-120126.jpg",
-   "source": "Marketing Brew",
-   "category": "marketing",
-   "lang": "en",
-   "type": "newsletter",
-   "first_seen": "2026-12-07T20:29:52.592641+00:00",
-   "topics": []
   }
  ]
 }
