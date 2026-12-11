@@ -1,14 +1,16 @@
 {
- "updated": "2026-12-11T14:16:08.433058+00:00",
- "sources_ok": 32,
+ "updated": "2026-12-11T15:59:42.453274+00:00",
+ "sources_ok": 31,
  "sources_total": 32,
- "sources_failed": [],
+ "sources_failed": [
+  "Marketing4eCommerce"
+ ],
  "count": 900,
  "trends": [
   {
    "term": "google",
    "count": 69,
-   "growth": 10.0
+   "growth": 12.2
   },
   {
    "term": "navidad",
@@ -28,22 +30,22 @@
   {
    "term": "marketing",
    "count": 22,
-   "growth": 8.5
-  },
-  {
-   "term": "ads",
-   "count": 20,
-   "growth": 6.7
+   "growth": 10.1
   },
   {
    "term": "nvidia",
    "count": 19,
-   "growth": 10.8
+   "growth": 8.8
+  },
+  {
+   "term": "ads",
+   "count": 19,
+   "growth": 5.6
   },
   {
    "term": "chatgpt",
-   "count": 19,
-   "growth": 10.8
+   "count": 18,
+   "growth": 8.3
   },
   {
    "term": "amazon",
@@ -56,24 +58,14 @@
    "growth": 9.7
   },
   {
+   "term": "marcas",
+   "count": 15,
+   "growth": 5.1
+  },
+  {
    "term": "españa",
    "count": 15,
    "growth": 8.6
-  },
-  {
-   "term": "news",
-   "count": 14,
-   "growth": 8.1
-  },
-  {
-   "term": "marcas",
-   "count": 14,
-   "growth": 4.2
-  },
-  {
-   "term": "business",
-   "count": 14,
-   "growth": 8.1
   },
   {
    "term": "openai",
@@ -81,9 +73,19 @@
    "growth": 5.2
   },
   {
+   "term": "news",
+   "count": 13,
+   "growth": 4.5
+  },
+  {
    "term": "microsoft",
    "count": 13,
    "growth": 9.8
+  },
+  {
+   "term": "business",
+   "count": 13,
+   "growth": 6.1
   },
   {
    "term": "menos",
@@ -97,6 +99,157 @@
   }
  ],
  "items": [
+  {
+   "title": "Jensen Huang had another bad day in Congress",
+   "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+   "date": "2026-12-11T15:59:27+00:00",
+   "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-11T15:59:42.453274+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Little Caesars deepens NFL sponsorship as it builds global brand platform",
+   "link": "https://www.marketingdive.com/news/little-caesars-deepens-nfl-sponsorship-as-it-builds-global-brand-platform/877055/",
+   "date": "2026-12-11T15:41:00+00:00",
+   "summary": "The multiyear contract renewal gives the value-focused QSR a larger presence at NFL international games, which are also expanding.",
+   "image": "",
+   "source": "Marketing Dive",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-11T15:59:42.453274+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Punch the Monkey Was Given an IKEA Stuffed Animal to Replace His Mother’s Embrace. He Turned It Into a Global Phenomenon",
+   "link": "https://www.merca20.com/punch-the-monkey-was-given-an-ikea-stuffed-animal-to-replace-his-mothers-embrace-he-turned-it-into-a-global-phenomenon/?utm_source=rss&utm_medium=rss&utm_campaign=punch-the-monkey-was-given-an-ikea-stuffed-animal-to-replace-his-mothers-embrace-he-turned-it-into-a-global-phenomenon",
+   "date": "2026-12-11T15:37:48+00:00",
+   "summary": "Discover how Punch the monkey turned an IKEA stuffed animal into a global phenomenon and what his story reveals about the power of emotional marketing.",
+   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipm961b0c7b4c2e49bdae9f1f2efdba66bb.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T15:59:42.453274+00:00",
+   "topics": []
+  },
+  {
+   "title": "Horacio Duarte está hospitalizado: ¿Qué le pasó al secretario de Gobierno del Edomex?",
+   "link": "https://www.merca20.com/horacio-duarte-esta-hospitalizado-que-le-paso-al-secretario-de-gobierno-del-edomex/?utm_source=rss&utm_medium=rss&utm_campaign=horacio-duarte-esta-hospitalizado-que-le-paso-al-secretario-de-gobierno-del-edomex",
+   "date": "2026-12-11T15:26:06+00:00",
+   "summary": "Horacio Duarte Olivares, secretario general de gobierno del Estado de México, acudió a una valoración médica la tarde del jueves 10 de diciembre",
+   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T15:59:42.453274+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "El mono Punch recibió un peluche de IKEA de 299 pesos para sustituir el abrazo de su madre y terminó convirtiéndolo en un fenómeno mundial",
+   "link": "https://www.merca20.com/el-mono-punch-recibio-un-peluche-de-ikea-de-299-pesos-para-sustituir-el-abrazo-de-su-madre-y-termino-convirtiendolo-en-un-fenomeno-mundial/?utm_source=rss&utm_medium=rss&utm_campaign=el-mono-punch-recibio-un-peluche-de-ikea-de-299-pesos-para-sustituir-el-abrazo-de-su-madre-y-termino-convirtiendolo-en-un-fenomeno-mundial",
+   "date": "2026-12-11T15:20:19+00:00",
+   "summary": "Descubre cómo el mono Punch convirtió un peluche de IKEA en un fenómeno mundial y qué nos enseña su historia sobre el marketing emocional.",
+   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipm961b0c7b4c2e49bdae9f1f2efdba66bb.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T15:59:42.453274+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mientras Liverpool prepara su última Venta Nocturna, Sears no se queda atrás y lanza su Venta Navideña",
+   "link": "https://www.merca20.com/mientras-liverpool-prepara-su-ultima-venta-nocturna-sears-no-se-queda-atras-y-lanza-su-venta-navidena/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-liverpool-prepara-su-ultima-venta-nocturna-sears-no-se-queda-atras-y-lanza-su-venta-navidena",
+   "date": "2026-12-11T15:12:48+00:00",
+   "summary": "Sears y Liverpool mantienen así dos campañas que coinciden en una misma temporada comercial",
+   "image": "https://files.merca20.com/uploads/2026/12/venta-nocturna-liverpool-ipm51c26f30b7c744fc8a5b59193a2e19da.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T15:59:42.453274+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Castilla y León ha encontrado la solución al problema del lobo: matar 2.000 ejemplares y esperar que funcione",
+   "link": "https://www.xataka.com/magnet/plan-para-abatir-cerca-2-000-ejemplares-cuatro-anos-enfrenta-a-castilla-leon-organizaciones-agrarias-cientificos-colectivos-ecologistas",
+   "date": "2026-12-11T15:01:25+00:00",
+   "summary": "Cada gobierno suele estrenarse con una ley estrella como quien inaugura un pantano. El de Castilla y León, al que Vox volvió en junio tras el pacto con el PP que invistió a Mañueco, ha encontrado su primer gran asunto y tiene cuatro patas. Vox se quedó con tres consejerías,…",
+   "image": "https://i.blogs.es/f40902/pexels-enginakyurt-11922263/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T15:59:42.453274+00:00",
+   "topics": []
+  },
+  {
+   "title": "The minimalist phones are starting to figure it out",
+   "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+   "date": "2026-12-11T15:00:00+00:00",
+   "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/Light-Phone-III-hero.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "source": "The Verge IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-11T15:59:42.453274+00:00",
+   "topics": []
+  },
+  {
+   "title": "45% Of Sites That Lost Search Visits Still Grew Total Traffic via @sejournal, @MattGSouthern",
+   "link": "https://www.searchenginejournal.com/45-of-sites-that-lost-search-visits-still-grew-total-traffic/601101/",
+   "date": "2026-12-11T15:00:00+00:00",
+   "summary": "A two-year comparison of the same websites shows how far organic search visits dropped, how little AI referrals made up and where total traffic landed.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/organic-search-traffic-benchmark.jpg",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-11T15:59:42.453274+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "Easing power grid congestion",
+   "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "date": "2026-12-11T14:59:34+00:00",
+   "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+   "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo",
+   "source": "Google DeepMind",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-11T15:59:42.453274+00:00",
+   "topics": []
+  },
+  {
+   "title": "\"Un proveedor de nube no puede revender lo que no posee\": el radical plan de Huang para que los chips de Nvidia no acaben en China",
+   "link": "https://www.xataka.com/empresas-y-economia/nvidia-no-quiere-vender-chips-para-ia-quiere-pasar-vender-palas-a-ser-casero-ia",
+   "date": "2026-12-11T14:31:21+00:00",
+   "summary": "Nvidia se ha convertido en la principal proveedora de chips para entrenar y ejecutar la IA en los centros de datos. El problema es que, una vez vendidos, la empresa pierde todo el control sobre su destino final y, tal y como se ha descubierto, algunos de esos chips han terminado…",
+   "image": "https://i.blogs.es/6fb3e8/nvidia-quiere-ser-el-casero-de-la-ia/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T15:59:42.453274+00:00",
+   "topics": []
+  },
   {
    "title": "AI debates debunked",
    "link": "https://www.bensbites.com/p/ai-debates-debunked",
@@ -137,6 +290,35 @@
    "topics": [
     "redes"
    ]
+  },
+  {
+   "title": "Shark reivindica una Navidad sin preocupaciones por las migas junto a las mejores marcas de polvorones",
+   "link": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/shark-reivindica-navidad-preocupaciones-migas-mejores-marcas-polvorones",
+   "date": "2026-12-11T13:50:32+00:00",
+   "summary": "La campaña junto a 1880, El Lobo, Doña Jimena y Dulces El Toro utiliza la música y el humor para presentar a Shark como el mejor aliado en la limpieza del hogar.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/SHARKNINJA-CAMPANA-POLVORONES.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T15:59:42.453274+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "¿Qué es la balantidiasis? La enfermedad que padecía Punch, el monito japonés que se hizo viral con su peluche de IKEA",
+   "link": "https://www.merca20.com/que-es-la-balantidiasis-la-enfermedad-que-padecia-punch-el-monito-japones-que-se-hizo-viral-con-su-peluche-de-ikea/?utm_source=rss&utm_medium=rss&utm_campaign=que-es-la-balantidiasis-la-enfermedad-que-padecia-punch-el-monito-japones-que-se-hizo-viral-con-su-peluche-de-ikea",
+   "date": "2026-12-11T13:50:15+00:00",
+   "summary": "¿Qué es la balantidiasis? Conoce los síntomas, las formas de contagio y los riesgos de la enfermedad parasitaria diagnosticada al mono Punch antes de morir",
+   "image": "https://files.merca20.com/uploads/2026/12/punch-ipm486691a50f3043ce95b4dd8d001bd917.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T15:59:42.453274+00:00",
+   "topics": []
   },
   {
    "title": "Llega hoy a Lidl este difusor de aromas con luz cálida y sonidos de la naturaleza por 14,99 euros",
@@ -191,8 +373,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "topics": [
     "seo",
     "publicidad"
@@ -208,8 +390,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "topics": [
     "seo"
    ]
@@ -228,7 +410,7 @@
    "topics": []
   },
   {
-   "title": "Elizabeth Warren is sharpening her knives for AI industry",
+   "title": "Elizabeth Warren is sharpening her knives for the AI industry",
    "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
    "date": "2026-12-11T13:00:00+00:00",
    "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their…",
@@ -265,8 +447,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "topics": [
     "publicidad"
    ]
@@ -281,8 +463,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "topics": [
     "seo"
    ]
@@ -312,8 +494,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "topics": [
     "seo"
    ]
@@ -343,8 +525,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "topics": [
     "seo"
    ]
@@ -372,8 +554,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "topics": [
     "seo"
    ]
@@ -388,8 +570,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "topics": [
     "seo"
    ]
@@ -419,12 +601,25 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "topics": [
     "seo",
     "publicidad"
    ]
+  },
+  {
+   "title": "Punch the monkey dies at 16 months: Cause of death of the Japanese macaque that went viral with its IKEA plush orangutan",
+   "link": "https://www.merca20.com/punch-the-monkey-dies-at-16-months-cause-of-death-of-the-japanese-macaque-that-went-viral-with-its-ikea-plush-orangutan/?utm_source=rss&utm_medium=rss&utm_campaign=punch-the-monkey-dies-at-16-months-cause-of-death-of-the-japanese-macaque-that-went-viral-with-its-ikea-plush-orangutan",
+   "date": "2026-12-11T12:10:27+00:00",
+   "summary": "Punch the monkey dies at 16 months in Japan. Discover what is known about his cause of death and the story behind his viral IKEA plush orangutan",
+   "image": "https://files.merca20.com/uploads/2026/12/punch-ipm486691a50f3043ce95b4dd8d001bd917.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T15:59:42.453274+00:00",
+   "topics": []
   },
   {
    "title": "SpaceX sigue sin fecha definitiva para el vuelo 16 de Starship, pero ya está llevando a Florida el 17",
@@ -544,8 +739,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "topics": []
   },
   {
@@ -558,8 +753,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "topics": []
   },
   {
@@ -799,6 +994,22 @@
    "topics": []
   },
   {
+   "title": "Week of Nov 30 Evening News Ratings: World News Tonight Holds Audience",
+   "link": "https://www.adweek.com/tvnewser/week-of-nov-30-2026-evening-news-ratings/",
+   "date": "2026-12-11T10:00:00+00:00",
+   "summary": "CBS Evening News suffered double-digit drops in the prized demo.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2025/01/evening-news-ratings-2025.jpg?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-11T15:59:42.453274+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
    "title": "David Bisbal vuelve a viajar en autobús a casa en el anuncio de Navidad de Alsa",
    "link": "https://www.reasonwhy.es/actualidad/david-bisbal-viaja-autobus-anuncio-navidad-alsa-2026",
    "date": "2026-12-11T09:57:00+00:00",
@@ -879,6 +1090,38 @@
    "type": "article",
    "first_seen": "2026-12-11T10:40:02.404351+00:00",
    "topics": []
+  },
+  {
+   "title": "Monday, Dec. 7 Daily Cable News Ratings: Rachel Maddow is No.1 at 9 p.m.",
+   "link": "https://www.adweek.com/tvnewser/monday-dec-7-daily-cable-news-ratings-rachel-maddow-is-no1-at-9-pm/",
+   "date": "2026-12-11T09:30:00+00:00",
+   "summary": "MS NOW's The Rachel Maddow Show won the 9 p.m. ET hour.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/09/Overnight-Ratings-Mon-e1791240687917.jpg?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-11T15:59:42.453274+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "New York or Nowhere Opens Second Store as In-Store Sales Near $10M This Year",
+   "link": "https://www.adweek.com/commerce/new-york-or-nowhere-opens-second-store-as-flagship-nears-10m-in-sales-this-year/",
+   "date": "2026-12-11T09:30:00+00:00",
+   "summary": "The apparel brand has opened a new store in Rockefeller Center with three times the square footage.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/NYON_Flagship_043_5205d5.jpg?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-11T15:59:42.453274+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
   },
   {
    "title": "Amazon lanzará su marketplace en Portugal durante 2027",
@@ -992,8 +1235,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "topics": [
     "publicidad"
    ]
@@ -1008,8 +1251,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "topics": [
     "publicidad",
     "ecommerce"
@@ -1040,8 +1283,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "topics": [
     "publicidad",
     "ecommerce"
@@ -1071,8 +1314,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "topics": [
     "publicidad"
    ]
@@ -1146,8 +1389,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T14:16:08.433058+00:00",
    "topics": [
     "publicidad"
    ]
@@ -12741,249 +12984,6 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-07T18:31:28.681036+00:00",
-   "topics": []
-  },
-  {
-   "title": "More Than Half Of Shoppers Used AI On Black Friday – But AI Agents Only Placed 1 Order In 6,150 via @sejournal, @slobodanmanic",
-   "link": "https://www.searchenginejournal.com/more-than-half-of-shoppers-used-ai-on-black-friday-but-ai-agents-only-placed-1-order-in-6150/600426/",
-   "date": "2026-12-07T18:00:44+00:00",
-   "summary": "About 30 Black Friday AI shopping numbers line up like a ladder. Every step down, from choosing to buying, the number gets smaller.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/robot-shopping-cart-featured-600426-1600x840-1.jpg",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-07T18:31:28.681036+00:00",
-   "topics": [
-    "seo",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-   "date": "2026-12-07T18:00:00+00:00",
-   "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp",
-   "source": "Google AI",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-07T20:29:52.592641+00:00",
-   "topics": []
-  },
-  {
-   "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
-   "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
-   "date": "2026-12-07T17:52:54+00:00",
-   "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ck3-1152x648.jpg",
-   "source": "Ars Technica IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-07T18:31:28.681036+00:00",
-   "topics": []
-  },
-  {
-   "title": "Marlyne Barrett, Chicago Med Actress, Dies: Cause of Death and Net Worth",
-   "link": "https://www.merca20.com/marlyne-barrett-chicago-med-actress-dies-cause-of-death-and-net-worth/?utm_source=rss&utm_medium=rss&utm_campaign=marlyne-barrett-chicago-med-actress-dies-cause-of-death-and-net-worth",
-   "date": "2026-12-07T17:47:51+00:00",
-   "summary": "Marlyne Barrett was a renowned American actress whose extensive career spanned film and television productions",
-   "image": "https://files.merca20.com/uploads/2026/12/lazo-negro-ipm91dbe353f90b445d90a66f9c16761829.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T18:31:28.681036+00:00",
-   "topics": []
-  },
-  {
-   "title": "Se acerca Avengers: Doomsday y Cinemex lanzará la palomera de Doctor Doom el 15 de diciembre",
-   "link": "https://www.merca20.com/se-acerca-avengers-doomsday-y-cinemex-lanzara-la-palomera-de-doctor-doom-el-15-de-diciembre/?utm_source=rss&utm_medium=rss&utm_campaign=se-acerca-avengers-doomsday-y-cinemex-lanzara-la-palomera-de-doctor-doom-el-15-de-diciembre",
-   "date": "2026-12-07T17:38:31+00:00",
-   "summary": "La expectativa por Avengers: Doomsday comienza a llegar a las salas de cine, ya que Cinemex prepara una colección de artículos promocionales inspirados en la próxima película de Marvel",
-   "image": "https://files.merca20.com/uploads/2024/10/Avengers_-Dommsday.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T18:31:28.681036+00:00",
-   "topics": []
-  },
-  {
-   "title": "Google Search Console Precision Improvements In Branded Query Classification",
-   "link": "https://www.seroundtable.com/google-search-console-improvements-in-branded-query-classification-42704.html",
-   "date": "2026-12-07T17:38:00+00:00",
-   "summary": "You may see a decrease in clicks and impressions when filtering to branded queries starting from December 5, 2026, due to \"precision improvements in branded query classification\" that Google made to the Search Console performance reports. This would appear starting on December…",
-   "image": "https://images.seroundtable.com/google-search-console-branded-queries-GzCVvE3I.png",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-07T18:31:28.681036+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "La tercera edición de MarkeRRelatos celebra el poder de la palabra en Granada",
-   "link": "https://www.marketingdirecto.com/marketing-general/eventos-y-formacion/tercera-edicion-markerrelatos-celebra-poder-palabra-granada",
-   "date": "2026-12-07T17:32:29+00:00",
-   "summary": "El Club de Marketing de Granada celebró el encuentro con una jornada formativa para más de un centenar de estudiantes y una gala que premió los mejores microrrelatos.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/LallaveFoto-ClubMarketing-182.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-07T20:29:52.592641+00:00",
-   "topics": []
-  },
-  {
-   "title": "Tubi regresa al Super Bowl 2027: así buscará conquistar a la audiencia deportiva",
-   "link": "https://www.merca20.com/tubi-regresa-al-super-bowl-2027-asi-buscara-conquistar-a-la-audiencia-deportiva/?utm_source=rss&utm_medium=rss&utm_campaign=tubi-regresa-al-super-bowl-2027-asi-buscara-conquistar-a-la-audiencia-deportiva",
-   "date": "2026-12-07T17:30:44+00:00",
-   "summary": "Tubi es la marca más reciente en anunciar que participará como anunciante en el Super Bowl 2027, después de no aparecer en la edición anterior.",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-07T18:31:28.681036+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Star Wars Episodio X empieza su preproducción: todo lo que se sabe acerca de la nueva película de Disney",
-   "link": "https://www.merca20.com/star-wars-episodio-x-empieza-su-preproduccion-todo-lo-que-se-sabe-acerca-de-la-nueva-pelicula-de-disney/?utm_source=rss&utm_medium=rss&utm_campaign=star-wars-episodio-x-empieza-su-preproduccion-todo-lo-que-se-sabe-acerca-de-la-nueva-pelicula-de-disney",
-   "date": "2026-12-07T17:30:34+00:00",
-   "summary": "Star Wars: Episodio X ya empezó las pruebas de casting para encontrar a los protagonistas de la próxima película de la saga Skywalker.",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T18:31:28.681036+00:00",
-   "og_tried": true,
-   "topics": []
-  },
-  {
-   "title": "Meta prepara una nueva generación de dispositivos con IA: así será su ecosistema impulsado por Muse",
-   "link": "https://www.merca20.com/meta-prepara-una-nueva-generacion-de-dispositivos-con-ia-asi-sera-su-ecosistema-impulsado-por-muse/?utm_source=rss&utm_medium=rss&utm_campaign=meta-prepara-una-nueva-generacion-de-dispositivos-con-ia-asi-sera-su-ecosistema-impulsado-por-muse",
-   "date": "2026-12-07T17:30:25+00:00",
-   "summary": "El Director de Tecnología de Meta reveló algunos de los planes que tiene la empresa para integrar a Muse con otros dispositivos digitales.",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T18:31:28.681036+00:00",
-   "og_tried": true,
-   "topics": []
-  },
-  {
-   "title": "Employee advocacy: cuando los empleados se convierten en la mejor estrategia de marketing de una marca",
-   "link": "https://www.merca20.com/employee-advocacy-cuando-los-empleados-se-convierten-en-la-mejor-estrategia-de-marketing-de-una-marca/?utm_source=rss&utm_medium=rss&utm_campaign=employee-advocacy-cuando-los-empleados-se-convierten-en-la-mejor-estrategia-de-marketing-de-una-marca",
-   "date": "2026-12-07T17:30:16+00:00",
-   "summary": "El employee advocacy es una oportunidad para que las compañías amplíen su presencia digital y extiendan sus canales de comunicación.",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T18:31:28.681036+00:00",
-   "og_tried": true,
-   "topics": []
-  },
-  {
-   "title": "Coca-Cola y la navidad: cómo una marca logró dominar de una de las temporadas comerciales más importantes del año",
-   "link": "https://www.merca20.com/coca-cola-y-la-navidad-como-una-marca-logro-dominar-de-una-de-las-temporadas-comerciales-mas-importantes-del-ano/?utm_source=rss&utm_medium=rss&utm_campaign=coca-cola-y-la-navidad-como-una-marca-logro-dominar-de-una-de-las-temporadas-comerciales-mas-importantes-del-ano",
-   "date": "2026-12-07T17:30:03+00:00",
-   "summary": "Coca-Cola es una de las marcas que mejor ha aprovechado el marketing estacional para dominar en temporadas como la navidad.",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T18:31:28.681036+00:00",
-   "og_tried": true,
-   "topics": []
-  },
-  {
-   "title": "Pillowfort: así es la nueva innovación de Google para crear videojuegos a partir de instrucciones escritas",
-   "link": "https://www.merca20.com/pillowfort-asi-es-la-nueva-innovacion-de-google-para-crear-videojuegos-a-partir-de-instrucciones-escritas/?utm_source=rss&utm_medium=rss&utm_campaign=pillowfort-asi-es-la-nueva-innovacion-de-google-para-crear-videojuegos-a-partir-de-instrucciones-escritas",
-   "date": "2026-12-07T17:29:55+00:00",
-   "summary": "Pillowfort es una herramienta creada por Google Labs para crear videojuegos 2D y 3D a partir de instrucciones escritas o dibujos.",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T18:31:28.681036+00:00",
-   "og_tried": true,
-   "topics": []
-  },
-  {
-   "title": "Celebridades virtuales: la nueva apuesta de las marcas para conectar con los consumidores",
-   "link": "https://www.merca20.com/celebridades-virtuales-la-nueva-apuesta-de-las-marcas-para-conectar-con-los-consumidores/?utm_source=rss&utm_medium=rss&utm_campaign=celebridades-virtuales-la-nueva-apuesta-de-las-marcas-para-conectar-con-los-consumidores",
-   "date": "2026-12-07T17:29:44+00:00",
-   "summary": "Cada vez más marcas utilizan a celebridades virtuales dentro de sus campañas de publicidad para promover sus productos y servicios.",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T18:31:28.681036+00:00",
-   "og_tried": true,
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Prime Video es el ganador de la final de fútbol entre Chivas y Cruz Azul: transmitirá en exclusiva el partido decisivo",
-   "link": "https://www.merca20.com/prime-video-es-el-ganador-de-la-final-de-futbol-entre-chivas-y-cruz-azul-transmitira-en-exclusiva-el-partido-decisivo/?utm_source=rss&utm_medium=rss&utm_campaign=prime-video-es-el-ganador-de-la-final-de-futbol-entre-chivas-y-cruz-azul-transmitira-en-exclusiva-el-partido-decisivo",
-   "date": "2026-12-07T17:29:25+00:00",
-   "summary": "Por primera vez en la historia el partido decisivo para definir al campeón del fútbol mexicano se verá en exclusiva a través de Prime Video.",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T18:31:28.681036+00:00",
-   "og_tried": true,
-   "topics": []
-  },
-  {
-   "title": "¿Spider-Man: Beyond the Spider-Verse tendrá conexión con Avengers: Doomsday? Sony y Marvel reavivan las teorías del multiverso",
-   "link": "https://www.merca20.com/spider-man-beyond-the-spider-verse-tendra-conexion-con-avengers-doomsday-sony-y-marvel-reavivan-las-teorias-del-multiverso/?utm_source=rss&utm_medium=rss&utm_campaign=spider-man-beyond-the-spider-verse-tendra-conexion-con-avengers-doomsday-sony-y-marvel-reavivan-las-teorias-del-multiverso",
-   "date": "2026-12-07T17:29:11+00:00",
-   "summary": "Spider-Man Beyond Spider-Verse será la conclusión de la trilogía animada de Sony Pictures, ¿pero tendrá relación con las películas de Marvel?",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-07T18:31:28.681036+00:00",
-   "og_tried": true,
-   "topics": []
-  },
-  {
-   "title": "NFL Christmas Gameday: qué partidos habrá y dónde verlos en vivo",
-   "link": "https://www.merca20.com/nfl-christmas-gameday-que-partidos-habra-y-donde-verlos-en-vivo/?utm_source=rss&utm_medium=rss&utm_campaign=nfl-christmas-gameday-que-partidos-habra-y-donde-verlos-en-vivo",
-   "date": "2026-12-07T17:20:48+00:00",
-   "summary": "Los encuentros del NFL Christmas Gameday se disputarán el 25 de diciembre y tendrán diferentes opciones de transmisión",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-07T17:29:06.765227+00:00",
    "topics": []
   }
  ]
