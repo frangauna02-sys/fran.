@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:01:20.296200+00:00",
+ "updated": "2026-12-11T23:34:36.465876+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,13 +7,13 @@
  "trends": [
   {
    "term": "google",
-   "count": 61,
-   "growth": 7.5
+   "count": 60,
+   "growth": 7.0
   },
   {
    "term": "méxico",
    "count": 27,
-   "growth": 12.2
+   "growth": 10.3
   },
   {
    "term": "navidad",
@@ -22,33 +22,28 @@
   },
   {
    "term": "marketing",
-   "count": 21,
-   "growth": 9.6
+   "count": 22,
+   "growth": 8.5
   },
   {
    "term": "search",
-   "count": 20,
-   "growth": 4.7
+   "count": 19,
+   "growth": 4.1
   },
   {
    "term": "chatgpt",
    "count": 18,
-   "growth": 8.3
-  },
-  {
-   "term": "ads",
-   "count": 18,
-   "growth": 4.8
+   "growth": 10.2
   },
   {
    "term": "amazon",
    "count": 17,
-   "growth": 6.6
+   "growth": 7.9
   },
   {
-   "term": "nvidia",
-   "count": 16,
-   "growth": 6.3
+   "term": "ads",
+   "count": 17,
+   "growth": 4.1
   },
   {
    "term": "precio",
@@ -56,19 +51,14 @@
    "growth": 5.9
   },
   {
-   "term": "marcas",
+   "term": "nvidia",
    "count": 15,
-   "growth": 5.9
+   "growth": 5.1
   },
   {
-   "term": "openai",
+   "term": "marcas",
    "count": 14,
-   "growth": 10.5
-  },
-  {
-   "term": "netflix",
-   "count": 14,
-   "growth": 10.5
+   "growth": 4.8
   },
   {
    "term": "españa",
@@ -78,7 +68,17 @@
   {
    "term": "business",
    "count": 14,
-   "growth": 6.6
+   "growth": 10.5
+  },
+  {
+   "term": "openai",
+   "count": 13,
+   "growth": 7.5
+  },
+  {
+   "term": "netflix",
+   "count": 12,
+   "growth": 5.7
   },
   {
    "term": "casa",
@@ -88,7 +88,7 @@
   {
    "term": "meta",
    "count": 11,
-   "growth": 5.2
+   "growth": 6.5
   },
   {
    "term": "huang",
@@ -97,6 +97,60 @@
   }
  ],
  "items": [
+  {
+   "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "date": "2026-12-11T23:13:05+00:00",
+   "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI,…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "source": "The Verge IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-11T23:34:36.465876+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "¿Qué tiene que ver un mono con las ventas? La lección de marketing viral que deja Punch",
+   "link": "https://www.merca20.com/que-tiene-que-ver-un-mono-con-las-ventas-la-leccion-de-marketing-viral-que-deja-punch/?utm_source=rss&utm_medium=rss&utm_campaign=que-tiene-que-ver-un-mono-con-las-ventas-la-leccion-de-marketing-viral-que-deja-punch",
+   "date": "2026-12-11T23:08:06+00:00",
+   "summary": "El fenómeno tiene una explicación desde la psicología del consumidor, ya que las personas no comparten contenido únicamente porque les parece interesante, también lo hacen porque despierta emociones que desean transmitir a otros.",
+   "image": "https://files.merca20.com/uploads/2026/12/marketing-vertical-ipm91d82268e9c344e1969f92fc216a3bb3.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T23:34:36.465876+00:00",
+   "topics": []
+  },
+  {
+   "title": "Lo que las aplicaciones revelan sobre los nuevos hábitos de consumo en México",
+   "link": "https://www.merca20.com/lo-que-las-aplicaciones-revelan-sobre-los-nuevos-habitos-de-consumo-en-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=lo-que-las-aplicaciones-revelan-sobre-los-nuevos-habitos-de-consumo-en-mexico",
+   "date": "2026-12-11T22:33:15+00:00",
+   "summary": "La distribución permite entender por qué las aplicaciones se convirtieron en puntos de contacto relevantes para las marcas. El consumidor no entra al entorno digital exclusivamente para comprar.",
+   "image": "https://files.merca20.com/uploads/2015/09/logo_merca20_2x1_low.png",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T23:34:36.465876+00:00",
+   "topics": []
+  },
+  {
+   "title": "Zendaya Revives Lady Gaga’s Iconic Look From 17 Years Ago for Dune: Part Three, and It Took a Year to Prepare",
+   "link": "https://www.merca20.com/zendaya-revives-lady-gagas-iconic-look-from-17-years-ago-for-dune-part-three-and-it-took-a-year-to-prepare/?utm_source=rss&utm_medium=rss&utm_campaign=zendaya-revives-lady-gagas-iconic-look-from-17-years-ago-for-dune-part-three-and-it-took-a-year-to-prepare",
+   "date": "2026-12-11T22:14:31+00:00",
+   "summary": "Zendaya recreates Lady Gaga’s iconic Bad Romance look at the Dune: Part Three premiere, turning red carpet fashion into a film marketing strategy.",
+   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipm0c5b44c8cab44efdb4a3275f34bc6345.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T23:34:36.465876+00:00",
+   "topics": []
+  },
   {
    "title": "NIVEA Turns a Truck Into a Free Mobile Spa for Holiday Shoppers in New York City",
    "link": "https://www.merca20.com/nivea-turns-a-truck-into-a-free-mobile-spa-for-holiday-shoppers-in-new-york-city/?utm_source=rss&utm_medium=rss&utm_campaign=nivea-turns-a-truck-into-a-free-mobile-spa-for-holiday-shoppers-in-new-york-city",
@@ -135,14 +189,27 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T22:01:20.296200+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T22:01:20.296200+00:00",
    "topics": [
     "redes",
     "seo",
     "publicidad",
     "ecommerce"
    ]
+  },
+  {
+   "title": "Dunkin’ Donuts tendrá su propia serie de televisión con Ben Affleck y Matt Damon",
+   "link": "https://www.merca20.com/dunkin-donuts-tendra-su-propia-serie-de-television-con-ben-affleck-y-matt-damon/?utm_source=rss&utm_medium=rss&utm_campaign=dunkin-donuts-tendra-su-propia-serie-de-television-con-ben-affleck-y-matt-damon",
+   "date": "2026-12-11T21:05:32+00:00",
+   "summary": "La serie promete combinaciones poco convencionales, desde una dona inspirada en el tradicional King Cake de Nueva Orleans hasta una versión con sabor a barbacoa texana.",
+   "image": "https://files.merca20.com/uploads/2026/12/personas-viendo-una-pelicula-en-una-sala-de-cine-ipmec01864487c943ccbdda95829e88a1c7.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T23:34:36.465876+00:00",
+   "topics": []
   },
   {
    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
@@ -154,8 +221,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T22:01:20.296200+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T22:01:20.296200+00:00",
    "topics": []
   },
   {
@@ -528,6 +595,22 @@
    "topics": []
   },
   {
+   "title": "Ticker: CNN Mourns Tragic Passing of Field Producer Kareem Khadder",
+   "link": "https://www.adweek.com/tvnewser/ticker-cnn-mourns-tragic-passing-of-field-producer-kareem-khadder/",
+   "date": "2026-12-11T17:15:07+00:00",
+   "summary": "NBC News has relied on backup systems for the past few days after a cyberattack.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-2.15.23-PM-e1797021462218.png?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-11T23:34:36.465876+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
    "title": "Mientras millones de mexicanos caminan hacia la Basílica de Guadalupe, los rescatistas se preparan para salvar a los perritos peregrinos del abandono",
    "link": "https://www.merca20.com/mientras-millones-de-mexicanos-caminan-hacia-la-basilica-de-guadalupe-los-rescatistas-se-preparan-para-salvar-a-los-perritos-peregrinos-del-abandono/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-millones-de-mexicanos-caminan-hacia-la-basilica-de-guadalupe-los-rescatistas-se-preparan-para-salvar-a-los-perritos-peregrinos-del-abandono",
    "date": "2026-12-11T17:11:31+00:00",
@@ -642,8 +725,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T22:01:20.296200+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T22:01:20.296200+00:00",
    "topics": [
     "publicidad"
    ]
@@ -706,7 +789,7 @@
    "title": "Jensen Huang had another bad day in Congress",
    "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
    "date": "2026-12-11T15:59:27+00:00",
-   "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+   "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
    "source": "TechCrunch IA",
    "category": "ia",
@@ -1981,6 +2064,23 @@
    "type": "article",
    "first_seen": "2026-12-11T10:40:02.404351+00:00",
    "topics": []
+  },
+  {
+   "title": "Pinterest Predicts 2027: qué significan sus 21 tendencias para el marketing, el eCommerce y el contenido digital",
+   "link": "https://marketing4ecommerce.net/pinterest-predicts-2027-tendencias-marketing-ecommerce/",
+   "date": "2026-12-11T09:00:36+00:00",
+   "summary": "Pinterest Predicts 2027 identifica 21 tendencias emergentes. Analizamos cómo pueden transformar el marketing, eCommerce, publicidad y consumo digital.[…]",
+   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/pinterest-predice-2027-tendencias-marketing-comercio-electronico-1024x614.jpg",
+   "source": "Marketing4eCommerce",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-11T23:34:36.465876+00:00",
+   "topics": [
+    "redes",
+    "publicidad",
+    "ecommerce"
+   ]
   },
   {
    "title": "Dec. 5-6 Daily Cable News Ratings: The Big Weekend Show Rules the Weekend",
@@ -6502,7 +6602,7 @@
    "date": "2026-12-09T22:30:00+00:00",
    "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12861,119 +12961,6 @@
    "type": "article",
    "og_tried": true,
    "first_seen": "2026-12-08T11:58:09.047548+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "More Than a Media Agency, Noble People Cracks Business Challenges",
-   "link": "https://www.adweek.com/agencies/more-than-a-media-agency-noble-people-cracks-business-challenges/",
-   "date": "2026-12-08T06:00:00+00:00",
-   "summary": "Ben Hurst’s non-agency expertise helped clients find new audiences while growing its service suite.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/AOY-2026-noble-people.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-08T11:58:09.047548+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "People-First Culture Begets Deeply Human Work at Corner Table Creative",
-   "link": "https://www.adweek.com/agencies/people-first-culture-begets-deeply-human-work-at-corner-table-creative/",
-   "date": "2026-12-08T06:00:00+00:00",
-   "summary": "In two years, the women-owned agency has gone from startup to social-first powerhouse.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/AOY-2026-Corner-Table-Creative-Team.jpg?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-08T11:58:09.047548+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Billion Dollar Boy’s AI Innovation Demystifies Influencer-Brand Matchmaking",
-   "link": "https://www.adweek.com/agencies/billion-dollar-boys-ai-innovation-demystifies-influencer-brand-matchmaking/",
-   "date": "2026-12-08T06:00:00+00:00",
-   "summary": "The shop had its first acquisition, Creator Authority, as it grew gross profits 14% year-over-year.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/AOY-Billion-Dollar-Boy.jpg?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-08T11:58:09.047548+00:00",
-   "topics": [
-    "redes",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Novedad en Aldi: la tienda lanza, el sábado 12 de diciembre, su propia freidora de aire de cristal tipo Ninja Crispi (y cuesta la mitad)",
-   "link": "https://www.xataka.com/seleccion/novedad-aldi-tienda-lanza-sabado-12-diciembre-su-propia-freidora-aire-cristal-tipo-ninja-crispi-cuesta-mitad",
-   "date": "2026-12-08T05:46:16+00:00",
-   "summary": "En el terreno de las freidoras de aire cada vez hay más modelos a la venta que se alejan de ese diseño, clásico y opaco, de las primeras que se lanzaron hace unos años. Para, mediante recipientes de cristal transparentes, ofrecer una alternativa muy interesante en lo visual pero…",
-   "image": "https://i.blogs.es/20722f/aldi-novedad/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-08T06:27:16.951243+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Ad Tech Briefing: How Amazon and Google will rewrite the rules of ad impression counting in 2027",
-   "link": "https://digiday.com/media-buying/ad-tech-briefing-how-amazon-and-google-will-rewrite-the-rules-of-ad-impression-counting-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-12-08T05:01:00+00:00",
-   "summary": "Nearly a decade after industry measurement standards changed, two of of the industry's largest platforms are overhauling accounting practices, promising better ROAS and viewability.",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2014/07/Celtra_viewability_megabanner.jpg",
-   "source": "Digiday",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-08T05:08:17.893684+00:00",
-   "topics": [
-    "publicidad",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Brands, publishers see ChatGPT’s Business Hub as a first-party data win shrouded in uncertainty",
-   "link": "https://digiday.com/podcasts/brands-publishers-see-chatgpts-business-hub-as-a-first-party-data-win-shrouded-in-uncertainty/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-12-08T05:01:00+00:00",
-   "summary": "OpenAI’s Business Hub gives brands first-party ChatGPT visibility, but gaps in metrics, control and ROI keep many waiting.",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/12/Digiday_120726.png",
-   "source": "Digiday",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-08T05:08:17.893684+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "WTF is ‘Meta Zero’?",
-   "link": "https://digiday.com/media/wtf-is-meta-zero/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-12-08T05:01:00+00:00",
-   "summary": "Publishers may already be living in an era of “Meta Zero,” but dwindling referral traffic hasn’t loosened Meta’s grip on their businesses.",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2027/01/facebook-hydrant-2.jpeg",
-   "source": "Digiday",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-08T05:08:17.893684+00:00",
    "topics": [
     "publicidad"
    ]
