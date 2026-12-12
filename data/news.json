@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:44:34.864499+00:00",
+ "updated": "2026-12-12T15:58:39.960581+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -8,12 +8,7 @@
   {
    "term": "google",
    "count": 39,
-   "growth": 2.2
-  },
-  {
-   "term": "navidad",
-   "count": 20,
-   "growth": 3.7
+   "growth": 2.3
   },
   {
    "term": "marketing",
@@ -21,9 +16,9 @@
    "growth": 3.9
   },
   {
-   "term": "search",
-   "count": 18,
-   "growth": 3.6
+   "term": "navidad",
+   "count": 19,
+   "growth": 3.3
   },
   {
    "term": "nvidia",
@@ -32,23 +27,28 @@
   },
   {
    "term": "chatgpt",
-   "count": 15,
-   "growth": 5.1
+   "count": 14,
+   "growth": 4.2
+  },
+  {
+   "term": "search",
+   "count": 17,
+   "growth": 3.1
   },
   {
    "term": "marcas",
-   "count": 14,
-   "growth": 6.6
-  },
-  {
-   "term": "amazon",
-   "count": 14,
-   "growth": 4.8
+   "count": 13,
+   "growth": 5.2
   },
   {
    "term": "business",
    "count": 13,
    "growth": 7.5
+  },
+  {
+   "term": "amazon",
+   "count": 13,
+   "growth": 3.9
   },
   {
    "term": "netflix",
@@ -97,6 +97,46 @@
   }
  ],
  "items": [
+  {
+   "title": "Oreo ha encontrado la forma de que sus galletas no se rompan: usar la misma ingeniería que las naves espaciales",
+   "link": "https://www.xataka.com/magnet/oreo-ha-encontrado-forma-que-sus-galletas-no-se-rompan-usar-ingenieria-que-naves-espaciales",
+   "date": "2026-12-12T15:31:19+00:00",
+   "summary": "¡Piensa en una Oreo! Posiblemente, te haya venido a la mente una galleta tipo sandwich, de color negro, con relleno blanco y el nombre de la marca estampado junto a un patrón geométrico característico. Puede que ni siquiera hayas pensado en el patrón geométrico. Pero la realidad…",
+   "image": "https://i.blogs.es/0ce6c1/oreo/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-12T15:58:39.960581+00:00",
+   "topics": []
+  },
+  {
+   "title": "Una duna ocultó durante 2.600 años una muralla fenicia en Alicante: tenía dos torres y 52 metros",
+   "link": "https://www.xataka.com/magnet/duna-oculto-durante-2-600-anos-muralla-fenicia-alicante-tenia-dos-torres-52-metros",
+   "date": "2026-12-12T15:01:24+00:00",
+   "summary": "En el municipio alicantino de Guardamar del Segura, están los restos de La Fonteta, una antigua ciudad fenicia que destacó dentro del imperio en los siglos VIII y VII a. C. Pese a que hace más de un siglo que aparecieron los primeros restos, La Fonteta sigue escondiendo…",
+   "image": "https://i.blogs.es/3adfb1/0908_08_la_fonteta_guardamar_1/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-12T15:58:39.960581+00:00",
+   "topics": []
+  },
+  {
+   "title": "Columbia lleva el universo de Star Wars al armario con una colección inspirada en Cassian Andor",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/columbia-lleva-universo-star-wars-armario-coleccion-inspirada-cassian-andor",
+   "date": "2026-12-12T15:00:00+00:00",
+   "summary": "Columbia celebra el décimo aniversario de Rogue One con una colección de ropa técnica inspirada en Cassian Andor.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Columbia.-Star-Wars-.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-12T15:58:39.960581+00:00",
+   "og_tried": true,
+   "topics": []
+  },
   {
    "title": "Dyson CameraJet, análisis: cuando un cepillo de 500 euros con cámara te obliga a reaprender a lavarte los dientes",
    "link": "https://www.xataka.com/analisis/dyson-camerajet-analisis-caracteristicas-precio-especificaciones",
@@ -7094,7 +7134,7 @@
    "date": "2026-12-09T22:30:00+00:00",
    "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12884,51 +12924,6 @@
    "first_seen": "2026-12-08T11:58:09.047548+00:00",
    "topics": [
     "publicidad",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Denzel Washington sobre el éxito: “Para conseguir algo que nunca has tenido, tienes que hacer algo que nunca has hecho”",
-   "link": "https://www.merca20.com/denzel-washington-sobre-el-exito-para-conseguir-algo-que-nunca-has-tenido-tienes-que-hacer-algo-que-nunca-has-hecho/?utm_source=rss&utm_medium=rss&utm_campaign=denzel-washington-sobre-el-exito-para-conseguir-algo-que-nunca-has-tenido-tienes-que-hacer-algo-que-nunca-has-hecho",
-   "date": "2026-12-08T10:51:25+00:00",
-   "summary": "La disposición para salir de la rutina y probar caminos diferentes es una de las ideas que recoge la reflexión de Denzel Washington",
-   "image": "https://files.merca20.com/uploads/2026/12/apple-tv-newsroom-denzel-washington-1-ipm8ead2de8da67433aa6abc74e4e7f766e.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-08T11:58:09.047548+00:00",
-   "topics": []
-  },
-  {
-   "title": "Google Unleashed The December 2026 Spam Update",
-   "link": "https://www.seroundtable.com/google-december-2026-spam-update-42709.html",
-   "date": "2026-12-08T10:50:00+00:00",
-   "summary": "Google announced the December 2026 spam update and said it could take up to a week to roll out (though Google posted two weeks on LinkedIn). This is a global update and impacts all languages. This only impacts sites that spam, but any update may cause collateral damage.",
-   "image": "https://images.seroundtable.com/volatility/serprecon-2026-12-08-lg.png?v=1796727003",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-08T11:58:09.047548+00:00",
-   "topics": [
-    "redes",
-    "seo"
-   ]
-  },
-  {
-   "title": "¿Por qué pagamos más por el mismo café?",
-   "link": "https://www.merca20.com/motivaciones-de-compra-por-que-pagamos-mas/?utm_source=rss&utm_medium=rss&utm_campaign=motivaciones-de-compra-por-que-pagamos-mas",
-   "date": "2026-12-08T10:45:49+00:00",
-   "summary": "El lunes te vas de una cafetería porque hay fila. El sábado decides esperar. Lo que cambia entre esas dos compras dice mucho sobre la promesa que debería comunicar una marca.",
-   "image": "https://files.merca20.com/uploads/2026/12/starbucks-logo-ipmc2881b9132b84368a726ab2e15106d75.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-08T11:58:09.047548+00:00",
-   "topics": [
     "ecommerce"
    ]
   }
