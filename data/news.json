@@ -1,17 +1,14 @@
 {
- "updated": "2026-12-12T06:30:11.486023+00:00",
- "sources_ok": 30,
+ "updated": "2026-12-12T08:45:16.391339+00:00",
+ "sources_ok": 32,
  "sources_total": 32,
- "sources_failed": [
-  "Matt Wolfe (YouTube)",
-  "Dot CSV (YouTube)"
- ],
+ "sources_failed": [],
  "count": 900,
  "trends": [
   {
    "term": "google",
-   "count": 58,
-   "growth": 6.5
+   "count": 57,
+   "growth": 6.1
   },
   {
    "term": "navidad",
@@ -21,12 +18,12 @@
   {
    "term": "méxico",
    "count": 25,
-   "growth": 7.3
+   "growth": 8.3
   },
   {
    "term": "marketing",
    "count": 21,
-   "growth": 7.0
+   "growth": 6.2
   },
   {
    "term": "search",
@@ -39,24 +36,14 @@
    "growth": 7.9
   },
   {
-   "term": "amazon",
-   "count": 16,
-   "growth": 6.3
-  },
-  {
-   "term": "precio",
-   "count": 15,
-   "growth": 5.9
-  },
-  {
    "term": "nvidia",
    "count": 15,
    "growth": 5.1
   },
   {
-   "term": "marcas",
-   "count": 14,
-   "growth": 5.5
+   "term": "amazon",
+   "count": 15,
+   "growth": 5.1
   },
   {
    "term": "españa",
@@ -67,6 +54,11 @@
    "term": "business",
    "count": 14,
    "growth": 10.5
+  },
+  {
+   "term": "marcas",
+   "count": 13,
+   "growth": 6.1
   },
   {
    "term": "openai",
@@ -97,9 +89,69 @@
    "term": "huang",
    "count": 11,
    "growth": 12.0
+  },
+  {
+   "term": "data",
+   "count": 11,
+   "growth": 5.2
   }
  ],
  "items": [
+  {
+   "title": "Una mancha blanca de 20 kilómetros cuadrados avanza en el Mar Menor: amenaza con ahogar sus praderas submarinas",
+   "link": "https://www.xataka.com/ecologia-y-naturaleza/mancha-blanca-20-kilometros-cuadrados-avanza-mar-menor-amenaza-ahogar-sus-praderas-submarinas",
+   "date": "2026-12-12T08:20:36+00:00",
+   "summary": "La imagen que ves sobre estas líneas está cogida del satélite Copernicus y son literalmente, de hace un par de días: las he tomado hoy sábado del Copernicus Browser, donde puedes desplazar las flechas para elegir qué quieres ver, las capas y el zoom. No he elegido el Mar Menor…",
+   "image": "https://i.blogs.es/772160/2026-12-10-00_00_2026-12-10-23_59_sentinel-2_l2a_true_color/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-12T08:45:16.391339+00:00",
+   "topics": []
+  },
+  {
+   "title": "El Amiga hacía en 1985 algo que Apple no llevó a sus Mac hasta 2001: la multitarea apropiativa",
+   "link": "https://www.xataka.com/historia-tecnologica/amiga-1985-algo-que-apple-no-llevo-a-sus-mac-2001-multitarea-apropiativa",
+   "date": "2026-12-12T07:31:21+00:00",
+   "summary": "En 1985 Commodore se apuntaba al futuro. Dejaba relativamente atrás la exitosa era de los 8 bits en la que triunfó con el Commodore 64 y daba el salto a los 16 bits con un ordenador muy especial: el Amiga 1000. Aquel proyecto estuvo rodeado de ideas espectaculares, pero una en…",
+   "image": "https://i.blogs.es/16cac7/commodore_amiga/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-12T08:45:16.391339+00:00",
+   "topics": []
+  },
+  {
+   "title": "Goliath, el robot suicida nazi que cargaba cien kilos de explosivos: el abuelo de los drones que hoy combaten en Ucrania",
+   "link": "https://www.xataka.com/magnet/goliath-robot-suicida-nazi-que-cargaba-cien-kilos-explosivos-abuelo-drones-que-hoy-combaten-ucrania",
+   "date": "2026-12-12T06:31:22+00:00",
+   "summary": "Levantaba del suelo más o menos lo mismo que un triciclo y a simple vista más parecía un juguete para niños que un arma mortífera, pero cuando en plena Segunda Guerra Mundial los nazis tuvieron que decidir cómo bautizar el SdKfz —su último dispositivo para atacar con explosivos…",
+   "image": "https://i.blogs.es/0bfd36/goliath_tracked_mine_with_manual_control_ww2_wee-compressed/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-12T08:45:16.391339+00:00",
+   "topics": []
+  },
+  {
+   "title": "2027, el año en el que el marketing arderá para terminar resurgiendo de sus cenizas",
+   "link": "https://www.marketingdirecto.com/marketing-general/2027-marketing-ardera-para-terminar-resurgiendo-cenizas",
+   "date": "2026-12-12T06:30:00+00:00",
+   "summary": "La industria del marketing y la publicidad está a merced de una profunda crisis de la podrían nacer paradójicamente nuevas oportunidades.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/marketing-destruccion-creativa.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-12T08:45:16.391339+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
   {
    "title": "Más allá del Color del Año, Pantone lleva 31 de sus tonalidades a una colección de cortinas y persianas",
    "link": "https://www.merca20.com/mas-alla-del-color-del-ano-pantone-lleva-31-de-sus-tonalidades-a-una-coleccion-de-cortinas-y-persianas/?utm_source=rss&utm_medium=rss&utm_campaign=mas-alla-del-color-del-ano-pantone-lleva-31-de-sus-tonalidades-a-una-coleccion-de-cortinas-y-persianas",
@@ -2520,7 +2572,7 @@
    ]
   },
   {
-   "title": "SEO Still Grew At Chewy As AI Referrals Rose 790% From A Small Base via @sejournal, @MattGSouthern",
+   "title": "Chewy’s AI Referrals Convert Better Than SEO So Far, CEO Says via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/chewy-seo-traffic-growth-ai-referrals/601127/",
    "date": "2026-12-11T06:30:40+00:00",
    "summary": "An online retailer's CEO says organic search traffic still grew last quarter as AI-referred traffic rose quickly from a small base.",
@@ -2598,7 +2650,7 @@
    "topics": []
   },
   {
-   "title": "Google’s Rater Guidelines Add Guidance On Old Pages & Fake Dates via @sejournal, @MattGSouthern",
+   "title": "Old Pages Can Still Rate High, Google’s Rater Guidelines Say via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/googles-rater-guidelines-add-guidance-on-old-pages-fake-dates/601118/",
    "date": "2026-12-11T05:05:47+00:00",
    "summary": "Updated Google search rater guidelines add a section on outdated content, covering fake dates and when old pages can still earn high ratings.",
@@ -6742,7 +6794,7 @@
    "date": "2026-12-09T22:30:00+00:00",
    "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -7866,19 +7918,6 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-09T16:41:45.431183+00:00",
-   "topics": []
-  },
-  {
-   "title": "Sneaky AI Breakthroughs Everybody Missed",
-   "link": "https://www.youtube.com/watch?v=Bf2pAcn394M",
-   "date": "2026-12-09T15:30:31+00:00",
-   "summary": "These are some of the coolest AI tools, experiments, and futuristic tech advancements that you probably haven't seen yet! In this episode, I'm diving into the AI breakthroughs that didn't make my usual Friday news videos, including AI that can play Grand Theft Auto using a…",
-   "image": "https://www.youtube.com/v/Bf2pAcn394M?version=3",
-   "source": "Matt Wolfe (YouTube)",
-   "category": "ia",
-   "lang": "en",
-   "type": "video",
-   "first_seen": "2026-12-12T04:58:37.791006+00:00",
    "topics": []
   },
   {
@@ -12906,49 +12945,6 @@
    "type": "article",
    "first_seen": "2026-12-08T07:56:45.295529+00:00",
    "topics": []
-  },
-  {
-   "title": "Mientras Nissan encabeza las ventas, Geely gana terreno en el mercado automotriz mexicano",
-   "link": "https://www.merca20.com/mientras-nissan-encabeza-las-ventas-geely-gana-terreno-en-el-mercado-automotriz-mexicano/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-nissan-encabeza-las-ventas-geely-gana-terreno-en-el-mercado-automotriz-mexicano",
-   "date": "2026-12-08T07:40:11+00:00",
-   "summary": "Así, mientras Nissan conserva el liderazgo comercial y Geely gana terreno con un crecimiento de tres dígitos, la industria enfrenta un escenario distinto en sus operaciones de manufactura y comercio exterior",
-   "image": "https://files.merca20.com/uploads/2026/11/autos-nuevos-chatgpt.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-08T07:56:45.295529+00:00",
-   "topics": []
-  },
-  {
-   "title": "SYNESYS entiende el valor de las redes sociales para las marcas",
-   "link": "https://www.merca20.com/synesys-entiende-el-valor-de-las-redes-sociales-para-las-marcas/?utm_source=rss&utm_medium=rss&utm_campaign=synesys-entiende-el-valor-de-las-redes-sociales-para-las-marcas",
-   "date": "2026-12-08T07:30:06+00:00",
-   "summary": "Las audiencias cambiaron y SYNESYS apuesta por entenderlas antes de crear contenido para conectar y generar resultados",
-   "image": "https://files.merca20.com/uploads/2026/12/publireportaje-de-synesis-ipm0f54506f8b8c42b2919dfe15d5ab62b0.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-08T07:56:45.295529+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Regulación de la IA en México rumbo a 2027: qué deben anticipar hoy marcas, agencias y plataformas",
-   "link": "https://www.merca20.com/regulacion-de-la-ia-en-mexico-rumbo-a-2027-que-deben-anticipar-hoy-marcas-agencias-y-plataformas/?utm_source=rss&utm_medium=rss&utm_campaign=regulacion-de-la-ia-en-mexico-rumbo-a-2027-que-deben-anticipar-hoy-marcas-agencias-y-plataformas",
-   "date": "2026-12-08T07:00:59+00:00",
-   "summary": "Rumbo a 2027, el desafío para el marketing no será solamente incorporar más inteligencia artificial, sino demostrar que su utilización puede ser transparente, responsable y compatible con los derechos de los consumidores.",
-   "image": "https://files.merca20.com/uploads/2026/12/inteligencia-artificial-en-el-mundo-ipm4ad454e7459742ec80e280558dceaee2.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-08T07:56:45.295529+00:00",
-   "topics": [
-    "publicidad"
-   ]
   }
  ]
 }
