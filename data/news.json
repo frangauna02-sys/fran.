@@ -1,22 +1,24 @@
 {
- "updated": "2026-12-11T23:34:36.465876+00:00",
- "sources_ok": 32,
+ "updated": "2026-12-12T01:23:08.443950+00:00",
+ "sources_ok": 31,
  "sources_total": 32,
- "sources_failed": [],
+ "sources_failed": [
+  "Marketing4eCommerce"
+ ],
  "count": 900,
  "trends": [
   {
    "term": "google",
-   "count": 60,
-   "growth": 7.0
-  },
-  {
-   "term": "méxico",
-   "count": 27,
-   "growth": 10.3
+   "count": 59,
+   "growth": 6.9
   },
   {
    "term": "navidad",
+   "count": 26,
+   "growth": 8.6
+  },
+  {
+   "term": "méxico",
    "count": 26,
    "growth": 8.6
   },
@@ -36,14 +38,14 @@
    "growth": 10.2
   },
   {
-   "term": "amazon",
-   "count": 17,
-   "growth": 7.9
-  },
-  {
    "term": "ads",
    "count": 17,
    "growth": 4.1
+  },
+  {
+   "term": "amazon",
+   "count": 16,
+   "growth": 6.3
   },
   {
    "term": "precio",
@@ -98,6 +100,34 @@
  ],
  "items": [
   {
+   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+   "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+   "date": "2026-12-12T00:11:21+00:00",
+   "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/HYPRLABS-Roobot-20-hypr-crew-san-francisco.jpg?resize=1200,675",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-12T01:23:08.443950+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+   "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+   "date": "2026-12-11T23:52:35+00:00",
+   "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for…",
+   "image": "https://img.youtube.com/vi/3t8vW4eu6eM/maxresdefault.jpg",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-12T01:23:08.443950+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
    "title": "Google’s SynthID Detector is checking for C2PA metadata now",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
    "date": "2026-12-11T23:13:05+00:00",
@@ -139,6 +169,19 @@
    "topics": []
   },
   {
+   "title": "GPT-6.3 Astra",
+   "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+   "date": "2026-12-11T22:30:41+00:00",
+   "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per…",
+   "image": "https://static.simonwillison.net/static/2026/astra-6.3-xhigh.webp",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-12T01:23:08.443950+00:00",
+   "topics": []
+  },
+  {
    "title": "Zendaya Revives Lady Gaga’s Iconic Look From 17 Years Ago for Dune: Part Three, and It Took a Year to Prepare",
    "link": "https://www.merca20.com/zendaya-revives-lady-gagas-iconic-look-from-17-years-ago-for-dune-part-three-and-it-took-a-year-to-prepare/?utm_source=rss&utm_medium=rss&utm_campaign=zendaya-revives-lady-gagas-iconic-look-from-17-years-ago-for-dune-part-three-and-it-took-a-year-to-prepare",
    "date": "2026-12-11T22:14:31+00:00",
@@ -177,6 +220,20 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-11T22:01:20.296200+00:00",
+   "topics": []
+  },
+  {
+   "title": "datasette-graphql 3.2a0",
+   "link": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+   "date": "2026-12-11T21:16:05+00:00",
+   "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent. If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video. Tags: datasette, graphql",
+   "image": "",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-12T01:23:08.443950+00:00",
+   "og_tried": true,
    "topics": []
   },
   {
@@ -604,8 +661,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-11T23:34:36.465876+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-11T23:34:36.465876+00:00",
    "topics": [
     "publicidad"
    ]
@@ -2221,7 +2278,7 @@
    ]
   },
   {
-   "title": "Google Puts AI Overview & AI Mode Clicks In GA4 & Search Console API via @sejournal, @MattGSouthern",
+   "title": "AI Overview & AI Mode Clicks Now Show Up In GA4 & Search Console API via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/google-ai-overview-ai-mode-clicks-ga4-search-console-api/601140/",
    "date": "2026-12-11T08:00:31+00:00",
    "summary": "A new Analytics report and an API update bring AI Overviews and AI Mode clicks, impressions and CTR into reporting outside Search Console.",
@@ -2942,7 +2999,7 @@
    "title": "LinkedIn adds more event management tools",
    "link": "https://www.socialmediatoday.com/news/linkedin-adds-more-event-management-tools/877037/",
    "date": "2026-12-10T21:56:40+00:00",
-   "summary": "The platform is offering organizers the option to upload alternative footage after a live event ends, without losing engagement data.",
+   "summary": "Event organizers can now upload alternative footage after a live event ends without losing any engagement data.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -2955,10 +3012,10 @@
    ]
   },
   {
-   "title": "Meta adds new connectors to Muse for Small Business",
+   "title": "Meta adds new partners to Muse for Small Business feature",
    "link": "https://www.socialmediatoday.com/news/meta-adds-new-connectors-to-muse-for-small-business/877035/",
    "date": "2026-12-10T21:51:40+00:00",
-   "summary": "SMBs will now be able to activate their own Muse agents via seven new partners, including Adobe, Hootsuite, HubSpot and Zendesk.",
+   "summary": "SMBs can activate their own Muse agents via seven new partners, including Adobe, Hootsuite, HubSpot and Zendesk.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -2989,7 +3046,7 @@
    "title": "YouTube tests conversational AI editing tools",
    "link": "https://www.socialmediatoday.com/news/youtube-tests-conversational-ai-editing-tools/877032/",
    "date": "2026-12-10T21:38:11+00:00",
-   "summary": "The feature can help users organize and edit existing footage, but isn’t able to generate synthetic visuals.",
+   "summary": "The feature can help users organize and edit existing footage, but it isn’t able to generate synthetic visuals.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3002,10 +3059,10 @@
    ]
   },
   {
-   "title": "Threads expands Close Friends feature to U.S. users",
+   "title": "Threads expands Close Friends feature to US",
    "link": "https://www.socialmediatoday.com/news/threads-expands-close-friends-feature-to-us-users/877031/",
    "date": "2026-12-10T21:35:54+00:00",
-   "summary": "The feature allows for more private sharing, which could encourage posting by avoiding the potential for bot replies and public harassment.",
+   "summary": "The capability allows for more private sharing, which could encourage posting by avoiding the potential for bot replies and public harassment.",
    "image": "https://imgproxy.divecdn.com/4xiraXywmoDHMMunBy7iWpCsn-Gi8Z0s3wVM7v8MjBE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS90aHJlYWRzX2ZyaWVuZHMyLnBuZw==.webp",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3312,7 +3369,7 @@
    "title": "YouTube launches dynamic thumbnails",
    "link": "https://www.socialmediatoday.com/news/youtube-launches-dynamic-thumbnails/877023/",
    "date": "2026-12-10T18:53:29+00:00",
-   "summary": "The feature enables creators to display up to three different thumbnail images to different viewers, based on engagement history.",
+   "summary": "Creators can display up to three different thumbnail images to different viewers based on engagement history.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -6602,7 +6659,7 @@
    "date": "2026-12-09T22:30:00+00:00",
    "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12891,70 +12948,6 @@
    "date": "2026-12-08T06:00:00+00:00",
    "summary": "The “business agency” has the wind at its back, with new client wins jumping 20%.",
    "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/AOY-2026-Gale-Leadership-Team-web.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-08T11:58:09.047548+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Campaigns for Oreo and KitKat Heap Global Acclaim on VML",
-   "link": "https://www.adweek.com/agencies/campaigns-for-oreo-and-kitkat-heap-global-acclaim-on-vml/",
-   "date": "2026-12-08T06:00:00+00:00",
-   "summary": "Whether in Mexico or Europe, the agency finds resonance wherever it looks.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/AOY-2026-VML.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-08T11:58:09.047548+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Proprietary AI Products Propel VCCP to 10% Net Revenue Growth",
-   "link": "https://www.adweek.com/agencies/proprietary-ai-products-propel-vccp-to-10-net-revenue-growth/",
-   "date": "2026-12-08T06:00:00+00:00",
-   "summary": "The agency boasts at impressive 67% pitch success rate, with new clients including Ikea, Just Eat, and Tinder.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/AOY-2026-vccp-logo.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-08T11:58:09.047548+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "After a Tough 2025, Fallon Emerges Stronger Than Before",
-   "link": "https://www.adweek.com/agencies/after-a-tough-2025-fallon-emerges-stronger-than-before/",
-   "date": "2026-12-08T06:00:00+00:00",
-   "summary": "In operation for over 45 years, the agency credits “unpretentiousness” for its longevity.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/AOY-2026-Fallon-Nikki-baker-Leslie-shaffer.jpg?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-08T11:58:09.047548+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Sports Took the Spotlight in 2026, and So Did Multicultural Agency The Community",
-   "link": "https://www.adweek.com/agencies/sports-took-the-spotlight-in-2026-and-so-did-multicultural-agency-the-community/",
-   "date": "2026-12-08T06:00:00+00:00",
-   "summary": "Its ambition is to give brands the confidence to play a visible role in culture as a way of driving business growth.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/AOY-2026-the-community.jpg?w=600&h=315&crop=1",
    "source": "Adweek",
    "category": "marketing",
    "lang": "en",
