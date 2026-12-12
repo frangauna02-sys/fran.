@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:45:16.391339+00:00",
+ "updated": "2026-12-12T10:16:41.378187+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,13 +7,13 @@
  "trends": [
   {
    "term": "google",
-   "count": 57,
-   "growth": 6.1
+   "count": 55,
+   "growth": 5.2
   },
   {
    "term": "navidad",
-   "count": 26,
-   "growth": 8.6
+   "count": 25,
+   "growth": 7.3
   },
   {
    "term": "méxico",
@@ -22,13 +22,13 @@
   },
   {
    "term": "marketing",
-   "count": 21,
-   "growth": 6.2
+   "count": 20,
+   "growth": 5.2
   },
   {
    "term": "search",
    "count": 19,
-   "growth": 4.1
+   "growth": 4.5
   },
   {
    "term": "chatgpt",
@@ -46,11 +46,6 @@
    "growth": 5.1
   },
   {
-   "term": "españa",
-   "count": 14,
-   "growth": 6.6
-  },
-  {
    "term": "business",
    "count": 14,
    "growth": 10.5
@@ -61,22 +56,12 @@
    "growth": 6.1
   },
   {
-   "term": "openai",
-   "count": 12,
-   "growth": 5.7
+   "term": "españa",
+   "count": 13,
+   "growth": 5.2
   },
   {
    "term": "netflix",
-   "count": 12,
-   "growth": 5.7
-  },
-  {
-   "term": "hoy",
-   "count": 12,
-   "growth": 7.0
-  },
-  {
-   "term": "casa",
    "count": 12,
    "growth": 5.7
   },
@@ -86,17 +71,89 @@
    "growth": 3.0
   },
   {
+   "term": "openai",
+   "count": 11,
+   "growth": 4.4
+  },
+  {
    "term": "huang",
    "count": 11,
    "growth": 12.0
   },
   {
+   "term": "hoy",
+   "count": 11,
+   "growth": 5.2
+  },
+  {
    "term": "data",
    "count": 11,
    "growth": 5.2
+  },
+  {
+   "term": "casa",
+   "count": 11,
+   "growth": 4.4
   }
  ],
  "items": [
+  {
+   "title": "WhatsApp estrena \"Alerta de estafas\" para avisar cuando te escribe un desconocido sospechoso",
+   "link": "https://www.xataka.com/aplicaciones/whatsapp-estrena-alerta-estafas-para-avisar-cuando-te-escribe-desconocido-sospechoso",
+   "date": "2026-12-12T10:01:29+00:00",
+   "summary": "Te llega una notificación de WhatsApp. Un número que no tienes guardado te escribe para ofrecerte dinero fácil, o para decirte que un paquete sigue retenido hasta que pagues una tarifa. Son mensajes fraudulentos que muchos usuarios de WhatsApp ya conocemos, y que funcionan…",
+   "image": "https://i.blogs.es/530574/whatsapp/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-12T10:16:41.378187+00:00",
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "Movistar Plus ha puesto fecha al estreno de 'La bola negra': llega también a su suscripción de 4,99 euros al mes",
+   "link": "https://www.xataka.com/seleccion/movistar-plus-ha-puesto-fecha-al-estreno-bola-negra-llega-tambien-a-su-suscripcion-4-99-euros-al-mes",
+   "date": "2026-12-12T09:15:26+00:00",
+   "summary": "No sabemos qué le deparará la temporada de premios a ' La bola negra ', pero es sin duda una de las películas más destacadas de este 2026. Movistar Plus ya anunció en su momento que la película llegaría en algún momento en exclusiva y ya sabemos la fecha exacta: lo hará el…",
+   "image": "https://i.blogs.es/168003/la-bola-negra-portada/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-12T10:16:41.378187+00:00",
+   "topics": []
+  },
+  {
+   "title": "Bélgica dice no a Google por segunda vez en dos semanas: el centro de datos que pasó de 60 a 162 MW",
+   "link": "https://www.xataka.com/empresas-y-economia/belgica-dice-no-a-google-segunda-vez-dos-semanas-centro-datos-que-paso-60-a-160-mw",
+   "date": "2026-12-12T09:01:22+00:00",
+   "summary": "Valonia ha rechazado el permiso que Google había pedido para construir un centro de datos en Écaussinnes, a unos 35 kilómetros de Bruselas. Es el segundo varapalo consecutivo en menos de dos semanas: a finales de noviembre, las autoridades belgas ya paralizaron otro proyecto de…",
+   "image": "https://i.blogs.es/cc674a/st-ghislain-solar-field/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-12T10:16:41.378187+00:00",
+   "topics": []
+  },
+  {
+   "title": "The Ordinary reparte mascarillas gratis por Miami para saltarse las listas VIP de Art Basel",
+   "link": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/the-ordinary-reparte-mascarillas-gratis-miami-saltarse-listas-vip-art-basel",
+   "date": "2026-12-12T09:00:00+00:00",
+   "summary": "The Ordinary aprovecha Art Basel para repartir muestras gratis de su nueva mascarilla en Miami mediante una campaña que solo requiere un SMS.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/The-Ordinary.-Peptide-campana-.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-12T10:16:41.378187+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
   {
    "title": "Una mancha blanca de 20 kilómetros cuadrados avanza en el Mar Menor: amenaza con ahogar sus praderas submarinas",
    "link": "https://www.xataka.com/ecologia-y-naturaleza/mancha-blanca-20-kilometros-cuadrados-avanza-mar-menor-amenaza-ahogar-sus-praderas-submarinas",
@@ -146,8 +203,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-12T08:45:16.391339+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-12T08:45:16.391339+00:00",
    "topics": [
     "publicidad"
    ]
@@ -12890,61 +12947,6 @@
     "redes",
     "ecommerce"
    ]
-  },
-  {
-   "title": "Japón lleva años intentando reducir su dependencia de las tierras raras chinas. Su gran apuesta pasa por el refinado",
-   "link": "https://www.xataka.com/materiales/japon-lleva-anos-intentando-reducir-su-dependencia-tierras-raras-chinas-su-gran-apuesta-pasa-refinado",
-   "date": "2026-12-08T08:00:23+00:00",
-   "summary": "Mucho antes de que las tierras raras ocupasen un lugar destacado en las disputas comerciales internacionales, Japón ya contaba con empresas especializadas en estos materiales. El panorama empezó a cambiar profundamente en los años noventa, cuando China apostó por desarrollar su…",
-   "image": "https://i.blogs.es/cc4733/mount-weld/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-08T09:04:02.131686+00:00",
-   "topics": []
-  },
-  {
-   "title": "Mientras 8 de cada 10 mexicanos quieren ahorrar, solo 42% logra hacerlo de forma constante",
-   "link": "https://www.merca20.com/mientras-8-de-cada-10-mexicanos-quieren-ahorrar-solo-42-logra-hacerlo-de-forma-constante/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-8-de-cada-10-mexicanos-quieren-ahorrar-solo-42-logra-hacerlo-de-forma-constante",
-   "date": "2026-12-08T08:00:20+00:00",
-   "summary": "Ahorrar sigue siendo una prioridad para la mayoría de los mexicanos, pero convertir esa intención en dinero disponible al final del mes se ha vuelto cada vez más complicado",
-   "image": "https://files.merca20.com/uploads/2026/09/AHORRO-IMAGEN-GENERADA-CON-GEMINI-2.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-08T09:04:02.131686+00:00",
-   "topics": []
-  },
-  {
-   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-   "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-   "date": "2026-12-08T08:00:00+00:00",
-   "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/wGvW7AaxivnlRvLvZU7CE/146fd791b18b52b67dbb0a3692357a72/square.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-08T19:36:16.266513+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Gráfica del día: Las mejores películas navideñas de la historia",
-   "link": "https://www.merca20.com/grafica-del-dia-las-mejores-peliculas-navidenas-de-la-historia/?utm_source=rss&utm_medium=rss&utm_campaign=grafica-del-dia-las-mejores-peliculas-navidenas-de-la-historia",
-   "date": "2026-12-08T07:50:40+00:00",
-   "summary": "Según las críticas en Rotten Tomatoes, estas cintas están por encima de Mi pobre angelito",
-   "image": "https://files.merca20.com/uploads/2026/12/grafica-del-dia-ipmf460f2ec29f540acb5e3a6a66a835587.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-08T07:56:45.295529+00:00",
-   "topics": []
   }
  ]
 }
