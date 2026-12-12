@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:08:28.994811+00:00",
+ "updated": "2026-12-12T14:44:34.864499+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,23 +7,23 @@
  "trends": [
   {
    "term": "google",
-   "count": 45,
-   "growth": 3.0
+   "count": 39,
+   "growth": 2.2
   },
   {
    "term": "navidad",
-   "count": 23,
-   "growth": 5.4
-  },
-  {
-   "term": "search",
-   "count": 19,
-   "growth": 4.1
+   "count": 20,
+   "growth": 3.7
   },
   {
    "term": "marketing",
-   "count": 19,
-   "growth": 4.5
+   "count": 18,
+   "growth": 3.9
+  },
+  {
+   "term": "search",
+   "count": 18,
+   "growth": 3.6
   },
   {
    "term": "nvidia",
@@ -36,14 +36,14 @@
    "growth": 5.1
   },
   {
-   "term": "amazon",
-   "count": 15,
-   "growth": 5.9
-  },
-  {
    "term": "marcas",
    "count": 14,
    "growth": 6.6
+  },
+  {
+   "term": "amazon",
+   "count": 14,
+   "growth": 4.8
   },
   {
    "term": "business",
@@ -61,42 +61,94 @@
    "growth": 12.0
   },
   {
-   "term": "data",
-   "count": 11,
-   "growth": 5.2
-  },
-  {
-   "term": "españa",
-   "count": 12,
-   "growth": 3.6
-  },
-  {
    "term": "punch",
    "count": 10,
    "growth": 11.0
   },
   {
+   "term": "data",
+   "count": 10,
+   "growth": 4.1
+  },
+  {
    "term": "meta",
-   "count": 10,
-   "growth": 4.8
+   "count": 9,
+   "growth": 4.4
   },
   {
-   "term": "china",
-   "count": 10,
-   "growth": 5.9
+   "term": "ikea",
+   "count": 9,
+   "growth": 7.0
   },
   {
-   "term": "u.s",
+   "term": "dólares",
    "count": 9,
    "growth": 10.0
   },
   {
-   "term": "muse",
+   "term": "china",
    "count": 9,
-   "growth": 7.0
+   "growth": 4.4
+  },
+  {
+   "term": "menos",
+   "count": 9,
+   "growth": 3.7
   }
  ],
  "items": [
+  {
+   "title": "Dyson CameraJet, análisis: cuando un cepillo de 500 euros con cámara te obliga a reaprender a lavarte los dientes",
+   "link": "https://www.xataka.com/analisis/dyson-camerajet-analisis-caracteristicas-precio-especificaciones",
+   "date": "2026-12-12T14:35:30+00:00",
+   "summary": "Permitidme que empiece esta review con una confesión: soy una auténtica maniática de la higiene bucodental. Tanto, que me llevo mi cepillo de dientes a todos lados. Y sí, lo he probado todo: hilo dental, irrigador, flosser, palillo interdental y por supuesto, el mítico y…",
+   "image": "https://i.blogs.es/394cac/img_7455/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-12T14:44:34.864499+00:00",
+   "topics": []
+  },
+  {
+   "title": "Estrenar teléfono que recibirá HyperOS 4.0 por menos de 400 euros es posible con todos estos fabricados por Xiaomi",
+   "link": "https://www.xataka.com/seleccion/estrenar-telefono-que-recibira-hyperos-4-0-400-euros-posible-todos-estos-fabricados-xiaomi",
+   "date": "2026-12-12T14:15:29+00:00",
+   "summary": "Xiaomi ha comenzado a desplegar HyperOS 4.0 a gran parte de sus móviles, incluso en modelos que llevan tres o cuatro años en el mercado. Lo bueno es que hay bastantes teléfonos económicos que recibirán o ya han recibido dicha actualización basada en Android 16 o Android 17…",
+   "image": "https://i.blogs.es/89fe09/poco-x8-pro/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-12T14:44:34.864499+00:00",
+   "topics": []
+  },
+  {
+   "title": "Un estudiante ha descubierto un potencial planeta enano del Sistema Solar con Claude",
+   "link": "https://www.xataka.com/espacio/doctorando-ha-descubierto-potencial-planeta-enano-sistema-solar-claude",
+   "date": "2026-12-12T14:01:21+00:00",
+   "summary": "Si existe algo que a la IA se le da infinitamente mejor que a los humanos es manejar cantidades ingentes de datos y si hay un lugar en el que se acumula una cantidad inabarcable de datos ese es sin duda el Universo. Por eso, la astronomía es uno de los ámbitos en los que más…",
+   "image": "https://i.blogs.es/4cad0a/planetas/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-12T14:44:34.864499+00:00",
+   "topics": []
+  },
+  {
+   "title": "El gasoducto que une España y Argelia ya funciona al máximo: puede transportar más gas sin construir un solo kilómetro de tubería",
+   "link": "https://www.xataka.com/energia/gasoducto-que-une-espana-argelia-funciona-al-maximo-puede-transportar-gas-construir-solo-kilometro-tuberia",
+   "date": "2026-12-12T13:31:27+00:00",
+   "summary": "En plena crisis energética y con el veto al GNL ruso a apenas unos días de entrar en vigor, el gasoducto submarino Medgaz, que conecta Argelia con España de forma directa, ha aumentado su capacidad de transporte al máximo permitido. Tanto ha sido así que el gas que nos llega por…",
+   "image": "https://i.blogs.es/df9a19/pexels-abzortu-7721338/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-12T14:44:34.864499+00:00",
+   "topics": []
+  },
   {
    "title": "En los 60, España plantó millones de eucaliptos y desató una plaga: ahora Asturias quiere plantar más",
    "link": "https://www.xataka.com/ecologia-y-naturaleza/60-espana-planto-millones-eucaliptos-desato-plaga-ahora-asturias-quiere-plantar",
@@ -133,8 +185,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-12T13:08:28.994811+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-12T13:08:28.994811+00:00",
    "topics": [
     "seo"
    ]
@@ -3382,7 +3434,7 @@
    "title": "LinkedIn adds more event management tools",
    "link": "https://www.socialmediatoday.com/news/linkedin-adds-more-event-management-tools/877037/",
    "date": "2026-12-10T21:56:40+00:00",
-   "summary": "The platform is offering organizers the option to upload alternative footage after a live event ends, without losing engagement data.",
+   "summary": "Event organizers can now upload alternative footage after a live event ends without losing any engagement data.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3395,10 +3447,10 @@
    ]
   },
   {
-   "title": "Meta adds new connectors to Muse for Small Business",
+   "title": "Meta adds new partners to Muse for Small Business feature",
    "link": "https://www.socialmediatoday.com/news/meta-adds-new-connectors-to-muse-for-small-business/877035/",
    "date": "2026-12-10T21:51:40+00:00",
-   "summary": "SMBs will now be able to activate their own Muse agents via seven new partners, including Adobe, Hootsuite, HubSpot and Zendesk.",
+   "summary": "SMBs can activate their own Muse agents via seven new partners, including Adobe, Hootsuite, HubSpot and Zendesk.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3429,7 +3481,7 @@
    "title": "YouTube tests conversational AI editing tools",
    "link": "https://www.socialmediatoday.com/news/youtube-tests-conversational-ai-editing-tools/877032/",
    "date": "2026-12-10T21:38:11+00:00",
-   "summary": "The feature can help users organize and edit existing footage, but isn’t able to generate synthetic visuals.",
+   "summary": "The feature can help users organize and edit existing footage, but it isn’t able to generate synthetic visuals.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3442,10 +3494,10 @@
    ]
   },
   {
-   "title": "Threads expands Close Friends feature to U.S. users",
+   "title": "Threads expands Close Friends feature to US",
    "link": "https://www.socialmediatoday.com/news/threads-expands-close-friends-feature-to-us-users/877031/",
    "date": "2026-12-10T21:35:54+00:00",
-   "summary": "The feature allows for more private sharing, which could encourage posting by avoiding the potential for bot replies and public harassment.",
+   "summary": "The capability allows for more private sharing, which could encourage posting by avoiding the potential for bot replies and public harassment.",
    "image": "https://imgproxy.divecdn.com/4xiraXywmoDHMMunBy7iWpCsn-Gi8Z0s3wVM7v8MjBE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS90aHJlYWRzX2ZyaWVuZHMyLnBuZw==.webp",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3752,7 +3804,7 @@
    "title": "YouTube launches dynamic thumbnails",
    "link": "https://www.socialmediatoday.com/news/youtube-launches-dynamic-thumbnails/877023/",
    "date": "2026-12-10T18:53:29+00:00",
-   "summary": "The feature enables creators to display up to three different thumbnail images to different viewers, based on engagement history.",
+   "summary": "Creators can display up to three different thumbnail images to different viewers based on engagement history.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -7042,7 +7094,7 @@
    "date": "2026-12-09T22:30:00+00:00",
    "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12879,62 +12931,6 @@
    "topics": [
     "ecommerce"
    ]
-  },
-  {
-   "title": "Carlos Slim Helú sobre el éxito: “No es una opinión exterior, es un estado interior. Es la armonía del alma y de sus emociones, que necesita del amor, la familia, la amistad, la autenticidad, la integridad”",
-   "link": "https://www.merca20.com/carlos-slim-helu-sobre-el-exito-no-es-una-opinion-exterior-es-un-estado-interior-es-la-armonia-del-alma-y-de-sus-emociones-que-necesita-del-amor-la-familia-la-amistad-la-autenticidad-la-inte/?utm_source=rss&utm_medium=rss&utm_campaign=carlos-slim-helu-sobre-el-exito-no-es-una-opinion-exterior-es-un-estado-interior-es-la-armonia-del-alma-y-de-sus-emociones-que-necesita-del-amor-la-familia-la-amistad-la-autenticidad-la-inte",
-   "date": "2026-12-08T10:31:31+00:00",
-   "summary": "Para Carlos Slim Helú, el éxito no debería depender exclusivamente del reconocimiento que una persona recibe de la sociedad, sus compañeros de trabajo o su entorno profesional",
-   "image": "https://files.merca20.com/uploads/2026/11/CARLOS-SLIM-HELU-gemini.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-08T11:58:09.047548+00:00",
-   "topics": []
-  },
-  {
-   "title": "Francia ha decidido pasar de Windows a Linux: cuánto ahorraría España si abrazara el software libre en la administración",
-   "link": "https://www.xataka.com/legislacion-y-derechos/francia-ha-decidido-pasar-windows-a-linux-cuanto-ahorraria-espana-abrazara-software-libre-administracion",
-   "date": "2026-12-08T10:30:19+00:00",
-   "summary": "En un movimiento de soberanía (o chovinismo), el Gobierno de Francia anunció esta primavera que la DINUM, su dirección interministerial de lo digital, abandonará Windows y pasará sus ordenadores a Linux, y que todos los ministerios deben presentar antes del otoño un plan para…",
-   "image": "https://i.blogs.es/5a8cd5/congreso/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-08T11:58:09.047548+00:00",
-   "topics": []
-  },
-  {
-   "title": "Selling on TikTok, $5 Meta Ads, and Industry News",
-   "link": "https://www.socialmediaexaminer.com/selling-on-tiktok-5-meta-ads-and-industry-news/",
-   "date": "2026-12-08T10:30:00+00:00",
-   "summary": "Training budget left for 2026? Put it toward Social Media Marketing World before it resets, and split your ticket into four payments if that helps. See the tickets → Here’s a recap of the most important insights, trends, and updates you need to know about today! Catch up in…",
-   "image": "",
-   "source": "Social Media Examiner",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-08T11:58:09.047548+00:00",
-   "topics": [
-    "redes",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Pestalozzi, pedagogo suizo sobre la educación: “La educación no debe buscar hábitos de obediencia ciega, sino preparar para la acción independiente”",
-   "link": "https://www.merca20.com/pestalozzi-pedagogo-suizo-sobre-la-educacion-la-educacion-no-debe-buscar-habitos-de-obediencia-ciega-sino-preparar-para-la-accion-independiente/?utm_source=rss&utm_medium=rss&utm_campaign=pestalozzi-pedagogo-suizo-sobre-la-educacion-la-educacion-no-debe-buscar-habitos-de-obediencia-ciega-sino-preparar-para-la-accion-independiente",
-   "date": "2026-12-08T10:21:11+00:00",
-   "summary": "Pestalozzi invita a reconocer que educar no es conseguir que los niños obedezcan permanentemente, sino prepararlos para actuar de manera responsable cuando los adultos no estén presentes",
-   "image": "https://files.merca20.com/uploads/2026/10/Johann-Heinrich-Pestalozzi-IMAGEN-GENERADA-CON-GEMINI-1.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-08T10:32:17.668210+00:00",
-   "topics": []
   }
  ]
 }
