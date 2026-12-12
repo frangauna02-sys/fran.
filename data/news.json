@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:22:47.669305+00:00",
+ "updated": "2026-12-12T19:48:34.290481+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -21,11 +21,6 @@
    "growth": 3.4
   },
   {
-   "term": "marcas",
-   "count": 13,
-   "growth": 5.2
-  },
-  {
    "term": "business",
    "count": 13,
    "growth": 7.5
@@ -36,6 +31,11 @@
    "growth": 3.2
   },
   {
+   "term": "marcas",
+   "count": 12,
+   "growth": 4.1
+  },
+  {
    "term": "navidad",
    "count": 17,
    "growth": 2.7
@@ -44,11 +44,6 @@
    "term": "chatgpt",
    "count": 13,
    "growth": 3.5
-  },
-  {
-   "term": "netflix",
-   "count": 11,
-   "growth": 4.4
   },
   {
    "term": "huang",
@@ -86,6 +81,11 @@
    "growth": 3.7
   },
   {
+   "term": "u.s",
+   "count": 8,
+   "growth": 6.3
+  },
+  {
    "term": "jensen",
    "count": 8,
    "growth": 9.0
@@ -97,6 +97,45 @@
   }
  ],
  "items": [
+  {
+   "title": "Researchers derailed AI cyberattacks with video games",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "date": "2026-12-12T19:13:02+00:00",
+   "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "source": "The Verge IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-12T19:48:34.290481+00:00",
+   "topics": []
+  },
+  {
+   "title": "Entrenar en invierno parece un atajo metabólico perfecto. Hasta que miras lo que pasa con tu fuerza y tu hidratación",
+   "link": "https://www.xataka.com/medicina-y-salud/entrenar-invierno-parece-atajo-metabolico-perfecto-que-miras-que-pasa-tu-fuerza-tu-hidratacion",
+   "date": "2026-12-12T19:01:20+00:00",
+   "summary": "Salir a correr o caminar cuando el termómetro roza los ceros grados suele generar, por un lado, rechazo a someterse al frío de la calle y por otro cierto agrado de pensar que el frío es una especie de atajo metabólico para poder consumir mayor cantidad de energía en cada…",
+   "image": "https://i.blogs.es/a1c28e/ejercicio-frio-/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-12T19:48:34.290481+00:00",
+   "topics": []
+  },
+  {
+   "title": "Luto en el deporte: muere Alfonso Díaz Rivera, histórico médico del Club América",
+   "link": "https://www.merca20.com/luto-en-el-deporte-muere-alfonso-diaz-rivera-historico-medico-del-club-america/?utm_source=rss&utm_medium=rss&utm_campaign=luto-en-el-deporte-muere-alfonso-diaz-rivera-historico-medico-del-club-america",
+   "date": "2026-12-12T18:43:08+00:00",
+   "summary": "Durante su trayectoria en el Club América, Alfonso Díaz Rivera trabajó con distintas generaciones de jugadores",
+   "image": "https://files.merca20.com/uploads/2026/12/lazo-negro-ipm91dbe353f90b445d90a66f9c16761829.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-12T19:48:34.290481+00:00",
+   "topics": []
+  },
   {
    "title": "Day of the Dozens: What time does the Krispy Kreme promotion end?",
    "link": "https://www.merca20.com/day-of-the-dozens-what-time-does-the-krispy-kreme-promotion-end/?utm_source=rss&utm_medium=rss&utm_campaign=day-of-the-dozens-what-time-does-the-krispy-kreme-promotion-end",
@@ -146,8 +185,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-12T18:22:47.669305+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-12T18:22:47.669305+00:00",
    "topics": []
   },
   {
@@ -188,8 +227,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-12T18:22:47.669305+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-12T18:22:47.669305+00:00",
    "topics": []
   },
   {
@@ -328,7 +367,7 @@
   {
    "title": "Dyson CameraJet, análisis: cuando un cepillo de 500 euros con cámara te obliga a reaprender a lavarte los dientes",
    "link": "https://www.xataka.com/analisis/dyson-camerajet-analisis-caracteristicas-precio-especificaciones",
-   "date": "2026-12-12T14:35:30+00:00",
+   "date": "2026-12-12T14:30:00+00:00",
    "summary": "Permitidme que empiece esta review con una confesión: soy una auténtica maniática de la higiene bucodental. Tanto, que me llevo mi cepillo de dientes a todos lados. Y sí, lo he probado todo: hilo dental, irrigador, flosser, palillo interdental y por supuesto, el mítico y…",
    "image": "https://i.blogs.es/394cac/img_7455/1024_2000.jpeg",
    "source": "Xataka",
@@ -3662,7 +3701,7 @@
    "title": "LinkedIn adds more event management tools",
    "link": "https://www.socialmediatoday.com/news/linkedin-adds-more-event-management-tools/877037/",
    "date": "2026-12-10T21:56:40+00:00",
-   "summary": "Event organizers can now upload alternative footage after a live event ends without losing any engagement data.",
+   "summary": "The platform is offering organizers the option to upload alternative footage after a live event ends, without losing engagement data.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3675,10 +3714,10 @@
    ]
   },
   {
-   "title": "Meta adds new partners to Muse for Small Business feature",
+   "title": "Meta adds new connectors to Muse for Small Business",
    "link": "https://www.socialmediatoday.com/news/meta-adds-new-connectors-to-muse-for-small-business/877035/",
    "date": "2026-12-10T21:51:40+00:00",
-   "summary": "SMBs can activate their own Muse agents via seven new partners, including Adobe, Hootsuite, HubSpot and Zendesk.",
+   "summary": "SMBs will now be able to activate their own Muse agents via seven new partners, including Adobe, Hootsuite, HubSpot and Zendesk.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3709,7 +3748,7 @@
    "title": "YouTube tests conversational AI editing tools",
    "link": "https://www.socialmediatoday.com/news/youtube-tests-conversational-ai-editing-tools/877032/",
    "date": "2026-12-10T21:38:11+00:00",
-   "summary": "The feature can help users organize and edit existing footage, but it isn’t able to generate synthetic visuals.",
+   "summary": "The feature can help users organize and edit existing footage, but isn’t able to generate synthetic visuals.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3722,10 +3761,10 @@
    ]
   },
   {
-   "title": "Threads expands Close Friends feature to US",
+   "title": "Threads expands Close Friends feature to U.S. users",
    "link": "https://www.socialmediatoday.com/news/threads-expands-close-friends-feature-to-us-users/877031/",
    "date": "2026-12-10T21:35:54+00:00",
-   "summary": "The capability allows for more private sharing, which could encourage posting by avoiding the potential for bot replies and public harassment.",
+   "summary": "The feature allows for more private sharing, which could encourage posting by avoiding the potential for bot replies and public harassment.",
    "image": "https://imgproxy.divecdn.com/4xiraXywmoDHMMunBy7iWpCsn-Gi8Z0s3wVM7v8MjBE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS90aHJlYWRzX2ZyaWVuZHMyLnBuZw==.webp",
    "source": "Social Media Today",
    "category": "marketing",
@@ -4032,7 +4071,7 @@
    "title": "YouTube launches dynamic thumbnails",
    "link": "https://www.socialmediatoday.com/news/youtube-launches-dynamic-thumbnails/877023/",
    "date": "2026-12-10T18:53:29+00:00",
-   "summary": "Creators can display up to three different thumbnail images to different viewers based on engagement history.",
+   "summary": "The feature enables creators to display up to three different thumbnail images to different viewers, based on engagement history.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -7322,7 +7361,7 @@
    "date": "2026-12-09T22:30:00+00:00",
    "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12874,47 +12913,6 @@
    "type": "article",
    "first_seen": "2026-12-08T13:18:52.930733+00:00",
    "topics": []
-  },
-  {
-   "title": "Grupo Bimbo triplica sus ventas internacionales en 18 años y pasa de operar en 18 países a tener fábricas en 39 mercados",
-   "link": "https://www.merca20.com/grupo-bimbo-triplica-sus-ventas-internacionales-en-18-anos-y-pasa-de-operar-en-18-paises-a-tener-fabricas-en-39-mercados/?utm_source=rss&utm_medium=rss&utm_campaign=grupo-bimbo-triplica-sus-ventas-internacionales-en-18-anos-y-pasa-de-operar-en-18-paises-a-tener-fabricas-en-39-mercados",
-   "date": "2026-12-08T12:00:40+00:00",
-   "summary": "Grupo Bimbo busca mantener su crecimiento mediante inversiones industriales, automatización, innovación y nuevas adquisiciones",
-   "image": "https://files.merca20.com/uploads/2026/09/GRUPO-BIMBO-gemini-1.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-08T13:18:52.930733+00:00",
-   "topics": []
-  },
-  {
-   "title": "A la pregunta de si la mítica sobrasada de Mallorca es saludable o no, los científicos tienen ya una respuesta",
-   "link": "https://www.xataka.com/magnet/a-pregunta-mitica-sobrasada-mallorca-saludable-no-cientificos-tienen-respuesta",
-   "date": "2026-12-08T12:00:30+00:00",
-   "summary": "\"Sobrasada\" y \"saludable\" no suelen ir de la mano ni compartir frase. Pero la historia, la de la receta original al menos, tiene más matices de los que sugiere su fama. Un proyecto en Porreres, municipio del centro-sur de Mallorca, lo está midiendo con números. La ciencia tiene…",
-   "image": "https://i.blogs.es/625cb8/ciencia/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-08T13:18:52.930733+00:00",
-   "topics": []
-  },
-  {
-   "title": "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents",
-   "link": "https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/",
-   "date": "2026-12-08T12:00:20+00:00",
-   "summary": "We're introducing new alerts and educational resources to help teens and parents recognize and avoid sextortion scams.",
-   "image": "https://about.fb.com/wp-content/uploads/2026/12/New-Parental-Supervision-Tools-Available-Globally-in-the-Meta-AI-App_Header-2.jpg?fit=1920%2C1080",
-   "source": "Meta Newsroom",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-08T13:18:52.930733+00:00",
-   "topics": [
-    "redes"
-   ]
   }
  ]
 }
