@@ -1,26 +1,24 @@
 {
- "updated": "2026-12-12T11:38:11.994957+00:00",
- "sources_ok": 31,
+ "updated": "2026-12-12T13:08:28.994811+00:00",
+ "sources_ok": 32,
  "sources_total": 32,
- "sources_failed": [
-  "Marketing4eCommerce"
- ],
+ "sources_failed": [],
  "count": 900,
  "trends": [
   {
    "term": "google",
-   "count": 52,
-   "growth": 4.4
+   "count": 45,
+   "growth": 3.0
   },
   {
    "term": "navidad",
-   "count": 24,
-   "growth": 6.2
+   "count": 23,
+   "growth": 5.4
   },
   {
    "term": "search",
    "count": 19,
-   "growth": 4.5
+   "growth": 4.1
   },
   {
    "term": "marketing",
@@ -28,12 +26,12 @@
    "growth": 4.5
   },
   {
-   "term": "chatgpt",
-   "count": 17,
-   "growth": 7.9
+   "term": "nvidia",
+   "count": 15,
+   "growth": 5.1
   },
   {
-   "term": "nvidia",
+   "term": "chatgpt",
    "count": 15,
    "growth": 5.1
   },
@@ -49,23 +47,13 @@
   },
   {
    "term": "business",
-   "count": 14,
-   "growth": 10.5
+   "count": 13,
+   "growth": 7.5
   },
   {
    "term": "netflix",
    "count": 12,
    "growth": 5.7
-  },
-  {
-   "term": "ads",
-   "count": 15,
-   "growth": 3.0
-  },
-  {
-   "term": "openai",
-   "count": 11,
-   "growth": 4.4
   },
   {
    "term": "huang",
@@ -78,9 +66,9 @@
    "growth": 5.2
   },
   {
-   "term": "casa",
-   "count": 11,
-   "growth": 5.2
+   "term": "españa",
+   "count": 12,
+   "growth": 3.6
   },
   {
    "term": "punch",
@@ -93,12 +81,131 @@
    "growth": 4.8
   },
   {
-   "term": "hoy",
+   "term": "china",
    "count": 10,
-   "growth": 4.8
+   "growth": 5.9
+  },
+  {
+   "term": "u.s",
+   "count": 9,
+   "growth": 10.0
+  },
+  {
+   "term": "muse",
+   "count": 9,
+   "growth": 7.0
   }
  ],
  "items": [
+  {
+   "title": "En los 60, España plantó millones de eucaliptos y desató una plaga: ahora Asturias quiere plantar más",
+   "link": "https://www.xataka.com/ecologia-y-naturaleza/60-espana-planto-millones-eucaliptos-desato-plaga-ahora-asturias-quiere-plantar",
+   "date": "2026-12-12T13:01:20+00:00",
+   "summary": "En Asturias ya hay 56.969 hectáreas destinadas al eucalipto (casi el 6% de todo el territorio) y la Consejería de Medio Ambiente del principado ha tomado una decisión: plantar hasta un 40% más entre 2027 y 2041. ¿El problema? Que sabemos que el eucalipto es un killer silencioso:…",
+   "image": "https://i.blogs.es/4991cc/eucaliptos-_pinos_y_castanos_en_un_monte_de_galicia/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-12T13:08:28.994811+00:00",
+   "topics": []
+  },
+  {
+   "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+   "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+   "date": "2026-12-12T13:00:00+00:00",
+   "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+   "image": "https://media.wired.com/photos/67925ac5052044c5d6f2eda1/master/pass/JENEASTERLY-DSC01886cl-3grn-4-2clcropsep.jpg",
+   "source": "Wired IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-12T13:08:28.994811+00:00",
+   "topics": []
+  },
+  {
+   "title": "Google’s Year In Search, A Fast Spam Update & AI Slop Signals – SEO Pulse via @sejournal, @MattGSouthern",
+   "link": "https://www.searchenginejournal.com/seo-pulse-googles-year-in-search-a-fast-spam-update-ai-slop-signals/601109/",
+   "date": "2026-12-12T13:00:00+00:00",
+   "summary": "A spam update finished fast, year-end figures show longer queries, and new slides cover Discover's AI slop signals.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/seo-pulse-year-in-search-featured-1600x840-1.jpg",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-12T13:08:28.994811+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "Nadie arregla una calzada romana en Badajoz, así que han pedido soluciones a la última responsable: Giorgia Meloni",
+   "link": "https://www.xataka.com/magnet/nadie-arregla-calzada-romana-badajoz-asi-que-han-pedido-soluciones-a-ultima-responsable-giorgia-meloni",
+   "date": "2026-12-12T12:45:24+00:00",
+   "summary": "Mi padre es ese tipo de persona que cuando algo está mal, mueve cielo y tierra para ponerle remedio. Y hablo de pequeñas cosas como un coche aparcado obstaculizando un paso de cebra, una baldosa que está medio rota en el paseo o un contenedor que siempre está a rebosar y la…",
+   "image": "https://i.blogs.es/bdf53e/via_xix_bridgetop/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-12T13:08:28.994811+00:00",
+   "topics": []
+  },
+  {
+   "title": "Lo mejor del Huawei Pura X Max no es abrirlo: es todo lo que puedes hacer sin hacerlo",
+   "link": "https://www.xataka.com/analisis/huawei-pura-x-max-opiniones-toma-contacto-fotos",
+   "date": "2026-12-12T12:31:19+00:00",
+   "summary": "Tener un móvil que puede convertirse en tablet duplica las posibilidades, al menos en lo que respecta al tamaño. Pero el ratio de las pantallas también influye: si quieres una tablet cuando el teléfono queda desplegado, en su posición \"normal\" el móvil puede hacerse muy…",
+   "image": "https://i.blogs.es/858c1e/huawei-pura-x-max-5/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-12T13:08:28.994811+00:00",
+   "topics": []
+  },
+  {
+   "title": "En defensa de Pere Navarro",
+   "link": "https://www.xataka.com/opinion/defensa-pere-navarro",
+   "date": "2026-12-12T12:01:20+00:00",
+   "summary": "Todo indica que Pere Navarro dejará de ser el director de la DGT. Cuando terminó su primera etapa al frente del organismo, fue uno de los últimos cargos relevados por el Gobierno de Mariano Rajoy. Pero atendiendo a las declaraciones que PP y Vox han lanzado siempre contra…",
+   "image": "https://i.blogs.es/6344ae/xataka-opinion-en-defensa-de-pere-navarro/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-12T13:08:28.994811+00:00",
+   "topics": []
+  },
+  {
+   "title": "AI fan films have none of their low-budget predecessors’ human charm",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+   "date": "2026-12-12T12:00:00+00:00",
+   "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=0,0,92.466247558594,94.906056078174",
+   "source": "The Verge IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-12T13:08:28.994811+00:00",
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "China ya lidera en renovables y está a solo un reactor de superar a Francia, el país que le enseñó a construir centrales nucleares",
+   "link": "https://www.xataka.com/energia/china-lidera-renovables-esta-a-solo-reactor-superar-a-francia-pais-que-le-enseno-a-construir-centrales-nucleares",
+   "date": "2026-12-12T11:45:18+00:00",
+   "summary": "En 1994, China puso en marcha su primera gran central nuclear comercial (que no la primera, ese \"honor\" le corresponde a Qinshan y fue en 1991): fue Daya Bay y aunque está en Shenzhen, su corazón era francés: sus dos reactores M310 fueron suministrados por Framatome y…",
+   "image": "https://i.blogs.es/2f9c4a/wanghao-sang-kovbfijish8-unsplash/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-12T13:08:28.994811+00:00",
+   "topics": []
+  },
   {
    "title": "La peor derrota del Ejército español en Marruecos: bebiendo tinta para sobrevivir a una posterior masacre",
    "link": "https://www.xataka.com/magnet/peor-derrota-ejercito-espanol-marruecos-bebiendo-tinta-para-sobrevivir-a-posterior-masacre",
@@ -135,8 +242,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-12T11:38:11.994957+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-12T11:38:11.994957+00:00",
    "topics": []
   },
   {
@@ -192,8 +299,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-12T11:38:11.994957+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-12T11:38:11.994957+00:00",
    "topics": []
   },
   {
@@ -3275,7 +3382,7 @@
    "title": "LinkedIn adds more event management tools",
    "link": "https://www.socialmediatoday.com/news/linkedin-adds-more-event-management-tools/877037/",
    "date": "2026-12-10T21:56:40+00:00",
-   "summary": "Event organizers can now upload alternative footage after a live event ends without losing any engagement data.",
+   "summary": "The platform is offering organizers the option to upload alternative footage after a live event ends, without losing engagement data.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3288,10 +3395,10 @@
    ]
   },
   {
-   "title": "Meta adds new partners to Muse for Small Business feature",
+   "title": "Meta adds new connectors to Muse for Small Business",
    "link": "https://www.socialmediatoday.com/news/meta-adds-new-connectors-to-muse-for-small-business/877035/",
    "date": "2026-12-10T21:51:40+00:00",
-   "summary": "SMBs can activate their own Muse agents via seven new partners, including Adobe, Hootsuite, HubSpot and Zendesk.",
+   "summary": "SMBs will now be able to activate their own Muse agents via seven new partners, including Adobe, Hootsuite, HubSpot and Zendesk.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3322,7 +3429,7 @@
    "title": "YouTube tests conversational AI editing tools",
    "link": "https://www.socialmediatoday.com/news/youtube-tests-conversational-ai-editing-tools/877032/",
    "date": "2026-12-10T21:38:11+00:00",
-   "summary": "The feature can help users organize and edit existing footage, but it isn’t able to generate synthetic visuals.",
+   "summary": "The feature can help users organize and edit existing footage, but isn’t able to generate synthetic visuals.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3335,10 +3442,10 @@
    ]
   },
   {
-   "title": "Threads expands Close Friends feature to US",
+   "title": "Threads expands Close Friends feature to U.S. users",
    "link": "https://www.socialmediatoday.com/news/threads-expands-close-friends-feature-to-us-users/877031/",
    "date": "2026-12-10T21:35:54+00:00",
-   "summary": "The capability allows for more private sharing, which could encourage posting by avoiding the potential for bot replies and public harassment.",
+   "summary": "The feature allows for more private sharing, which could encourage posting by avoiding the potential for bot replies and public harassment.",
    "image": "https://imgproxy.divecdn.com/4xiraXywmoDHMMunBy7iWpCsn-Gi8Z0s3wVM7v8MjBE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS90aHJlYWRzX2ZyaWVuZHMyLnBuZw==.webp",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3645,7 +3752,7 @@
    "title": "YouTube launches dynamic thumbnails",
    "link": "https://www.socialmediatoday.com/news/youtube-launches-dynamic-thumbnails/877023/",
    "date": "2026-12-10T18:53:29+00:00",
-   "summary": "Creators can display up to three different thumbnail images to different viewers based on engagement history.",
+   "summary": "The feature enables creators to display up to three different thumbnail images to different viewers, based on engagement history.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -6935,7 +7042,7 @@
    "date": "2026-12-09T22:30:00+00:00",
    "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12824,114 +12931,6 @@
    "image": "https://files.merca20.com/uploads/2026/10/Johann-Heinrich-Pestalozzi-IMAGEN-GENERADA-CON-GEMINI-1.jpg",
    "source": "Merca2.0",
    "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-08T10:32:17.668210+00:00",
-   "topics": []
-  },
-  {
-   "title": "La Nintendo Switch 2 a precio de outlet: así puedes conseguir la consola por 350 euros",
-   "link": "https://www.xataka.com/seleccion/nintendo-switch-2-a-precio-outlet-asi-puedes-conseguir-consola-350-euros",
-   "date": "2026-12-08T10:16:19+00:00",
-   "summary": "AliExpress ha dado comienzo a una nueva oleada de ofertas con una que ha destacado por el descuento que ha recibido. Se trata de la Nintendo Switch 2, que ahora mismo se puede comprar por 349,32 euros utilizando el cupón ESCS36 (descuento de 36 euros) antes de tramitar la…",
-   "image": "https://i.blogs.es/e41f04/nintendo-switch-2/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-08T10:32:17.668210+00:00",
-   "topics": []
-  },
-  {
-   "title": "Helen Keller sobre la felicidad: “Nunca somos verdaderamente felices hasta que intentamos iluminar la vida de los demás”",
-   "link": "https://www.merca20.com/helen-keller-sobre-la-felicidad-nunca-somos-verdaderamente-felices-hasta-que-intentamos-iluminar-la-vida-de-los-demas/?utm_source=rss&utm_medium=rss&utm_campaign=helen-keller-sobre-la-felicidad-nunca-somos-verdaderamente-felices-hasta-que-intentamos-iluminar-la-vida-de-los-demas",
-   "date": "2026-12-08T10:11:22+00:00",
-   "summary": "La reflexión de Helen Keller propone una concepción de la felicidad que trasciende los intereses individuales y la acumulación de bienes materiales",
-   "image": "https://files.merca20.com/uploads/2026/09/helen-keller.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-08T10:32:17.668210+00:00",
-   "topics": []
-  },
-  {
-   "title": "Los Epica Awards 2026 convierten París en el epicentro de la creatividad mundial",
-   "link": "https://www.marketingdirecto.com/marketing-general/eventos-y-formacion/epica-awards-2026-convierten-paris-epicentro-creatividad-mundial",
-   "date": "2026-12-08T10:06:19+00:00",
-   "summary": "El jurado, integrado exclusivamente por periodistas y medios especializados, se reúne en la capital francesa para deliberar sobre los máximos galardones de uno de los certámenes creativos más singulares.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/epica-awards-2026.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-08T11:58:09.047548+00:00",
-   "topics": []
-  },
-  {
-   "title": "So You Want to Be a Human Brand in the Age of AI?",
-   "link": "https://www.adweek.com/brand-marketing/so-you-want-to-be-a-human-brand-in-the-age-of-ai/",
-   "date": "2026-12-08T10:02:12+00:00",
-   "summary": "As we head rapidly towards the end of 2026, it’s clear that one theme has dominated marketing discussions this year; the tension between AI and humans. At Cannes and more […]",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2017/03/ai-robots-CONTENT-2017.jpg?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-08T15:58:33.480241+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Helene Lange, pedagoga alemana sobre la educación: “Quien enseña es alguien que da; por eso debemos procurar tener algo que ofrecer”",
-   "link": "https://www.merca20.com/helene-lange-pedagoga-alemana-sobre-la-educacion-quien-ensena-es-alguien-que-da-por-eso-debemos-procurar-tener-algo-que-ofrecer/?utm_source=rss&utm_medium=rss&utm_campaign=helene-lange-pedagoga-alemana-sobre-la-educacion-quien-ensena-es-alguien-que-da-por-eso-debemos-procurar-tener-algo-que-ofrecer",
-   "date": "2026-12-08T10:01:47+00:00",
-   "summary": "La reflexión de Helene Lange plantea que enseñar constituye un acto de generosidad intelectual que requiere preparación, responsabilidad y compromiso.",
-   "image": "https://files.merca20.com/uploads/2026/12/helene-lange-pedagoga-alemana-ipm1edfbd81f53843d39f0f081d3e75d720.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-08T10:32:17.668210+00:00",
-   "topics": []
-  },
-  {
-   "title": "Los modelos de IA son ya tan buenos que ahora hay otro detalle que importa más que la potencia: el coste por tarea",
-   "link": "https://www.xataka.com/robotica-e-ia/modelos-ia-buenos-que-ahora-hay-otro-detalle-que-importa-que-potencia-coste-tarea",
-   "date": "2026-12-08T10:00:23+00:00",
-   "summary": "El 22 de septiembre, Anthropic publicó Claude Opus 5.5 a 4 dólares por millón de tokens de entrada y 20 dólares por millón de salida, un 20 % menos que Opus 5. Ese mismo día, OpenAI lanzó GPT-6 Sol y Luna a la mitad o menos del precio promocional de sus predecesores. En…",
-   "image": "https://i.blogs.es/027708/solen-feyissa-norcov89xm0-unsplash/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-08T10:32:17.668210+00:00",
-   "topics": []
-  },
-  {
-   "title": "How AT&T looks to build lasting connections with women’s sports stars",
-   "link": "https://www.marketingbrew.com/stories/at-and-t-womens-sports-sabrina-ionescu?utm_source=&utm_medium=syndication&utm_campaign=feed",
-   "date": "2026-12-08T10:00:00+00:00",
-   "summary": "“When a brand finds an authentic way to support something you already care about, you can feel the difference, and so can the community,” New York Liberty guard Sabrina Ionescu told us.",
-   "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=0;5;0;6/https://storage.morningbrew.com/image/2026-12-04/image-16a3b494354978c763675b6d7946b9ee26f9a409-2852x1598-png/Screenshot2026-12-04at11.00.02AM.png",
-   "source": "Marketing Brew",
-   "category": "marketing",
-   "lang": "en",
-   "type": "newsletter",
-   "first_seen": "2026-12-08T10:32:17.668210+00:00",
-   "topics": []
-  },
-  {
-   "title": "10 años de ventas de coches, en un solo gráfico que explica por qué Europa mira de reojo a China",
-   "link": "https://www.xataka.com/movilidad/10-anos-ventas-coches-solo-grafico-que-explica-que-europa-mira-reojo-a-china",
-   "date": "2026-12-08T09:00:26+00:00",
-   "summary": "Una conversación bastante recurrente que tengo con mi padre es la cantidad de coches de marcas \"nuevas\" que está viendo últimamente por la calle y quien dice \"nuevas\", dice chinas. Más allá de la subjetiva percepción, hay una realidad detrás a la que responde este gráfico: quién…",
-   "image": "https://i.blogs.es/215091/coche/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-08T10:32:17.668210+00:00",
