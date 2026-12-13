@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:58:36.422417+00:00",
+ "updated": "2026-12-13T23:05:36.067558+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -16,11 +16,6 @@
    "growth": 12.0
   },
   {
-   "term": "cuánto",
-   "count": 8,
-   "growth": 4.8
-  },
-  {
    "term": "ratings",
    "count": 7,
    "growth": 4.3
@@ -31,9 +26,19 @@
    "growth": 8.0
   },
   {
+   "term": "gpt-6.3 astra",
+   "count": 5,
+   "growth": 6.0
+  },
+  {
    "term": "hoy",
    "count": 10,
    "growth": 2.5
+  },
+  {
+   "term": "cuánto",
+   "count": 7,
+   "growth": 3.5
   },
   {
    "term": "españa",
@@ -44,11 +49,6 @@
    "term": "netflix",
    "count": 9,
    "growth": 2.5
-  },
-  {
-   "term": "gpt-6.3 astra",
-   "count": 4,
-   "growth": 5.0
   },
   {
    "term": "mono",
@@ -66,21 +66,6 @@
    "growth": 3.1
   },
   {
-   "term": "cuatro",
-   "count": 6,
-   "growth": 3.1
-  },
-  {
-   "term": "video",
-   "count": 7,
-   "growth": 2.5
-  },
-  {
-   "term": "google",
-   "count": 20,
-   "growth": 0.8
-  },
-  {
    "term": "cuesta",
    "count": 5,
    "growth": 3.2
@@ -91,12 +76,53 @@
    "growth": 3.2
   },
   {
+   "term": "video",
+   "count": 7,
+   "growth": 2.2
+  },
+  {
    "term": "news",
    "count": 7,
    "growth": 2.2
+  },
+  {
+   "term": "google",
+   "count": 19,
+   "growth": 0.8
+  },
+  {
+   "term": "muere",
+   "count": 4,
+   "growth": 3.5
   }
  ],
  "items": [
+  {
+   "title": "Murió Ethel Caterham, la persona más longeva del mundo: estos eran sus secretos para vivir tantos años",
+   "link": "https://www.merca20.com/murio-ethel-caterham-persona-mas-longeva-mundo-secretos/?utm_source=rss&utm_medium=rss&utm_campaign=murio-ethel-caterham-persona-mas-longeva-mundo-secretos",
+   "date": "2026-12-13T22:27:24+00:00",
+   "summary": "Nunca discutir con nadie y disfrutar de todo con moderación. Así explicaba Ethel Caterham algunos de los posibles motivos de su extraordinaria longevidad.",
+   "image": "https://files.merca20.com/uploads/2026/01/bigstock-Beautiful-female-hands-with-na-86450396.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-13T23:05:36.067558+00:00",
+   "topics": []
+  },
+  {
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "date": "2026-12-13T22:16:51+00:00",
+   "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it…",
+   "image": "https://static.simonwillison.net/static/2026/triptych.jpg",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-13T23:05:36.067558+00:00",
+   "topics": []
+  },
   {
    "title": "SEP revela el día exacto en que inician las vacaciones de diciembre 2026",
    "link": "https://www.merca20.com/sep-revela-el-dia-exacto-en-que-inician-las-vacaciones-de-diciembre-2026/?utm_source=rss&utm_medium=rss&utm_campaign=sep-revela-el-dia-exacto-en-que-inician-las-vacaciones-de-diciembre-2026",
@@ -137,7 +163,7 @@
    "topics": []
   },
   {
-   "title": "Next year, Apple could launch smart glasses and so many iPhones",
+   "title": "In 2027, Apple could launch smart glasses and so many iPhones",
    "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
    "date": "2026-12-13T21:51:05+00:00",
    "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
@@ -146,8 +172,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-13T21:58:36.422417+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-13T21:58:36.422417+00:00",
    "topics": []
   },
   {
@@ -8271,7 +8297,7 @@
    "date": "2026-12-09T22:30:00+00:00",
    "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12831,35 +12857,6 @@
    "first_seen": "2026-12-08T18:18:31.618248+00:00",
    "topics": [
     "redes"
-   ]
-  },
-  {
-   "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
-   "link": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
-   "date": "2026-12-08T17:00:00+00:00",
-   "summary": "Announcing Nano Banana 3 in the Gemini app, bringing style packs and precision editing controls to your visual workflows.",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/yt_thumbnail_blur3.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-08T18:18:31.618248+00:00",
-   "topics": []
-  },
-  {
-   "title": "Nano Banana 3 Powering Google Search, AI Mode & Google Lens",
-   "link": "https://www.seroundtable.com/nano-banana-3-google-search-42707.html",
-   "date": "2026-12-08T17:00:00+00:00",
-   "summary": "Google announced its latest AI image model, Nano Banana 3, and there is a little note that this is now in Google Search. Google told me that Nano Banana 3 will power all image creation and editing queries in Search. It is available globally with no subscription required, across…",
-   "image": "https://images.seroundtable.com/google-banana-XH1JpnVa.jpg",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-08T19:36:16.266513+00:00",
-   "topics": [
-    "seo"
    ]
   }
  ]
