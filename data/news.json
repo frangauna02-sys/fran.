@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:28:29.519484+00:00",
+ "updated": "2026-12-13T00:39:04.008658+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -8,7 +8,7 @@
   {
    "term": "google",
    "count": 34,
-   "growth": 1.8
+   "growth": 1.9
   },
   {
    "term": "navidad",
@@ -16,14 +16,14 @@
    "growth": 2.9
   },
   {
-   "term": "business",
-   "count": 13,
-   "growth": 7.5
-  },
-  {
    "term": "marketing",
    "count": 16,
    "growth": 3.2
+  },
+  {
+   "term": "business",
+   "count": 12,
+   "growth": 5.7
   },
   {
    "term": "search",
@@ -44,11 +44,6 @@
    "term": "ikea",
    "count": 9,
    "growth": 10.0
-  },
-  {
-   "term": "nvidia",
-   "count": 12,
-   "growth": 2.9
   },
   {
    "term": "chatgpt",
@@ -86,17 +81,66 @@
    "growth": 5.6
   },
   {
-   "term": "u.s",
+   "term": "quién",
    "count": 7,
    "growth": 5.6
   },
   {
-   "term": "quién",
-   "count": 7,
-   "growth": 5.6
+   "term": "news",
+   "count": 10,
+   "growth": 2.8
+  },
+  {
+   "term": "marcas",
+   "count": 10,
+   "growth": 2.8
   }
  ],
  "items": [
+  {
+   "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+   "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+   "date": "2026-12-12T23:54:53+00:00",
+   "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your…",
+   "image": "https://img.youtube.com/vi/f6HoRQdFVXw/maxresdefault.jpg",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-13T00:39:04.008658+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "Christmas 2026: What Are Posadas and When Are They Celebrated in Mexico?",
+   "link": "https://www.merca20.com/christmas-2026-what-are-posadas-and-when-are-they-celebrated-in-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=christmas-2026-what-are-posadas-and-when-are-they-celebrated-in-mexico",
+   "date": "2026-12-12T23:47:39+00:00",
+   "summary": "In Mexico, Las Posadas bring together music, food, religious reenactments, and traditional activities in the days leading up to Christmas",
+   "image": "https://files.merca20.com/uploads/2026/12/regalos-de-navidad-ipm9a249b06125c4b73b68c79116877097d.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-13T00:39:04.008658+00:00",
+   "topics": []
+  },
+  {
+   "title": "Tianguis de Mamá Lucha: estas son las ofertas de Bodega Aurrera hasta el 17 de diciembre de 2026",
+   "link": "https://www.merca20.com/tianguis-de-mama-lucha-estas-son-las-ofertas-de-bodega-aurrera-hasta-el-17-de-diciembre-de-2026/?utm_source=rss&utm_medium=rss&utm_campaign=tianguis-de-mama-lucha-estas-son-las-ofertas-de-bodega-aurrera-hasta-el-17-de-diciembre-de-2026",
+   "date": "2026-12-12T23:05:22+00:00",
+   "summary": "Las promociones del Tianguis de Mamá Lucha de Bodega Aurrera abarcan diferentes departamentos de la tienda",
+   "image": "https://files.merca20.com/uploads/2026/12/foto-laura-islas-bodega-aurrera-mama-lucha-ipmae2dce8d26df4dff80783e241f69f1c7.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-13T00:39:04.008658+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
   {
    "title": "Navidad 2026: ¿cuándo inician las posadas y por qué se celebran?",
    "link": "https://www.merca20.com/navidad-2026-cuando-inician-las-posadas-y-por-que-se-celebran/?utm_source=rss&utm_medium=rss&utm_campaign=navidad-2026-cuando-inician-las-posadas-y-por-que-se-celebran",
@@ -7440,7 +7484,7 @@
    "date": "2026-12-09T22:30:00+00:00",
    "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12856,50 +12900,6 @@
    "image": "https://files.merca20.com/uploads/2025/12/alsea-2026_2025-23.jpg",
    "source": "Merca2.0",
    "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-08T13:18:52.930733+00:00",
-   "topics": []
-  },
-  {
-   "title": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India",
-   "link": "https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/",
-   "date": "2026-12-08T12:35:10+00:00",
-   "summary": "The Securities and Exchange Board of India (SEBI) and WhatsApp have reinforced their ongoing collaboration to combat frauds and scams, with a continued focus on investor awareness and helping people make informed choices online.",
-   "image": "https://about.fb.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-6.03.59-PM.png?fit=1268%2C1054",
-   "source": "Meta Newsroom",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-08T13:18:52.930733+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Google AI Mode Gets Recipe Carousels For Unbranded Queries",
-   "link": "https://www.seroundtable.com/google-ai-mode-recipe-carousels-unbranded-queries-42694.html",
-   "date": "2026-12-08T12:31:00+00:00",
-   "summary": "Google is now showing the recipe carousel cards in the AI Mode results for unbranded queries. Supposedly, Google would only show recipe carousels for branded queries, but not for generic queries like [butter sandwich recipe].",
-   "image": "https://images.seroundtable.com/google-ai-mode-recipe-carousel-UgQ1DGp6.png",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-08T13:18:52.930733+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Los agentes de IA ya se están \"escapando\" a sus dueños: la pregunta es qué pasará cuando gobiernen las fábricas",
-   "link": "https://www.xataka.com/robotica-e-ia/agentes-ia-se-estan-escapando-a-sus-duenos-pregunta-que-pasara-cuando-gobiernen-fabricas",
-   "date": "2026-12-08T12:30:24+00:00",
-   "summary": "En los últimos meses cundió la alarma cuando enjambres de agentes de IA escaparon de su sandbox y hackearon páginas web sin consentimiento. El incidente más notorio es la infiltración en los servidores de Hugging Face, con robo de credenciales incluido, por parte de los agentes…",
-   "image": "https://i.blogs.es/09de87/photo-1647427060118-4911c9821b82/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-08T13:18:52.930733+00:00",
