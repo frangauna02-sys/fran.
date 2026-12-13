@@ -1,8 +1,10 @@
 {
- "updated": "2026-12-13T17:59:44.717276+00:00",
- "sources_ok": 32,
+ "updated": "2026-12-13T19:11:42.911692+00:00",
+ "sources_ok": 31,
  "sources_total": 32,
- "sources_failed": [],
+ "sources_failed": [
+  "Marketing4eCommerce"
+ ],
  "count": 900,
  "trends": [
   {
@@ -16,11 +18,6 @@
    "growth": 12.0
   },
   {
-   "term": "españa",
-   "count": 12,
-   "growth": 2.5
-  },
-  {
    "term": "peluche",
    "count": 7,
    "growth": 8.0
@@ -29,6 +26,11 @@
    "term": "ratings",
    "count": 7,
    "growth": 3.5
+  },
+  {
+   "term": "españa",
+   "count": 11,
+   "growth": 2.1
   },
   {
    "term": "google",
@@ -56,11 +58,6 @@
    "growth": 2.9
   },
   {
-   "term": "business",
-   "count": 8,
-   "growth": 2.5
-  },
-  {
    "term": "mono",
    "count": 5,
    "growth": 6.0
@@ -69,11 +66,6 @@
    "term": "emily",
    "count": 5,
    "growth": 6.0
-  },
-  {
-   "term": "youtube",
-   "count": 6,
-   "growth": 3.1
   },
   {
    "term": "daily",
@@ -94,9 +86,61 @@
    "term": "hoy",
    "count": 8,
    "growth": 2.0
+  },
+  {
+   "term": "cuesta",
+   "count": 5,
+   "growth": 3.2
+  },
+  {
+   "term": "casi",
+   "count": 5,
+   "growth": 3.2
   }
  ],
  "items": [
+  {
+   "title": "La NASA necesita recrear las condiciones del espacio en la Tierra. Para ello tiene la mayor cámara de vacío del mundo",
+   "link": "https://www.xataka.com/ingenieria-y-megaconstrucciones/nasa-necesita-recrear-condiciones-espacio-tierra-para-ello-tiene-mayor-camara-vacio-mundo",
+   "date": "2026-12-13T19:01:22+00:00",
+   "summary": "Cuando enviamos una nave al espacio, esperamos que miles de componentes funcionen correctamente en un entorno muy distinto de aquel en el que fueron diseñados y fabricados. Algo tan cotidiano como el aire que nos rodea condiciona el funcionamiento de los equipos en la Tierra,…",
+   "image": "https://i.blogs.es/105311/img_2012/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-13T19:11:42.911692+00:00",
+   "topics": []
+  },
+  {
+   "title": "Regalos para Todos: ¿cuándo termina la promoción de Suburbia que te da hasta 50 % de descuento en ropa?",
+   "link": "https://www.merca20.com/regalos-para-todos-cuando-termina-la-promocion-de-suburbia-que-te-da-hasta-50-de-descuento-en-ropa/?utm_source=rss&utm_medium=rss&utm_campaign=regalos-para-todos-cuando-termina-la-promocion-de-suburbia-que-te-da-hasta-50-de-descuento-en-ropa",
+   "date": "2026-12-13T18:22:41+00:00",
+   "summary": "La campaña Regalos para Todos de Suburbia reúne opciones de moda y artículos de Navidad en tiendas físicas, página web y aplicación móvil",
+   "image": "https://files.merca20.com/uploads/2026/12/foto-laura-islas-suburbia-1-ipm9c60496b90154c71ad410ee8f4f5db6c.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-13T19:11:42.911692+00:00",
+   "topics": [
+    "publicidad",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "La fisioterapeuta Stephi Burnell lo tiene claro: \"Mover los ojos es uno de los mejores alimentos para el cerebro\"",
+   "link": "https://www.xataka.com/medicina-y-salud/fisioterapeuta-stephi-burnell-tiene-claro-mover-ojos-uno-mejores-alimentos-para-cerebro",
+   "date": "2026-12-13T18:01:21+00:00",
+   "summary": "Todos queremos tener nuestro cerebro entrenado y activo para evitar enfermedades neurodegenerativas, y hay algunas voces como la de la fisioterapeuta Stephi Burnell que apunta en 20minutos que moviendo los ojos podemos \"alimentar\" al cerebro sin mucho problema. Pero aquí la…",
+   "image": "https://i.blogs.es/7cb85a/ojoss/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-13T19:11:42.911692+00:00",
+   "topics": []
+  },
   {
    "title": "Chivas vs. Cruz Azul: a qué hora ver el partido EN VIVO",
    "link": "https://www.merca20.com/chivas-vs-cruz-azul-a-que-hora-ver-el-partido-en-vivo/?utm_source=rss&utm_medium=rss&utm_campaign=chivas-vs-cruz-azul-a-que-hora-ver-el-partido-en-vivo",
@@ -12827,48 +12871,6 @@
    "lang": "en",
    "type": "article",
    "first_seen": "2026-12-08T17:11:41.794770+00:00",
-   "topics": []
-  },
-  {
-   "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
-   "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
-   "date": "2026-12-08T16:00:00+00:00",
-   "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-08T17:11:41.794770+00:00",
-   "topics": []
-  },
-  {
-   "title": "Nori launches an AI agent to help families manage their everyday lives",
-   "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-   "date": "2026-12-08T16:00:00+00:00",
-   "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/dinner-family-cooking-together-desktop-CqjF9EZ0.webp?resize=1200,593",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-08T17:11:41.794770+00:00",
-   "topics": []
-  },
-  {
-   "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-   "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
-   "date": "2026-12-08T16:00:00+00:00",
-   "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-08T20:51:44.324359+00:00",
    "topics": []
   }
  ]
