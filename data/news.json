@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:45:36.444078+00:00",
+ "updated": "2026-12-13T07:00:10.820538+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,8 +7,8 @@
  "trends": [
   {
    "term": "google",
-   "count": 33,
-   "growth": 1.8
+   "count": 32,
+   "growth": 1.7
   },
   {
    "term": "navidad",
@@ -16,24 +16,19 @@
    "growth": 2.9
   },
   {
-   "term": "marketing",
-   "count": 16,
-   "growth": 3.2
-  },
-  {
    "term": "punch",
    "count": 12,
    "growth": 13.0
   },
   {
-   "term": "business",
-   "count": 12,
-   "growth": 5.7
-  },
-  {
    "term": "ikea",
    "count": 11,
    "growth": 12.0
+  },
+  {
+   "term": "business",
+   "count": 11,
+   "growth": 4.4
   },
   {
    "term": "españa",
@@ -49,6 +44,11 @@
    "term": "chatgpt",
    "count": 12,
    "growth": 3.2
+  },
+  {
+   "term": "marketing",
+   "count": 14,
+   "growth": 2.4
   },
   {
    "term": "está",
@@ -81,11 +81,6 @@
    "growth": 5.6
   },
   {
-   "term": "quién",
-   "count": 7,
-   "growth": 5.6
-  },
-  {
    "term": "peluche",
    "count": 7,
    "growth": 8.0
@@ -94,9 +89,27 @@
    "term": "news",
    "count": 10,
    "growth": 2.8
+  },
+  {
+   "term": "nvidia",
+   "count": 11,
+   "growth": 2.5
   }
  ],
  "items": [
+  {
+   "title": "En diciembre de 1952, Londres se despertó bajo una niebla que no era niebla: cinco días después había miles de muertos",
+   "link": "https://www.xataka.com/ecologia-y-naturaleza/diciembre-1952-londres-se-desperto-niebla-que-no-era-niebla-cinco-dias-despues-habia-miles-muertos",
+   "date": "2026-12-13T06:31:25+00:00",
+   "summary": "«Estas nieblas espesas, casi sólidas, que se comen a los autobuses precedidos por un hombre de a pie con un hachón de resina en la mano; que apagan el sonido; que obligan a los \"cines\" a anunciar al público que \"la visibilidad de la pantalla no pasa de la cuarta fila\"; que…",
+   "image": "https://i.blogs.es/3f0a19/londen-in-de-mist-e63e54-1024-edited/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-13T07:00:10.820538+00:00",
+   "topics": []
+  },
   {
    "title": "IKEA Japan Says Goodbye to Punch the Monkey and Thanks the Keepers Who Raised Him",
    "link": "https://www.merca20.com/ikea-japan-says-goodbye-to-punch-the-monkey-and-thanks-the-keepers-who-raised-him/?utm_source=rss&utm_medium=rss&utm_campaign=ikea-japan-says-goodbye-to-punch-the-monkey-and-thanks-the-keepers-who-raised-him",
@@ -529,9 +542,9 @@
    "topics": []
   },
   {
-   "title": "Una duna ocultó durante 2.600 años una muralla fenicia en Alicante: tenía dos torres y 52 metros",
+   "title": "Alicante excava bajo una duna y encuentra una muralla fenicia de 52 metros y 2.600 años",
    "link": "https://www.xataka.com/magnet/duna-oculto-durante-2-600-anos-muralla-fenicia-alicante-tenia-dos-torres-52-metros",
-   "date": "2026-12-12T15:01:24+00:00",
+   "date": "2026-12-12T15:00:00+00:00",
    "summary": "En el municipio alicantino de Guardamar del Segura, están los restos de La Fonteta, una antigua ciudad fenicia que destacó dentro del imperio en los siglos VIII y VII a. C. Pese a que hace más de un siglo que aparecieron los primeros restos, La Fonteta sigue escondiendo…",
    "image": "https://i.blogs.es/3adfb1/0908_08_la_fonteta_guardamar_1/1024_2000.jpeg",
    "source": "Xataka",
@@ -7552,7 +7565,7 @@
    "date": "2026-12-09T22:30:00+00:00",
    "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12873,21 +12886,6 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-08T13:18:52.930733+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Inside Expedia’s ‘Emily in Paris’ campaign to inspire travelers to jet-set",
-   "link": "https://www.marketingbrew.com/stories/expedia-emily-in-paris-netflix-campaign-set-jetting?utm_source=&utm_medium=syndication&utm_campaign=feed",
-   "date": "2026-12-08T13:00:00+00:00",
-   "summary": "TV shows can inspire travel, an exec said—and the company is seeking to show that with a campaign tied to the final season of the Netflix series.",
-   "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80/https://storage.morningbrew.com/image/2026-12-07/image-143800f772c44cd849efe20a143272354ce2034d-3840x2160-jpg/EmilyinParisxExpediaALT.jpg",
-   "source": "Marketing Brew",
-   "category": "marketing",
-   "lang": "en",
-   "type": "newsletter",
    "first_seen": "2026-12-08T13:18:52.930733+00:00",
    "topics": [
     "publicidad"
