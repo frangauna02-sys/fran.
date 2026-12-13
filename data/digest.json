@@ -3,104 +3,205 @@
   "intro": "Los titulares más recientes de IA y marketing.",
   "stories": [
    {
-    "title": "Goliath, el robot suicida nazi que cargaba cien kilos de explosivos: el abuelo de los drones que hoy combaten en Ucrania",
-    "summary": "Levantaba del suelo más o menos lo mismo que un triciclo y a simple vista más parecía un juguete para niños que un arma mortífera, pero cuando en plena Segunda Guerra Mundial los nazis tuvieron que decidir cómo bautizar el SdKfz —su último dispositivo para atacar con explosivos…",
+    "title": "Google may have paused its work with data labeling startup Mercor",
+    "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
     "why": "",
-    "link": "https://www.xataka.com/magnet/goliath-robot-suicida-nazi-que-cargaba-cien-kilos-explosivos-abuelo-drones-que-hoy-combaten-ucrania",
-    "source": "Xataka",
-    "category": "ia",
-    "original_title": "Goliath, el robot suicida nazi que cargaba cien kilos de explosivos: el abuelo de los drones que hoy combaten en Ucrania"
-   },
-   {
-    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-    "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-    "why": "",
-    "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+    "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
     "source": "TechCrunch IA",
     "category": "ia",
-    "original_title": "Zoox co-founder’s newest project is a shape-shifting delivery robot"
+    "original_title": "Google may have paused its work with data labeling startup Mercor"
    },
    {
-    "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-    "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI,…",
+    "title": "Researchers derailed AI cyberattacks with video games",
+    "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers…",
     "why": "",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
     "source": "The Verge IA",
     "category": "ia",
-    "original_title": "Google’s SynthID Detector is checking for C2PA metadata now"
+    "original_title": "Researchers derailed AI cyberattacks with video games"
    },
    {
-    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-    "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
     "why": "",
-    "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+    "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
     "source": "TechCrunch IA",
     "category": "ia",
-    "original_title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?"
+    "original_title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers"
    },
    {
-    "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-    "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can…",
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "summary": "OpenAI reportedly missed most of its revenue targets in November.",
     "why": "",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "source": "TechCrunch IA",
+    "category": "ia",
+    "original_title": "OpenAI reportedly sees major revenue slowdown"
+   },
+   {
+    "title": "OpenAI’s new water and power numbers are missing the big picture",
+    "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours…",
+    "why": "",
+    "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
     "source": "The Verge IA",
     "category": "ia",
-    "original_title": "OpenAI says GPT-6.3 Astra now natively understands video and audio"
+    "original_title": "OpenAI’s new water and power numbers are missing the big picture"
    },
    {
-    "title": "The Ordinary reparte mascarillas gratis por Miami para saltarse las listas VIP de Art Basel",
-    "summary": "The Ordinary aprovecha Art Basel para repartir muestras gratis de su nueva mascarilla en Miami mediante una campaña que solo requiere un SMS.",
+    "title": "Casa del Libro reivindica el criterio humano frente a los algoritmos en su nueva campaña de Navidad",
+    "summary": "La compañía invita a recuperar el valor de conocer a quienes nos rodean para encontrar el regalo perfecto, poniendo en valor la experiencia de sus libreros.",
     "why": "",
-    "link": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/the-ordinary-reparte-mascarillas-gratis-miami-saltarse-listas-vip-art-basel",
+    "link": "https://www.marketingdirecto.com/campanas-navidenas/casa-libro-reivindica-criterio-humano-algoritmos-nueva-campana-navidad",
     "source": "MarketingDirecto",
     "category": "marketing",
-    "original_title": "The Ordinary reparte mascarillas gratis por Miami para saltarse las listas VIP de Art Basel"
+    "original_title": "Casa del Libro reivindica el criterio humano frente a los algoritmos en su nueva campaña de Navidad"
    },
    {
-    "title": "2027, el año en el que el marketing arderá para terminar resurgiendo de sus cenizas",
-    "summary": "La industria del marketing y la publicidad está a merced de una profunda crisis de la podrían nacer paradójicamente nuevas oportunidades.",
+    "title": "No es oro todo lo que reluce en la IA, que añade estrés y resta diversión a los entornos de trabajo",
+    "summary": "La IA parece no estar obrando milagros en el los entornos de trabajo y de ella no brota el copioso torrente de productividad que cabría esperar a bote pronto de ella.",
     "why": "",
-    "link": "https://www.marketingdirecto.com/marketing-general/2027-marketing-ardera-para-terminar-resurgiendo-cenizas",
+    "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/no-es-oro-todo-reluce-ia-anade-estres-resta-diversion-entornos-trabajo",
     "source": "MarketingDirecto",
     "category": "marketing",
-    "original_title": "2027, el año en el que el marketing arderá para terminar resurgiendo de sus cenizas"
+    "original_title": "No es oro todo lo que reluce en la IA, que añade estrés y resta diversión a los entornos de trabajo"
    },
    {
-    "title": "Más allá del Color del Año, Pantone lleva 31 de sus tonalidades a una colección de cortinas y persianas",
-    "summary": "Pantone y SelectBlinds lanzan una colección de cortinas y persianas con 39 diseños y 31 colores para personalizar la decoración del hogar.",
+    "title": "IKEA Japan Says Goodbye to Punch the Monkey and Thanks the Keepers Who Raised Him",
+    "summary": "IKEA Japan said goodbye to Punch the monkey and thanked the Ichikawa zoo keepers who raised him. The young macaque went viral with his plush orangutan.",
     "why": "",
-    "link": "https://www.merca20.com/mas-alla-del-color-del-ano-pantone-lleva-31-de-sus-tonalidades-a-una-coleccion-de-cortinas-y-persianas/?utm_source=rss&utm_medium=rss&utm_campaign=mas-alla-del-color-del-ano-pantone-lleva-31-de-sus-tonalidades-a-una-coleccion-de-cortinas-y-persianas",
+    "link": "https://www.merca20.com/ikea-japan-says-goodbye-to-punch-the-monkey-and-thanks-the-keepers-who-raised-him/?utm_source=rss&utm_medium=rss&utm_campaign=ikea-japan-says-goodbye-to-punch-the-monkey-and-thanks-the-keepers-who-raised-him",
     "source": "Merca2.0",
     "category": "marketing",
-    "original_title": "Más allá del Color del Año, Pantone lleva 31 de sus tonalidades a una colección de cortinas y persianas"
+    "original_title": "IKEA Japan Says Goodbye to Punch the Monkey and Thanks the Keepers Who Raised Him"
    },
    {
-    "title": "Después de 12 años de ausencia, Dove Men regresa al Super Bowl 2027 para presentar su nueva identidad de marca",
-    "summary": "Dove Men regresa al Super Bowl 2027 después de 12 años con una imagen renovada, nuevos productos y una campaña publicitaria desarrollada junto a BBDO.",
+    "title": "IKEA Japón se despide del mono Punch y agradece a quienes lo criaron después de que su historia con su peluche diera la vuelta al mundo",
+    "summary": "IKEA Japón se despidió del mono Punch y agradeció a los cuidadores de Ichikawa, donde el macaco creció acompañado por un orangután de peluche.",
     "why": "",
-    "link": "https://www.merca20.com/despues-de-12-anos-de-ausencia-dove-men-regresa-al-super-bowl-2027-para-presentar-su-nueva-identidad-de-marca/?utm_source=rss&utm_medium=rss&utm_campaign=despues-de-12-anos-de-ausencia-dove-men-regresa-al-super-bowl-2027-para-presentar-su-nueva-identidad-de-marca",
+    "link": "https://www.merca20.com/ikea-japon-se-despide-del-mono-punch-y-agradece-a-quienes-lo-criaron-despues-de-que-su-historia-con-su-peluche-diera-la-vuelta-al-mundo/?utm_source=rss&utm_medium=rss&utm_campaign=ikea-japon-se-despide-del-mono-punch-y-agradece-a-quienes-lo-criaron-despues-de-que-su-historia-con-su-peluche-diera-la-vuelta-al-mundo",
     "source": "Merca2.0",
     "category": "marketing",
-    "original_title": "Después de 12 años de ausencia, Dove Men regresa al Super Bowl 2027 para presentar su nueva identidad de marca"
+    "original_title": "IKEA Japón se despide del mono Punch y agradece a quienes lo criaron después de que su historia con su peluche diera la vuelta al mundo"
    },
    {
-    "title": "Qué significa DJUNGELSKOG, el nombre del peluche de IKEA que acompañó al monito Punch hasta su descanso eterno en diciembre 2026",
-    "summary": "Descubre qué significa DJUNGELSKOG en sueco, el origen del peluche del mono Punch y la historia detrás de los nombres de IKEA.",
+    "title": "Al Leong, Iconic ‘Die Hard’ and ‘Lethal Weapon’ Actor, Dies: Cause of Death and Net Worth",
+    "summary": "Al Leong’s death was announced by a family representative, who said he died at a medical center in Burbank, California",
     "why": "",
-    "link": "https://www.merca20.com/que-significa-djungelskog-el-nombre-del-peluche-de-ikea-que-acompano-al-monito-punch-hasta-su-descanso-eterno-en-diciembre-2026/?utm_source=rss&utm_medium=rss&utm_campaign=que-significa-djungelskog-el-nombre-del-peluche-de-ikea-que-acompano-al-monito-punch-hasta-su-descanso-eterno-en-diciembre-2026",
+    "link": "https://www.merca20.com/al-leong-iconic-die-hard-and-lethal-weapon-actor-dies-cause-of-death-and-net-worth/?utm_source=rss&utm_medium=rss&utm_campaign=al-leong-iconic-die-hard-and-lethal-weapon-actor-dies-cause-of-death-and-net-worth",
     "source": "Merca2.0",
     "category": "marketing",
-    "original_title": "Qué significa DJUNGELSKOG, el nombre del peluche de IKEA que acompañó al monito Punch hasta su descanso eterno en diciembre 2026"
+    "original_title": "Al Leong, Iconic ‘Die Hard’ and ‘Lethal Weapon’ Actor, Dies: Cause of Death and Net Worth"
    }
   ],
   "trend_note": "",
   "action_idea": "",
   "ai": false,
-  "date": "2026-12-12",
-  "label": "sábado 12 de diciembre",
-  "created": "2026-12-12T10:16:47.024165+00:00"
+  "date": "2026-12-13",
+  "label": "domingo 13 de diciembre",
+  "created": "2026-12-13T10:30:37.286283+00:00"
  },
  "archive": [
+  {
+   "intro": "Los titulares más recientes de IA y marketing.",
+   "stories": [
+    {
+     "title": "Google may have paused its work with data labeling startup Mercor",
+     "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+     "why": "",
+     "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+     "source": "TechCrunch IA",
+     "category": "ia",
+     "original_title": "Google may have paused its work with data labeling startup Mercor"
+    },
+    {
+     "title": "Researchers derailed AI cyberattacks with video games",
+     "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers…",
+     "why": "",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+     "source": "The Verge IA",
+     "category": "ia",
+     "original_title": "Researchers derailed AI cyberattacks with video games"
+    },
+    {
+     "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+     "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+     "why": "",
+     "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+     "source": "TechCrunch IA",
+     "category": "ia",
+     "original_title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers"
+    },
+    {
+     "title": "OpenAI reportedly sees major revenue slowdown",
+     "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+     "why": "",
+     "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+     "source": "TechCrunch IA",
+     "category": "ia",
+     "original_title": "OpenAI reportedly sees major revenue slowdown"
+    },
+    {
+     "title": "OpenAI’s new water and power numbers are missing the big picture",
+     "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours…",
+     "why": "",
+     "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+     "source": "The Verge IA",
+     "category": "ia",
+     "original_title": "OpenAI’s new water and power numbers are missing the big picture"
+    },
+    {
+     "title": "Casa del Libro reivindica el criterio humano frente a los algoritmos en su nueva campaña de Navidad",
+     "summary": "La compañía invita a recuperar el valor de conocer a quienes nos rodean para encontrar el regalo perfecto, poniendo en valor la experiencia de sus libreros.",
+     "why": "",
+     "link": "https://www.marketingdirecto.com/campanas-navidenas/casa-libro-reivindica-criterio-humano-algoritmos-nueva-campana-navidad",
+     "source": "MarketingDirecto",
+     "category": "marketing",
+     "original_title": "Casa del Libro reivindica el criterio humano frente a los algoritmos en su nueva campaña de Navidad"
+    },
+    {
+     "title": "No es oro todo lo que reluce en la IA, que añade estrés y resta diversión a los entornos de trabajo",
+     "summary": "La IA parece no estar obrando milagros en el los entornos de trabajo y de ella no brota el copioso torrente de productividad que cabría esperar a bote pronto de ella.",
+     "why": "",
+     "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/no-es-oro-todo-reluce-ia-anade-estres-resta-diversion-entornos-trabajo",
+     "source": "MarketingDirecto",
+     "category": "marketing",
+     "original_title": "No es oro todo lo que reluce en la IA, que añade estrés y resta diversión a los entornos de trabajo"
+    },
+    {
+     "title": "IKEA Japan Says Goodbye to Punch the Monkey and Thanks the Keepers Who Raised Him",
+     "summary": "IKEA Japan said goodbye to Punch the monkey and thanked the Ichikawa zoo keepers who raised him. The young macaque went viral with his plush orangutan.",
+     "why": "",
+     "link": "https://www.merca20.com/ikea-japan-says-goodbye-to-punch-the-monkey-and-thanks-the-keepers-who-raised-him/?utm_source=rss&utm_medium=rss&utm_campaign=ikea-japan-says-goodbye-to-punch-the-monkey-and-thanks-the-keepers-who-raised-him",
+     "source": "Merca2.0",
+     "category": "marketing",
+     "original_title": "IKEA Japan Says Goodbye to Punch the Monkey and Thanks the Keepers Who Raised Him"
+    },
+    {
+     "title": "IKEA Japón se despide del mono Punch y agradece a quienes lo criaron después de que su historia con su peluche diera la vuelta al mundo",
+     "summary": "IKEA Japón se despidió del mono Punch y agradeció a los cuidadores de Ichikawa, donde el macaco creció acompañado por un orangután de peluche.",
+     "why": "",
+     "link": "https://www.merca20.com/ikea-japon-se-despide-del-mono-punch-y-agradece-a-quienes-lo-criaron-despues-de-que-su-historia-con-su-peluche-diera-la-vuelta-al-mundo/?utm_source=rss&utm_medium=rss&utm_campaign=ikea-japon-se-despide-del-mono-punch-y-agradece-a-quienes-lo-criaron-despues-de-que-su-historia-con-su-peluche-diera-la-vuelta-al-mundo",
+     "source": "Merca2.0",
+     "category": "marketing",
+     "original_title": "IKEA Japón se despide del mono Punch y agradece a quienes lo criaron después de que su historia con su peluche diera la vuelta al mundo"
+    },
+    {
+     "title": "Al Leong, Iconic ‘Die Hard’ and ‘Lethal Weapon’ Actor, Dies: Cause of Death and Net Worth",
+     "summary": "Al Leong’s death was announced by a family representative, who said he died at a medical center in Burbank, California",
+     "why": "",
+     "link": "https://www.merca20.com/al-leong-iconic-die-hard-and-lethal-weapon-actor-dies-cause-of-death-and-net-worth/?utm_source=rss&utm_medium=rss&utm_campaign=al-leong-iconic-die-hard-and-lethal-weapon-actor-dies-cause-of-death-and-net-worth",
+     "source": "Merca2.0",
+     "category": "marketing",
+     "original_title": "Al Leong, Iconic ‘Die Hard’ and ‘Lethal Weapon’ Actor, Dies: Cause of Death and Net Worth"
+    }
+   ],
+   "trend_note": "",
+   "action_idea": "",
+   "ai": false,
+   "date": "2026-12-13",
+   "label": "domingo 13 de diciembre",
+   "created": "2026-12-13T10:30:37.286283+00:00"
+  },
   {
    "intro": "Los titulares más recientes de IA y marketing.",
    "stories": [
@@ -1413,107 +1514,6 @@
    "date": "2026-11-30",
    "label": "lunes 30 de noviembre",
    "created": "2026-11-30T10:47:36.283267+00:00"
-  },
-  {
-   "intro": "Los titulares más recientes de IA y marketing.",
-   "stories": [
-    {
-     "title": "Aragón montará un gimnasio para robots en 2027 donde aprenderán el oficio de los operarios de las fábricas",
-     "summary": "Los prototipos e invenciones pueden dejarnos con la boca abierta, pero la auténtica hora de la verdad llega con el salto del laboratorio a la fábrica. Y en el caso de los robots, con todo el sentido del mundo: la carrera de los robots humanoides tiene como objetivo automatizar…",
-     "why": "",
-     "link": "https://www.xataka.com/robotica-e-ia/aragon-montara-gimnasio-para-robots-2027-donde-aprenderan-oficio-operarios-fabricas",
-     "source": "Xataka",
-     "category": "ia",
-     "original_title": "Aragón montará un gimnasio para robots en 2027 donde aprenderán el oficio de los operarios de las fábricas"
-    },
-    {
-     "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-     "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-     "why": "",
-     "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-     "source": "TechCrunch IA",
-     "category": "ia",
-     "original_title": "Anthropic denies that Claude is ‘trained to sabotage work’"
-    },
-    {
-     "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-     "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to…",
-     "why": "",
-     "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-     "source": "The Verge IA",
-     "category": "ia",
-     "original_title": "Samsung is testing a feature that changes the angle of photos you’ve already taken"
-    },
-    {
-     "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-     "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-     "why": "",
-     "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-     "source": "TechCrunch IA",
-     "category": "ia",
-     "original_title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’"
-    },
-    {
-     "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-     "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-     "why": "",
-     "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-     "source": "TechCrunch IA",
-     "category": "ia",
-     "original_title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security"
-    },
-    {
-     "title": "Cheetos lanza un micrófono que remeda la característica silueta retorcida de sus «snacks»",
-     "summary": "Cheetos ha lanzado en México un micrófono para creadores de contenido que replica la silueta retorcida de sus \"snacks\".",
-     "why": "",
-     "link": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/cheetos-lanza-microfono-remeda-caracteristica-silueta-retorcida-snacks",
-     "source": "MarketingDirecto",
-     "category": "marketing",
-     "original_title": "Cheetos lanza un micrófono que remeda la característica silueta retorcida de sus «snacks»"
-    },
-    {
-     "title": "Así mantiene WAH Show viva la llama después de conquistar a más de medio millón de espectadores",
-     "summary": "Mafer Flores, PR, Communications & Brand Experience Manager de WAH, presenta las claves que han convertido a WAH Show en uno de los espectáculos más exitosos de España.",
-     "why": "",
-     "link": "https://www.marketingdirecto.com/especiales/enamorando-al-consumidor/wah-show-conquistar-millon-espectadores",
-     "source": "MarketingDirecto",
-     "category": "marketing",
-     "original_title": "Así mantiene WAH Show viva la llama después de conquistar a más de medio millón de espectadores"
-    },
-    {
-     "title": "Mientras Liverpool alista su Venta Nocturna, Suburbia anuncia sus últimas Noches Moradas de 2026",
-     "summary": "Diciembre entra en su recta final comercial y dos de las cadenas más importantes del grupo El Puerto de Liverpool ya tienen fechas para sus promociones de temporada",
-     "why": "",
-     "link": "https://www.merca20.com/mientras-liverpool-alista-su-venta-nocturna-suburbia-anuncia-sus-ultimas-noches-moradas-de-2026/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-liverpool-alista-su-venta-nocturna-suburbia-anuncia-sus-ultimas-noches-moradas-de-2026",
-     "source": "Merca2.0",
-     "category": "marketing",
-     "original_title": "Mientras Liverpool alista su Venta Nocturna, Suburbia anuncia sus últimas Noches Moradas de 2026"
-    },
-    {
-     "title": "Mientras KFC mantiene a Las Chicas Superpoderosas en sus paquetes, Puma apuesta por una colección de ropa y accesorios que despierta nostalgia",
-     "summary": "Las Chicas Superpoderosas regresaron al consumo mexicano a través de dos categorías muy distintas.",
-     "why": "",
-     "link": "https://www.merca20.com/mientras-kfc-mantiene-a-las-chicas-superpoderosas-en-sus-paquetes-puma-apuesta-por-una-coleccion-de-ropa-y-accesorios-que-despierta-nostalgia/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-kfc-mantiene-a-las-chicas-superpoderosas-en-sus-paquetes-puma-apuesta-por-una-coleccion-de-ropa-y-accesorios-que-despierta-nostalgia",
-     "source": "Merca2.0",
-     "category": "marketing",
-     "original_title": "Mientras KFC mantiene a Las Chicas Superpoderosas en sus paquetes, Puma apuesta por una colección de ropa y accesorios que despierta nostalgia"
-    },
-    {
-     "title": "Mientras Costco y Sam’s Club apuestan por la rosca de Reyes, La Esperanza presenta su bollo navideño parecido a la rosca tradicional",
-     "summary": "La temporada de rosca de Reyes todavía no llega, pero los supermercados y panaderías ya comenzaron a mover sus productos de temporada.",
-     "why": "",
-     "link": "https://www.merca20.com/mientras-costco-y-sams-club-apuestan-por-la-rosca-de-reyes-la-esperanza-presenta-su-bollo-navideno-parecido-a-la-rosca-tradicional/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-costco-y-sams-club-apuestan-por-la-rosca-de-reyes-la-esperanza-presenta-su-bollo-navideno-parecido-a-la-rosca-tradicional",
-     "source": "Merca2.0",
-     "category": "marketing",
-     "original_title": "Mientras Costco y Sam’s Club apuestan por la rosca de Reyes, La Esperanza presenta su bollo navideño parecido a la rosca tradicional"
-    }
-   ],
-   "trend_note": "",
-   "action_idea": "",
-   "ai": false,
-   "date": "2026-11-29",
-   "label": "domingo 29 de noviembre",
-   "created": "2026-11-29T10:27:06.940265+00:00"
   }
  ]
 }

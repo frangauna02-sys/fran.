@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T08:59:17.352687+00:00",
+ "updated": "2026-12-13T10:30:32.641127+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -41,19 +41,14 @@
    "growth": 2.3
   },
   {
-   "term": "dólares",
-   "count": 8,
-   "growth": 6.3
+   "term": "está",
+   "count": 9,
+   "growth": 3.7
   },
   {
    "term": "huang",
    "count": 8,
    "growth": 3.9
-  },
-  {
-   "term": "chatgpt",
-   "count": 11,
-   "growth": 2.7
   },
   {
    "term": "youtube",
@@ -66,9 +61,14 @@
    "growth": 8.0
   },
   {
-   "term": "news",
-   "count": 10,
-   "growth": 2.8
+   "term": "dólares",
+   "count": 7,
+   "growth": 4.3
+  },
+  {
+   "term": "cuatro",
+   "count": 7,
+   "growth": 4.3
   },
   {
    "term": "nvidia",
@@ -81,12 +81,7 @@
    "growth": 3.3
   },
   {
-   "term": "está",
-   "count": 8,
-   "growth": 3.3
-  },
-  {
-   "term": "netflix",
+   "term": "hoy",
    "count": 9,
    "growth": 2.8
   },
@@ -94,9 +89,71 @@
    "term": "muse",
    "count": 7,
    "growth": 3.5
+  },
+  {
+   "term": "chatgpt",
+   "count": 10,
+   "growth": 2.3
   }
  ],
  "items": [
+  {
+   "title": "Europa ya sabe cómo será el euro digital. Ahora falta que explique para qué lo querremos",
+   "link": "https://www.xataka.com/empresas-y-economia/europa-sabe-como-sera-euro-digital-ahora-falta-que-explique-querremos",
+   "date": "2026-12-13T10:01:24+00:00",
+   "summary": "Durante los cinco años que llevamos escuchando sobre el euro digital, pensábamos en qué nos aportaría exactamente, en si sería mejor que Bizum o si no merecería la pena. Plantearnos si va a ser un mejor Bizum o no es la pregunta equivocada, y el acuerdo de esta semana (aleluya)…",
+   "image": "https://i.blogs.es/18c72b/cerdo/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-13T10:30:32.641127+00:00",
+   "topics": []
+  },
+  {
+   "title": "La empresa española de la baliza superventas está en la cuerda floja: su V16 estrella cuesta hoy casi cuatro veces menos justo un año después",
+   "link": "https://www.xataka.com/seleccion/empresa-espanola-baliza-superventas-esta-cuerda-floja-su-v16-estrella-cuesta-hoy-casi-cuatro-veces-justo-ano-despues",
+   "date": "2026-12-13T09:15:23+00:00",
+   "summary": "Ya ha pasado casi un año desde que la nueva normativa de la DGT nos obligaba a llevar en el coche una baliza V16. Una de las más vendidas el año pasado, sobre todo en tiendas como Amazon, fue la Help Flash IoT+, baliza de la empresa española Netun Solutions. En diciembre de 2025…",
+   "image": "https://i.blogs.es/969b0e/help-flash-iot-/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-13T10:30:32.641127+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "De 6.400 a 105.000 euros: el abismo salarial de Europa, en un único mapa",
+   "link": "https://www.xataka.com/empresas-y-economia/6-400-a-105-000-euros-abismo-salarial-europa-unico-mapa",
+   "date": "2026-12-13T09:01:22+00:00",
+   "summary": "En la UE conviven diferentes estados con un mercado y una moneda comunes, pero su realidad económica es muy diferente por cuestiones como lo que les cuesta llenar la cesta de la compra, comprar o alquilar un piso y por supuesto, el dinero que entra. Y aquí hay que decirlo alto y…",
+   "image": "https://i.blogs.es/ac7e29/sueldos/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-13T10:30:32.641127+00:00",
+   "topics": []
+  },
+  {
+   "title": "Casa del Libro reivindica el criterio humano frente a los algoritmos en su nueva campaña de Navidad",
+   "link": "https://www.marketingdirecto.com/campanas-navidenas/casa-libro-reivindica-criterio-humano-algoritmos-nueva-campana-navidad",
+   "date": "2026-12-13T09:00:00+00:00",
+   "summary": "La compañía invita a recuperar el valor de conocer a quienes nos rodean para encontrar el regalo perfecto, poniendo en valor la experiencia de sus libreros.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/CASA-DEL-LIBRO_NAVIDAD-2026_FOTOGRAMAS6.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-13T10:30:32.641127+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
   {
    "title": "España cambia las normas el 28 de diciembre: no podrán tenerte más de tres minutos al teléfono esperando. Hay letra pequeña",
    "link": "https://www.xataka.com/telecomunicaciones/espana-cambia-normas-28-diciembre-no-podran-tenerte-tres-minutos-al-telefono-esperando-hay-letra-pequena",
@@ -146,8 +203,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-13T08:59:17.352687+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-13T08:59:17.352687+00:00",
    "topics": []
   },
   {
@@ -12831,60 +12888,6 @@
    "topics": [
     "ecommerce"
    ]
-  },
-  {
-   "title": "The Verge’s 2026 in review",
-   "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
-   "date": "2026-12-08T13:35:49+00:00",
-   "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PACKAGE-HUB.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "source": "The Verge IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-08T14:41:11.018658+00:00",
-   "topics": []
-  },
-  {
-   "title": "Los auriculares que regalaría por Navidad (o como autorregalo). Tienen buena cancelación de ruido y son comodísimos",
-   "link": "https://www.xataka.com/seleccion/auriculares-que-regalaria-navidad-como-autorregalo-tienen-buena-cancelacion-ruido-comodisimos",
-   "date": "2026-12-08T13:23:08+00:00",
-   "summary": "Han pasado unos cuantos años desde que di el salto a la marca Anker con unos auriculares que cada vez me gustan más. La marca suele ofrecer una relación calidad-precio excelente en sus auriculares de diadema y los Soundcore Space One es una buena muestra de ello, sobre todo…",
-   "image": "https://i.blogs.es/69166b/soundcore-space-one/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-08T14:41:11.018658+00:00",
-   "topics": []
-  },
-  {
-   "title": "Aneet Padda and Ahaan Panday are the first international guests on Instagram’s original series Close Friends Only",
-   "link": "https://about.fb.com/news/2026/12/aneet-padda-and-ahaan-panday-are-the-first-international-guests-on-instagrams-original-series-close-friends-only/",
-   "date": "2026-12-08T13:19:35+00:00",
-   "summary": "Today Instagram dropped a new episode of its original series Close Friends Only with Indian actors Aneet Padda and Ahaan Panday. Close Friends Only is Instagram’s original series, where your favorite duos and friend groups connect a little deeper, reveal a little more about…",
-   "image": "https://about.fb.com/wp-content/uploads/2026/12/CFO-INdia-cover-photo-2.png?fit=1920%2C1080",
-   "source": "Meta Newsroom",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-08T14:41:11.018658+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Mattel launches Lionel Messi Ken doll as Barbie expands its strategy to attract sports fans and adult collectors",
-   "link": "https://www.merca20.com/mattel-launches-lionel-messi-ken-doll-as-barbie-expands-its-strategy-to-attract-sports-fans-and-adult-collectors/?utm_source=rss&utm_medium=rss&utm_campaign=mattel-launches-lionel-messi-ken-doll-as-barbie-expands-its-strategy-to-attract-sports-fans-and-adult-collectors",
-   "date": "2026-12-08T13:03:29+00:00",
-   "summary": "Mattel launches the Lionel Messi Kenbassadors doll as part of its Barbie Signature collection, expanding its strategy to attract soccer fans and adult collectors",
-   "image": "https://files.merca20.com/uploads/2026/12/foto-laura-islas-mattel-messi-ken-1-ipmb43c5c95883049f9b27f9f6a098cda76.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-08T15:58:33.480241+00:00",
-   "topics": []
   }
  ]
 }
