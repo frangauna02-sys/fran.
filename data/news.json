@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:00:10.820538+00:00",
+ "updated": "2026-12-13T08:59:17.352687+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -11,9 +11,9 @@
    "growth": 1.7
   },
   {
-   "term": "navidad",
-   "count": 18,
-   "growth": 2.9
+   "term": "españa",
+   "count": 13,
+   "growth": 3.9
   },
   {
    "term": "punch",
@@ -31,29 +31,14 @@
    "growth": 4.4
   },
   {
-   "term": "españa",
-   "count": 12,
-   "growth": 3.6
-  },
-  {
    "term": "search",
    "count": 15,
    "growth": 2.8
   },
   {
-   "term": "chatgpt",
-   "count": 12,
-   "growth": 3.2
-  },
-  {
-   "term": "marketing",
-   "count": 14,
-   "growth": 2.4
-  },
-  {
-   "term": "está",
-   "count": 9,
-   "growth": 3.7
+   "term": "navidad",
+   "count": 16,
+   "growth": 2.3
   },
   {
    "term": "dólares",
@@ -66,14 +51,9 @@
    "growth": 3.9
   },
   {
-   "term": "amazon",
+   "term": "chatgpt",
    "count": 11,
    "growth": 2.7
-  },
-  {
-   "term": "hoy",
-   "count": 9,
-   "growth": 3.2
   },
   {
    "term": "youtube",
@@ -94,9 +74,55 @@
    "term": "nvidia",
    "count": 11,
    "growth": 2.5
+  },
+  {
+   "term": "tres",
+   "count": 8,
+   "growth": 3.3
+  },
+  {
+   "term": "está",
+   "count": 8,
+   "growth": 3.3
+  },
+  {
+   "term": "netflix",
+   "count": 9,
+   "growth": 2.8
+  },
+  {
+   "term": "muse",
+   "count": 7,
+   "growth": 3.5
   }
  ],
  "items": [
+  {
+   "title": "España cambia las normas el 28 de diciembre: no podrán tenerte más de tres minutos al teléfono esperando. Hay letra pequeña",
+   "link": "https://www.xataka.com/telecomunicaciones/espana-cambia-normas-28-diciembre-no-podran-tenerte-tres-minutos-al-telefono-esperando-hay-letra-pequena",
+   "date": "2026-12-13T08:25:45+00:00",
+   "summary": "Que tengas cualquier problema con tu proveedor de servicios de agua o internet, cojas el teléfono para solucionarlo y te tengan en una espera que se hace eterna con una melodía en bucle. España decidió ponerle remedio el año pasado con la Ley 10/2025 que fija que las empresas…",
+   "image": "https://i.blogs.es/4e80e0/vitaly-gariev-hqtmnqzxv00-unsplash/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-13T08:59:17.352687+00:00",
+   "topics": []
+  },
+  {
+   "title": "El Pentágono tiene un problema: depende tanto de SpaceX que sus rivales no dan abasto para lanzar sus satélites",
+   "link": "https://www.xataka.com/espacio/pentagono-tiene-problema-depende-spacex-que-sus-rivales-no-dan-abasto-para-lanzar-sus-satelites",
+   "date": "2026-12-13T07:31:21+00:00",
+   "summary": "SpaceX apunta a lo más grande, así que se está retirando poco a poco de los lanzamientos medianos y pequeños. Algunas empresas que lanzaban pequeños satélites con ellos, como Endurosat, ya han buscado alternativas a través de contratos con Blue Origin. Pero las compañías…",
+   "image": "https://i.blogs.es/785d10/fuerzas-espaciales-usa/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-13T08:59:17.352687+00:00",
+   "topics": []
+  },
   {
    "title": "En diciembre de 1952, Londres se despertó bajo una niebla que no era niebla: cinco días después había miles de muertos",
    "link": "https://www.xataka.com/ecologia-y-naturaleza/diciembre-1952-londres-se-desperto-niebla-que-no-era-niebla-cinco-dias-despues-habia-miles-muertos",
@@ -108,6 +134,20 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-13T07:00:10.820538+00:00",
+   "topics": []
+  },
+  {
+   "title": "No es oro todo lo que reluce en la IA, que añade estrés y resta diversión a los entornos de trabajo",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/no-es-oro-todo-reluce-ia-anade-estres-resta-diversion-entornos-trabajo",
+   "date": "2026-12-13T06:30:00+00:00",
+   "summary": "La IA parece no estar obrando milagros en el los entornos de trabajo y de ella no brota el copioso torrente de productividad que cabría esperar a bote pronto de ella.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/ia-trabajo.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-13T08:59:17.352687+00:00",
+   "og_tried": true,
    "topics": []
   },
   {
@@ -12845,51 +12885,6 @@
    "type": "article",
    "first_seen": "2026-12-08T15:58:33.480241+00:00",
    "topics": []
-  },
-  {
-   "title": "AI Made Ahrefs’ Engineers Too Productive – Tim Soulo Says The New Problem Is Restraint via @sejournal, @lorenbaker",
-   "link": "https://www.searchenginejournal.com/what-still-works-for-brand-discovery-as-ai-changes-search/599143/",
-   "date": "2026-12-08T13:00:32+00:00",
-   "summary": "AI lets Ahrefs engineers launch features every day. CMO Tim Soulo talks keeping the product usable, and the three ways customers find you",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/sej-podcast-tim-soulo-featured-1600x840-1.jpg",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-08T13:18:52.930733+00:00",
-   "topics": [
-    "seo",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Aena está planeando su futuro en Brasil y no pasa solo por gestionar vuelos: incluye hoteles, hostelería y logística",
-   "link": "https://www.xataka.com/magnet/aena-ha-imaginado-su-futuro-brasil-no-pasa-solo-gestionar-vuelos-incluye-hoteles-hosteleria-logistica",
-   "date": "2026-12-08T13:00:29+00:00",
-   "summary": "A Aena no solo le interesan las aerolíneas, las rutas y los pasajeros. Desde hace tiempo explora también el concepto de aerópolis, “ciudades aeroportuarias” que se proyectan más allá de los aeródromos y buscan transformar su entorno con hoteles, restaurantes, comercios, centros…",
-   "image": "https://i.blogs.es/b6fb0a/4346583189_faafd9083f_k/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-08T13:18:52.930733+00:00",
-   "topics": []
-  },
-  {
-   "title": "Taco Bell’s CMO on turning customer obsessions into marketing gold",
-   "link": "https://www.marketingdive.com/news/taco-bells-cmo-on-turning-customer-obsessions-into-marketing-gold/876359/",
-   "date": "2026-12-08T13:00:00+00:00",
-   "summary": "Luis Restrepo digs into how the brand is working to transcend the QSR category through fandom, musical collaborations and its own live events.",
-   "image": "https://imgproxy.divecdn.com/71VZOGD1S51YoJuI9-7zkOu2ppQ240ZsAMbBo3KXhlA/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9OYWNob19Gcmllc19Gb3JldmVyXzJfMTQ1MHg4NTAuanBn.webp",
-   "source": "Marketing Dive",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-08T13:18:52.930733+00:00",
-   "topics": [
-    "publicidad"
-   ]
   }
  ]
 }
