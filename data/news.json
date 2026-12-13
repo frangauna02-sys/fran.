@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T10:30:32.641127+00:00",
+ "updated": "2026-12-13T12:02:02.468467+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,18 +7,18 @@
  "trends": [
   {
    "term": "google",
-   "count": 32,
-   "growth": 1.7
-  },
-  {
-   "term": "españa",
-   "count": 13,
-   "growth": 3.9
+   "count": 33,
+   "growth": 1.8
   },
   {
    "term": "punch",
    "count": 12,
    "growth": 13.0
+  },
+  {
+   "term": "españa",
+   "count": 13,
+   "growth": 3.5
   },
   {
    "term": "ikea",
@@ -36,16 +36,6 @@
    "growth": 2.8
   },
   {
-   "term": "navidad",
-   "count": 16,
-   "growth": 2.3
-  },
-  {
-   "term": "está",
-   "count": 9,
-   "growth": 3.7
-  },
-  {
    "term": "huang",
    "count": 8,
    "growth": 3.9
@@ -61,29 +51,9 @@
    "growth": 8.0
   },
   {
-   "term": "dólares",
-   "count": 7,
-   "growth": 4.3
-  },
-  {
-   "term": "cuatro",
-   "count": 7,
-   "growth": 4.3
-  },
-  {
-   "term": "nvidia",
-   "count": 11,
-   "growth": 2.5
-  },
-  {
-   "term": "tres",
-   "count": 8,
-   "growth": 3.3
-  },
-  {
-   "term": "hoy",
-   "count": 9,
-   "growth": 2.8
+   "term": "navidad",
+   "count": 14,
+   "growth": 1.8
   },
   {
    "term": "muse",
@@ -91,12 +61,94 @@
    "growth": 3.5
   },
   {
-   "term": "chatgpt",
-   "count": 10,
+   "term": "está",
+   "count": 8,
+   "growth": 2.9
+  },
+  {
+   "term": "u.s",
+   "count": 6,
+   "growth": 3.8
+  },
+  {
+   "term": "quién",
+   "count": 6,
+   "growth": 3.8
+  },
+  {
+   "term": "jensen",
+   "count": 6,
+   "growth": 3.8
+  },
+  {
+   "term": "gpt-6.3 astra",
+   "count": 4,
+   "growth": 5.0
+  },
+  {
+   "term": "news",
+   "count": 9,
    "growth": 2.3
+  },
+  {
+   "term": "mono",
+   "count": 5,
+   "growth": 6.0
   }
  ],
  "items": [
+  {
+   "title": "Aurelio Rojas, cardiólogo: \"Quien consume chocolate negro más de una vez por semana tiene un 8% menos riesgo de infarto\"",
+   "link": "https://www.xataka.com/medicina-y-salud/aurelio-rojas-cardiologo-quien-consume-chocolate-negro-vez-semana-tiene-8-riesgo-infarto",
+   "date": "2026-12-13T11:31:20+00:00",
+   "summary": "Comer chocolate está asociado en muchas ocasiones a tener una mala dieta, pero la realidad es que hay una excepción cuando, puesto que se ha visto que consumirlo más de una vez por semana se asocia a una reducción del 8% en el riesgo de sufrir una enfermedad arterial coronaria…",
+   "image": "https://i.blogs.es/7098a9/chocolate/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-13T12:02:02.468467+00:00",
+   "topics": []
+  },
+  {
+   "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+   "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+   "date": "2026-12-13T11:30:00+00:00",
+   "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+   "image": "https://media.wired.com/clips/6b1bfdf0faf9889495c55e3f/master/pass/nano-banana____live-text-editing__silver-soda-can-text-3840x2160%20(1).mp4",
+   "source": "Wired IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-13T12:02:02.468467+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mientras en EEUU alucinan con la fibra de 10 Gbps, en España puedes tenerla por 25 euros al mes desde hace años",
+   "link": "https://www.xataka.com/telecomunicaciones/eeuu-alucinan-fibra-10-gbps-espana-puedes-tenerla-25-euros-al-mes-hace-anos",
+   "date": "2026-12-13T11:01:22+00:00",
+   "summary": "Marques Brownlee, youtuber estadounidense conocido por sus contenidos centrados en tecnología, ha publicado un vídeo en el que se muestra gratamente sorprendido por la posibilidad de subir y bajar archivos pesados en segundos gracias a una conexión de 10 Gbps. Un lujo en Estados…",
+   "image": "https://i.blogs.es/442c28/fibra-10-gbps-orange/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-13T12:02:02.468467+00:00",
+   "topics": []
+  },
+  {
+   "title": "Sandra Gómez, directora de producto de Renault: \"La clave no es el tamaño de la batería es diseñar el tamaño adecuado para cada tipo de coche\"",
+   "link": "https://www.xataka.com/movilidad/sandra-gomez-directora-producto-renault-clave-no-tamano-bateria-disenar-tamano-adecuado-para-cada-tipo-coche",
+   "date": "2026-12-13T10:31:20+00:00",
+   "summary": "Quedan unos días para que tomemos un avión a París pero en Renault ya nos van avisando. \"Por favor, firma estos documentos, son importantes. Lardy es un centro confidencial y nos lo pide el centro de seguridad\", nos explica la persona encargada del viaje a lo que la empresa…",
+   "image": "https://i.blogs.es/abe144/credit-photo-boby_fisheye-manufacture-r-dam_1707405-5000/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-13T12:02:02.468467+00:00",
+   "topics": []
+  },
   {
    "title": "Europa ya sabe cómo será el euro digital. Ahora falta que explique para qué lo querremos",
    "link": "https://www.xataka.com/empresas-y-economia/europa-sabe-como-sera-euro-digital-ahora-falta-que-explique-querremos",
@@ -148,16 +200,16 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-13T10:30:32.641127+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-13T10:30:32.641127+00:00",
    "topics": [
     "publicidad"
    ]
   },
   {
-   "title": "España cambia las normas el 28 de diciembre: no podrán tenerte más de tres minutos al teléfono esperando. Hay letra pequeña",
+   "title": "Ya es oficial: desde el 28 de diciembre las empresas en España no podrán tenerte más de tres minutos esperando al teléfono",
    "link": "https://www.xataka.com/telecomunicaciones/espana-cambia-normas-28-diciembre-no-podran-tenerte-tres-minutos-al-telefono-esperando-hay-letra-pequena",
-   "date": "2026-12-13T08:25:45+00:00",
+   "date": "2026-12-13T08:25:00+00:00",
    "summary": "Que tengas cualquier problema con tu proveedor de servicios de agua o internet, cojas el teléfono para solucionarlo y te tengan en una espera que se hace eterna con una melodía en bucle. España decidió ponerle remedio el año pasado con la Ley 10/2025 que fija que las empresas…",
    "image": "https://i.blogs.es/4e80e0/vitaly-gariev-hqtmnqzxv00-unsplash/1024_2000.jpeg",
    "source": "Xataka",
@@ -7662,7 +7714,7 @@
    "date": "2026-12-09T22:30:00+00:00",
    "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12830,64 +12882,6 @@
    "type": "article",
    "first_seen": "2026-12-08T14:41:11.018658+00:00",
    "topics": []
-  },
-  {
-   "title": "How to Turn 100,000 Data Points Into a Report in One Day",
-   "link": "https://www.marketingaiinstitute.com/blog/using-ai-to-help-with-research-reports",
-   "date": "2026-12-08T14:00:03+00:00",
-   "summary": "SmarterX’s 2026 State of AI for Business report draws on a survey of more than 2,100 professionals with over 100,000 data points. A first draft used to take weeks. This year, Taylor Radey, Director of Research at SmarterX, produced one in a day.",
-   "image": "https://www.marketingaiinstitute.com/hubfs/MAICON26%20Main%20Stage%20-%20Blog%20Post%20Assets/Taylor%20Radey%20-%20MAICON26%20Blog%20Post.png",
-   "source": "Marketing AI Institute",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-08T14:41:11.018658+00:00",
-   "topics": []
-  },
-  {
-   "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
-   "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-   "date": "2026-12-08T14:00:00+00:00",
-   "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/ChatGPT-Flow-3.png?resize=1200,677",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-08T14:41:11.018658+00:00",
-   "topics": []
-  },
-  {
-   "title": "The best campaigns of 2026 show how brands are listening to consumers",
-   "link": "https://www.marketingdive.com/news/the-best-campaigns-of-2026-show-how-brands-are-listening-to-consumers/876346/",
-   "date": "2026-12-08T13:51:00+00:00",
-   "summary": "Superlative work from brands including Burger King, Coach and Coke showed marketers building for the long term rather than chasing quick hits of attention.",
-   "image": "",
-   "source": "Marketing Dive",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-08T14:41:11.018658+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Chollazo en la tele Xiaomi para dormitorios o la cocina que cuenta con Fire TV y Alexa",
-   "link": "https://www.xataka.com/seleccion/chollazo-tele-xiaomi-para-dormitorios-cocina-que-cuenta-fire-tv-alexa",
-   "date": "2026-12-08T13:46:18+00:00",
-   "summary": "No solemos encontrar demasiadas ofertas en televisores de 32 pulgadas. O al menos que sean atractivas. Pero hay excepciones como la Xiaomi TV F, una smart TV que Amazon ahora mismo tiene de oferta por un precio de 119 euros, el más bajo que ha tenido hasta el momento. Xiaomi TV…",
-   "image": "https://i.blogs.es/d5166a/xiaomi-tv-f/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-08T14:41:11.018658+00:00",
-   "topics": [
-    "ecommerce"
-   ]
   }
  ]
 }
