@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:27:30.416611+00:00",
+ "updated": "2026-12-14T02:25:41.895171+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -46,6 +46,11 @@
    "growth": 2.1
   },
   {
+   "term": "video",
+   "count": 8,
+   "growth": 2.5
+  },
+  {
    "term": "mono",
    "count": 5,
    "growth": 6.0
@@ -64,11 +69,6 @@
    "term": "casi",
    "count": 5,
    "growth": 3.2
-  },
-  {
-   "term": "video",
-   "count": 7,
-   "growth": 2.2
   },
   {
    "term": "news",
@@ -111,6 +111,20 @@
    "topics": [
     "ecommerce"
    ]
+  },
+  {
+   "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+   "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+   "date": "2026-12-13T23:45:15+00:00",
+   "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML…",
+   "image": "https://img.youtube.com/vi/jvSoHC_Phfg/maxresdefault.jpg",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-14T02:25:41.895171+00:00",
+   "og_tried": true,
+   "topics": []
   },
   {
    "title": "Murió Ethel Caterham, la persona más longeva del mundo: estos eran sus secretos para vivir tantos años",
@@ -4665,7 +4679,7 @@
    "title": "LinkedIn adds more event management tools",
    "link": "https://www.socialmediatoday.com/news/linkedin-adds-more-event-management-tools/877037/",
    "date": "2026-12-10T21:56:40+00:00",
-   "summary": "Event organizers can now upload alternative footage after a live event ends without losing any engagement data.",
+   "summary": "The platform is offering organizers the option to upload alternative footage after a live event ends, without losing engagement data.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -4678,10 +4692,10 @@
    ]
   },
   {
-   "title": "Meta adds new partners to Muse for Small Business feature",
+   "title": "Meta adds new connectors to Muse for Small Business",
    "link": "https://www.socialmediatoday.com/news/meta-adds-new-connectors-to-muse-for-small-business/877035/",
    "date": "2026-12-10T21:51:40+00:00",
-   "summary": "SMBs can activate their own Muse agents via seven new partners, including Adobe, Hootsuite, HubSpot and Zendesk.",
+   "summary": "SMBs will now be able to activate their own Muse agents via seven new partners, including Adobe, Hootsuite, HubSpot and Zendesk.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -4712,7 +4726,7 @@
    "title": "YouTube tests conversational AI editing tools",
    "link": "https://www.socialmediatoday.com/news/youtube-tests-conversational-ai-editing-tools/877032/",
    "date": "2026-12-10T21:38:11+00:00",
-   "summary": "The feature can help users organize and edit existing footage, but it isn’t able to generate synthetic visuals.",
+   "summary": "The feature can help users organize and edit existing footage, but isn’t able to generate synthetic visuals.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -4725,10 +4739,10 @@
    ]
   },
   {
-   "title": "Threads expands Close Friends feature to US",
+   "title": "Threads expands Close Friends feature to U.S. users",
    "link": "https://www.socialmediatoday.com/news/threads-expands-close-friends-feature-to-us-users/877031/",
    "date": "2026-12-10T21:35:54+00:00",
-   "summary": "The capability allows for more private sharing, which could encourage posting by avoiding the potential for bot replies and public harassment.",
+   "summary": "The feature allows for more private sharing, which could encourage posting by avoiding the potential for bot replies and public harassment.",
    "image": "https://imgproxy.divecdn.com/4xiraXywmoDHMMunBy7iWpCsn-Gi8Z0s3wVM7v8MjBE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS90aHJlYWRzX2ZyaWVuZHMyLnBuZw==.webp",
    "source": "Social Media Today",
    "category": "marketing",
@@ -5035,7 +5049,7 @@
    "title": "YouTube launches dynamic thumbnails",
    "link": "https://www.socialmediatoday.com/news/youtube-launches-dynamic-thumbnails/877023/",
    "date": "2026-12-10T18:53:29+00:00",
-   "summary": "Creators can display up to three different thumbnail images to different viewers based on engagement history.",
+   "summary": "The feature enables creators to display up to three different thumbnail images to different viewers, based on engagement history.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -12840,21 +12854,6 @@
    "type": "article",
    "first_seen": "2026-12-08T17:11:41.794770+00:00",
    "topics": []
-  },
-  {
-   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-   "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-   "date": "2026-12-08T17:00:00+00:00",
-   "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp",
-   "source": "Google AI",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-08T17:11:41.794770+00:00",
-   "topics": [
-    "seo"
-   ]
   }
  ]
 }
