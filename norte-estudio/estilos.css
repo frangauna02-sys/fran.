@@ -443,6 +443,10 @@ section[id] { scroll-margin-top: calc(var(--top-h) + env(safe-area-inset-top, 0p
 
 /* ---------- Proceso ---------- */
 .proceso { background: var(--papel); }
+.proc-cta { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--linea); display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+.proc-cta-t { font-size: 20px; font-weight: 600; color: var(--tinta); }
+.proc-cta p:not(.proc-cta-t) { margin-top: 6px; font-size: 16px; color: var(--texto-2, #4A6282); }
+@media (max-width: 600px) { .proc-cta .btn { width: 100%; } }
 .pasos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; position: relative; --paso: 0; }
 .pasos::before, .pasos::after { content: ""; position: absolute; left: 0; top: 21px; height: 1px; background: var(--linea); right: 0; }
 .pasos::after { background: var(--celeste-texto); height: 2px; top: 20px; transform-origin: left; transform: scaleX(calc(var(--paso) * .25)); transition: transform .5s var(--ease-out); }
