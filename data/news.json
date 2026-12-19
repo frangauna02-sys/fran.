@@ -1,24 +1,26 @@
 {
- "updated": "2026-12-19T19:38:15.530294+00:00",
- "sources_ok": 32,
+ "updated": "2026-12-19T22:53:02.615678+00:00",
+ "sources_ok": 31,
  "sources_total": 32,
- "sources_failed": [],
+ "sources_failed": [
+  "Marketing4eCommerce"
+ ],
  "count": 900,
  "trends": [
   {
    "term": "navidad",
-   "count": 27,
-   "growth": 3.2
-  },
-  {
-   "term": "google",
-   "count": 40,
-   "growth": 2.1
+   "count": 30,
+   "growth": 3.6
   },
   {
    "term": "marketing",
    "count": 20,
-   "growth": 3.2
+   "growth": 3.4
+  },
+  {
+   "term": "google",
+   "count": 36,
+   "growth": 1.8
   },
   {
    "term": "video",
@@ -38,17 +40,7 @@
   {
    "term": "anthropic",
    "count": 7,
-   "growth": 8.0
-  },
-  {
-   "term": "search",
-   "count": 14,
-   "growth": 1.9
-  },
-  {
-   "term": "está",
-   "count": 11,
-   "growth": 2.3
+   "growth": 5.6
   },
   {
    "term": "españa",
@@ -71,32 +63,112 @@
    "growth": 3.5
   },
   {
-   "term": "ciberataques",
-   "count": 6,
-   "growth": 4.9
-  },
-  {
-   "term": "news",
-   "count": 8,
-   "growth": 2.9
-  },
-  {
-   "term": "meta",
-   "count": 10,
-   "growth": 2.3
-  },
-  {
    "term": "educación",
    "count": 6,
    "growth": 3.8
   },
   {
+   "term": "search",
+   "count": 13,
+   "growth": 1.7
+  },
+  {
    "term": "regalos",
    "count": 7,
    "growth": 2.9
+  },
+  {
+   "term": "china",
+   "count": 7,
+   "growth": 2.9
+  },
+  {
+   "term": "open",
+   "count": 5,
+   "growth": 4.2
+  },
+  {
+   "term": "inteligencia",
+   "count": 5,
+   "growth": 4.2
+  },
+  {
+   "term": "digital",
+   "count": 5,
+   "growth": 4.2
   }
  ],
  "items": [
+  {
+   "title": "En plena Navidad, cadena de artículos para fiestas anuncia cierre de tiendas y remata hasta sus estantes",
+   "link": "https://www.merca20.com/en-plena-navidad-cadena-de-articulos-para-fiestas-anuncia-cierre-de-tiendas-y-remata-hasta-sus-estantes/?utm_source=rss&utm_medium=rss&utm_campaign=en-plena-navidad-cadena-de-articulos-para-fiestas-anuncia-cierre-de-tiendas-y-remata-hasta-sus-estantes",
+   "date": "2026-12-19T21:58:39+00:00",
+   "summary": "Party WOW! anuncia el cierre de tiendas en Estados Unidos con descuentos de hasta 70% en artículos para fiestas y la venta de su mobiliario comercial.",
+   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipm305ff2841bf04d159bcc8a2805b6069e.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-19T22:53:02.615678+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Quoting Maciej Cegłowski",
+   "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+   "date": "2026-12-19T21:53:24+00:00",
+   "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while…",
+   "image": "",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-19T22:53:02.615678+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "date": "2026-12-19T20:43:28+00:00",
+   "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-19T22:53:02.615678+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "date": "2026-12-19T20:05:57+00:00",
+   "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-19T22:53:02.615678+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Encuentran una papeleta de lotería de 1960 dentro de una Virgen y ahora todo un pueblo valenciano busca el mismo número para Navidad",
+   "link": "https://www.xataka.com/magnet/encuentran-papeleta-loteria-1960-dentro-virgen-ahora-todo-pueblo-valenciano-busca-numero-para-navidad",
+   "date": "2026-12-19T20:01:10+00:00",
+   "summary": "Que levante la mano quien lleve encima un décimo de lotería. La Lotería de Navidad prevé batir su récord de ventas este 2026: 205 series de 100.000 números, que equivalen a 205 millones de décimos, a 20 euros cada uno, y una emisión máxima de 4.100 millones de euros. La…",
+   "image": "https://i.blogs.es/4c6d2c/billete/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-19T22:53:02.615678+00:00",
+   "topics": []
+  },
   {
    "title": "Aviso Tren Ligero CDMX, estación Tasqueña cerrará del 21 al 31 de diciembre y habrá transporte gratuito de RTP",
    "link": "https://www.merca20.com/aviso-tren-ligero-cdmx-estacion-tasquena-cerrara-del-21-al-31-de-diciembre-y-habra-transporte-gratuito-de-rtp/?utm_source=rss&utm_medium=rss&utm_campaign=aviso-tren-ligero-cdmx-estacion-tasquena-cerrara-del-21-al-31-de-diciembre-y-habra-transporte-gratuito-de-rtp",
@@ -199,6 +271,19 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-19T19:38:15.530294+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mientras los mexicanos preparan ensalada de manzana con nuez, piña y La Lechera Nestlé para Navidad, en Nueva York la ensalada Waldorf se creó con apio y mayonesa en 1896",
+   "link": "https://www.merca20.com/mientras-los-mexicanos-preparan-ensalada-de-manzana-con-nuez-pina-y-la-lechera-nestle-para-navidad-en-nueva-york-la-ensalada-waldorf-se-creo-con-apio-y-mayonesa-en-1896/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-preparan-ensalada-de-manzana-con-nuez-pina-y-la-lechera-nestle-para-navidad-en-nueva-york-la-ensalada-waldorf-se-creo-con-apio-y-mayonesa-en-1896",
+   "date": "2026-12-19T17:01:25+00:00",
+   "summary": "En México, la ensalada de manzana está especialmente asociada con la cena de Navidad, mientras que la Waldorf no surgió como un platillo navideño",
+   "image": "https://files.merca20.com/uploads/2026/12/ensalada-de-manzana-vs-ensalada-waldorf-ipm40b7690bbc09424e861e4cf24ba28122.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-19T22:53:02.615678+00:00",
    "topics": []
   },
   {
@@ -2351,8 +2436,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-19T19:38:15.530294+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-19T19:38:15.530294+00:00",
    "topics": [
     "redes"
    ]
@@ -12917,98 +13002,6 @@
    "type": "article",
    "first_seen": "2026-12-14T15:51:45.586948+00:00",
    "topics": []
-  },
-  {
-   "title": "Wednesday, Dec. 9 Daily Cable News Ratings: MS NOW No.2 in Primetime Demo",
-   "link": "https://www.adweek.com/tvnewser/wednesday-dec-9-2026-daily-cable-news-ratings/",
-   "date": "2026-12-14T14:43:13+00:00",
-   "summary": "Fox News finished in first place across the board.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/09/Overnight-Ratings-Wed-e1791240825669.jpg?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-14T20:50:43.796560+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Heinz defiende el sabor frente a la sofisticación navideña: «el buen gusto se demuestra en los que comemos»",
-   "link": "https://www.marketingdirecto.com/marketing-general/entrevistas/heinz-defiende-sabor-sofisticacion-navidena-buen-gusto-demuestra-comemos",
-   "date": "2026-12-14T14:40:44+00:00",
-   "summary": "Julieta De Laurentiis, directora de Marketing de Heinz, y Josie, creador de contenido y estilista, revelan todos los detalles sobre la primera campaña navideña de la marca en España.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/heinz-entrevista.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-14T15:51:45.586948+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Google Takes Another Swing at SerpApi With Amended Scraping Lawsuit",
-   "link": "https://www.seroundtable.com/google-vs-serpapi-lawsuit-ammend-42756.html",
-   "date": "2026-12-14T14:33:00+00:00",
-   "summary": "Google is not giving up on its scraping lawsuit against SerpApi just yet. Google filed a Second Amended Complaint on December 10, 2026, trying once more to prove that SerpApi violated the DMCA by bypassing its SearchGuard anti-scraping protections.",
-   "image": "https://images.seroundtable.com/google-lawsuit-serpapi-gettyimages2-fP9zcQVa.png",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-14T17:33:19.412780+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "How Small Businesses Can Build An SEO-Ready Website With AI",
-   "link": "https://www.searchenginejournal.com/build-seo-ai-website-bluehost-spa/600658/",
-   "date": "2026-12-14T14:30:42+00:00",
-   "summary": "Learn how to build a website with AI that customers can find, from writing the brief to the SEO checks to run before launch.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/bluehost-small-business-ai-website-seo-ready-sej.png",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-14T15:51:45.586948+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Lessons From Google Cloud Marketing",
-   "link": "https://www.marketingaiinstitute.com/blog/lessons-from-google-cloud-marketing-maicon-2026",
-   "date": "2026-12-14T14:30:01+00:00",
-   "summary": "Personal computers took more than 20 years to reach mass adoption. The internet took about a decade. AI reached the masses in under four years, living inside the devices we already use.",
-   "image": "https://www.marketingaiinstitute.com/hubfs/MAICON26%20Main%20Stage%20-%20Blog%20Post%20Assets/Izabelle%20Macedo%20-%20MAICON26%20Blog%20Post.png",
-   "source": "Marketing AI Institute",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-14T15:51:45.586948+00:00",
-   "topics": []
-  },
-  {
-   "title": "Hoy es un buen día para comprar un Google Pixel. Este móvil por menos de 400 euros es una de las gangas del día",
-   "link": "https://www.xataka.com/seleccion/hoy-buen-dia-para-comprar-google-pixel-este-movil-400-euros-gangas-dia",
-   "date": "2026-12-14T14:15:26+00:00",
-   "summary": "Aunque el Black Friday es un buen momento para comprar un móvil, durante las semanas previas a la Navidad solemos encontrar los mismos o similares precios en algunos dispositivos. Es lo que ha ocurrido con el Google Pixel 10a que ahora mismo tiene en Amazon el mismo descuento de…",
-   "image": "https://i.blogs.es/ec0bf2/google-pixel-10a/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-14T15:51:45.586948+00:00",
-   "topics": [
-    "ecommerce"
-   ]
   }
  ]
 }
