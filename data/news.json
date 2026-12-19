@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:37:13.803714+00:00",
+ "updated": "2026-12-19T10:32:16.172964+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,18 +7,18 @@
  "trends": [
   {
    "term": "google",
-   "count": 55,
-   "growth": 3.6
+   "count": 56,
+   "growth": 3.7
   },
   {
    "term": "navidad",
-   "count": 30,
-   "growth": 4.7
+   "count": 29,
+   "growth": 4.0
   },
   {
    "term": "marketing",
-   "count": 22,
-   "growth": 4.4
+   "count": 23,
+   "growth": 4.5
   },
   {
    "term": "search",
@@ -26,19 +26,14 @@
    "growth": 3.7
   },
   {
-   "term": "chatgpt",
-   "count": 16,
-   "growth": 4.8
-  },
-  {
    "term": "meta",
-   "count": 14,
-   "growth": 4.8
+   "count": 13,
+   "growth": 3.9
   },
   {
    "term": "españa",
    "count": 13,
-   "growth": 3.9
+   "growth": 3.5
   },
   {
    "term": "business",
@@ -46,19 +41,14 @@
    "growth": 5.2
   },
   {
+   "term": "chatgpt",
+   "count": 13,
+   "growth": 3.2
+  },
+  {
    "term": "news",
    "count": 10,
    "growth": 4.8
-  },
-  {
-   "term": "campaña",
-   "count": 10,
-   "growth": 4.8
-  },
-  {
-   "term": "video",
-   "count": 9,
-   "growth": 4.4
   },
   {
    "term": "core",
@@ -91,12 +81,165 @@
    "growth": 3.9
   },
   {
-   "term": "casa",
+   "term": "gobierno",
+   "count": 7,
+   "growth": 8.0
+  },
+  {
+   "term": "anthropic",
+   "count": 7,
+   "growth": 8.0
+  },
+  {
+   "term": "video",
    "count": 8,
-   "growth": 3.9
+   "growth": 3.3
   }
  ],
  "items": [
+  {
+   "title": "Tiene 8.700 kilómetros, amarra en cuatro puntos de España y estará listo en junio de 2027: es el cable submarino Medusa",
+   "link": "https://www.xataka.com/telecomunicaciones/tiene-8-700-kilometros-amarra-cuatro-puntos-espana-estara-listo-junio-2027-cable-submarino-medusa",
+   "date": "2026-12-19T10:31:10+00:00",
+   "summary": "Aunque solemos asociar internet a las redes inalámbricas, torres de telefonía y satélites, lo cierto es que el 98% del tráfico mundial de datos viaja bajo el océano a través de cables de fibra ópticas submarinos. En ese despliegue, Andalucía y Cataluña concentran buena parte de…",
+   "image": "https://i.blogs.es/81dd87/cable-submarino-medusa/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-19T10:32:16.172964+00:00",
+   "topics": []
+  },
+  {
+   "title": "La IA de Anthropic han descubierto la utilidad de algo que Jack Dorsey creía innecesario: los cargos intermedios y la burocracia",
+   "link": "https://www.xataka.com/robotica-e-ia/ia-anthropic-han-descubierto-utilidad-algo-que-jack-dorsey-creia-innecesario-cargos-intermedios-burocracia",
+   "date": "2026-12-19T10:03:11+00:00",
+   "summary": "Jack Dorsey, cofundador de Twitter y hoy al frente de Block, anunció en febrero que reducía su plantilla de más de 10.000 personas a menos de 6.000 empleados. Según su ensayo, como la IA puede repartir de forma más eficiente la información entre los distintos equipos, \"no hay…",
+   "image": "https://i.blogs.es/e10cc7/gemini_generated_image_be123f40fb28e883/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-19T10:32:16.172964+00:00",
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "La bestial subida de los precios en la cesta de la compra tras la pandemia, en un mapa",
+   "link": "https://www.xataka.com/magnet/bestial-subida-precios-cesta-compra-pandemia-mapa",
+   "date": "2026-12-19T09:01:09+00:00",
+   "summary": "No son imaginaciones tuyas: llenar el carrito de la compra hoy es más caro que hace unos años. De hecho, la comida cuesta hoy de media casi un 40% más en la Europa que antes de la pandemia. Pero detrás de ese valor promedio hay una enorme variación en los países del continente.…",
+   "image": "https://i.blogs.es/5f8737/mapa-europeo-de-variacion-porcentual/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-19T10:32:16.172964+00:00",
+   "topics": []
+  },
+  {
+   "title": "Sprinter revela esta Navidad que dar con el regalo ideal es más fácil de lo que parece",
+   "link": "https://www.marketingdirecto.com/campanas-navidenas/sprinter-regalo-ideal-facil-deporte",
+   "date": "2026-12-19T09:00:00+00:00",
+   "summary": "El retailer deportivo recurre al humor y la ironía para conectar con un insight habitual durante las fiestas navideñas.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/sprinter-anucio-navidad-deporte-1.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-19T10:32:16.172964+00:00",
+   "og_tried": true,
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Neel Nanda, el científico de Google que investigaba la caja negra de Gemini, dimite y advierte de un \"Chernóbil de la IA\"",
+   "link": "https://www.xataka.com/robotica-e-ia/neel-nanda-cientifico-google-que-investigaba-caja-negra-gemini-dimite-advierte-chernobil-ia",
+   "date": "2026-12-19T08:25:16+00:00",
+   "summary": "Neel Nanda, que durante tres años dirigió el equipo de interpretabilidad de Google DeepMind, abandona el barco. Ha anunciado su dimisión en un hilo de Twitter con una frase lapidaria: \"No creo que el campo vaya por buen camino para resolver a tiempo los problemas de seguridad o…",
+   "image": "https://i.blogs.es/bddc66/retrato-editorial-de-hombre-con-sudadera-floral/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-19T10:32:16.172964+00:00",
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "El manuscrito que puso a unos monjes en pie de guerra llega a Almagro 868 años después",
+   "link": "https://www.xataka.com/magnet/manuscrito-que-puso-a-unos-monjes-pie-guerra-llega-a-almagro-868-anos-despues",
+   "date": "2026-12-19T07:03:08+00:00",
+   "summary": "Unas 2.000 personas en apenas día y medio, vigilancia las 24 horas y refuerzo de Guardia Civil y Policía Local. No era ninguna batalla para farmear aura: la estrella que reunió todo eso en Almagro fue un simple un trozo de pergamino escrito en latín. Fue durante los días 19 y 20…",
+   "image": "https://i.blogs.es/8d1e3c/archivo/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-19T10:32:16.172964+00:00",
+   "topics": []
+  },
+  {
+   "title": "En silencio, Google se está cargando la búsqueda anónima en internet 28 años después",
+   "link": "https://www.xataka.com/servicios/silencio-google-se-esta-cargando-busqueda-anonima-internet-28-anos-despues",
+   "date": "2026-12-19T06:52:18+00:00",
+   "summary": "\"Buen dentista Pamplona\". No hace falta que te explique cómo buscar en Google porque imagino que ya lo has hecho. Al fin y al cabo, ha sido el pilar maestro de internet desde 1998. En teoría, lo que primero aparecía eran los resultados más relevantes e importantes relativos a tu…",
+   "image": "https://i.blogs.es/af2c80/google-solicita-iniciar-sesion/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-19T10:32:16.172964+00:00",
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "Del scroll a la experiencia real: las tendencias que marcarán las campañas de marketing en 2027",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/scroll-experiencia-real-tendencias-marcaran-campanas-marketing-2027",
+   "date": "2026-12-19T06:30:00+00:00",
+   "summary": "La escucha activa de las comunidades digitales, la participación de los creadores desde las primeras fases creativas y la conexión entre redes sociales y experiencias presenciales marcarán la evolución.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2025/09/marketing-analogico-fisico-tangible-digital.jpg",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-19T10:32:16.172964+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes",
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Mientras en México te sale bola negra o blanca y te pueden pagar por el servicio militar, en Dinamarca incluyen la comida y mujeres participan",
+   "link": "https://www.merca20.com/mientras-en-mexico-te-sale-bola-negra-o-blanca-y-te-pueden-pagar-por-el-servicio-militar-en-dinamarca-incluyen-la-comida-y-mujeres-participan/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-en-mexico-te-sale-bola-negra-o-blanca-y-te-pueden-pagar-por-el-servicio-militar-en-dinamarca-incluyen-la-comida-y-mujeres-participan",
+   "date": "2026-12-19T04:41:13+00:00",
+   "summary": "Mientras en México te sale bola negra o blanca, en Dinamarca hombres y mujeres participan en un sorteo para el servicio militar. Conoce cuánto reciben.",
+   "image": "https://files.merca20.com/uploads/2026/12/militares-marinos-foto-laura-islas-1-ipm87260b73db694dbd9d779853a5acac24.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-16T07:26:49.261994+00:00",
+   "topics": []
+  },
+  {
+   "title": "Renovar credencial INAPAM en diciembre 2026, en qué casos necesitas hacerlo y cómo realizar el trámite gratis",
+   "link": "https://www.merca20.com/renovar-credencial-inapam-en-diciembre-2026-en-que-casos-necesitas-hacerlo-y-como-realizar-el-tramite-gratis/?utm_source=rss&utm_medium=rss&utm_campaign=renovar-credencial-inapam-en-diciembre-2026-en-que-casos-necesitas-hacerlo-y-como-realizar-el-tramite-gratis",
+   "date": "2026-12-19T04:03:23+00:00",
+   "summary": "Conoce cuándo necesitas renovar tu credencial INAPAM en diciembre de 2026, qué documentos debes presentar y cómo realizar el trámite gratis.",
+   "image": "https://files.merca20.com/uploads/2026/11/Tramita-tu-credencial-INAPAM-y-recibela-gratis-el-mismo-dia-estos-son-los-requisitos-y-el-proceso-para-obtenerla-en-2026-.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-19T10:32:16.172964+00:00",
+   "topics": []
+  },
   {
    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
    "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
@@ -1009,7 +1152,7 @@
    ]
   },
   {
-   "title": "Google, Bing & ChatGPT Count AI Visibility 3 Different Ways – None Show The Prompt via @sejournal, @TaylorDanRW",
+   "title": "3 AI Visibility Reports Measure 3 Different Things – None Show What Users Asked via @sejournal, @TaylorDanRW",
    "link": "https://www.searchenginejournal.com/google-bing-chatgpt-count-ai-visibility-3-different-ways-none-show-the-prompt/600603/",
    "date": "2026-12-18T15:00:08+00:00",
    "summary": "Mixing Google clicks, Bing citations, and ChatGPT mentions skews AI visibility reporting, and none of the three shows what users asked.",
@@ -2632,8 +2775,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-19T04:37:13.803714+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-19T04:37:13.803714+00:00",
    "topics": []
   },
   {
@@ -2646,8 +2789,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-19T04:37:13.803714+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-19T04:37:13.803714+00:00",
    "topics": []
   },
   {
@@ -8192,19 +8335,6 @@
    ]
   },
   {
-   "title": "Mientras en México te sale bola negra o blanca y te pueden pagar por el servicio militar, en Dinamarca incluyen la comida y mujeres participan",
-   "link": "https://www.merca20.com/mientras-en-mexico-te-sale-bola-negra-o-blanca-y-te-pueden-pagar-por-el-servicio-militar-en-dinamarca-incluyen-la-comida-y-mujeres-participan/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-en-mexico-te-sale-bola-negra-o-blanca-y-te-pueden-pagar-por-el-servicio-militar-en-dinamarca-incluyen-la-comida-y-mujeres-participan",
-   "date": "2026-12-16T04:41:13+00:00",
-   "summary": "Mientras en México te sale bola negra o blanca, en Dinamarca hombres y mujeres participan en un sorteo para el servicio militar. Conoce cuánto reciben.",
-   "image": "https://files.merca20.com/uploads/2026/12/militares-marinos-foto-laura-islas-1-ipm87260b73db694dbd9d779853a5acac24.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-16T07:26:49.261994+00:00",
-   "topics": []
-  },
-  {
    "title": "While Mexico Sings ‘Mi Burrito Sabanero,’ Japan Celebrates Christmas With KFC and a Guinness World Record-Holding Song",
    "link": "https://www.merca20.com/while-mexico-sings-mi-burrito-sabanero-japan-celebrates-christmas-with-kfc-and-a-guinness-world-record-holding-song/?utm_source=rss&utm_medium=rss&utm_campaign=while-mexico-sings-mi-burrito-sabanero-japan-celebrates-christmas-with-kfc-and-a-guinness-world-record-holding-song",
    "date": "2026-12-16T04:05:04+00:00",
@@ -12905,129 +13035,6 @@
    "type": "article",
    "first_seen": "2026-12-14T13:49:42.447824+00:00",
    "topics": []
-  },
-  {
-   "title": "Adidas Originals dispara 45% las ventas de ropa mientras el calzado enfrenta un mercado saturado de descuentos",
-   "link": "https://www.merca20.com/adidas-originals-dispara-45-las-ventas-de-ropa-mientras-el-calzado-enfrenta-un-mercado-saturado-de-descuentos/?utm_source=rss&utm_medium=rss&utm_campaign=adidas-originals-dispara-45-las-ventas-de-ropa-mientras-el-calzado-enfrenta-un-mercado-saturado-de-descuentos",
-   "date": "2026-12-14T12:00:40+00:00",
-   "summary": "Adidas impulsa sus ventas de ropa con colecciones adaptadas a cada mercado, diseño regional y abastecimiento local; la división creció 35% en el trimestre",
-   "image": "https://files.merca20.com/uploads/2026/12/adidas-originals-1-ipmbb105ce585fa4d94bfc9b28e374e5794.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-14T13:49:42.447824+00:00",
-   "topics": []
-  },
-  {
-   "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
-   "link": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
-   "date": "2026-12-14T12:00:00+00:00",
-   "summary": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
-   "image": "https://media.wired.com/photos/6af635e6b8aa964918e79895/master/pass/111226-magatard-forbidden-studios-memes.jpg",
-   "source": "Wired IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-14T13:49:42.447824+00:00",
-   "topics": []
-  },
-  {
-   "title": "Preserving human understanding in the age of superintelligence",
-   "link": "https://openai.com/index/preserving-human-understanding",
-   "date": "2026-12-14T12:00:00+00:00",
-   "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5hNEV9qo2B6yt59RS3AYGq/1d0ce408f0ac9c8bab9de60362c1344b/preserving-human-understanding-social.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-15T15:19:48.429317+00:00",
-   "topics": []
-  },
-  {
-   "title": "En 2005 marcaron un pez de 43 centímetros en un río de EEUU. Dieciséis años después lo volvieron a pescar y ya superaba el metro",
-   "link": "https://www.xataka.com/ecologia-y-naturaleza/2005-marcaron-pez-43-centimetros-rio-eeuu-dieciseis-anos-despues-volvieron-a-pescar-superaba-metro",
-   "date": "2026-12-14T11:59:23+00:00",
-   "summary": "En 2005, un grupo de investigadores de la Universidad de Georgia marcó y devolvió a las aguas del río Etowah a un joven esturión de lago que apenas medía 43 centímetros. Durante los dieciséis años siguientes, el animal desapareció bajo la corriente y nadie volvió a saber de él…",
-   "image": "https://i.blogs.es/f88cce/esturion/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-14T13:49:42.447824+00:00",
-   "topics": []
-  },
-  {
-   "title": "Buying gifts only for children and regifting presents: strategies families are using to save money this Christmas 2026",
-   "link": "https://www.merca20.com/buying-gifts-only-for-children-and-regifting-presents-strategies-families-are-using-to-save-money-this-christmas-2026/?utm_source=rss&utm_medium=rss&utm_campaign=buying-gifts-only-for-children-and-regifting-presents-strategies-families-are-using-to-save-money-this-christmas-2026",
-   "date": "2026-12-14T11:55:25+00:00",
-   "summary": "Some families will buy Christmas gifts only for children in 2026. Statista reveals consumer strategies for saving money",
-   "image": "https://files.merca20.com/uploads/2026/10/regalos-navidad-gemini-1.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-14T13:49:42.447824+00:00",
-   "topics": []
-  },
-  {
-   "title": "Artificial intelligence becomes a national security issue: 69% identify this factor as a reason to pursue technological sovereignty",
-   "link": "https://www.merca20.com/artificial-intelligence-becomes-a-national-security-issue-69-identify-this-factor-as-a-reason-to-pursue-technological-sovereignty/?utm_source=rss&utm_medium=rss&utm_campaign=artificial-intelligence-becomes-a-national-security-issue-69-identify-this-factor-as-a-reason-to-pursue-technological-sovereignty",
-   "date": "2026-12-14T11:50:44+00:00",
-   "summary": "69% identify national security as a reason for adopting sovereign artificial intelligence. Statista analyzes investments, risks, and data control",
-   "image": "https://files.merca20.com/uploads/2026/12/inteligencia-artificial-en-el-mundo-ipm4ad454e7459742ec80e280558dceaee2.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-14T13:49:42.447824+00:00",
-   "topics": []
-  },
-  {
-   "title": "Zara transforma sus tiendas para elevar la experiencia de compra, pero el cambio llevará años",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/zara-transforma-tiendas-para-elevar-experiencia-compra-pero-cambio-llevara-anos",
-   "date": "2026-12-14T11:48:13+00:00",
-   "summary": "Zara renovará menos del 20% de tiendas al cierre del ejercicio, dentro de un plan de siete años que transformará sus espacios.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Zara-Transformacion.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-14T13:49:42.447824+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "El iPhone más delgado de la historia también recorta su precio en el Día sin IVA de MediaMarkt: ahora cuesta 799 euros",
-   "link": "https://www.xataka.com/seleccion/iphone-delgado-historia-tambien-recorta-su-precio-dia-iva-mediamarkt-ahora-cuesta-799-euros",
-   "date": "2026-12-14T11:45:19+00:00",
-   "summary": "Si eres de los que quieren un iPhone de reciente generación, pero sin tener que llegar a pagar los más de 1.000 euros que cuestan los modelos Pro, ahora en los Apple Days de MediaMarkt tienes una oportunidad perfecta para llevarte el iPhone Air (en su versión de 256 GB) por 799…",
-   "image": "https://i.blogs.es/e868a9/iphone-air-mediamarkt-1-/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-14T11:52:28.066156+00:00",
-   "topics": []
-  },
-  {
-   "title": "GPT‑6.3 Astra se queda cerca de Claude Fable 5.2 en inteligencia… pero arrasa en tiempo y coste por tarea",
-   "link": "https://marketing4ecommerce.net/nuevo-astra-6-3-es-el-mejor-modelo-de-chatgpt/",
-   "date": "2026-12-14T11:38:14+00:00",
-   "summary": "Así es GPT-6.3 Astra: el nuevo modelo de OpenAI que trabaja hasta 24 horas seguidas y cuesta un 77% menos que Claude Fable.[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/gpt-6.3-astra-1024x614.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-14T13:49:42.447824+00:00",
-   "topics": [
-    "ecommerce"
-   ]
   }
  ]
 }
