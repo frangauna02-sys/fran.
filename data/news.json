@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:11:44.754469+00:00",
+ "updated": "2026-12-20T18:43:59.960763+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,28 +7,18 @@
  "trends": [
   {
    "term": "marketing",
-   "count": 21,
-   "growth": 4.2
+   "count": 20,
+   "growth": 3.7
   },
   {
    "term": "navidad",
-   "count": 25,
-   "growth": 2.4
-  },
-  {
-   "term": "google",
-   "count": 26,
-   "growth": 1.1
+   "count": 21,
+   "growth": 1.8
   },
   {
    "term": "convierte",
    "count": 7,
-   "growth": 3.5
-  },
-  {
-   "term": "china",
-   "count": 7,
-   "growth": 3.5
+   "growth": 4.3
   },
   {
    "term": "anthropic",
@@ -36,14 +26,19 @@
    "growth": 3.8
   },
   {
+   "term": "google",
+   "count": 23,
+   "growth": 0.9
+  },
+  {
    "term": "video",
    "count": 7,
    "growth": 2.9
   },
   {
-   "term": "cuánto",
-   "count": 6,
-   "growth": 3.1
+   "term": "martin",
+   "count": 4,
+   "growth": 5.0
   },
   {
    "term": "fácil",
@@ -56,24 +51,9 @@
    "growth": 5.0
   },
   {
-   "term": "chatgpt",
-   "count": 9,
-   "growth": 1.8
-  },
-  {
    "term": "ai research",
    "count": 3,
    "growth": 4.0
-  },
-  {
-   "term": "voice",
-   "count": 4,
-   "growth": 3.5
-  },
-  {
-   "term": "mercado",
-   "count": 4,
-   "growth": 3.5
   },
   {
    "term": "madrid",
@@ -91,12 +71,196 @@
    "growth": 1.5
   },
   {
-   "term": "datos",
-   "count": 6,
-   "growth": 2.2
+   "term": "pagar",
+   "count": 3,
+   "growth": 4.0
+  },
+  {
+   "term": "militar",
+   "count": 3,
+   "growth": 4.0
+  },
+  {
+   "term": "lotería",
+   "count": 3,
+   "growth": 4.0
+  },
+  {
+   "term": "identidad",
+   "count": 3,
+   "growth": 4.0
+  },
+  {
+   "term": "hacerlo",
+   "count": 3,
+   "growth": 4.0
   }
  ],
  "items": [
+  {
+   "title": "Qué diablos hacía un plato romano de hace casi 2.000 años en una tumba japonesa del siglo V",
+   "link": "https://www.xataka.com/magnet/que-diablos-plato-romano-hace-casi-2-000-anos-tumba-japonesa-siglo-v",
+   "date": "2026-12-20T18:31:10+00:00",
+   "summary": "Lo que ves sobre estas líneas parece un bonito, funcional y duradero plato de Duralex (amor eterno), pero no tiene nada que ver con la mítica vajilla de la empresa francesa y sí con los romanos. Y sin embargo, no lo han encontrado en un yacimiento ubicado en la vasta extensión…",
+   "image": "https://i.blogs.es/64e7d0/platooo/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-20T18:43:59.960763+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mientras el pavo cuesta hasta 150 pesos el kilo, Bachoco lanza pollo Navideño por 69.90 pesos en Soriana y anuncia más sabores",
+   "link": "https://www.merca20.com/mientras-el-pavo-cuesta-hasta-150-pesos-el-kilo-bachoco-lanza-pollo-navideno-por-69-90-pesos-en-soriana-y-anuncia-mas-sabores/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-el-pavo-cuesta-hasta-150-pesos-el-kilo-bachoco-lanza-pollo-navideno-por-69-90-pesos-en-soriana-y-anuncia-mas-sabores",
+   "date": "2026-12-20T18:25:03+00:00",
+   "summary": "Bachoco busca conquistar las cenas navideñas de 2026 con su pollo encacahuatado, disponible por tiempo limitado en tiendas Soriana.",
+   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipm5cbdb2bef4b741108486db200110e7b4.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-20T18:43:59.960763+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "La desnutrición es un enemigo silencioso del cáncer. Un equipo español quiere usar IA y los TAC para detectarla cuanto antes",
+   "link": "https://www.xataka.com/medicina-y-salud/desnutricion-enemigo-silencioso-cancer-equipo-espanol-quiere-usar-ia-tac-para-detectarla-cuanto-antes",
+   "date": "2026-12-20T18:01:10+00:00",
+   "summary": "Dentro del complejo mundo del cáncer, tanto la desnutrición como la pérdida muscular son dos de los enemigos más silenciosos en la oncología. Y aquí el tipo de tumor importa, puesto que, por ejemplo, una desnutrición afecta al 50% de los pacientes con un cáncer digestivo o al…",
+   "image": "https://i.blogs.es/babbcb/tac/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-20T18:43:59.960763+00:00",
+   "topics": []
+  },
+  {
+   "title": "Gong cha combina café con horchata, matcha y taro, así son sus 5 nuevas bebidas en México",
+   "link": "https://www.merca20.com/gong-cha-combina-cafe-con-horchata-matcha-y-taro-asi-son-sus-5-nuevas-bebidas-en-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=gong-cha-combina-cafe-con-horchata-matcha-y-taro-asi-son-sus-5-nuevas-bebidas-en-mexico",
+   "date": "2026-12-20T17:35:15+00:00",
+   "summary": "Gong cha México amplía su menú con Café 2.0, cinco nuevas bebidas que combinan espresso con horchata, matcha, taro, chai y caramelo salado.",
+   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipmd2852bfb87fa4025b362f3c430a8c1e5.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-20T18:43:59.960763+00:00",
+   "topics": []
+  },
+  {
+   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "date": "2026-12-20T17:26:34+00:00",
+   "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/chalamet-screenshot.jpg?resize=1200,597",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-20T18:43:59.960763+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "La persona con la que más hablo en WhatsApp no es una persona",
+   "link": "https://www.xataka.com/opinion/persona-que-hablo-whatsapp-no-persona",
+   "date": "2026-12-20T17:01:09+00:00",
+   "summary": "Durante los últimos meses, una persona me ha ayudado a gestionar las siguientes tareas: una solicitud en el Registro Civil, un viaje a la otra punta del mundo, la búsqueda y compra de billetes de AVE, la gestión de mi agenda personal, la redacción de correos para una consulta…",
+   "image": "https://i.blogs.es/d706f7/xataka-opinion-whatsapp-no-es-una-persona/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-20T18:43:59.960763+00:00",
+   "topics": [
+    "redes",
+    "seo"
+   ]
+  },
+  {
+   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "date": "2026-12-20T16:10:00+00:00",
+   "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+   "image": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-20T18:43:59.960763+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "En los 50, una enfermedad destronó al plátano más vendido del mundo. Un grupo de investigadores teme que al olivo le pase igual",
+   "link": "https://www.xataka.com/ecologia-y-naturaleza/50-enfermedad-destrono-al-platano-vendido-mundo-grupo-investigadores-teme-que-al-olivo-le-pase-igual",
+   "date": "2026-12-20T16:01:09+00:00",
+   "summary": "Empecemos por el plátano. Hoy por hoy, casi todos los plátanos que se comercializan a nivel internacional son Cavendish. Hay otras variedades locales, pero a la hora de la verdad no se explotan a nivel comercial. De hecho, no es que todos los plátanos sean de la misma especie,…",
+   "image": "https://i.blogs.es/c3507e/vasilis-caravitis-6gfxye8svoy-unsplash-2-/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-20T18:43:59.960763+00:00",
+   "topics": []
+  },
+  {
+   "title": "Resulta que hay una forma muy humana de ralentizar los ataques basados en agentes de IA: entretenerlos con videojuegos",
+   "link": "https://www.xataka.com/robotica-e-ia/resulta-que-hay-forma-muy-humana-para-ralentizar-ataques-basados-agentes-ia-entretenerlos-videojuegos",
+   "date": "2026-12-20T15:31:13+00:00",
+   "summary": "Cuando estaba en la universidad hubo algo que se interpuso muy fuertemente entre mis objetivos académicos y yo: el Civilization V. Esas partidas seguidas de más de 12 horas causaron estragos en mis horas de sueño y hasta a la asistencia a clase. De hecho, desde entonces tengo…",
+   "image": "https://i.blogs.es/c9818e/agente-de-ia-distraido-jugando/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-20T18:43:59.960763+00:00",
+   "topics": []
+  },
+  {
+   "title": "\"Ya no compites solo con las plataformas\": Cinesa nos cuenta por qué las salas de cine son cada vez más complejos centros de ocio",
+   "link": "https://www.xataka.com/cine-y-tv/no-compites-solo-plataformas-cinesa-nos-cuenta-que-salas-cine-cada-vez-complejos-centros-ocio",
+   "date": "2026-12-20T15:01:15+00:00",
+   "summary": "Las salas españolas recaudaron 516,9 millones de euros entre enero y octubre, un 40 % más que en 2025, y seis películas han superado ya los 20 millones. Es un panorama para la exhibición en nuestro país que apunta al optimismo, pero hemos hablado con Toni Illa, director…",
+   "image": "https://i.blogs.es/e04651/toni-illa---cinesa-parc-valles-/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-20T18:43:59.960763+00:00",
+   "topics": []
+  },
+  {
+   "title": "El comercio agéntico, una prioridad que las marcas miran paradójicamente de soslayo",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/comercio-agentico-prioridad-marcas-miran-paradojicamente-soslayo",
+   "date": "2026-12-20T15:00:00+00:00",
+   "summary": "Los líderes de marketing no están preparados para los múltiples retos que el comercio agéntico traerá bajo el brazo en los años venideros.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/comercio-agentico-marcas.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-20T18:43:59.960763+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Los geólogos lo confirman: un sondeo de 93 metros en Doñana revela que un tsunami inundó las marismas hace al menos 44.000 años",
+   "link": "https://www.xataka.com/ecologia-y-naturaleza/geologos-analizan-sondeo-93-metros-donana-revela-tsunami-que-inundo-marismas-hace-al-44-000-anos",
+   "date": "2026-12-20T14:30:00+00:00",
+   "summary": "El Instituto Geológico y Minero de España ha hecho un sondeo de 93 metros de profundidad junto al Palacio de las Nuevas, en el suroeste del Parque Nacional de Doñana. Allí, a 32 metros de profundidad, hay una capa de 30 centímetros que lleva años en el punto de mira de los…",
+   "image": "https://i.blogs.es/075612/vista_de_las_marismas_del_parque_donana/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-20T18:43:59.960763+00:00",
+   "topics": []
+  },
   {
    "title": "EEUU va a construir un centro espacial militar en Qatar: la carrera por el espacio también se libra en Oriente Medio",
    "link": "https://www.xataka.com/magnet/eeuu-va-a-construir-centro-espacial-militar-qatar-carrera-espacio-tambien-se-libra-oriente-medio",
@@ -135,8 +299,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-20T14:11:44.754469+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-20T14:11:44.754469+00:00",
    "topics": [
     "seo"
    ]
@@ -218,14 +382,14 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-20T14:11:44.754469+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-20T14:11:44.754469+00:00",
    "topics": [
     "publicidad"
    ]
   },
   {
-   "title": "El primer gran temporal en el hub de coches chinos del Puerto de Gijón deja un incendio y 320 vehículos dañados",
+   "title": "Arden al menos 255 coches eléctricos chinos en el Puerto de Gijón por el temporal y el oleaje",
    "link": "https://www.xataka.com/movilidad/primer-gran-temporal-hub-coches-chinos-gijon-deja-incendio-320-vehiculos-danados",
    "date": "2026-12-20T10:44:00+00:00",
    "summary": "Esta madrugada, el puerto de Gijón era un apocalipsis de lluvia, oleaje y llamas. El temporal, con fuertes olas, arrancó aproximadamente 60 metros del espaldón de hormigón del dique norte de El Musel, como detalla La Nueva España, lo que dejó un hueco por el que rebasaron las…",
@@ -301,8 +465,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-20T14:11:44.754469+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-20T14:11:44.754469+00:00",
    "topics": [
     "redes",
     "publicidad"
@@ -841,7 +1005,7 @@
    "topics": []
   },
   {
-   "title": "2 Core Updates, A Rank Check Wall & GA4’s AI Report – SEO Pulse via @sejournal, @MattGSouthern",
+   "title": "Fake Dates, Two Core Updates & A Rank Check Wall – SEO Pulse via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/seo-pulse-two-core-updates-rank-check-wall-ga4-ai-report/602061/",
    "date": "2026-12-19T13:00:00+00:00",
    "summary": "Google's December core update finished Dec. 18 with January's already announced, AI search clicks reach GA4, and a sign-in page cuts off some rank checks.",
@@ -1959,7 +2123,7 @@
    "date": "2026-12-18T16:00:00+00:00",
    "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -4630,7 +4794,7 @@
    "date": "2026-12-17T17:00:00+00:00",
    "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -5135,7 +5299,7 @@
    "date": "2026-12-17T14:00:00+00:00",
    "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -10489,7 +10653,7 @@
    "date": "2026-12-15T15:00:00+00:00",
    "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12812,170 +12976,6 @@
    "image": "https://i.blogs.es/21037f/gaime/1024_2000.jpeg",
    "source": "Xataka",
    "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-14T17:33:19.412780+00:00",
-   "topics": []
-  },
-  {
-   "title": "Publicis’ new practice takes on fusion of earned influence, AI search",
-   "link": "https://www.marketingdive.com/news/publicis-new-practice-takes-on-fusion-of-earned-influence-ai-search/877167/",
-   "date": "2026-12-14T16:10:00+00:00",
-   "summary": "An extension of cross-agency team Le Truc, Le CLIC draws on experts and solutions from across the network, including Epsilon and Influential.",
-   "image": "https://imgproxy.divecdn.com/PCWc5iKkasjjgN0Tl6CnpMSST8AyxPYN0Wt8ksk-Gvk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9MRS1DTElDLTUuanBn.webp",
-   "source": "Marketing Dive",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-14T17:33:19.412780+00:00",
-   "topics": [
-    "seo",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Así ADO amplía su negocio y apuesta por Starlink y los servicios de telecomunicaciones",
-   "link": "https://www.merca20.com/asi-ado-amplia-su-negocio-y-apuesta-por-starlink-y-los-servicios-de-telecomunicaciones/?utm_source=rss&utm_medium=rss&utm_campaign=asi-ado-amplia-su-negocio-y-apuesta-por-starlink-y-los-servicios-de-telecomunicaciones",
-   "date": "2026-12-14T16:08:48+00:00",
-   "summary": "El servicio utiliza la tecnología satelital de SpaceX, empresa de Elon Musk, y funciona mediante una red inalámbrica instalada en los autobuses.",
-   "image": "https://files.merca20.com/uploads/2026/12/tecnologia-ipm6bc469a884e042e093ebe50ea2745d2e.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-14T17:33:19.412780+00:00",
-   "topics": []
-  },
-  {
-   "title": "Este supermercado hace volar sobre el cielo de Londres una camioneta de reparto con renos",
-   "link": "https://www.marketingdirecto.com/campanas-navidenas/supermercado-hace-volar-cielo-londres-camioneta-reparto-renos",
-   "date": "2026-12-14T16:07:58+00:00",
-   "summary": "En Londres Sainsbury's ha levantado dos grúas gigantes para suspender en el aire una de sus camionetas de reparto seguida del trineo de Papá Noel y sus renos.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/sainsburys-camioneta-renos.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-14T19:20:41.109004+00:00",
-   "topics": []
-  },
-  {
-   "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
-   "link": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
-   "date": "2026-12-14T16:01:57+00:00",
-   "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
-   "image": "https://substack-post-media.s3.amazonaws.com/public/images/7d986adc-d264-4a30-a918-6586b9b77c82_1456x1048.png",
-   "source": "Lenny's Newsletter",
-   "category": "marketing",
-   "lang": "en",
-   "type": "newsletter",
-   "first_seen": "2026-12-14T17:33:19.412780+00:00",
-   "topics": []
-  },
-  {
-   "title": "Durante décadas vimos el músculo como un simple motor mecánico. Hoy sabemos que es un órgano que \"dialoga\" con el cerebro",
-   "link": "https://www.xataka.com/medicina-y-salud/durante-decadas-vimos-musculo-como-simple-motor-mecanico-hoy-sabemos-que-organo-que-dialoga-cerebro",
-   "date": "2026-12-14T16:01:21+00:00",
-   "summary": "Durante mucho tiempo hemos visto el músculo como un simple motor mecánico encargado de levantar peso, mantenernos de pie y también servir como un reclamo estético. Hoy sabemos que es un órgano secretor activo que libera cientos de moléculas que son capaces de \"dialogar\" con el…",
-   "image": "https://i.blogs.es/c90e9b/brazo-musculo/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-14T17:33:19.412780+00:00",
-   "topics": []
-  },
-  {
-   "title": "Vade retro, Marvel y 'Dune': el regreso del cine y las series religiosas es el gran secreto oculto de la taquilla",
-   "link": "https://www.xataka.com/cine-y-tv/vade-retro-marvel-dune-regreso-cine-series-religiosas-gran-secreto-oculto-taquilla",
-   "date": "2026-12-14T15:31:23+00:00",
-   "summary": "Una película sobre el nacimiento de Jesús ha arrebatado el número uno de la taquilla estadounidense a 'Los juegos del hambre: Amanecer en la cosecha' por una diferencia de menos de un millón de dólares. A la vez, 'The Chosen' sigue amasando audiencias espectaculares en su paso…",
-   "image": "https://i.blogs.es/54e7f3/captura-de-pantalla-2026-12-14-a-las-11.19.18/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-14T15:51:45.586948+00:00",
-   "topics": []
-  },
-  {
-   "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-   "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-   "date": "2026-12-14T15:27:04+00:00",
-   "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_1_Meta-1.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "source": "The Verge IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-14T15:51:45.586948+00:00",
-   "topics": []
-  },
-  {
-   "title": "Gonzalo Sánchez-Taíz se incorpora a This is Odd como Chairman",
-   "link": "https://www.marketingdirecto.com/marketing-general/gente/gonzalo-sanchez-taiz-exdirector-general-mccann-incorpora-this-is-odd-chairman",
-   "date": "2026-12-14T15:26:14+00:00",
-   "summary": "This is Odd ficha a Gonzalo Sánchez-Taíz, para impulsar su plan de crecimiento, ampliar su oferta de servicios y reforzar su presencia en Madrid.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/this-is-odd-gonzalo-taiz.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-14T15:51:45.586948+00:00",
-   "topics": []
-  },
-  {
-   "title": "This “Evil” AI App Just Raised $70M",
-   "link": "https://www.youtube.com/shorts/3OWGetv_zGk",
-   "date": "2026-12-14T15:24:39+00:00",
-   "summary": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Instagram: https://instagram.com/mr.eflow 🧵 Threads:…",
-   "image": "https://www.youtube.com/v/3OWGetv_zGk?version=3",
-   "source": "Matt Wolfe (YouTube)",
-   "category": "ia",
-   "lang": "en",
-   "type": "video",
-   "first_seen": "2026-12-14T15:51:45.586948+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Nike SB convierte la cultura de las telenovelas en una estrategia para conectar con sus nuevos tenis",
-   "link": "https://www.merca20.com/nike-sb-convierte-la-cultura-de-las-telenovelas-en-una-estrategia-para-conectar-con-sus-nuevos-tenis/?utm_source=rss&utm_medium=rss&utm_campaign=nike-sb-convierte-la-cultura-de-las-telenovelas-en-una-estrategia-para-conectar-con-sus-nuevos-tenis",
-   "date": "2026-12-14T15:21:04+00:00",
-   "summary": "Protagonizado por el legendario skater Paul Rodriguez, el comercial recupera los códigos visuales y narrativos del melodrama televisivo para presentar una colaboración que también funciona como homenaje a las raíces mexicanas y a la identidad chicana de PAISABOYS.",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-14T17:33:19.412780+00:00",
-   "topics": []
-  },
-  {
-   "title": "Rosca de Reyes Costco 2026: ¿cuándo llegará a tu domicilio y hasta qué día puedes comprarla?",
-   "link": "https://www.merca20.com/rosca-de-reyes-costco-2026-cuando-llegara-a-tu-domicilio-y-hasta-que-dia-puedes-comprarla/?utm_source=rss&utm_medium=rss&utm_campaign=rosca-de-reyes-costco-2026-cuando-llegara-a-tu-domicilio-y-hasta-que-dia-puedes-comprarla",
-   "date": "2026-12-14T15:20:21+00:00",
-   "summary": "Costco ya puso a la venta su tradicional Rosca de Reyes Kirkland Signature de 2 kilogramos para celebrar el Día de Reyes 2027",
-   "image": "https://files.merca20.com/uploads/2026/12/rosca-de-reyes-ipm75b859257f744cb78beb4f5250affb1e.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-14T15:51:45.586948+00:00",
-   "topics": []
-  },
-  {
-   "title": "Mientras los mexicanos pasan horas preparando romeritos con mole y tortitas de camarón, en Alemania muchas familias prefieren una cena de salchichas con ensalada de papa",
-   "link": "https://www.merca20.com/mientras-los-mexicanos-pasan-horas-preparando-romeritos-con-mole-y-tortitas-de-camaron-en-alemania-muchas-familias-prefieren-una-cena-de-salchichas-con-ensalada-de-papa/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-pasan-horas-preparando-romeritos-con-mole-y-tortitas-de-camaron-en-alemania-muchas-familias-prefieren-una-cena-de-salchichas-con-ensalada-de-papa",
-   "date": "2026-12-14T15:19:57+00:00",
-   "summary": "Los romeritos mexicanos combinan productos de origen vegetal, mole y camarón seco, mientras que la ensalada de papa alemana, conocida como Kartoffelsalat, suele prepararse con papas cocidas, cebolla, vinagre, mostaza o mayonesa, dependiendo de la región",
-   "image": "https://files.merca20.com/uploads/2026/12/navidad-mexico-alemania-romeritos-salchicas-ipm37a4feb0512542248632bfe344f31896.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-14T17:33:19.412780+00:00",
