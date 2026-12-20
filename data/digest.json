@@ -3,104 +3,205 @@
   "intro": "Los titulares más recientes de IA y marketing.",
   "stories": [
    {
-    "title": "La IA de Anthropic han descubierto la utilidad de algo que Jack Dorsey creía innecesario: los cargos intermedios y la burocracia",
-    "summary": "Jack Dorsey, cofundador de Twitter y hoy al frente de Block, anunció en febrero que reducía su plantilla de más de 10.000 personas a menos de 6.000 empleados. Según su ensayo, como la IA puede repartir de forma más eficiente la información entre los distintos equipos, \"no hay…",
+    "title": "El peluche de Muse ya está en tu WhatsApp. Lo mejor que puedes hacer con él estas fiestas: felicitaciones horteras",
+    "summary": "Con el agente de IA recién aterrizado en tu WhatsApp, seguramente te preguntes qué puedes hacer con él. Pues aquí te dejo un ejemplo: ¿qué tal preparar un vídeo felicitando la Navidad a tus amigos y familiares? Auguro que nos van a llegar muchas de estas Navidades: crear fotos y…",
     "why": "",
-    "link": "https://www.xataka.com/robotica-e-ia/ia-anthropic-han-descubierto-utilidad-algo-que-jack-dorsey-creia-innecesario-cargos-intermedios-burocracia",
+    "link": "https://www.xataka.com/robotica-e-ia/peluche-muse-esta-tu-whatsapp-mejor-que-puedes-hacer-estas-fiestas-felicitaciones-horteras",
     "source": "Xataka",
     "category": "ia",
-    "original_title": "La IA de Anthropic han descubierto la utilidad de algo que Jack Dorsey creía innecesario: los cargos intermedios y la burocracia"
+    "original_title": "El peluche de Muse ya está en tu WhatsApp. Lo mejor que puedes hacer con él estas fiestas: felicitaciones horteras"
    },
    {
-    "title": "Neel Nanda, el científico de Google que investigaba la caja negra de Gemini, dimite y advierte de un \"Chernóbil de la IA\"",
-    "summary": "Neel Nanda, que durante tres años dirigió el equipo de interpretabilidad de Google DeepMind, abandona el barco. Ha anunciado su dimisión en un hilo de Twitter con una frase lapidaria: \"No creo que el campo vaya por buen camino para resolver a tiempo los problemas de seguridad o…",
+    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the…",
     "why": "",
-    "link": "https://www.xataka.com/robotica-e-ia/neel-nanda-cientifico-google-que-investigaba-caja-negra-gemini-dimite-advierte-chernobil-ia",
-    "source": "Xataka",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "source": "The Verge IA",
     "category": "ia",
-    "original_title": "Neel Nanda, el científico de Google que investigaba la caja negra de Gemini, dimite y advierte de un \"Chernóbil de la IA\""
+    "original_title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics"
    },
    {
-    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-    "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+    "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+    "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
     "why": "",
-    "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+    "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+    "source": "Wired IA",
+    "category": "ia",
+    "original_title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up"
+   },
+   {
+    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+    "why": "",
+    "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
     "source": "TechCrunch IA",
     "category": "ia",
-    "original_title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse"
+    "original_title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’"
    },
    {
-    "title": "ChatGPT’s Skydive voice control is now on Windows",
-    "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least…",
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
     "why": "",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-    "source": "The Verge IA",
+    "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "source": "TechCrunch IA",
     "category": "ia",
-    "original_title": "ChatGPT’s Skydive voice control is now on Windows"
+    "original_title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
    },
    {
-    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-    "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these…",
+    "title": "Google Cloud Tells Sites To Publish Markdown & llms.txt For AI Bots via @sejournal, @MattGSouthern",
+    "summary": "Google Cloud recommends Markdown pages and llms.txt for AI crawlers, but says there's no public evidence yet Markdown changes how often AI answers cite pages.",
     "why": "",
-    "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-    "source": "The Verge IA",
-    "category": "ia",
-    "original_title": "FTC and DOJ say that reverse acquihires need to go through antitrust review"
+    "link": "https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/",
+    "source": "Search Engine Journal",
+    "category": "marketing",
+    "original_title": "Google Cloud Tells Sites To Publish Markdown & llms.txt For AI Bots via @sejournal, @MattGSouthern"
    },
    {
-    "title": "Sprinter revela esta Navidad que dar con el regalo ideal es más fácil de lo que parece",
-    "summary": "El retailer deportivo recurre al humor y la ironía para conectar con un insight habitual durante las fiestas navideñas.",
+    "title": "Ambar convierte la melodía de la Lotería de Navidad en la banda sonora de su nueva campaña",
+    "summary": "Bajo el concepto \"Mil milloooones… de Probiótico\", la marca despliega una estrategia multicanal con Xuso Jones.",
     "why": "",
-    "link": "https://www.marketingdirecto.com/campanas-navidenas/sprinter-regalo-ideal-facil-deporte",
+    "link": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/ambar-convierte-melodia-loteria-navidad-banda-sonora-nueva-campana",
     "source": "MarketingDirecto",
     "category": "marketing",
-    "original_title": "Sprinter revela esta Navidad que dar con el regalo ideal es más fácil de lo que parece"
+    "original_title": "Ambar convierte la melodía de la Lotería de Navidad en la banda sonora de su nueva campaña"
    },
    {
-    "title": "Del scroll a la experiencia real: las tendencias que marcarán las campañas de marketing en 2027",
-    "summary": "La escucha activa de las comunidades digitales, la participación de los creadores desde las primeras fases creativas y la conexión entre redes sociales y experiencias presenciales marcarán la evolución.",
+    "title": "Microaudiencias, creadores e IA: las claves que marcarán el futuro de la publicidad en 2027",
+    "summary": "LF Channel analiza los principales desafíos que deberán afrontar las empresas en un entorno cada vez más fragmentado y exigente.",
     "why": "",
-    "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/scroll-experiencia-real-tendencias-marcaran-campanas-marketing-2027",
+    "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/microaudiencias-creadores-ia-claves-marcaran-futuro-publicidad-2027",
     "source": "MarketingDirecto",
     "category": "marketing",
-    "original_title": "Del scroll a la experiencia real: las tendencias que marcarán las campañas de marketing en 2027"
+    "original_title": "Microaudiencias, creadores e IA: las claves que marcarán el futuro de la publicidad en 2027"
    },
    {
-    "title": "Mientras en México te sale bola negra o blanca y te pueden pagar por el servicio militar, en Dinamarca incluyen la comida y mujeres participan",
-    "summary": "Mientras en México te sale bola negra o blanca, en Dinamarca hombres y mujeres participan en un sorteo para el servicio militar. Conoce cuánto reciben.",
+    "title": "Mattel lanza una nueva Barbie inspirada en Fortuna, la diosa romana de la suerte y la prosperidad",
+    "summary": "Barbie Fantastical Realms Fortuna Doll, perteneciente a la colección Gold Label, llega con un diseño renovado tras las críticas recibidas por su primera versión.",
     "why": "",
-    "link": "https://www.merca20.com/mientras-en-mexico-te-sale-bola-negra-o-blanca-y-te-pueden-pagar-por-el-servicio-militar-en-dinamarca-incluyen-la-comida-y-mujeres-participan/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-en-mexico-te-sale-bola-negra-o-blanca-y-te-pueden-pagar-por-el-servicio-militar-en-dinamarca-incluyen-la-comida-y-mujeres-participan",
-    "source": "Merca2.0",
+    "link": "https://www.marketingdirecto.com/anunciantes-general/mattel-lanza-nueva-barbie-inspirada-fortuna-diosa-romana-suerte-prosperidad",
+    "source": "MarketingDirecto",
     "category": "marketing",
-    "original_title": "Mientras en México te sale bola negra o blanca y te pueden pagar por el servicio militar, en Dinamarca incluyen la comida y mujeres participan"
+    "original_title": "Mattel lanza una nueva Barbie inspirada en Fortuna, la diosa romana de la suerte y la prosperidad"
    },
    {
-    "title": "Renovar credencial INAPAM en diciembre 2026, en qué casos necesitas hacerlo y cómo realizar el trámite gratis",
-    "summary": "Conoce cuándo necesitas renovar tu credencial INAPAM en diciembre de 2026, qué documentos debes presentar y cómo realizar el trámite gratis.",
+    "title": "De la cafetería de tu colonia a Sephora, la estrategia de marketing que convierte los obsequios en una herramienta de fidelización",
+    "summary": "Descubre qué es el customer appreciation y por qué los negocios ofrecen regalos y cortesías a sus clientes como estrategia de mercadotecnia.",
     "why": "",
-    "link": "https://www.merca20.com/renovar-credencial-inapam-en-diciembre-2026-en-que-casos-necesitas-hacerlo-y-como-realizar-el-tramite-gratis/?utm_source=rss&utm_medium=rss&utm_campaign=renovar-credencial-inapam-en-diciembre-2026-en-que-casos-necesitas-hacerlo-y-como-realizar-el-tramite-gratis",
+    "link": "https://www.merca20.com/de-la-cafeteria-de-tu-colonia-a-sephora-la-estrategia-de-marketing-que-convierte-los-obsequios-en-una-herramienta-de-fidelizacion/?utm_source=rss&utm_medium=rss&utm_campaign=de-la-cafeteria-de-tu-colonia-a-sephora-la-estrategia-de-marketing-que-convierte-los-obsequios-en-una-herramienta-de-fidelizacion",
     "source": "Merca2.0",
     "category": "marketing",
-    "original_title": "Renovar credencial INAPAM en diciembre 2026, en qué casos necesitas hacerlo y cómo realizar el trámite gratis"
-   },
-   {
-    "title": "El calendario comercial define el ritmo de la inversión en México",
-    "summary": "Los descuentos mantienen su capacidad de atraer compradores, pero el precio ya no es el único factor que interviene en la decisión.",
-    "why": "",
-    "link": "https://www.merca20.com/el-calendario-comercial-define-el-ritmo-de-la-inversion-en-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=el-calendario-comercial-define-el-ritmo-de-la-inversion-en-mexico",
-    "source": "Merca2.0",
-    "category": "marketing",
-    "original_title": "El calendario comercial define el ritmo de la inversión en México"
+    "original_title": "De la cafetería de tu colonia a Sephora, la estrategia de marketing que convierte los obsequios en una herramienta de fidelización"
    }
   ],
   "trend_note": "",
   "action_idea": "",
   "ai": false,
-  "date": "2026-12-19",
-  "label": "sábado 19 de diciembre",
-  "created": "2026-12-19T10:32:21.197487+00:00"
+  "date": "2026-12-20",
+  "label": "domingo 20 de diciembre",
+  "created": "2026-12-20T14:11:51.025518+00:00"
  },
  "archive": [
+  {
+   "intro": "Los titulares más recientes de IA y marketing.",
+   "stories": [
+    {
+     "title": "El peluche de Muse ya está en tu WhatsApp. Lo mejor que puedes hacer con él estas fiestas: felicitaciones horteras",
+     "summary": "Con el agente de IA recién aterrizado en tu WhatsApp, seguramente te preguntes qué puedes hacer con él. Pues aquí te dejo un ejemplo: ¿qué tal preparar un vídeo felicitando la Navidad a tus amigos y familiares? Auguro que nos van a llegar muchas de estas Navidades: crear fotos y…",
+     "why": "",
+     "link": "https://www.xataka.com/robotica-e-ia/peluche-muse-esta-tu-whatsapp-mejor-que-puedes-hacer-estas-fiestas-felicitaciones-horteras",
+     "source": "Xataka",
+     "category": "ia",
+     "original_title": "El peluche de Muse ya está en tu WhatsApp. Lo mejor que puedes hacer con él estas fiestas: felicitaciones horteras"
+    },
+    {
+     "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+     "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the…",
+     "why": "",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+     "source": "The Verge IA",
+     "category": "ia",
+     "original_title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics"
+    },
+    {
+     "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+     "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+     "why": "",
+     "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+     "source": "Wired IA",
+     "category": "ia",
+     "original_title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up"
+    },
+    {
+     "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+     "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+     "why": "",
+     "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+     "source": "TechCrunch IA",
+     "category": "ia",
+     "original_title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’"
+    },
+    {
+     "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+     "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+     "why": "",
+     "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+     "source": "TechCrunch IA",
+     "category": "ia",
+     "original_title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
+    },
+    {
+     "title": "Google Cloud Tells Sites To Publish Markdown & llms.txt For AI Bots via @sejournal, @MattGSouthern",
+     "summary": "Google Cloud recommends Markdown pages and llms.txt for AI crawlers, but says there's no public evidence yet Markdown changes how often AI answers cite pages.",
+     "why": "",
+     "link": "https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/",
+     "source": "Search Engine Journal",
+     "category": "marketing",
+     "original_title": "Google Cloud Tells Sites To Publish Markdown & llms.txt For AI Bots via @sejournal, @MattGSouthern"
+    },
+    {
+     "title": "Ambar convierte la melodía de la Lotería de Navidad en la banda sonora de su nueva campaña",
+     "summary": "Bajo el concepto \"Mil milloooones… de Probiótico\", la marca despliega una estrategia multicanal con Xuso Jones.",
+     "why": "",
+     "link": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/ambar-convierte-melodia-loteria-navidad-banda-sonora-nueva-campana",
+     "source": "MarketingDirecto",
+     "category": "marketing",
+     "original_title": "Ambar convierte la melodía de la Lotería de Navidad en la banda sonora de su nueva campaña"
+    },
+    {
+     "title": "Microaudiencias, creadores e IA: las claves que marcarán el futuro de la publicidad en 2027",
+     "summary": "LF Channel analiza los principales desafíos que deberán afrontar las empresas en un entorno cada vez más fragmentado y exigente.",
+     "why": "",
+     "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/microaudiencias-creadores-ia-claves-marcaran-futuro-publicidad-2027",
+     "source": "MarketingDirecto",
+     "category": "marketing",
+     "original_title": "Microaudiencias, creadores e IA: las claves que marcarán el futuro de la publicidad en 2027"
+    },
+    {
+     "title": "Mattel lanza una nueva Barbie inspirada en Fortuna, la diosa romana de la suerte y la prosperidad",
+     "summary": "Barbie Fantastical Realms Fortuna Doll, perteneciente a la colección Gold Label, llega con un diseño renovado tras las críticas recibidas por su primera versión.",
+     "why": "",
+     "link": "https://www.marketingdirecto.com/anunciantes-general/mattel-lanza-nueva-barbie-inspirada-fortuna-diosa-romana-suerte-prosperidad",
+     "source": "MarketingDirecto",
+     "category": "marketing",
+     "original_title": "Mattel lanza una nueva Barbie inspirada en Fortuna, la diosa romana de la suerte y la prosperidad"
+    },
+    {
+     "title": "De la cafetería de tu colonia a Sephora, la estrategia de marketing que convierte los obsequios en una herramienta de fidelización",
+     "summary": "Descubre qué es el customer appreciation y por qué los negocios ofrecen regalos y cortesías a sus clientes como estrategia de mercadotecnia.",
+     "why": "",
+     "link": "https://www.merca20.com/de-la-cafeteria-de-tu-colonia-a-sephora-la-estrategia-de-marketing-que-convierte-los-obsequios-en-una-herramienta-de-fidelizacion/?utm_source=rss&utm_medium=rss&utm_campaign=de-la-cafeteria-de-tu-colonia-a-sephora-la-estrategia-de-marketing-que-convierte-los-obsequios-en-una-herramienta-de-fidelizacion",
+     "source": "Merca2.0",
+     "category": "marketing",
+     "original_title": "De la cafetería de tu colonia a Sephora, la estrategia de marketing que convierte los obsequios en una herramienta de fidelización"
+    }
+   ],
+   "trend_note": "",
+   "action_idea": "",
+   "ai": false,
+   "date": "2026-12-20",
+   "label": "domingo 20 de diciembre",
+   "created": "2026-12-20T14:11:51.025518+00:00"
+  },
   {
    "intro": "Los titulares más recientes de IA y marketing.",
    "stories": [
@@ -1413,107 +1514,6 @@
    "date": "2026-12-07",
    "label": "lunes 7 de diciembre",
    "created": "2026-12-07T10:45:50.229426+00:00"
-  },
-  {
-   "intro": "Los titulares más recientes de IA y marketing.",
-   "stories": [
-    {
-     "title": "El \"segundo cerebro\" era un archivo para nuestro yo del futuro. Con la IA su sentido ha cambiado por completo",
-     "summary": "Hace casi tres años escribí aquí sobre el auge del segundo cerebro, el método de Tiago Forte para sacar de la cabeza todo lo que merece guardarse: \"capturar, organizar, destilar y expresar\". Pero el propio Forte, para entonces, ya había dejado de enseñarlo. A principios de 2023,…",
-     "why": "",
-     "link": "https://www.xataka.com/empresas-y-economia/segundo-cerebro-era-archivo-para-nuestro-yo-futuro-ia-su-sentido-ha-cambiado-completo",
-     "source": "Xataka",
-     "category": "ia",
-     "original_title": "El \"segundo cerebro\" era un archivo para nuestro yo del futuro. Con la IA su sentido ha cambiado por completo"
-    },
-    {
-     "title": "OpenAI y Anthropic se ponen crípticas con las debilidades del cifrado de internet: \"no son una amenaza inmediata\"",
-     "summary": "Esta semana la NSA se pronunciaba instando a una migración inmediata a una criptografía poscuántica, lo que hizo que saltaran todas las alarmas: la privacidad en internet (y todos los servicios que albergan) dependen de ello. Detrás, ocho empresas tecnológicas que rara vez…",
-     "why": "",
-     "link": "https://www.xataka.com/seguridad/openai-anthropic-se-ponen-cripticas-debilidades-cifrado-internet-no-amenaza-inmediata",
-     "source": "Xataka",
-     "category": "ia",
-     "original_title": "OpenAI y Anthropic se ponen crípticas con las debilidades del cifrado de internet: \"no son una amenaza inmediata\""
-    },
-    {
-     "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-     "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to…",
-     "why": "",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-     "source": "The Verge IA",
-     "category": "ia",
-     "original_title": "Brooklyn art space faces backlash after hosting Palantir holiday party"
-    },
-    {
-     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-     "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-     "why": "",
-     "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-     "source": "TechCrunch IA",
-     "category": "ia",
-     "original_title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’"
-    },
-    {
-     "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-     "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed…",
-     "why": "",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-     "source": "The Verge IA",
-     "category": "ia",
-     "original_title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography"
-    },
-    {
-     "title": "La IA revoluciona las compras navideñas: así deben actuar las marcas",
-     "summary": "Muchos consumidores investigan, comparan, toman decisiones y hacen sus pedidos sin salir de entornos de búsqueda intermediados por IA.",
-     "why": "",
-     "link": "https://www.marketingdirecto.com/digital-general/digital/inteligencia-artificial-compras-navidenas-marcas",
-     "source": "MarketingDirecto",
-     "category": "marketing",
-     "original_title": "La IA revoluciona las compras navideñas: así deben actuar las marcas"
-    },
-    {
-     "title": "Didier Deschamps estrena equipo en Burger King tras dejar la selección francesa",
-     "summary": "Burger King ficha a Didier Deschamps para protagonizar su campaña navideña en Francia, que anuncia el regreso de los Nuggets & Caviar.",
-     "why": "",
-     "link": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/didier-deschamps-estrena-equipo-burger-king-tras-dejar-seleccion-francesa",
-     "source": "MarketingDirecto",
-     "category": "marketing",
-     "original_title": "Didier Deschamps estrena equipo en Burger King tras dejar la selección francesa"
-    },
-    {
-     "title": "Cruz Azul vs. Toluca hoy: dónde ver EN VIVO la semifinal de vuelta y qué necesita cada equipo para llegar a la final",
-     "summary": "La Máquina y los Diablos Rojos se enfrentan este sábado 5 de diciembre en el Estadio Banorte para definir al primer finalista del Apertura 2026. Conoce el horario, los canales de transmisión y los escenarios para avanzar.",
-     "why": "",
-     "link": "https://www.merca20.com/cruz-azul-vs-toluca-hoy-donde-ver-en-vivo-la-semifinal-de-vuelta-y-que-necesita-cada-equipo-para-llegar-a-la-final/?utm_source=rss&utm_medium=rss&utm_campaign=cruz-azul-vs-toluca-hoy-donde-ver-en-vivo-la-semifinal-de-vuelta-y-que-necesita-cada-equipo-para-llegar-a-la-final",
-     "source": "Merca2.0",
-     "category": "marketing",
-     "original_title": "Cruz Azul vs. Toluca hoy: dónde ver EN VIVO la semifinal de vuelta y qué necesita cada equipo para llegar a la final"
-    },
-    {
-     "title": "Avengers: Doomsday: qué películas de Marvel debes ver antes del estreno para entender la historia",
-     "summary": "La próxima película de Marvel podría conectar distintas generaciones de superhéroes. Estas producciones ayudan a entender los antecedentes de sus personajes y las realidades alternativas.",
-     "why": "",
-     "link": "https://www.merca20.com/avengers-doomsday-que-peliculas-de-marvel-debes-ver-antes-del-estreno-para-entender-la-historia/?utm_source=rss&utm_medium=rss&utm_campaign=avengers-doomsday-que-peliculas-de-marvel-debes-ver-antes-del-estreno-para-entender-la-historia",
-     "source": "Merca2.0",
-     "category": "marketing",
-     "original_title": "Avengers: Doomsday: qué películas de Marvel debes ver antes del estreno para entender la historia"
-    },
-    {
-     "title": "Beca de Transporte y Más 2026, cómo registrarte para recibir mil 500 pesos bimestrales en CDMX",
-     "summary": "El apoyo económico está dirigido a estudiantes de licenciaturas públicas que viven en la Ciudad de México. Conoce los requisitos, documentos y pasos para solicitarlo.",
-     "why": "",
-     "link": "https://www.merca20.com/beca-de-transporte-y-mas-2026-como-registrarte-para-recibir-mil-500-pesos-bimestrales-en-cdmx/?utm_source=rss&utm_medium=rss&utm_campaign=beca-de-transporte-y-mas-2026-como-registrarte-para-recibir-mil-500-pesos-bimestrales-en-cdmx",
-     "source": "Merca2.0",
-     "category": "marketing",
-     "original_title": "Beca de Transporte y Más 2026, cómo registrarte para recibir mil 500 pesos bimestrales en CDMX"
-    }
-   ],
-   "trend_note": "",
-   "action_idea": "",
-   "ai": false,
-   "date": "2026-12-06",
-   "label": "domingo 6 de diciembre",
-   "created": "2026-12-06T10:28:31.224260+00:00"
   }
  ]
 }
