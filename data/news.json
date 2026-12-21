@@ -1,18 +1,21 @@
 {
- "updated": "2026-12-20T22:12:16.131835+00:00",
- "sources_ok": 32,
+ "updated": "2026-12-21T01:30:45.022560+00:00",
+ "sources_ok": 30,
  "sources_total": 32,
- "sources_failed": [],
+ "sources_failed": [
+  "Google Ads & Commerce",
+  "Marketing4eCommerce"
+ ],
  "count": 900,
  "trends": [
   {
    "term": "marketing",
-   "count": 18,
-   "growth": 2.9
+   "count": 19,
+   "growth": 3.0
   },
   {
    "term": "navidad",
-   "count": 21,
+   "count": 20,
    "growth": 1.6
   },
   {
@@ -51,9 +54,9 @@
    "growth": 5.0
   },
   {
-   "term": "ai research",
-   "count": 3,
-   "growth": 4.0
+   "term": "busca",
+   "count": 4,
+   "growth": 5.0
   },
   {
    "term": "está",
@@ -64,6 +67,11 @@
    "term": "madrid",
    "count": 4,
    "growth": 3.5
+  },
+  {
+   "term": "gemini",
+   "count": 7,
+   "growth": 2.0
   },
   {
    "term": "dinero",
@@ -89,14 +97,65 @@
    "term": "identidad",
    "count": 3,
    "growth": 4.0
-  },
-  {
-   "term": "hacerlo",
-   "count": 3,
-   "growth": 4.0
   }
  ],
  "items": [
+  {
+   "title": "De qué trata Secreto Millonario, el reality de Netflix en el que 12 famosos compiten por 2 millones de pesos y deben mentir para ganar",
+   "link": "https://www.merca20.com/de-que-trata-secreto-millonario-el-reality-de-netflix-en-el-que-12-famosos-compiten-por-2-millones-de-pesos-y-deben-mentir-para-ganar/?utm_source=rss&utm_medium=rss&utm_campaign=de-que-trata-secreto-millonario-el-reality-de-netflix-en-el-que-12-famosos-compiten-por-2-millones-de-pesos-y-deben-mentir-para-ganar",
+   "date": "2026-12-21T01:15:45+00:00",
+   "summary": "Descubre de qué trata Secreto Millonario, el reality de Netflix conducido por Adela Micha, quiénes son sus participantes y cuándo se estrena la final.",
+   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipme9e13a88ae4842bba3df240b3e9ba03c.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-21T01:30:45.022560+00:00",
+   "topics": []
+  },
+  {
+   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "date": "2026-12-21T01:00:00+00:00",
+   "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-21T01:30:45.022560+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "The Web Component (Datasette Advent Day 20)",
+   "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+   "date": "2026-12-20T22:50:17+00:00",
+   "summary": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an…",
+   "image": "https://img.youtube.com/vi/-UymVrp2UnA/maxresdefault.jpg",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-21T01:30:45.022560+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "OpenAI lanza ChatGPT para marketing y busca convertirse en el centro de operaciones de agencias y marcas",
+   "link": "https://www.merca20.com/chatgpt-para-marketing-openai-agencias-marcas/?utm_source=rss&utm_medium=rss&utm_campaign=chatgpt-para-marketing-openai-agencias-marcas",
+   "date": "2026-12-20T22:47:37+00:00",
+   "summary": "OpenAI busca centralizar el trabajo de agencias y departamentos de marketing mediante una solución que conecta investigación, planificación, producción creativa y medición de campañas.",
+   "image": "https://files.merca20.com/uploads/2026/12/inteligencia-artificial-en-el-mundo-ipm4ad454e7459742ec80e280558dceaee2.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-21T01:30:45.022560+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
   {
    "title": "Mientras Costco cierra sus tiendas el 25 de diciembre, Sam’s Club abriría en Navidad, estos son los horarios de ambos clubes de precio",
    "link": "https://www.merca20.com/mientras-costco-cierra-sus-tiendas-el-25-de-diciembre-sams-club-abriria-en-navidad-estos-son-los-horarios-de-ambos-clubes-de-precio/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-costco-cierra-sus-tiendas-el-25-de-diciembre-sams-club-abriria-en-navidad-estos-son-los-horarios-de-ambos-clubes-de-precio",
@@ -122,8 +181,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-20T22:12:16.131835+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-20T22:12:16.131835+00:00",
    "topics": []
   },
   {
@@ -162,8 +221,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-20T22:12:16.131835+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-20T22:12:16.131835+00:00",
    "topics": []
   },
   {
@@ -202,8 +261,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-20T22:12:16.131835+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-20T22:12:16.131835+00:00",
    "topics": [
     "seo"
    ]
@@ -4031,7 +4090,7 @@
    "title": "Snapchat wants to scan devices for user information",
    "link": "https://www.socialmediatoday.com/news/snapchat-wants-to-scan-devices-for-user-information/886272/",
    "date": "2026-12-17T23:22:04+00:00",
-   "summary": "The app said users will be able to opt into a Camera Roll understanding feature that lets artificial intelligence learn more about them via their images and videos.",
+   "summary": "The app said users will be able to opt in to a Camera Roll understanding feature that lets artificial intelligence learn more about them via their images and videos.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -4047,7 +4106,7 @@
    "title": "X Money is now available to all US users",
    "link": "https://www.socialmediatoday.com/news/x-money-is-now-available-to-all-us-users/886271/",
    "date": "2026-12-17T23:18:36+00:00",
-   "summary": "The company wants to lure users to bank on the app by offering a 6% annual interest on balances and 3% cash back with the X card.",
+   "summary": "The social media platform wants to lure users to bank on the app by offering a 6% annual interest on balances and 3% cash back with the X card.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -4060,7 +4119,7 @@
    ]
   },
   {
-   "title": "LinkedIn is letting members list their influences",
+   "title": "LinkedIn lets users list their influences",
    "link": "https://www.socialmediatoday.com/news/linkedin-is-letting-members-list-their-influences/886270/",
    "date": "2026-12-17T23:16:02+00:00",
    "summary": "The platform is encouraging users to highlight the people, books and podcasts that have shaped their professional lives.",
@@ -4078,7 +4137,7 @@
    "title": "EU Commission levies $2B fine against TikTok",
    "link": "https://www.socialmediatoday.com/news/eu-commission-levies-2b-fine-against-tiktok/886269/",
    "date": "2026-12-17T23:13:24+00:00",
-   "summary": "The penalty addressed what the Commission called a breach of the Digital Services Act and a failure to address “serious risks to the well-being” of TikTok users.",
+   "summary": "The penalty addresses what the Commission calls a breach of the Digital Services Act and a failure to address “serious risks to the well-being” of TikTok users.",
    "image": "https://imgproxy.divecdn.com/vdoj2T5T_GEqWt0A18ttegnUTJm6dPOremACbAN4BQY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNzU0MDk3NjdfVjRobkFpMC5qcGc=.webp",
    "source": "Social Media Today",
    "category": "marketing",
@@ -4093,7 +4152,7 @@
    "title": "TikTok adds holiday personalization features",
    "link": "https://www.socialmediatoday.com/news/tiktok-adds-holiday-personalization-features/886268/",
    "date": "2026-12-17T23:05:27+00:00",
-   "summary": "The platform is allowing users to customize their year-end recaps and is offering festive wallpaper and chat bubble options for DMs.",
+   "summary": "Users can customize their year-end recaps and choose festive wallpaper and chat bubble options for DMs.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -12927,58 +12986,6 @@
    "topics": [
     "ecommerce"
    ]
-  },
-  {
-   "title": "Google Takes on Meta’s Muse With Gemini Agent",
-   "link": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
-   "date": "2026-12-14T17:01:57+00:00",
-   "summary": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
-   "image": "https://media.wired.com/photos/6b200a5bf54a8d59471f1e84/master/pass/GettyImages-2266464544.jpg",
-   "source": "Wired IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-14T17:33:19.412780+00:00",
-   "topics": []
-  },
-  {
-   "title": "Profeco busca frenar el aumento del precio del jitomate antes de Navidad y compara precios en Walmart, Chedraui, Soriana y La Comer",
-   "link": "https://www.merca20.com/profeco-busca-frenar-el-aumento-del-precio-del-jitomate-antes-de-navidad-y-compara-precios-en-walmart-chedraui-soriana-y-la-comer/?utm_source=rss&utm_medium=rss&utm_campaign=profeco-busca-frenar-el-aumento-del-precio-del-jitomate-antes-de-navidad-y-compara-precios-en-walmart-chedraui-soriana-y-la-comer",
-   "date": "2026-12-14T17:01:35+00:00",
-   "summary": "El jitomate, uno de los productos de mayor consumo en los hogares mexicanos, alcanza un precio de hasta 64.90 pesos por kilogramo en algunos establecimientos",
-   "image": "https://files.merca20.com/uploads/2026/12/jitomate-ipm6cdd600a4a1f4e409f58540cc1e0c926.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-14T19:20:41.109004+00:00",
-   "topics": []
-  },
-  {
-   "title": "Se vende una aldea entera en Asturias por menos de 30.000 euros: más de dos hectáreas, 13 edificaciones y una cascada a pocos metros",
-   "link": "https://www.xataka.com/magnet/se-vende-aldea-entera-asturias-30-000-euros-dos-hectareas-13-edificaciones-cascada-a-pocos-metros",
-   "date": "2026-12-14T17:01:24+00:00",
-   "summary": "Un pueblo por menos de 30.000 euros. Y no por un solar con vistas, lleno de ortigas y garrapatas, sino por una aldea del área occidental de Asturias, con sus casas, sus fincas bien cercadas por muros de piedra, además de una cascada a un paseo. Lo curioso es que, de todo lo que…",
-   "image": "https://i.blogs.es/43a96e/captura-de-pantalla-2026-12-14-a-las-13.36.47/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-14T17:33:19.412780+00:00",
-   "topics": []
-  },
-  {
-   "title": "The free Gemini Agent begins rolling out in Gemini app today",
-   "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-   "date": "2026-12-14T17:00:04+00:00",
-   "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-1152x648.jpg",
-   "source": "Ars Technica IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-14T17:33:19.412780+00:00",
-   "topics": []
   }
  ]
 }
