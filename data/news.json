@@ -1,14 +1,16 @@
 {
- "updated": "2026-12-22T00:15:40.787486+00:00",
- "sources_ok": 32,
+ "updated": "2026-12-22T06:57:15.755485+00:00",
+ "sources_ok": 31,
  "sources_total": 32,
- "sources_failed": [],
+ "sources_failed": [
+  "Dot CSV (YouTube)"
+ ],
  "count": 900,
  "trends": [
   {
    "term": "puedes",
-   "count": 9,
-   "growth": 4.4
+   "count": 10,
+   "growth": 4.8
   },
   {
    "term": "openai",
@@ -36,19 +38,14 @@
    "growth": 4.2
   },
   {
-   "term": "marketing",
-   "count": 14,
-   "growth": 1.3
-  },
-  {
    "term": "netflix",
    "count": 6,
    "growth": 3.1
   },
   {
-   "term": "está",
-   "count": 9,
-   "growth": 1.9
+   "term": "comprar",
+   "count": 8,
+   "growth": 2.2
   },
   {
    "term": "precio",
@@ -61,14 +58,14 @@
    "growth": 5.0
   },
   {
-   "term": "pagar",
+   "term": "5.6",
    "count": 4,
    "growth": 5.0
   },
   {
-   "term": "5.6",
-   "count": 4,
-   "growth": 5.0
+   "term": "marketing",
+   "count": 13,
+   "growth": 1.2
   },
   {
    "term": "lotería",
@@ -81,22 +78,188 @@
    "growth": 3.5
   },
   {
-   "term": "madrid",
-   "count": 5,
-   "growth": 2.6
-  },
-  {
-   "term": "comprar",
-   "count": 7,
-   "growth": 1.8
+   "term": "control",
+   "count": 4,
+   "growth": 3.5
   },
   {
    "term": "google",
    "count": 18,
    "growth": 0.7
+  },
+  {
+   "term": "madrid",
+   "count": 5,
+   "growth": 2.6
+  },
+  {
+   "term": "data",
+   "count": 7,
+   "growth": 1.8
   }
  ],
  "items": [
+  {
+   "title": "Vuelve el CD: los consumidores redefinen su relación con la música en la era del streaming",
+   "link": "https://www.reasonwhy.es/actualidad/regreso-cd-redefinicion-relacion-musica-era-streaming",
+   "date": "2026-12-22T06:50:00+00:00",
+   "summary": "Los discos compactos han experimentado incrementos de ventas durante este año empujados por una escucha más consciente, el deseo de propiedad o el coleccionismo.",
+   "image": "https://www.reasonwhy.es/media/library/regreso-cd.jpg",
+   "source": "Reason Why",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-22T06:57:15.755485+00:00",
+   "topics": []
+  },
+  {
+   "title": "El año de la reinvención: Reflexiones personales",
+   "link": "https://www.merca20.com/el-ano-de-la-reinvencion-reflexiones-personales/?utm_source=rss&utm_medium=rss&utm_campaign=el-ano-de-la-reinvencion-reflexiones-personales",
+   "date": "2026-12-22T06:30:57+00:00",
+   "summary": "En el camino he aprendido muchas cosas que comparto con la perspectiva de quien ha pasado por muchos cambios en nuestra industria y participado en ella desde distintas perspectivas",
+   "image": "https://files.merca20.com/uploads/2026/09/imageplaceholdermerca20-2.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-22T06:57:15.755485+00:00",
+   "topics": []
+  },
+  {
+   "title": "La exclusión de los jóvenes es causa del rezago laboral en los estados de México",
+   "link": "https://www.merca20.com/la-exclusion-de-los-jovenes-es-causa-del-rezago-laboral-en-los-estados-de-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=la-exclusion-de-los-jovenes-es-causa-del-rezago-laboral-en-los-estados-de-mexico",
+   "date": "2026-12-22T06:20:23+00:00",
+   "summary": "Chiapas y la Ciudad de México se encuentran también en los extremos opuestos en nivel de ocupación general (sin enfocarse sólo en los jóvenes)",
+   "image": "https://files.merca20.com/uploads/2018/01/carlos_bonilla.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-22T06:57:15.755485+00:00",
+   "topics": []
+  },
+  {
+   "title": "WTF is Global Privacy Control, and why did Apple just build it into Safari",
+   "link": "https://digiday.com/marketing/wtf-is-global-privacy-control-and-why-did-apple-just-build-it-into-safari/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-22T05:01:00+00:00",
+   "summary": "Apple didn’t invent Global Privacy Control, but putting it in Safari changes who has to care.",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2024/08/dark-horse1-apple-digiday.jpg",
+   "source": "Digiday",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-22T06:57:15.755485+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Ad Tech Briefing: As AppLovin prepares to buy Criteo, will it want to sell off some of its assets?",
+   "link": "https://digiday.com/media-buying/ad-tech-briefing-as-applovin-prepares-to-buy-criteo-will-it-want-to-sell-off-some-of-its-assets/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-22T05:01:00+00:00",
+   "summary": "AppLovin’s $1.5 billion offer for Criteo raises questions about the future of its IPONWEB assets, previously linked to a Comcast-owned FreeWheel.",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2027/01/revenue-diversification.jpg?w=230&h=130&crop=1",
+   "source": "Digiday",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-22T06:57:15.755485+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "How Von Dutch’s new owners took the brand from $25 million to $350 million in 2 years",
+   "link": "https://digiday.com/marketing/how-von-dutchs-new-owners-took-the-brand-from-25-million-to-350-million-in-2-years/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-22T05:01:00+00:00",
+   "summary": "Von Dutch has been on a mission to shed its association with Y2K and turn it into a modern lifestyle brand.",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2024/03/money-pull-digiday.png",
+   "source": "Digiday",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-22T06:57:15.755485+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "The 3 biggest AI decisions marketers made in 2026",
+   "link": "https://digiday.com/podcasts/the-3-biggest-ai-decisions-marketers-made-in-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-22T05:01:00+00:00",
+   "summary": "Marketers weighed ChatGPT ads, AI visibility and agent-led media buying as 2026 shifts AI from experiment to infrastructure.",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/12/Digiday_1030x600-5.jpg",
+   "source": "Digiday",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-22T06:57:15.755485+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Pensión Bienestar 2027, adultos mayores con estos apellidos podrían recibir su primer depósito antes del Día de Reyes",
+   "link": "https://www.merca20.com/pension-bienestar-2027-adultos-mayores-con-estos-apellidos-podrian-recibir-su-primer-deposito-antes-del-dia-de-reyes/?utm_source=rss&utm_medium=rss&utm_campaign=pension-bienestar-2027-adultos-mayores-con-estos-apellidos-podrian-recibir-su-primer-deposito-antes-del-dia-de-reyes",
+   "date": "2026-12-22T04:11:29+00:00",
+   "summary": "Conoce qué adultos mayores podrían recibir el primer depósito de la Pensión Bienestar 2027 antes del Día de Reyes, según su apellido.",
+   "image": "https://files.merca20.com/uploads/2026/12/fotos-de-billetes-dinero-efectivo-foto-laura-islas-merca2-0-ipm6e282ce8491542a99cf074872165cf6f.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-22T06:57:15.755485+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mientras el kilo de bacalao cuesta 320 pesos en Xochimilco, con ese dinero puedes comprar más de 4 kilos de pollo navideño Bachoco",
+   "link": "https://www.merca20.com/mientras-el-kilo-de-bacalao-cuesta-320-pesos-en-xochimilco-con-ese-dinero-puedes-comprar-mas-de-4-kilos-de-pollo-navideno-bachoco/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-el-kilo-de-bacalao-cuesta-320-pesos-en-xochimilco-con-ese-dinero-puedes-comprar-mas-de-4-kilos-de-pollo-navideno-bachoco",
+   "date": "2026-12-22T03:15:53+00:00",
+   "summary": "El kilo de bacalao cuesta 320 pesos en un mercado de Xochimilco. Conoce los precios del pavo natural, ahumado y pollo para Navidad 2026.",
+   "image": "https://files.merca20.com/uploads/2026/12/cena-de-navidad-en-mexico-ipm03e78d9fe61e42ee83d55cc564089f50.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-22T06:57:15.755485+00:00",
+   "topics": []
+  },
+  {
+   "title": "Including links in LinkedIn posts limits reach",
+   "link": "https://www.socialmediatoday.com/news/including-links-in-linkedin-posts-limits-reach/886532/",
+   "date": "2026-12-22T00:31:18+00:00",
+   "summary": "A new study from Buffer found that LinkedIn posts that include a link and link preview see 28% fewer impressions, but adding a link to the first comment saw posts get more reach.",
+   "image": "",
+   "source": "Social Media Today",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-22T06:57:15.755485+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "Google Analytics gets expanded search trend data",
+   "link": "https://www.socialmediatoday.com/news/google-analytics-gets-expanded-search-trend-data/886531/",
+   "date": "2026-12-22T00:22:40+00:00",
+   "summary": "The update will offer information and context on website traffic metrics and help site managers better understand how to navigate changes.",
+   "image": "",
+   "source": "Social Media Today",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-22T06:57:15.755485+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes",
+    "seo"
+   ]
+  },
   {
    "title": "Quoting Artificial Analysis",
    "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
@@ -107,8 +270,8 @@
    "category": "ia",
    "lang": "en",
    "type": "newsletter",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "topics": [
     "publicidad"
    ]
@@ -149,8 +312,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "topics": []
   },
   {
@@ -163,8 +326,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "topics": []
   },
   {
@@ -177,8 +340,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "topics": [
     "seo"
    ]
@@ -193,8 +356,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "topics": []
   },
   {
@@ -207,8 +370,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "topics": [
     "ecommerce"
    ]
@@ -223,8 +386,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "topics": []
   },
   {
@@ -237,8 +400,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "topics": []
   },
   {
@@ -251,8 +414,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "topics": [
     "ecommerce"
    ]
@@ -306,8 +469,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "topics": [
     "seo",
     "publicidad"
@@ -323,8 +486,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "topics": [
     "seo"
    ]
@@ -382,8 +545,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "topics": []
   },
   {
@@ -413,6 +576,23 @@
    "topics": []
   },
   {
+   "title": "Snap Inc. patents AI ads featuring users’ likenesses",
+   "link": "https://www.socialmediatoday.com/news/snap-inc-patents-ai-ads-featuring-users-likenesses/886522/",
+   "date": "2026-12-21T21:42:50+00:00",
+   "summary": "Patentlyze reported that the Snapchat parent company recently registered to patent a way to display users’ own images in the promotions they are served.",
+   "image": "",
+   "source": "Social Media Today",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-22T06:57:15.755485+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes",
+    "publicidad"
+   ]
+  },
+  {
    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
    "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
    "date": "2026-12-21T21:35:40+00:00",
@@ -422,9 +602,25 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "topics": []
+  },
+  {
+   "title": "Pinterest improves ad serving efficiency",
+   "link": "https://www.socialmediatoday.com/news/pinterest-improves-ad-serving-efficiency/886520/",
+   "date": "2026-12-21T21:34:11+00:00",
+   "summary": "The platform has updated its ad retrieval system, which has led to improved ad engagement and reduced hide rates.",
+   "image": "",
+   "source": "Social Media Today",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-22T06:57:15.755485+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
   },
   {
    "title": "Your Direct Traffic May Be Mostly Link Clicks, Google’s Mueller Says via @sejournal, @MattGSouthern",
@@ -436,8 +632,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "topics": [
     "seo"
    ]
@@ -545,8 +741,8 @@
    "category": "ia",
    "lang": "en",
    "type": "newsletter",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "topics": []
   },
   {
@@ -574,8 +770,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "topics": [
     "seo"
    ]
@@ -640,6 +836,22 @@
    "topics": []
   },
   {
+   "title": "X offers variable profile images for light and dark modes",
+   "link": "https://www.socialmediatoday.com/news/x-offers-variable-profile-images-for-light-and-dark-modes/886514/",
+   "date": "2026-12-21T19:31:54+00:00",
+   "summary": "Premium Business subscribers can set separate profile and header options for both modes and edit each image for optimization.",
+   "image": "",
+   "source": "Social Media Today",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-22T06:57:15.755485+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
+  },
+  {
    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
    "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
    "date": "2026-12-21T19:30:00+00:00",
@@ -649,8 +861,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "topics": []
   },
   {
@@ -663,8 +875,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "topics": []
   },
   {
@@ -703,8 +915,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "topics": [
     "seo",
     "publicidad"
@@ -720,8 +932,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "topics": []
   },
   {
@@ -734,8 +946,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "topics": []
   },
   {
@@ -761,8 +973,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "topics": [
     "seo"
    ]
@@ -871,8 +1083,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "topics": [
     "seo"
    ]
@@ -900,8 +1112,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "topics": [
     "redes",
     "publicidad"
@@ -1002,8 +1214,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "topics": [
     "publicidad"
    ]
@@ -1024,9 +1236,9 @@
    ]
   },
   {
-   "title": "Estos nuevos auriculares de Timekettle traducen más de 50 idiomas en tiempo real y hasta tus llamadas de WhatsApp",
+   "title": "Adiós a la barrera del idioma: estos auriculares traducen más de 50 lenguas en tiempo real (y hasta por WhatsApp)",
    "link": "https://www.xataka.com/auriculares/estos-nuevos-auriculares-timekettle-traducen-50-idiomas-tiempo-real-tus-llamadas-whatsapp",
-   "date": "2026-12-21T16:31:16+00:00",
+   "date": "2026-12-21T16:30:00+00:00",
    "summary": "Los auriculares traductores han pasado de ser una curiosidad de ciencia ficción a una herramienta muy real tanto para viajeros frecuentes como para profesionales que trabajan con equipos internacionales. El último gran lanzamiento en esta categoría son los Timekettle W4 Plus,…",
    "image": "https://i.blogs.es/200245/auriculares-timekettle/1024_2000.jpeg",
    "source": "Xataka",
@@ -1447,8 +1659,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "topics": [
     "publicidad"
    ]
@@ -1545,8 +1757,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "topics": [
     "publicidad"
    ]
@@ -2608,8 +2820,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "topics": []
   },
   {
@@ -2622,8 +2834,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-22T00:15:40.787486+00:00",
    "topics": []
   },
   {
@@ -2636,7 +2848,35 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
+   "og_tried": true,
    "first_seen": "2026-12-22T00:15:40.787486+00:00",
+   "topics": []
+  },
+  {
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "date": "2026-12-21T00:00:00+00:00",
+   "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-22T06:57:15.755485+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Piloting a speed limit on AI self-improvement",
+   "link": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "date": "2026-12-21T00:00:00+00:00",
+   "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+   "image": "https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg",
+   "source": "Anthropic",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-22T06:57:15.755485+00:00",
    "og_tried": true,
    "topics": []
   },
@@ -2660,7 +2900,7 @@
    "title": "Instagram chief says adding ‘link in bio’ won’t impact reach",
    "link": "https://www.socialmediatoday.com/news/instagram-chief-says-adding-link-in-bio-wont-impact-reach/886394/",
    "date": "2026-12-20T23:17:11+00:00",
-   "summary": "In a new post, Adam Mosseri told creators that this and other common phrases such as “sale” won’t impact engagement, but posting overly promotional content might.",
+   "summary": "In a new post, Adam Mosseri told creators that using the phrase will not negatively impact reach, but posting overly promotional content might.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -2705,7 +2945,7 @@
    "title": "LinkedIn shares new CTV ad stats",
    "link": "https://www.socialmediatoday.com/news/linkedin-shares-new-ctv-ad-stats/886392/",
    "date": "2026-12-20T22:43:22+00:00",
-   "summary": "The platform reported that CTV ads helped companies increase brand exposure and boost engagement, especially when paired with other LinkedIn ad formats.",
+   "summary": "CTV ads help companies increase brand exposure and boost engagement, especially when paired with other LinkedIn ad formats, per the platform.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -2719,10 +2959,10 @@
    ]
   },
   {
-   "title": "TikTok launches third season of In the Mix",
+   "title": "TikTok launches third season of ‘In the Mix’",
    "link": "https://www.socialmediatoday.com/news/tiktok-launches-third-season-of-in-the-mix/886391/",
    "date": "2026-12-20T22:07:23+00:00",
-   "summary": "The music video podcast showcases rising performers and new episodes will feature musicians including Shenseea and Dasha.",
+   "summary": "The music video podcast showcases rising performers, with new episodes set to feature musicians including Shenseea and Dasha.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -3067,10 +3307,10 @@
    ]
   },
   {
-   "title": "Google Cloud Recommends A Tactic Mueller Called ‘A Stupid Idea’ via @sejournal, @MattGSouthern",
+   "title": "Google Pulls Cloud Post On A Tactic Mueller Called ‘A Stupid Idea’ via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/",
    "date": "2026-12-20T13:04:43+00:00",
-   "summary": "Google Cloud recommends Markdown pages and llms.txt for AI crawlers, but says there's no public evidence yet Markdown changes how often AI answers cite pages.",
+   "summary": "Google removed a Cloud post recommending Markdown pages and llms.txt for AI crawlers, saying it didn't reflect Google Search's guidance.",
    "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ai-web-crawler.jpg",
    "source": "Search Engine Journal",
    "category": "marketing",
@@ -4526,6 +4766,19 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-18T20:25:12.826667+00:00",
+   "topics": []
+  },
+  {
+   "title": "AI News: We Got A Flood of New AI This Week!",
+   "link": "https://www.youtube.com/watch?v=shv234jzvXY",
+   "date": "2026-12-18T19:09:21+00:00",
+   "summary": "Here's the AI News you probably missed this week. Sign up and get free credits to try @GensparkProduct Media Studio here: https://www.genspark.ai/?utm_source=yt&utm_campaign=mattwolfe05 Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter:…",
+   "image": "https://www.youtube.com/v/shv234jzvXY?version=3",
+   "source": "Matt Wolfe (YouTube)",
+   "category": "ia",
+   "lang": "en",
+   "type": "video",
+   "first_seen": "2026-12-22T06:57:15.755485+00:00",
    "topics": []
   },
   {
@@ -12742,240 +12995,6 @@
     "seo",
     "publicidad"
    ]
-  },
-  {
-   "title": "AI is getting smarter — and better at hiding what it’s up to",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-   "date": "2026-12-15T19:00:00+00:00",
-   "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK414_AI_CVIRGINIA_A.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "source": "The Verge IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-16T07:26:49.261994+00:00",
-   "topics": []
-  },
-  {
-   "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-   "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-   "date": "2026-12-15T18:49:20+00:00",
-   "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg",
-   "source": "Ars Technica IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-16T07:26:49.261994+00:00",
-   "topics": []
-  },
-  {
-   "title": "Muse AI now has a Windows app",
-   "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-   "date": "2026-12-15T18:46:25+00:00",
-   "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/apps.13769.14325599819234386.7ff47740-58c6-4e2e-b03b-aee3db111d92.ee4f1b8e-8e09-41d8-9e3e-f888dec85289.jpeg?quality=90&strip=all&crop=0,0,100,100",
-   "source": "The Verge IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-16T07:26:49.261994+00:00",
-   "topics": []
-  },
-  {
-   "title": "Mejores tarjetas SD y microSD para móvil 2026: Cuál comprar y 6 modelos recomendados para tu smartphone",
-   "link": "https://www.xataka.com/seleccion/mejores-tarjetas-sd-para-movil",
-   "date": "2026-12-15T18:45:57+00:00",
-   "summary": "Hoy en día, no es tan habitual como nos gustaría que los teléfonos incluyan espacio para tarjetas microSD. De hecho, los mejores móviles del mercado rara vez suelen ofrecer este tipo de ampliación, debido a los malabares que deben hacer a la hora de diseñar los teléfonos para…",
-   "image": "https://i.blogs.es/84c423/samsung-memory-l5ycn6vcbzq-unsplash/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-16T07:26:49.261994+00:00",
-   "topics": []
-  },
-  {
-   "title": "Europa lleva poniendo pájaros y otros animales en sus monedas desde que el tiempo es tiempo",
-   "link": "https://www.xataka.com/magnet/europa-ha-apostado-pajaros-para-decorar-sus-nuevos-billetes-realidad-llevamos-varios-milenios-haciendolo",
-   "date": "2026-12-15T18:31:56+00:00",
-   "summary": "Si algo caracteriza a la Unión Europea es que no suele darse prisa al tomar decisiones. Todo lo contrario: Bruselas es aficionada a los tiempos pausados y la burocracia, a menudo a costa de incumplir sus propios plazos. Otra peculiaridad es que, a pesar de esas cautelas, sus…",
-   "image": "https://i.blogs.es/bafad9/portadaeuro/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-16T07:26:49.261994+00:00",
-   "topics": []
-  },
-  {
-   "title": "Google Merchant Center Image Fixes Turn On Jan. 14 via @sejournal, @MattGSouthern",
-   "link": "https://www.searchenginejournal.com/google-merchant-center-automatic-image-improvements/601677/",
-   "date": "2026-12-15T18:20:04+00:00",
-   "summary": "Merchant Center will try to fix small product images in accounts notified by email. Here's what it does and what's left.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-merchant-center-product-images.jpg",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-16T07:26:49.261994+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-   "date": "2026-12-15T18:12:17+00:00",
-   "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-lyria-4-editing.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "source": "The Verge IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-16T07:26:49.261994+00:00",
-   "topics": []
-  },
-  {
-   "title": "Mi banco acaba de confirmar que mi tarjeta es una de las afectadas en el ciberataque a Redsys. Esto es lo que me han contado",
-   "link": "https://www.xataka.com/seguridad/mi-banco-acaba-confirmar-que-mi-tarjeta-afectadas-ciberataque-a-redsys-esto-que-me-han-contado",
-   "date": "2026-12-15T18:04:00+00:00",
-   "summary": "Tras conocerse el ciberataque a la infraestructura de Redsys, en el que al menos unas 500.000 tarjetas bancarias habrían quedado potencialmente expuestas, los bancos se han puesto las pilas informando a sus clientes sobre lo sucedido y ofreciendo algunas recomendaciones básicas…",
-   "image": "https://i.blogs.es/c78dd3/jarmoluk-money-256319/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-16T07:26:49.261994+00:00",
-   "topics": []
-  },
-  {
-   "title": "Lyria 4: Evolving music generation into co-production",
-   "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-   "date": "2026-12-15T18:01:30+00:00",
-   "summary": "",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png",
-   "source": "Google DeepMind",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-16T07:26:49.261994+00:00",
-   "topics": []
-  },
-  {
-   "title": "Cisco, Canva and Copyleaks are among this year’s Digiday AI Awards winners",
-   "link": "https://digiday.com/announcement/awards/cisco-canva-and-copyleaks-are-among-this-years-digiday-ai-awards-winners/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-12-15T18:01:18+00:00",
-   "summary": "The 2026 Digiday AI Awards winners reflect an industry working to make artificial intelligence more accessible, useful and accountable. From tools that put advanced creative capabilities in more hands to systems that help organizations verify the authenticity of digital content,…",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2025/03/DAIA-banner.png",
-   "source": "Digiday",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-16T07:26:49.261994+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Cloudflare Will Tell AI Services Which Pages You Have – On By Default From Jan. 15 via @sejournal, @slobodanmanic",
-   "link": "https://www.searchenginejournal.com/cloudflare-will-tell-ai-services-which-pages-you-have-on-by-default-from-jan-15/600864/",
-   "date": "2026-12-15T18:00:35+00:00",
-   "summary": "A page few websites link to is a page AI crawlers rarely reach. Cloudflare's new default setting tells AI services it exists.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/cloudflare-chatgpt.webp",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-16T07:26:49.261994+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-   "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-   "date": "2026-12-15T18:00:31+00:00",
-   "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg",
-   "source": "Ars Technica IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-16T07:26:49.261994+00:00",
-   "topics": []
-  },
-  {
-   "title": "The judgement bubble",
-   "link": "https://openai.com/index/the-judgement-bubble",
-   "date": "2026-12-15T18:00:00+00:00",
-   "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-16T07:26:49.261994+00:00",
-   "topics": []
-  },
-  {
-   "title": "Dynamic Weird Machine Programming",
-   "link": "https://openai.com/index/dynamic-weird-machine-programming",
-   "date": "2026-12-15T18:00:00+00:00",
-   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-16T07:26:49.261994+00:00",
-   "topics": []
-  },
-  {
-   "title": "A more helpful creative agent in Google Flow",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-   "date": "2026-12-15T18:00:00+00:00",
-   "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp",
-   "source": "Google AI",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-16T07:26:49.261994+00:00",
-   "topics": []
-  },
-  {
-   "title": "Introducing Lyria 4 in Google Flow Music",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
-   "date": "2026-12-15T18:00:00+00:00",
-   "summary": "Lyria 4 launches in Google Flow Music with precise editing, audio references, stem separation, lyric translation, and more.",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-16T18:17:15.576726+00:00",
-   "topics": []
-  },
-  {
-   "title": "How Gemini 4 is helping scientists accelerate their research",
-   "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-   "date": "2026-12-15T17:53:30+00:00",
-   "summary": "",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png",
-   "source": "Google DeepMind",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-16T07:26:49.261994+00:00",
-   "topics": []
   }
  ]
 }
