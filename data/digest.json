@@ -3,104 +3,205 @@
   "intro": "Los titulares más recientes de IA y marketing.",
   "stories": [
    {
-    "title": "Proton takes on Google Translate with a privacy-focused translation service",
-    "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+    "title": "Bringing real-time security oversight to AI agents",
+    "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
     "why": "",
-    "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+    "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "source": "Google DeepMind",
+    "category": "ia",
+    "original_title": "Bringing real-time security oversight to AI agents"
+   },
+   {
+    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+    "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+    "why": "",
+    "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
     "source": "TechCrunch IA",
     "category": "ia",
-    "original_title": "Proton takes on Google Translate with a privacy-focused translation service"
+    "original_title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed"
    },
    {
-    "title": "Earendil releases Pi Roam, an open-source agentic operating system",
-    "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+    "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+    "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives…",
     "why": "",
-    "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-    "source": "TechCrunch IA",
-    "category": "ia",
-    "original_title": "Earendil releases Pi Roam, an open-source agentic operating system"
-   },
-   {
-    "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
-    "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
-    "why": "",
-    "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-    "source": "TechCrunch IA",
-    "category": "ia",
-    "original_title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence."
-   },
-   {
-    "title": "Por qué está habiendo tantos ciberataques en España (y en el mundo) este 2026: la IA ha disparado la productividad de los hackers",
-    "summary": "Renfe, Aena, Redsys, la Agencia Tributaria, LaLiga, SEUR, Booking y muchas otras han comunicado en las últimas semanas que alguien ha entrado en sus sistemas y ha podido robar datos de sus clientes. Hace un año una noticia así era un suceso aislado. Como recordaban en Las…",
-    "why": "",
-    "link": "https://www.xataka.com/seguridad/que-esta-habiendo-ciberataques-espana-mundo-este-2026-ia-ha-disparado-productividad-hackers",
-    "source": "Xataka",
-    "category": "ia",
-    "original_title": "Por qué está habiendo tantos ciberataques en España (y en el mundo) este 2026: la IA ha disparado la productividad de los hackers"
-   },
-   {
-    "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-    "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on…",
-    "why": "",
-    "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+    "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
     "source": "The Verge IA",
     "category": "ia",
-    "original_title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI"
+    "original_title": "Google admits AI search is making ‘far fewer people’ visit websites"
    },
    {
-    "title": "Mientras los mexicanos se preparan para Navidad, el gobierno publica el nuevo salario mínimo para 2027",
-    "summary": "Con su publicación en el DOF, las nuevas cantidades quedan establecidas para el próximo año y deberán servir como referencia obligatoria para el pago de las personas trabajadoras en México",
+    "title": "China ya no puede comprar los mejores chips de Nvidia. Así que está adaptando su IA a los que fabrica en casa",
+    "summary": "Algunas empresas chinas de inteligencia artificial ya no se conforman con que sus modelos funcionen en chips locales, pues están empezando a diseñarlos pensando en ellos desde el primer momento. MiniMax y DeepSeek son los últimos ejemplos, según cuenta el medio South China…",
     "why": "",
-    "link": "https://www.merca20.com/mientras-los-mexicanos-se-preparan-para-navidad-el-gobierno-publica-el-nuevo-salario-minimo-para-2027/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-se-preparan-para-navidad-el-gobierno-publica-el-nuevo-salario-minimo-para-2027",
-    "source": "Merca2.0",
-    "category": "marketing",
-    "original_title": "Mientras los mexicanos se preparan para Navidad, el gobierno publica el nuevo salario mínimo para 2027"
+    "link": "https://www.xataka.com/empresas-y-economia/china-no-puede-comprar-mejores-chips-nvidia-asi-que-esta-adaptando-su-ia-a-que-fabrica-casa",
+    "source": "Xataka",
+    "category": "ia",
+    "original_title": "China ya no puede comprar los mejores chips de Nvidia. Así que está adaptando su IA a los que fabrica en casa"
    },
    {
-    "title": "Revelan que OpenAI apaga una IA cuyos agentes crearon una hija y celebraron una boda virtual",
-    "summary": "El episodio llegó a un punto todavía más peculiar cuando los agentes entrenaron un pequeño modelo de lenguaje de 600 mil parámetros con los poemas que habían escrito.",
+    "title": "Isaac Asimov, autor de ciencia ficción, en 1988: \"La ciencia reúne conocimiento más rápido de lo que la sociedad reúne sabiduría\"",
+    "summary": "Las noticias sobre los ciberataques a importantes empresas y entidades españolas han vuelto a poner de manifiesto los riesgos asociados a la irrupción de la IA. Esta tecnología permite automatizar las ofensivas y ejecutar miles de acciones en minutos, sin necesidad de hacer…",
     "why": "",
-    "link": "https://www.merca20.com/revelan-que-openai-apaga-una-ia-cuyos-agentes-crearon-una-hija-y-celebraron-una-boda-virtual/?utm_source=rss&utm_medium=rss&utm_campaign=revelan-que-openai-apaga-una-ia-cuyos-agentes-crearon-una-hija-y-celebraron-una-boda-virtual",
-    "source": "Merca2.0",
-    "category": "marketing",
-    "original_title": "Revelan que OpenAI apaga una IA cuyos agentes crearon una hija y celebraron una boda virtual"
+    "link": "https://www.xataka.com/magnet/isaac-asimov-autor-ciencia-ficcion-1988-ciencia-reune-conocimiento-rapido-que-sociedad-reune-sabiduria",
+    "source": "Xataka",
+    "category": "ia",
+    "original_title": "Isaac Asimov, autor de ciencia ficción, en 1988: \"La ciencia reúne conocimiento más rápido de lo que la sociedad reúne sabiduría\""
    },
    {
-    "title": "Juguetes de Las Guerreras K-Pop: ¿cuánto cuestan y dónde comprar las dagas de Zoey?",
-    "summary": "El paquete incluye dos piezas con un diseño basado en las dagas de Zoey, pensadas para juegos de rol, disfraces y actividades de imaginación",
+    "title": "The 5 Best Free AI Courses to Level Up Your Career",
+    "summary": "Artificial intelligence is changing how knowledge workers do their jobs, and the pace isn't slowing down. The good news is you don't need a technical background, a data science degree, or a big budget to learn and keep up.",
     "why": "",
-    "link": "https://www.merca20.com/juguetes-de-las-guerreras-k-pop-cuanto-cuestan-y-donde-comprar-las-dagas-de-zoey/?utm_source=rss&utm_medium=rss&utm_campaign=juguetes-de-las-guerreras-k-pop-cuanto-cuestan-y-donde-comprar-las-dagas-de-zoey",
-    "source": "Merca2.0",
+    "link": "https://www.marketingaiinstitute.com/blog/5-best-free-ai-courses",
+    "source": "Marketing AI Institute",
     "category": "marketing",
-    "original_title": "Juguetes de Las Guerreras K-Pop: ¿cuánto cuestan y dónde comprar las dagas de Zoey?"
+    "original_title": "The 5 Best Free AI Courses to Level Up Your Career"
    },
    {
-    "title": "Gran Venta de Liquidación Suburbia 2026-2027: ¿a qué hora inicia y en qué tiendas comienza?",
-    "summary": "La Gran Venta de Liquidación de Suburbia 2026-2027 está por comenzar con descuentos en distintas categorías",
+    "title": "Congreso Nacional de Mercadotecnia 2027 lanza boletos al 2×1: dos personas podrán asistir desde $2,199 pesos",
+    "summary": "El Congreso Nacional de Mercadotecnia 2027 ofrece boletos al 2x1 desde $2,199 pesos. Aprovecha la promoción e invierte en capacitación y networking",
     "why": "",
-    "link": "https://www.merca20.com/gran-venta-de-liquidacion-suburbia-2026-2027-a-que-hora-inicia-y-en-que-tiendas-comienza/?utm_source=rss&utm_medium=rss&utm_campaign=gran-venta-de-liquidacion-suburbia-2026-2027-a-que-hora-inicia-y-en-que-tiendas-comienza",
+    "link": "https://www.merca20.com/congreso-nacional-de-mercadotecnia-2027-lanza-boletos-al-2x1-dos-personas-podran-asistir-desde-2199-pesos/?utm_source=rss&utm_medium=rss&utm_campaign=congreso-nacional-de-mercadotecnia-2027-lanza-boletos-al-2x1-dos-personas-podran-asistir-desde-2199-pesos",
     "source": "Merca2.0",
     "category": "marketing",
-    "original_title": "Gran Venta de Liquidación Suburbia 2026-2027: ¿a qué hora inicia y en qué tiendas comienza?"
+    "original_title": "Congreso Nacional de Mercadotecnia 2027 lanza boletos al 2×1: dos personas podrán asistir desde $2,199 pesos"
    },
    {
-    "title": "¿Cómo convierten las marcas en una causa social en estrategia de marketing?",
-    "summary": "En entrevista exclusiva con Merca2.0, Brenda Cámara, directora de Marketing de Sephora México, señaló que la campaña Project Hearts Not Hate, es una iniciativa que lleva la conversación sobre inclusión y discriminación por apariencia al terreno de las acciones educativas.",
+    "title": "Verificación vehicular Edomex 2027 cambia las reglas y establece nuevos requisitos para los automovilistas",
+    "summary": "Las disposiciones entrarán en vigor el 1 de enero de 2027 y aplicarán a los vehículos matriculados en la entidad",
     "why": "",
-    "link": "https://www.merca20.com/como-convierten-las-marcas-en-una-causa-social-en-estrategia-de-marketing/?utm_source=rss&utm_medium=rss&utm_campaign=como-convierten-las-marcas-en-una-causa-social-en-estrategia-de-marketing",
+    "link": "https://www.merca20.com/verificacion-vehicular-edomex-2027-cambia-las-reglas-y-establece-nuevos-requisitos-para-los-automovilistas/?utm_source=rss&utm_medium=rss&utm_campaign=verificacion-vehicular-edomex-2027-cambia-las-reglas-y-establece-nuevos-requisitos-para-los-automovilistas",
     "source": "Merca2.0",
     "category": "marketing",
-    "original_title": "¿Cómo convierten las marcas en una causa social en estrategia de marketing?"
+    "original_title": "Verificación vehicular Edomex 2027 cambia las reglas y establece nuevos requisitos para los automovilistas"
+   },
+   {
+    "title": "Bluey aún no llega al cine y ya tiene sets de LEGO y un acuerdo con Mattel: así funciona el negocio de las licencias",
+    "summary": "LEGO lanzó seis sets de Bluey en 2025 y Mattel firmó un acuerdo para llevar a los personajes a cinco de sus marcas. Así se construye el negocio de las licencias antes de que la película llegue a los cines.",
+    "why": "",
+    "link": "https://www.merca20.com/juguetes-de-bluey-lego-mattel-licencias-pelicula/?utm_source=rss&utm_medium=rss&utm_campaign=juguetes-de-bluey-lego-mattel-licencias-pelicula",
+    "source": "Merca2.0",
+    "category": "marketing",
+    "original_title": "Bluey aún no llega al cine y ya tiene sets de LEGO y un acuerdo con Mattel: así funciona el negocio de las licencias"
+   },
+   {
+    "title": "Comisión Nacional Antimonopolio condiciona fusión de Volaris y Viva Aerobus a más rutas, vuelos y precios bajos",
+    "summary": "La resolución impide que ambas aerolíneas concreten la operación bajo los términos originales y exige el cumplimiento de compromisos verificables antes de cerrar la integración",
+    "why": "",
+    "link": "https://www.merca20.com/comision-nacional-antimonopolio-condiciona-fusion-de-volaris-y-viva-aerobus-a-mas-rutas-vuelos-y-precios-bajos/?utm_source=rss&utm_medium=rss&utm_campaign=comision-nacional-antimonopolio-condiciona-fusion-de-volaris-y-viva-aerobus-a-mas-rutas-vuelos-y-precios-bajos",
+    "source": "Merca2.0",
+    "category": "marketing",
+    "original_title": "Comisión Nacional Antimonopolio condiciona fusión de Volaris y Viva Aerobus a más rutas, vuelos y precios bajos"
    }
   ],
   "trend_note": "",
   "action_idea": "",
   "ai": false,
-  "date": "2026-12-21",
-  "label": "lunes 21 de diciembre",
-  "created": "2026-12-21T17:43:50.846000+00:00"
+  "date": "2026-12-22",
+  "label": "martes 22 de diciembre",
+  "created": "2026-12-22T14:54:02.561085+00:00"
  },
  "archive": [
+  {
+   "intro": "Los titulares más recientes de IA y marketing.",
+   "stories": [
+    {
+     "title": "Bringing real-time security oversight to AI agents",
+     "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+     "why": "",
+     "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+     "source": "Google DeepMind",
+     "category": "ia",
+     "original_title": "Bringing real-time security oversight to AI agents"
+    },
+    {
+     "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+     "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+     "why": "",
+     "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+     "source": "TechCrunch IA",
+     "category": "ia",
+     "original_title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed"
+    },
+    {
+     "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+     "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives…",
+     "why": "",
+     "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+     "source": "The Verge IA",
+     "category": "ia",
+     "original_title": "Google admits AI search is making ‘far fewer people’ visit websites"
+    },
+    {
+     "title": "China ya no puede comprar los mejores chips de Nvidia. Así que está adaptando su IA a los que fabrica en casa",
+     "summary": "Algunas empresas chinas de inteligencia artificial ya no se conforman con que sus modelos funcionen en chips locales, pues están empezando a diseñarlos pensando en ellos desde el primer momento. MiniMax y DeepSeek son los últimos ejemplos, según cuenta el medio South China…",
+     "why": "",
+     "link": "https://www.xataka.com/empresas-y-economia/china-no-puede-comprar-mejores-chips-nvidia-asi-que-esta-adaptando-su-ia-a-que-fabrica-casa",
+     "source": "Xataka",
+     "category": "ia",
+     "original_title": "China ya no puede comprar los mejores chips de Nvidia. Así que está adaptando su IA a los que fabrica en casa"
+    },
+    {
+     "title": "Isaac Asimov, autor de ciencia ficción, en 1988: \"La ciencia reúne conocimiento más rápido de lo que la sociedad reúne sabiduría\"",
+     "summary": "Las noticias sobre los ciberataques a importantes empresas y entidades españolas han vuelto a poner de manifiesto los riesgos asociados a la irrupción de la IA. Esta tecnología permite automatizar las ofensivas y ejecutar miles de acciones en minutos, sin necesidad de hacer…",
+     "why": "",
+     "link": "https://www.xataka.com/magnet/isaac-asimov-autor-ciencia-ficcion-1988-ciencia-reune-conocimiento-rapido-que-sociedad-reune-sabiduria",
+     "source": "Xataka",
+     "category": "ia",
+     "original_title": "Isaac Asimov, autor de ciencia ficción, en 1988: \"La ciencia reúne conocimiento más rápido de lo que la sociedad reúne sabiduría\""
+    },
+    {
+     "title": "The 5 Best Free AI Courses to Level Up Your Career",
+     "summary": "Artificial intelligence is changing how knowledge workers do their jobs, and the pace isn't slowing down. The good news is you don't need a technical background, a data science degree, or a big budget to learn and keep up.",
+     "why": "",
+     "link": "https://www.marketingaiinstitute.com/blog/5-best-free-ai-courses",
+     "source": "Marketing AI Institute",
+     "category": "marketing",
+     "original_title": "The 5 Best Free AI Courses to Level Up Your Career"
+    },
+    {
+     "title": "Congreso Nacional de Mercadotecnia 2027 lanza boletos al 2×1: dos personas podrán asistir desde $2,199 pesos",
+     "summary": "El Congreso Nacional de Mercadotecnia 2027 ofrece boletos al 2x1 desde $2,199 pesos. Aprovecha la promoción e invierte en capacitación y networking",
+     "why": "",
+     "link": "https://www.merca20.com/congreso-nacional-de-mercadotecnia-2027-lanza-boletos-al-2x1-dos-personas-podran-asistir-desde-2199-pesos/?utm_source=rss&utm_medium=rss&utm_campaign=congreso-nacional-de-mercadotecnia-2027-lanza-boletos-al-2x1-dos-personas-podran-asistir-desde-2199-pesos",
+     "source": "Merca2.0",
+     "category": "marketing",
+     "original_title": "Congreso Nacional de Mercadotecnia 2027 lanza boletos al 2×1: dos personas podrán asistir desde $2,199 pesos"
+    },
+    {
+     "title": "Verificación vehicular Edomex 2027 cambia las reglas y establece nuevos requisitos para los automovilistas",
+     "summary": "Las disposiciones entrarán en vigor el 1 de enero de 2027 y aplicarán a los vehículos matriculados en la entidad",
+     "why": "",
+     "link": "https://www.merca20.com/verificacion-vehicular-edomex-2027-cambia-las-reglas-y-establece-nuevos-requisitos-para-los-automovilistas/?utm_source=rss&utm_medium=rss&utm_campaign=verificacion-vehicular-edomex-2027-cambia-las-reglas-y-establece-nuevos-requisitos-para-los-automovilistas",
+     "source": "Merca2.0",
+     "category": "marketing",
+     "original_title": "Verificación vehicular Edomex 2027 cambia las reglas y establece nuevos requisitos para los automovilistas"
+    },
+    {
+     "title": "Bluey aún no llega al cine y ya tiene sets de LEGO y un acuerdo con Mattel: así funciona el negocio de las licencias",
+     "summary": "LEGO lanzó seis sets de Bluey en 2025 y Mattel firmó un acuerdo para llevar a los personajes a cinco de sus marcas. Así se construye el negocio de las licencias antes de que la película llegue a los cines.",
+     "why": "",
+     "link": "https://www.merca20.com/juguetes-de-bluey-lego-mattel-licencias-pelicula/?utm_source=rss&utm_medium=rss&utm_campaign=juguetes-de-bluey-lego-mattel-licencias-pelicula",
+     "source": "Merca2.0",
+     "category": "marketing",
+     "original_title": "Bluey aún no llega al cine y ya tiene sets de LEGO y un acuerdo con Mattel: así funciona el negocio de las licencias"
+    },
+    {
+     "title": "Comisión Nacional Antimonopolio condiciona fusión de Volaris y Viva Aerobus a más rutas, vuelos y precios bajos",
+     "summary": "La resolución impide que ambas aerolíneas concreten la operación bajo los términos originales y exige el cumplimiento de compromisos verificables antes de cerrar la integración",
+     "why": "",
+     "link": "https://www.merca20.com/comision-nacional-antimonopolio-condiciona-fusion-de-volaris-y-viva-aerobus-a-mas-rutas-vuelos-y-precios-bajos/?utm_source=rss&utm_medium=rss&utm_campaign=comision-nacional-antimonopolio-condiciona-fusion-de-volaris-y-viva-aerobus-a-mas-rutas-vuelos-y-precios-bajos",
+     "source": "Merca2.0",
+     "category": "marketing",
+     "original_title": "Comisión Nacional Antimonopolio condiciona fusión de Volaris y Viva Aerobus a más rutas, vuelos y precios bajos"
+    }
+   ],
+   "trend_note": "",
+   "action_idea": "",
+   "ai": false,
+   "date": "2026-12-22",
+   "label": "martes 22 de diciembre",
+   "created": "2026-12-22T14:54:02.561085+00:00"
+  },
   {
    "intro": "Los titulares más recientes de IA y marketing.",
    "stories": [
@@ -1413,107 +1514,6 @@
    "date": "2026-12-09",
    "label": "miércoles 9 de diciembre",
    "created": "2026-12-09T10:45:26.361228+00:00"
-  },
-  {
-   "intro": "Los titulares más recientes de IA y marketing.",
-   "stories": [
-    {
-     "title": "Los modelos de IA son ya tan buenos que ahora hay otro detalle que importa más que la potencia: el coste por tarea",
-     "summary": "El 22 de septiembre, Anthropic publicó Claude Opus 5.5 a 4 dólares por millón de tokens de entrada y 20 dólares por millón de salida, un 20 % menos que Opus 5. Ese mismo día, OpenAI lanzó GPT-6 Sol y Luna a la mitad o menos del precio promocional de sus predecesores. En…",
-     "why": "",
-     "link": "https://www.xataka.com/robotica-e-ia/modelos-ia-buenos-que-ahora-hay-otro-detalle-que-importa-que-potencia-coste-tarea",
-     "source": "Xataka",
-     "category": "ia",
-     "original_title": "Los modelos de IA son ya tan buenos que ahora hay otro detalle que importa más que la potencia: el coste por tarea"
-    },
-    {
-     "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
-     "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. He thinks his company White Circle offers an alternative.",
-     "why": "",
-     "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
-     "source": "Wired IA",
-     "category": "ia",
-     "original_title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing"
-    },
-    {
-     "title": "Argentina quiere convertir la Patagonia en la nueva capital mundial de la IA. Su arma secreta está enterrada bajo tierra",
-     "summary": "Un cada vez mayor consumo de contenidos en streaming, los servicios en la nube y, sobre todo, el entrenamiento y la ejecución de modelos de IA requiere cada año un mayor número de centros de datos. El problema es dónde instalarlos. En Europa y Estados Unidos existe un debate…",
-     "why": "",
-     "link": "https://www.xataka.com/magnet/argentina-quiere-convertir-patagonia-nueva-capital-mundial-ia-su-arma-secreta-esta-enterrada-tierra",
-     "source": "Xataka",
-     "category": "ia",
-     "original_title": "Argentina quiere convertir la Patagonia en la nueva capital mundial de la IA. Su arma secreta está enterrada bajo tierra"
-    },
-    {
-     "title": "Instinct and DoorDash team up for agent-led deliveries",
-     "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-     "why": "",
-     "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-     "source": "TechCrunch IA",
-     "category": "ia",
-     "original_title": "Instinct and DoorDash team up for agent-led deliveries"
-    },
-    {
-     "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-     "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-     "why": "",
-     "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-     "source": "TechCrunch IA",
-     "category": "ia",
-     "original_title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up"
-    },
-    {
-     "title": "Pestalozzi, pedagogo suizo sobre la educación: “La educación no debe buscar hábitos de obediencia ciega, sino preparar para la acción independiente”",
-     "summary": "Pestalozzi invita a reconocer que educar no es conseguir que los niños obedezcan permanentemente, sino prepararlos para actuar de manera responsable cuando los adultos no estén presentes",
-     "why": "",
-     "link": "https://www.merca20.com/pestalozzi-pedagogo-suizo-sobre-la-educacion-la-educacion-no-debe-buscar-habitos-de-obediencia-ciega-sino-preparar-para-la-accion-independiente/?utm_source=rss&utm_medium=rss&utm_campaign=pestalozzi-pedagogo-suizo-sobre-la-educacion-la-educacion-no-debe-buscar-habitos-de-obediencia-ciega-sino-preparar-para-la-accion-independiente",
-     "source": "Merca2.0",
-     "category": "marketing",
-     "original_title": "Pestalozzi, pedagogo suizo sobre la educación: “La educación no debe buscar hábitos de obediencia ciega, sino preparar para la acción independiente”"
-    },
-    {
-     "title": "Helen Keller sobre la felicidad: “Nunca somos verdaderamente felices hasta que intentamos iluminar la vida de los demás”",
-     "summary": "La reflexión de Helen Keller propone una concepción de la felicidad que trasciende los intereses individuales y la acumulación de bienes materiales",
-     "why": "",
-     "link": "https://www.merca20.com/helen-keller-sobre-la-felicidad-nunca-somos-verdaderamente-felices-hasta-que-intentamos-iluminar-la-vida-de-los-demas/?utm_source=rss&utm_medium=rss&utm_campaign=helen-keller-sobre-la-felicidad-nunca-somos-verdaderamente-felices-hasta-que-intentamos-iluminar-la-vida-de-los-demas",
-     "source": "Merca2.0",
-     "category": "marketing",
-     "original_title": "Helen Keller sobre la felicidad: “Nunca somos verdaderamente felices hasta que intentamos iluminar la vida de los demás”"
-    },
-    {
-     "title": "Helene Lange, pedagoga alemana sobre la educación: “Quien enseña es alguien que da; por eso debemos procurar tener algo que ofrecer”",
-     "summary": "La reflexión de Helene Lange plantea que enseñar constituye un acto de generosidad intelectual que requiere preparación, responsabilidad y compromiso.",
-     "why": "",
-     "link": "https://www.merca20.com/helene-lange-pedagoga-alemana-sobre-la-educacion-quien-ensena-es-alguien-que-da-por-eso-debemos-procurar-tener-algo-que-ofrecer/?utm_source=rss&utm_medium=rss&utm_campaign=helene-lange-pedagoga-alemana-sobre-la-educacion-quien-ensena-es-alguien-que-da-por-eso-debemos-procurar-tener-algo-que-ofrecer",
-     "source": "Merca2.0",
-     "category": "marketing",
-     "original_title": "Helene Lange, pedagoga alemana sobre la educación: “Quien enseña es alguien que da; por eso debemos procurar tener algo que ofrecer”"
-    },
-    {
-     "title": "McDonald’s recupera el espíritu de «Solo en casa» en su nueva campaña navideña con Macaulay Culkin",
-     "summary": "La marca se alía con el actor para llevar el universo de la película a sus restaurantes, permitiendo a varios clientes pasar una noche dentro de uno de sus establecimientos.",
-     "why": "",
-     "link": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/mcdonalds-recupera-espiritu-solo-casa-nueva-campana-navidena",
-     "source": "MarketingDirecto",
-     "category": "marketing",
-     "original_title": "McDonald’s recupera el espíritu de «Solo en casa» en su nueva campaña navideña con Macaulay Culkin"
-    },
-    {
-     "title": "Mientras 8 de cada 10 mexicanos quieren ahorrar, solo 42% logra hacerlo de forma constante",
-     "summary": "Ahorrar sigue siendo una prioridad para la mayoría de los mexicanos, pero convertir esa intención en dinero disponible al final del mes se ha vuelto cada vez más complicado",
-     "why": "",
-     "link": "https://www.merca20.com/mientras-8-de-cada-10-mexicanos-quieren-ahorrar-solo-42-logra-hacerlo-de-forma-constante/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-8-de-cada-10-mexicanos-quieren-ahorrar-solo-42-logra-hacerlo-de-forma-constante",
-     "source": "Merca2.0",
-     "category": "marketing",
-     "original_title": "Mientras 8 de cada 10 mexicanos quieren ahorrar, solo 42% logra hacerlo de forma constante"
-    }
-   ],
-   "trend_note": "",
-   "action_idea": "",
-   "ai": false,
-   "date": "2026-12-08",
-   "label": "martes 8 de diciembre",
-   "created": "2026-12-08T10:32:23.081093+00:00"
   }
  ]
 }
