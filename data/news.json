@@ -1,49 +1,46 @@
 {
- "updated": "2026-12-24T01:44:43.837775+00:00",
- "sources_ok": 32,
+ "updated": "2026-12-24T08:32:55.225472+00:00",
+ "sources_ok": 31,
  "sources_total": 32,
- "sources_failed": [],
+ "sources_failed": [
+  "Marketing4eCommerce"
+ ],
  "count": 900,
  "trends": [
   {
    "term": "google",
    "count": 41,
-   "growth": 3.2
-  },
-  {
-   "term": "navidad",
-   "count": 32,
-   "growth": 2.5
+   "growth": 3.5
   },
   {
    "term": "search",
    "count": 19,
-   "growth": 4.1
-  },
-  {
-   "term": "ads",
-   "count": 19,
-   "growth": 6.4
-  },
-  {
-   "term": "comprar",
-   "count": 17,
-   "growth": 5.0
-  },
-  {
-   "term": "marketing",
-   "count": 26,
-   "growth": 2.6
-  },
-  {
-   "term": "openai",
-   "count": 15,
    "growth": 4.5
   },
   {
-   "term": "primer",
-   "count": 9,
-   "growth": 4.4
+   "term": "navidad",
+   "count": 31,
+   "growth": 2.4
+  },
+  {
+   "term": "ads",
+   "count": 18,
+   "growth": 5.3
+  },
+  {
+   "term": "comprar",
+   "count": 16,
+   "growth": 4.8
+  },
+  {
+   "term": "openai",
+   "count": 14,
+   "growth": 3.8
+  },
+  {
+   "term": "marketing",
+   "count": 23,
+   "growth": 1.9
   },
   {
    "term": "marca",
@@ -58,17 +55,12 @@
   {
    "term": "amazon",
    "count": 9,
-   "growth": 5.4
+   "growth": 7.0
   },
   {
    "term": "data",
    "count": 9,
    "growth": 3.7
-  },
-  {
-   "term": "dos",
-   "count": 8,
-   "growth": 4.8
   },
   {
    "term": "clint eastwood",
@@ -86,17 +78,223 @@
    "growth": 3.3
   },
   {
-   "term": "españa",
-   "count": 10,
-   "growth": 2.5
-  },
-  {
    "term": "muse",
    "count": 7,
    "growth": 3.5
+  },
+  {
+   "term": "dos",
+   "count": 7,
+   "growth": 3.5
+  },
+  {
+   "term": "precio",
+   "count": 6,
+   "growth": 4.9
+  },
+  {
+   "term": "lego",
+   "count": 6,
+   "growth": 4.9
   }
  ],
  "items": [
+  {
+   "title": "Andalucía publica una orden para regular el uso de mascarillas en hospitales y residencias a partir de hoy",
+   "link": "https://www.xataka.com/medicina-y-salud/andalucia-publica-orden-para-regular-uso-mascarillas-hospitales-residencias-a-partir-hoy",
+   "date": "2026-12-24T08:10:12+00:00",
+   "summary": "A partir de este 24 de diciembre, Andalucía cuenta con un nuevo marco legal para recuperar la obligatoriedad de la mascarilla en los hospitales, centros de salud y residencias, tanto públicas como privadas, ante el repunte de casos de gripe en todo nuestro país. Cuánto durará.…",
+   "image": "https://i.blogs.es/2c3ca0/mascarilla/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T08:32:55.225472+00:00",
+   "topics": []
+  },
+  {
+   "title": "Regala un boleto en esta Navidad: Congreso Nacional de Mercadotecnia ofrece entradas al 2×1 para compartir una experiencia profesional",
+   "link": "https://www.merca20.com/boletos-al-2x1-congreso-nacional-de-mercadotecnia-2027-de-merca2-0-lanza-promocion-especial/?utm_source=rss&utm_medium=rss&utm_campaign=boletos-al-2x1-congreso-nacional-de-mercadotecnia-2027-de-merca2-0-lanza-promocion-especial",
+   "date": "2026-12-24T08:00:56+00:00",
+   "summary": "El Congreso Nacional de Mercadotecnia 2027 representa una oportunidad para acercarse a las tendencias de la industria y establecer relaciones con profesionales que comparten intereses y desafíos similares",
+   "image": "https://files.merca20.com/uploads/2026/12/congreso-nacional-de-mercadotecnia-2027-1-ipm3eea8a8c59d54c0f8cd20097f6fd2ee3.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T08:32:55.225472+00:00",
+   "topics": []
+  },
+  {
+   "title": "ChatGPT, Microsoft Copilot y Claude compiten por conquistar las oficinas y el trabajo de millones de empleados",
+   "link": "https://www.merca20.com/chatgpt-microsoft-copilot-y-claude-compiten-por-conquistar-las-oficinas-y-el-trabajo-de-millones-de-empleados/?utm_source=rss&utm_medium=rss&utm_campaign=chatgpt-microsoft-copilot-y-claude-compiten-por-conquistar-las-oficinas-y-el-trabajo-de-millones-de-empleados",
+   "date": "2026-12-24T07:40:51+00:00",
+   "summary": "La inteligencia artificial dejó de ser una herramienta exclusiva de especialistas y comenzó a ganar espacio en las oficinas",
+   "image": "https://files.merca20.com/uploads/2026/05/INTELIGENCIA-ARTIFICIAL-IA-IMAGEN-GENERADA-CON-GEMINI-1.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T08:32:55.225472+00:00",
+   "topics": []
+  },
+  {
+   "title": "El verdadero reto del marketing en la era de la IA no es comunicarla, sino darle sentido",
+   "link": "https://www.merca20.com/el-verdadero-reto-del-marketing-en-la-era-de-la-ia-no-es-comunicarla-sino-darle-sentido/?utm_source=rss&utm_medium=rss&utm_campaign=el-verdadero-reto-del-marketing-en-la-era-de-la-ia-no-es-comunicarla-sino-darle-sentido",
+   "date": "2026-12-24T07:00:21+00:00",
+   "summary": "La inteligencia artificial está modificando las reglas de producción, distribución y análisis de la comunicación.",
+   "image": "https://files.merca20.com/uploads/2026/12/marketing-ipmae54d3fb35dc4e80a572dd51aed61e4c.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T08:32:55.225472+00:00",
+   "topics": []
+  },
+  {
+   "title": "Endesa empezó 2026 con un ciberataque. Lo va a cerrar con un acceso no autorizado: nombre, teléfono y DNI, robados",
+   "link": "https://www.xataka.com/seguridad/endesa-empezo-2026-ciberataque-va-a-cerrar-acceso-no-autorizado-nombre-telefono-dni-robados",
+   "date": "2026-12-24T06:47:03+00:00",
+   "summary": "El 13 de enero de este año contábamos que Endesa había sufrido un ciberataque. Pues bien, la empresa energética se va a despedir con otro ciberataque, de acuerdo con una carta a sus clientes que se ha filtrado en Twitter y de la que se han hecho eco medios como BandaAncha. Al…",
+   "image": "https://i.blogs.es/805a5b/alerta-cibernetica-sobre-el-edificio-endesa/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T08:32:55.225472+00:00",
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "La IA empieza a tomar decisiones: el 44% de los españoles la utilizó en su última compra",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/inteligencia-artificial-decisiones-consumidores-compras-llyc",
+   "date": "2026-12-24T06:30:00+00:00",
+   "summary": "LLYC analiza cómo los agentes personales de IA están pasando de recomendar productos a ejecutar tareas en nombre de los usuarios. Este cambio obliga a las marcas a replantear su relación con los clientes.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/cerebro-dual-estudio-llyc.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T08:32:55.225472+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Why Do Brands Give Away Free Products? 5 Marketing Strategies Behind the Gifts You Receive",
+   "link": "https://www.merca20.com/giveaway-marketing-how-brands-use-free-gifts-to-attract-customers-and-build-loyalty/?utm_source=rss&utm_medium=rss&utm_campaign=giveaway-marketing-how-brands-use-free-gifts-to-attract-customers-and-build-loyalty",
+   "date": "2026-12-24T05:58:37+00:00",
+   "summary": "Discover what a giveaway is and how brands use free gifts, product samples, and promotional rewards to attract customers and build loyalty.",
+   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipm03182ab3aca24f8dbf51d8d3e35b5a7c.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T08:32:55.225472+00:00",
+   "topics": []
+  },
+  {
+   "title": "Dove turns four 2027 fashion trends into a new beauty collection featuring shampoo, deodorant, and more",
+   "link": "https://www.merca20.com/dove-turns-four-2027-fashion-trends-into-a-new-beauty-collection-featuring-shampoo-deodorant-and-more/?utm_source=rss&utm_medium=rss&utm_campaign=dove-turns-four-2027-fashion-trends-into-a-new-beauty-collection-featuring-shampoo-deodorant-and-more",
+   "date": "2026-12-24T05:29:08+00:00",
+   "summary": "Dove transforms four 2027 fashion trends into a collection of beauty and personal care products available exclusively at Target.",
+   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipm305ff2841bf04d159bcc8a2805b6069e.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T08:32:55.225472+00:00",
+   "topics": []
+  },
+  {
+   "title": "Digiday’s guide to what’s in and out for publishers in 2027",
+   "link": "https://digiday.com/media/digidays-guide-to-whats-in-and-out-for-publishers-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-24T05:01:00+00:00",
+   "summary": "2026 was the year Google Zero went from publisher bogeyman to planning assumption. Here’s Digiday’s guide to what’s in and out for publishers in 2027.",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/12/Intro-Banner.jpg",
+   "source": "Digiday",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-24T08:32:55.225472+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Digiday+ Research: How content formats shape creator campaign performance",
+   "link": "https://digiday.com/marketing/digiday-research-how-content-formats-shape-creator-campaign-performance/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-24T05:01:00+00:00",
+   "summary": "Creator-brand partnerships have expanded over the past year as brands continue to build out their creator marketing strategies.",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/10/creator-revenue-digiday.webp",
+   "source": "Digiday",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-24T08:32:55.225472+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes",
+    "publicidad"
+   ]
+  },
+  {
+   "title": "The creator economy’s winners and losers of 2026",
+   "link": "https://digiday.com/media/the-creator-economys-winners-and-losers-of-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-24T05:01:00+00:00",
+   "summary": "TikTok Shop, creators as broadcast channels, transactional content, AI slop; where does it fall on the creator economy success scale?",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2025/05/robot-thumbs-up-digiday.webp",
+   "source": "Digiday",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-24T08:32:55.225472+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes",
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Toyota Launches Free Adventure Microseries About Two Friends Exploring Las Vegas in a Tacoma",
+   "link": "https://www.merca20.com/toyota-launches-free-adventure-microseries-about-two-friends-exploring-las-vegas-in-a-tacoma/?utm_source=rss&utm_medium=rss&utm_campaign=toyota-launches-free-adventure-microseries-about-two-friends-exploring-las-vegas-in-a-tacoma",
+   "date": "2026-12-24T04:22:54+00:00",
+   "summary": "Toyota and Canela Media launch Beyond the Road, a six-episode vertical microseries that features the Tacoma in an adventure story.",
+   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipm305ff2841bf04d159bcc8a2805b6069e.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T08:32:55.225472+00:00",
+   "topics": []
+  },
+  {
+   "title": "Casio Unveils Honda Type R Watch Featuring the Original Paint Used on Honda’s Sports Cars",
+   "link": "https://www.merca20.com/casio-unveils-honda-type-r-watch-featuring-the-original-paint-used-on-hondas-sports-cars/?utm_source=rss&utm_medium=rss&utm_campaign=casio-unveils-honda-type-r-watch-featuring-the-original-paint-used-on-hondas-sports-cars",
+   "date": "2026-12-24T02:45:53+00:00",
+   "summary": "Casio and Honda unveil a special-edition watch featuring genuine automotive paint and design details inspired by more than 30 years of Honda Type R history.",
+   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipmd2852bfb87fa4025b362f3c430a8c1e5.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T08:32:55.225472+00:00",
+   "topics": []
+  },
+  {
+   "title": "Dove convierte cuatro tendencias de moda de 2027 en una colección de productos de belleza, shampoo, desodorantes y más",
+   "link": "https://www.merca20.com/dove-convierte-cuatro-tendencias-de-moda-de-2027-en-una-coleccion-de-productos-de-belleza-shampoo-desodorantes-y-mas/?utm_source=rss&utm_medium=rss&utm_campaign=dove-convierte-cuatro-tendencias-de-moda-de-2027-en-una-coleccion-de-productos-de-belleza-shampoo-desodorantes-y-mas",
+   "date": "2026-12-24T01:50:53+00:00",
+   "summary": "Dove transforma cuatro tendencias de moda de 2027 en una colección de productos de belleza y cuidado personal que se venderá exclusivamente en Target.",
+   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipm305ff2841bf04d159bcc8a2805b6069e.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T08:32:55.225472+00:00",
+   "topics": []
+  },
   {
    "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/",
@@ -107,8 +305,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-24T01:44:43.837775+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-24T01:44:43.837775+00:00",
    "topics": [
     "seo",
     "publicidad"
@@ -124,8 +322,8 @@
    "category": "ia",
    "lang": "en",
    "type": "newsletter",
-   "first_seen": "2026-12-24T01:44:43.837775+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-24T01:44:43.837775+00:00",
    "topics": []
   },
   {
@@ -194,8 +392,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-24T01:44:43.837775+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-24T01:44:43.837775+00:00",
    "topics": [
     "seo",
     "ecommerce"
@@ -291,8 +489,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-24T01:44:43.837775+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-24T01:44:43.837775+00:00",
    "topics": [
     "publicidad"
    ]
@@ -335,8 +533,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-24T01:44:43.837775+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-24T01:44:43.837775+00:00",
    "topics": [
     "seo"
    ]
@@ -613,6 +811,20 @@
    "topics": []
   },
   {
+   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+   "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+   "date": "2026-12-23T18:12:10+00:00",
+   "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2215666246.jpg?resize=1200,800",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-24T08:32:55.225472+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
    "title": "Marketing Problem Or Product Problem – We Paused Ads In 12 States To Find Out",
    "link": "https://www.searchenginejournal.com/marketing-problem-or-product-problem-we-paused-ads-in-12-states-to-find-out/599679/",
    "date": "2026-12-23T18:00:42+00:00",
@@ -753,8 +965,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-24T01:44:43.837775+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-24T01:44:43.837775+00:00",
    "topics": [
     "publicidad"
    ]
@@ -2387,6 +2599,20 @@
    "type": "article",
    "og_tried": true,
    "first_seen": "2026-12-23T21:09:49.762051+00:00",
+   "topics": []
+  },
+  {
+   "title": "A Sonnet for Another Machine",
+   "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "date": "2026-12-23T00:00:00+00:00",
+   "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-24T08:32:55.225472+00:00",
+   "og_tried": true,
    "topics": []
   },
   {
@@ -9602,7 +9828,7 @@
    "date": "2026-12-18T16:00:00+00:00",
    "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12273,7 +12499,7 @@
    "date": "2026-12-17T17:00:00+00:00",
    "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12712,238 +12938,6 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-17T19:12:45.588846+00:00",
-   "topics": []
-  },
-  {
-   "title": "Google activa su core update de diciembre y advierte de que llegará otra en enero",
-   "link": "https://marketing4ecommerce.net/google-activa-su-core-update-de-diciembre-y-advierte-de-que-llegara-otra-en-enero/",
-   "date": "2026-12-17T14:30:48+00:00",
-   "summary": "Google se centrará en mejorar la forma en que sus sistemas clasifican el contenido relevante, también para preguntas más largas y complejas.[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/core-update-google-1-1024x614.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-17T19:12:45.588846+00:00",
-   "topics": [
-    "seo",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-   "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-   "date": "2026-12-17T14:30:22+00:00",
-   "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick.png?resize=1200,790",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-17T19:12:45.588846+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "The Best AI Podcasts of 2026",
-   "link": "https://www.marketingaiinstitute.com/blog/best-ai-podcasts-of-2026",
-   "date": "2026-12-17T14:30:00+00:00",
-   "summary": "It’s been a fast-paced year in AI, and podcasts helped everyone keep up. We know here at SmarterX, producing our weekly podcast, The Artificial Intelligence Show, forces us to stay on top of the latest AI news. We use lots of great sources, including other podcasts, to do that.",
-   "image": "https://www.marketingaiinstitute.com/hubfs/Best%20Podcasts%2026.png",
-   "source": "Marketing AI Institute",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-17T19:12:45.588846+00:00",
-   "topics": []
-  },
-  {
-   "title": "Cinco regalos para padres primerizos (que no son ni ropita ni peluches) y les salvarán el día a día",
-   "link": "https://www.xataka.com/seleccion/cinco-regalos-para-padres-primerizos-que-no-ropita-peluches-les-salvaran-dia-a-dia",
-   "date": "2026-12-17T14:16:01+00:00",
-   "summary": "Cuando llega un bebé a casa, la ilusión es enorme, pero los cajones se llenan enseguida de bodis repetidos, peluches que nadie usa y regalos tan bonitos como poco prácticos. Lo que unos padres primerizos agradecen de verdad en esos primeros meses son las soluciones que les…",
-   "image": "https://i.blogs.es/b595f7/regalos-padres-primerizos/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-17T19:12:45.588846+00:00",
-   "topics": []
-  },
-  {
-   "title": "What artists taught us about creative tools in 2026",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-   "date": "2026-12-17T14:00:00+00:00",
-   "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-17T19:12:45.588846+00:00",
-   "topics": []
-  },
-  {
-   "title": "400 euros de descuento en este portátil LG con Windows 11. Pesa poco, tiene muy buena batería y está de oferta en los Súper Tecnoprecios",
-   "link": "https://www.xataka.com/seleccion/400-euros-descuento-este-portatil-lg-windows-11-pesa-poco-tiene-muy-buena-bateria-esta-oferta-super-tecnoprecios",
-   "date": "2026-12-17T13:46:02+00:00",
-   "summary": "Tras un Black Friday cargado de ofertas y varias campañas posteriores a sus espaldas, El Corte Inglés da comienzo a unos nuevos Súper Tecnoprecios que estarán disponibles hasta el próximo 20 de diciembre. Si buscamos un buen ordenador para estudiar o trabajar, ahora mismo…",
-   "image": "https://i.blogs.es/4187ef/lg-grambook/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-17T14:11:58.375117+00:00",
-   "topics": [
-    "publicidad",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "De las 10 estrellas que los científicos sospechaban que podían ser megaestructuras artificiales, solo quedan 2 cuyas señales aún no tienen explicación",
-   "link": "https://www.xataka.com/espacio/10-estrellas-que-cientificos-sospechaban-que-podian-ser-megaestructuras-artificiales-solo-quedan-2-cuyas-senales-no-tienen-explicacion",
-   "date": "2026-12-17T13:34:40+00:00",
-   "summary": "¿Estamos solos en el Universo? Probabilísticamente hablando, lo lógico sería que no. No íbamos a tener tanta suerte. Sin embargo, si hay más civilizaciones ahí fuera, no será fácil encontrarlas. Muchos científicos coinciden en que la clave para dar con ellas sería buscar rastros…",
-   "image": "https://i.blogs.es/7dc1a2/esferas-de-dyson/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-17T14:11:58.375117+00:00",
-   "topics": []
-  },
-  {
-   "title": "El Corte Inglés renueva The Shop como escaparate de tendencias, diseño y regalos originales",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/corte-ingles-the-shop-tendencias-regalos-originales",
-   "date": "2026-12-17T13:32:49+00:00",
-   "summary": "La cadena de grandes almacenes da un cambio de aires a estos espacios, donde se encuentran desde los productos más virales hasta los más singulares.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/corte-ingles-the-shop.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-17T14:11:58.375117+00:00",
-   "topics": []
-  },
-  {
-   "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-   "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-   "date": "2026-12-17T13:30:00+00:00",
-   "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "source": "The Verge IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-17T14:11:58.375117+00:00",
-   "topics": []
-  },
-  {
-   "title": "Amazon todavía vende el Fire TV Stick que permite instalar apps externas. Y además se puede comprar de oferta",
-   "link": "https://www.xataka.com/seleccion/amazon-todavia-vende-fire-tv-stick-que-permite-instalar-apps-externas-se-puede-comprar-oferta",
-   "date": "2026-12-17T13:15:59+00:00",
-   "summary": "La idea de que los Fire TV Stick viniesen con VegaOS no gustó a todo el mundo, y es que la llegada de este sistema operativo viene con limitaciones acerca de lo que podemos instalar. Se acabaron las apps externas. Sin embargo, todavía quedan algunos modelos como el Fire TV Stick…",
-   "image": "https://i.blogs.es/4e0669/fire-tv-stick-4k-plus/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-17T14:11:58.375117+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Una campaña publicitaria ofrece 13 excusas para evitar las reuniones navideñas y quedarse en casa",
-   "link": "https://www.merca20.com/campana-publicitaria-excusas-reuniones-navidenas-just-eat/?utm_source=rss&utm_medium=rss&utm_campaign=campana-publicitaria-excusas-reuniones-navidenas-just-eat",
-   "date": "2026-12-17T13:09:13+00:00",
-   "summary": "Una plataforma de delivery creó videos que simulan emergencias para ayudar a sus clientes a cancelar compromisos navideños. Otras dos marcas utilizaron estrategias similares.",
-   "image": "https://files.merca20.com/uploads/2026/11/bigstock-Christmas-Gift-For-You-110331245.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-17T14:11:58.375117+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "De Boris Izaguirre en chándal a Alaska bronceada: la campaña de Navidad de Aldi consigue lo «imposible»",
-   "link": "https://www.marketingdirecto.com/campanas-navidenas/aldi-campana-navidad-alaska-boris-izaguirre",
-   "date": "2026-12-17T13:06:29+00:00",
-   "summary": "La cadena de supermercados reivindica con una idea divertida que disfrutar de productos de calidad y cuidar el bolsillo a la vez, es compatible.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/aldi-anuncio-navidad-2026-alaska-boris-2.jpg",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-17T14:11:58.375117+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "What To Keep & Drop In AI Search For 2027 – Google, ChatGPT & Agents via @sejournal, @MattGSouthern",
-   "link": "https://www.searchenginejournal.com/what-to-keep-drop-in-ai-search-for-2027-google-chatgpt-agents/601602/",
-   "date": "2026-12-17T13:00:13+00:00",
-   "summary": "SEJ panelists sort this year's AI search changes into what to keep and drop next year, from tracking and ads to agents and brand pages.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/sej-live-session-1.webp",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-17T14:11:58.375117+00:00",
-   "topics": [
-    "seo",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "TikTok, multada con 1.900 millones por su diseño adictivo: «funciona como una tragaperras», según la UE",
-   "link": "https://www.marketingdirecto.com/digital-general/social-media-marketing/tiktok-multada-millones-diseno-adictivo-funciona-tragaperras-ue",
-   "date": "2026-12-17T13:00:05+00:00",
-   "summary": "La Comisión Europea acusa a TikTok de ignorar los riesgos que entraña para los usuarios el diseño adictivo de su app.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/tiktok-diseno-adictivo.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-17T14:11:58.375117+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "How Disney’s ‘Avengers: Doomsday’ assembled the world’s mightiest brands",
-   "link": "https://www.marketingdive.com/news/how-disneys-avengers-doomsday-assembled-the-worlds-mightiest-brands/886085/",
-   "date": "2026-12-17T13:00:00+00:00",
-   "summary": "Dunkin’, Dave & Busters and Jeep are among the marketers that doubled down on cross-channel partnerships with the superhero blockbuster.",
-   "image": "https://imgproxy.divecdn.com/HAptl_ljLwc39SZDZoSa0MIjEOK7vplXFtThtSkLEp4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9NVU5DSEtJTl9pbmN1cnNpb25fMS5qcGc=.webp",
-   "source": "Marketing Dive",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-17T14:11:58.375117+00:00",
-   "topics": []
-  },
-  {
-   "title": "How household cleaning brand Blueland is taking on Unilever, Clorox",
-   "link": "https://www.marketingdive.com/news/how-household-cleaning-brand-blueland-is-taking-on-unilever-clorox/886006/",
-   "date": "2026-12-17T13:00:00+00:00",
-   "summary": "As the company nears $200 million in revenue this year, CEO Sarah Paiji Yoo explains how it is carving out space in a category dominated by giants.",
-   "image": "https://imgproxy.divecdn.com/2ii4g2fQW6UsNWyKiJ9462Hojq8nrUF8KNof7S9PqPA/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9CbHVlbGFuZF9QUl9JbWFnZV9CcmFuZF9SZWZyZXNoX0xhdW5jaF8yMDI2X0ZpbmFsMDQuanBn.webp",
-   "source": "Marketing Dive",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-17T14:11:58.375117+00:00",
    "topics": []
   }
  ]
