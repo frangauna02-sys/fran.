@@ -1,39 +1,36 @@
 {
- "updated": "2026-12-24T16:14:31.242034+00:00",
- "sources_ok": 32,
+ "updated": "2026-12-24T21:25:05.520350+00:00",
+ "sources_ok": 31,
  "sources_total": 32,
- "sources_failed": [],
+ "sources_failed": [
+  "Marketing4eCommerce"
+ ],
  "count": 900,
  "trends": [
   {
    "term": "google",
-   "count": 40,
-   "growth": 3.0
+   "count": 38,
+   "growth": 2.5
   },
   {
    "term": "ads",
-   "count": 20,
-   "growth": 5.9
-  },
-  {
-   "term": "search",
    "count": 19,
-   "growth": 3.5
-  },
-  {
-   "term": "comprar",
-   "count": 16,
-   "growth": 6.3
+   "growth": 5.6
   },
   {
    "term": "navidad",
    "count": 30,
-   "growth": 2.1
+   "growth": 2.0
   },
   {
-   "term": "meta",
-   "count": 9,
-   "growth": 4.4
+   "term": "comprar",
+   "count": 15,
+   "growth": 5.1
+  },
+  {
+   "term": "search",
+   "count": 18,
+   "growth": 3.1
   },
   {
    "term": "marca",
@@ -41,9 +38,14 @@
    "growth": 7.0
   },
   {
-   "term": "muse",
-   "count": 8,
-   "growth": 4.8
+   "term": "christmas",
+   "count": 10,
+   "growth": 3.5
+  },
+  {
+   "term": "meta",
+   "count": 9,
+   "growth": 3.7
   },
   {
    "term": "clint eastwood",
@@ -56,24 +58,14 @@
    "growth": 4.3
   },
   {
-   "term": "agents",
-   "count": 7,
-   "growth": 5.6
-  },
-  {
    "term": "marketing",
    "count": 19,
    "growth": 1.4
   },
   {
-   "term": "openai",
-   "count": 12,
-   "growth": 2.3
-  },
-  {
-   "term": "precio",
-   "count": 6,
-   "growth": 4.9
+   "term": "amazon",
+   "count": 8,
+   "growth": 3.3
   },
   {
    "term": "lego",
@@ -86,17 +78,234 @@
    "growth": 7.0
   },
   {
-   "term": "christmas",
-   "count": 8,
-   "growth": 2.9
+   "term": "agents",
+   "count": 6,
+   "growth": 3.8
   },
   {
    "term": "daily",
    "count": 7,
    "growth": 2.9
+  },
+  {
+   "term": "visibility",
+   "count": 5,
+   "growth": 4.2
+  },
+  {
+   "term": "sigue",
+   "count": 5,
+   "growth": 4.2
   }
  ],
  "items": [
+  {
+   "title": "Google Research Uses Tuples To Evaluate Sources In AI Answers via @sejournal, @martinibuster",
+   "link": "https://www.searchenginejournal.com/google-research-uses-tuples-to-evaluate-sources-in-ai-answers/602992/",
+   "date": "2026-12-24T20:21:41+00:00",
+   "summary": "Google researchers use tuples to examine how a website's relationships can affect the trustworthiness of AI search answers.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-tuples-research-356.jpg",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-24T21:25:05.520350+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "Mientras las servilletas Kleenex superan los 100 pesos en Amazon, Tiendas 3B vende las Sublime por 19 pesos",
+   "link": "https://www.merca20.com/mientras-las-servilletas-kleenex-superan-los-100-pesos-en-amazon-tiendas-3b-vende-las-sublime-por-19-pesos/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-las-servilletas-kleenex-superan-los-100-pesos-en-amazon-tiendas-3b-vende-las-sublime-por-19-pesos",
+   "date": "2026-12-24T19:55:16+00:00",
+   "summary": "Tiendas 3B vende 200 servilletas Sublime por 19 pesos, frente a los 101.79 pesos de Kleenex en Amazon y los 20 pesos de Pétalo en Bodega Aurrera.",
+   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipmed47d96a0e6d4f86b7697b8672c71286.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T21:25:05.520350+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Starbucks anuncia horarios especiales para Navidad y Año Nuevo 2026: ¿a qué hora abre y cierra el 24, 25 y 31 de diciembre y 1 de enero?",
+   "link": "https://www.merca20.com/starbucks-anuncia-horarios-especiales-para-navidad-y-ano-nuevo-2026-a-que-hora-abre-y-cierra-el-24-25-y-31-de-diciembre-y-1-de-enero/?utm_source=rss&utm_medium=rss&utm_campaign=starbucks-anuncia-horarios-especiales-para-navidad-y-ano-nuevo-2026-a-que-hora-abre-y-cierra-el-24-25-y-31-de-diciembre-y-1-de-enero",
+   "date": "2026-12-24T19:20:03+00:00",
+   "summary": "Conoce los horarios especiales de Starbucks en Navidad y Año Nuevo 2026, a qué hora abre y cierra el 24, 25 y 31 de diciembre y 1 de enero de 2027",
+   "image": "https://files.merca20.com/uploads/2026/12/starbucks-logo-ipmc2881b9132b84368a726ab2e15106d75.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T21:25:05.520350+00:00",
+   "topics": []
+  },
+  {
+   "title": "El botón de cerrar las puertas del ascensor lleva 30 años sin hacer nada en muchos edificios de Estados Unidos",
+   "link": "https://www.xataka.com/historia-tecnologica/boton-cerrar-puertas-ascensor-lleva-30-anos-hacer-nada-muchos-edificios-estados-unidos",
+   "date": "2026-12-24T19:00:27+00:00",
+   "summary": "Lo veo siempre que me desplazo en transporte público o estoy en una gran zona comercial: cuando me meto en un ascensor con otros desconocidos, alguien pulsa el botón para cerrar las puertas con la intención de así partir hacia la planta a la que queremos ir más pronto. Y resulta…",
+   "image": "https://i.blogs.es/d0125e/photo-1585293878107-569e3ebdab53/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T21:25:05.520350+00:00",
+   "topics": []
+  },
+  {
+   "title": "From KPop Demon Hunters to Naruto and the Grinch: How McDonald’s Turned Collectibles Into a Marketing Strategy in 2026",
+   "link": "https://www.merca20.com/from-kpop-demon-hunters-to-naruto-and-the-grinch-how-mcdonalds-turned-collectibles-into-a-marketing-strategy-in-2026/?utm_source=rss&utm_medium=rss&utm_campaign=from-kpop-demon-hunters-to-naruto-and-the-grinch-how-mcdonalds-turned-collectibles-into-a-marketing-strategy-in-2026",
+   "date": "2026-12-24T18:12:37+00:00",
+   "summary": "From KPop Demon Hunters to Naruto and Home Alone, discover how McDonald’s tapped into fandoms and collectible culture through its 2026 marketing campaigns.",
+   "image": "https://files.merca20.com/uploads/2026/12/de-las-guerreras-k-pop-a-naruto-pasando-por-el-grinch-asi-conquisto-mcdonald-s-a-ipm80d0f5d759eb4dbebabe7a3236197ec6.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T21:25:05.520350+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Track Santa On Christmas Eve 2026 (Via NORAD & Google) via @sejournal, @theshelleywalsh",
+   "link": "https://www.searchenginejournal.com/track-santa-on-christmas-eve-2026-via-norad-google/602634/",
+   "date": "2026-12-24T18:00:50+00:00",
+   "summary": "Santa is on his way, and you can watch him travel across the globe on a live map.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/santa-clause-817.jpeg",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-24T21:25:05.520350+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "La invención del panettone: la obsesión de España por el dulce italiano ya le pisa los talones al tradicional roscón",
+   "link": "https://www.xataka.com/magnet/invencion-panettone-obsesion-espana-dulce-italiano-le-pisa-talones-al-tradicional-roscon",
+   "date": "2026-12-24T18:00:30+00:00",
+   "summary": "En la última década, el panetone ha inundado el mercado español, provocando una guerra entre los fabricantes italianos y cambiando sustancialmente algunos de los hábitos más asentados de la Navidad española. La pregunta es... ¿por qué? Y hay parte de la explicación que es…",
+   "image": "https://i.blogs.es/70f66d/photo-1577997292450-3d6823b0d934/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T21:25:05.520350+00:00",
+   "topics": []
+  },
+  {
+   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "date": "2026-12-24T18:00:00+00:00",
+   "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows,…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
+   "source": "The Verge IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-24T21:25:05.520350+00:00",
+   "topics": []
+  },
+  {
+   "title": "Cerveza Patagonia reemplaza sus paisajes de montaña por bosques quemados y exhibe latas vacías en supermercados",
+   "link": "https://www.merca20.com/cerveza-patagonia-latas-vacias-incendios-forestales/?utm_source=rss&utm_medium=rss&utm_campaign=cerveza-patagonia-latas-vacias-incendios-forestales",
+   "date": "2026-12-24T17:53:02+00:00",
+   "summary": "La marca argentina y draftLine AR cambiaron las ilustraciones de sus latas y las exhibieron vacías en supermercados. La acción acompaña un programa de prevención de incendios en la Patagonia.",
+   "image": "https://files.merca20.com/uploads/2026/11/Cerveza-.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T21:25:05.520350+00:00",
+   "topics": []
+  },
+  {
+   "title": "Aparta, Rudolph, que llegan los ciervos que brillan de verdad",
+   "link": "https://www.xataka.com/ecologia-y-naturaleza/aparta-rudolph-que-llegan-ciervos-que-brillan-verdad",
+   "date": "2026-12-24T17:30:28+00:00",
+   "summary": "¡Piensa en renos brillantes! Lo más probable es que te haya venido a la mente Rudolph, el reno de Papá Noel cuya nariz roja brilla sin parar. Pero Rudolph es un reno mágico. Cuando eres un animal con magia, brillar es lo más normal del mundo. Por eso, es aún más fascinante que…",
+   "image": "https://i.blogs.es/422b33/ciervo-de-cola-blanca/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T21:25:05.520350+00:00",
+   "topics": []
+  },
+  {
+   "title": "From Local Coffee Shops to Sephora, How Customer Appreciation Builds Brand Loyalty",
+   "link": "https://www.merca20.com/from-local-coffee-shops-to-sephora-how-customer-appreciation-builds-brand-loyalty/?utm_source=rss&utm_medium=rss&utm_campaign=from-local-coffee-shops-to-sephora-how-customer-appreciation-builds-brand-loyalty",
+   "date": "2026-12-24T17:11:34+00:00",
+   "summary": "Discover what customer appreciation is and why businesses offer gifts and complimentary items to customers as part of their marketing strategies.",
+   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipmd2852bfb87fa4025b362f3c430a8c1e5.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T21:25:05.520350+00:00",
+   "topics": []
+  },
+  {
+   "title": "Buscaban un caza perdido en 1962 y encontraron una goleta intacta que se hundió en 1880 con 2.000 barriles de pólvora",
+   "link": "https://www.xataka.com/magnet/buscaban-caza-perdido-1962-encontraron-goleta-intacta-que-se-hundio-1880-2-000-barriles-polvora",
+   "date": "2026-12-24T17:00:32+00:00",
+   "summary": "El 1 de agosto de 1880, un fuerte temporal mandó al fondo del lago Superior, en la frontera entre Estados Unidos y Canadá, una pequeña goleta de 15 metros de eslora llamada Tom Boy. La buena noticia es que todos sus ocupantes salvaron la vida. La mala noticia es que toda la…",
+   "image": "https://i.blogs.es/194e9c/naufragio-sumergido-en-aguas-profundas/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T21:25:05.520350+00:00",
+   "topics": []
+  },
+  {
+   "title": "Países Bajos prohíbe la venta de las gafas inteligentes de Meta por vulnerar la privacidad",
+   "link": "https://www.xataka.com/otros-dispositivos/paises-bajos-prohibe-gafas-inteligentes-meta-vulnerar-privacidad",
+   "date": "2026-12-24T16:44:00+00:00",
+   "summary": "Varios países habían rondado la idea, pero ha sido Países Bajos quien le ha puesto el cascabel al gato: un tribunal de Ámsterdam ha prohibido de forma cautelar a Meta comercializar sus gafas inteligentes con efecto inmediato, lo que atañe tanto a sus modelos propios como a los…",
+   "image": "https://i.blogs.es/bf5368/gafas/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T21:25:05.520350+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mientras HBO estrena la serie de Harry Potter en Navidad, Netflix lanza la última temporada de Emily en París y el final de Secreto Millonario",
+   "link": "https://www.merca20.com/mientras-hbo-estrena-la-serie-de-harry-potter-en-navidad-netflix-lanza-la-ultima-temporada-de-emily-en-paris-y-el-final-de-secreto-millonario/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-hbo-estrena-la-serie-de-harry-potter-en-navidad-netflix-lanza-la-ultima-temporada-de-emily-en-paris-y-el-final-de-secreto-millonario",
+   "date": "2026-12-24T16:21:12+00:00",
+   "summary": "HBO Max estrena Harry Potter en Navidad 2026 y Netflix lanza la última temporada de Emily en París y los capítulos finales de Secreto Millonario",
+   "image": "https://files.merca20.com/uploads/2026/12/emily-in-paris-ipmbc78ea16b00848b39c8d43916b52784e.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T21:25:05.520350+00:00",
+   "topics": []
+  },
+  {
+   "title": "No gifts for everyone, and no big spending: this is how some families are reorganizing their Christmas 2026 shopping",
+   "link": "https://www.merca20.com/no-gifts-for-everyone-and-no-big-spending-this-is-how-some-families-are-reorganizing-their-christmas-2026-shopping/?utm_source=rss&utm_medium=rss&utm_campaign=no-gifts-for-everyone-and-no-big-spending-this-is-how-some-families-are-reorganizing-their-christmas-2026-shopping",
+   "date": "2026-12-24T16:20:02+00:00",
+   "summary": "Fewer gifts, presents only for children, and budget-friendly products: this is how consumers are reorganizing their 2026 Christmas shopping.",
+   "image": "https://files.merca20.com/uploads/2026/12/regalo-de-navidad-ipmdec8d901d33b47e0a71055c0b01b404c.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T21:25:05.520350+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
   {
    "title": "Laura Bozzo reaparece antes de Navidad tras una emergencia médica que puso en riesgo su vida, envía mensaje importante al público",
    "link": "https://www.merca20.com/laura-bozzo-reaparece-antes-de-navidad-tras-una-emergencia-medica-que-puso-en-riesgo-su-vida-envia-mensaje-importante-al-publico/?utm_source=rss&utm_medium=rss&utm_campaign=laura-bozzo-reaparece-antes-de-navidad-tras-una-emergencia-medica-que-puso-en-riesgo-su-vida-envia-mensaje-importante-al-publico",
@@ -122,8 +331,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-24T16:14:31.242034+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-24T16:14:31.242034+00:00",
    "topics": []
   },
   {
@@ -188,8 +397,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-24T16:14:31.242034+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-24T16:14:31.242034+00:00",
    "topics": [
     "seo"
    ]
@@ -204,8 +413,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-24T16:14:31.242034+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-24T16:14:31.242034+00:00",
    "topics": []
   },
   {
@@ -218,8 +427,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-24T16:14:31.242034+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-24T16:14:31.242034+00:00",
    "topics": [
     "seo"
    ]
@@ -288,8 +497,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-24T16:14:31.242034+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-24T16:14:31.242034+00:00",
    "topics": [
     "seo"
    ]
@@ -317,8 +526,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-24T16:14:31.242034+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-24T16:14:31.242034+00:00",
    "topics": [
     "seo"
    ]
@@ -333,8 +542,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-24T16:14:31.242034+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-24T16:14:31.242034+00:00",
    "topics": [
     "seo",
     "publicidad"
@@ -350,8 +559,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-24T16:14:31.242034+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-24T16:14:31.242034+00:00",
    "topics": [
     "seo"
    ]
@@ -366,8 +575,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-24T16:14:31.242034+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-24T16:14:31.242034+00:00",
    "topics": [
     "seo",
     "publicidad"
@@ -396,8 +605,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-24T16:14:31.242034+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-24T16:14:31.242034+00:00",
    "topics": [
     "seo"
    ]
@@ -412,8 +621,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-24T16:14:31.242034+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-24T16:14:31.242034+00:00",
    "topics": [
     "seo"
    ]
@@ -534,8 +743,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-24T16:14:31.242034+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-24T16:14:31.242034+00:00",
    "topics": []
   },
   {
@@ -602,8 +811,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-24T16:14:31.242034+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-24T16:14:31.242034+00:00",
    "topics": [
     "redes"
    ]
@@ -713,8 +922,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-24T16:14:31.242034+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-24T16:14:31.242034+00:00",
    "topics": []
   },
   {
@@ -897,8 +1106,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-24T16:14:31.242034+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-24T16:14:31.242034+00:00",
    "topics": [
     "redes",
     "publicidad",
@@ -1474,7 +1683,7 @@
    "topics": []
   },
   {
-   "title": "Marketing Problem Or Product Problem – We Paused Ads In 12 States To Find Out",
+   "title": "Marketing Problem Or Product Problem – 5 Signals That Show Who Owns The Fix",
    "link": "https://www.searchenginejournal.com/marketing-problem-or-product-problem-we-paused-ads-in-12-states-to-find-out/599679/",
    "date": "2026-12-23T18:00:42+00:00",
    "summary": "Before buying more traffic, check five signals to see whether stalled growth comes from marketing, the product, or a gap between what customers expect.",
@@ -1486,8 +1695,7 @@
    "og_tried": true,
    "first_seen": "2026-12-23T21:09:49.762051+00:00",
    "topics": [
-    "seo",
-    "publicidad"
+    "seo"
    ]
   },
   {
@@ -1575,7 +1783,7 @@
    "topics": []
   },
   {
-   "title": "Dynamic Callouts Can Now Run As Google Ads Headlines via @sejournal, @MattGSouthern",
+   "title": "Your Google Ads Headline Could Be A Callout You Didn’t Pick via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/dynamic-callouts-can-now-run-as-google-ads-headlines/602821/",
    "date": "2026-12-23T16:30:00+00:00",
    "summary": "Google Ads can use dynamic callouts as Search ad headlines. Here's how to keep them out, and what each option costs you.",
@@ -10477,7 +10685,7 @@
    "date": "2026-12-18T16:00:00+00:00",
    "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12726,212 +12934,6 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-17T22:59:09.206707+00:00",
-   "topics": []
-  },
-  {
-   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-   "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-   "date": "2026-12-17T19:55:41+00:00",
-   "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-17T22:59:09.206707+00:00",
-   "topics": []
-  },
-  {
-   "title": "Small pipes could be a big business — if Autofac can automate it",
-   "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-   "date": "2026-12-17T19:30:32+00:00",
-   "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities…",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/CN9A0173.jpg?resize=1200,800",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-17T22:59:09.206707+00:00",
-   "topics": []
-  },
-  {
-   "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-   "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-   "date": "2026-12-17T19:18:22+00:00",
-   "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg",
-   "source": "Ars Technica IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-17T22:59:09.206707+00:00",
-   "topics": []
-  },
-  {
-   "title": "Michael Durrell, ‘Beverly Hills, 90210’ Actor, Dies: Cause of Death and Net Worth",
-   "link": "https://www.merca20.com/michael-durrell-beverly-hills-90210-actor-dies-cause-of-death-and-net-worth/?utm_source=rss&utm_medium=rss&utm_campaign=michael-durrell-beverly-hills-90210-actor-dies-cause-of-death-and-net-worth",
-   "date": "2026-12-17T19:06:02+00:00",
-   "summary": "Actor Michael Durrell had a career spanning more than three decades in television and film, with credits in series, soap operas and movies",
-   "image": "https://files.merca20.com/uploads/2026/12/lazo-negro-ipm91dbe353f90b445d90a66f9c16761829.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-17T19:12:45.588846+00:00",
-   "topics": []
-  },
-  {
-   "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-   "date": "2026-12-17T18:53:08+00:00",
-   "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&strip=all&crop=0,0,100,100",
-   "source": "The Verge IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-17T19:12:45.588846+00:00",
-   "topics": []
-  },
-  {
-   "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-   "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-   "date": "2026-12-17T18:42:51+00:00",
-   "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
-   "image": "https://media.wired.com/photos/6b24106faacc37101073759e/master/pass/Business_Mistral%20Says%20There%E2%80%99s%20No%20Reason%20to%20Use%20Chinese%20Open-Weight%20AI%20Models%20Anymore_v1.jpg",
-   "source": "Wired IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-17T19:12:45.588846+00:00",
-   "topics": []
-  },
-  {
-   "title": "Week of Dec 7 Cable News Ratings: Fox News Is Only Network to Grow",
-   "link": "https://www.adweek.com/tvnewser/week-of-dec-7-2026-cable-news-ratings/",
-   "date": "2026-12-17T18:36:10+00:00",
-   "summary": "MS NOW and CNN both had across-the-board week-over-week declines.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2025/11/new-cable-news-ratings-2025.jpg?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T02:06:53.045166+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-   "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-   "date": "2026-12-17T18:29:37+00:00",
-   "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-17T19:12:45.588846+00:00",
-   "topics": []
-  },
-  {
-   "title": "Mientras el kilo de jitomate alcanza los 105 pesos, estos 10 vinos y chocolates para Navidad cuestan menos de 100 pesos en Walmart",
-   "link": "https://www.merca20.com/mientras-el-kilo-de-jitomate-alcanza-los-105-pesos-estos-10-vinos-y-chocolates-para-navidad-cuestan-menos-de-100-pesos-en-walmart/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-el-kilo-de-jitomate-alcanza-los-105-pesos-estos-10-vinos-y-chocolates-para-navidad-cuestan-menos-de-100-pesos-en-walmart",
-   "date": "2026-12-17T18:27:44+00:00",
-   "summary": "El kilo de jitomate alcanzó los 105 pesos en un mercado de México. Estos vinos, chocolates y productos para Navidad cuestan menos de 100 pesos.",
-   "image": "https://files.merca20.com/uploads/2026/12/un-vino-mas-barato-que-un-kilo-de-jitomate-estos-productos-para-navidad-cuestan-ipm4cfcaee8d5a64d72929999bfc464f9f4.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-17T19:12:45.588846+00:00",
-   "topics": []
-  },
-  {
-   "title": "El Buen Fin 2026 rompe récord de ventas en México: alcanza 241,500 millones de pesos y crece 10.2% respecto a 2025",
-   "link": "https://www.merca20.com/el-buen-fin-2026-rompe-record-de-ventas-en-mexico-alcanza-241500-millones-de-pesos-y-crece-10-2-respecto-a-2025/?utm_source=rss&utm_medium=rss&utm_campaign=el-buen-fin-2026-rompe-record-de-ventas-en-mexico-alcanza-241500-millones-de-pesos-y-crece-10-2-respecto-a-2025",
-   "date": "2026-12-17T18:21:14+00:00",
-   "summary": "La Secretaría de Economía informó que El Buen Fin 2026 rompe récord con ventas por 241,500 millones de pesos en México. Las compras por internet crecieron 16% respecto a 2025",
-   "image": "https://files.merca20.com/uploads/2026/11/buen-fin-gemini.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-17T19:12:45.588846+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-   "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
-   "date": "2026-12-17T18:16:09+00:00",
-   "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
-   "image": "https://media.wired.com/photos/6b2438e3a270127231ddec84/master/pass/Audit-Frontier-Labs-Business.jpg",
-   "source": "Wired IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-17T19:12:45.588846+00:00",
-   "topics": []
-  },
-  {
-   "title": "Nueva Nintendo Switch 2 en camino: una edición limitada con diseño exclusivo que llega en marzo de 2027 y que ya puedes reservar",
-   "link": "https://www.xataka.com/consolas-portatiles/nueva-nintendo-switch-2-camino-edicion-limitada-diseno-top-que-llega-marzo-2027-que-puedes-reservar",
-   "date": "2026-12-17T18:16:02+00:00",
-   "summary": "Aún queda mucho para que Nintendo Switch 2 cuente con tantas ediciones especiales como llegaron a la anterior generación de híbridas. Pero en poco más de un año de vida de Switch 2 son ya varias: una de ellas es la edición protagonizada por el 40 aniversario de la saga 'The…",
-   "image": "https://i.blogs.es/ba7356/switch-2-edicion-especial/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-17T19:12:45.588846+00:00",
-   "topics": []
-  },
-  {
-   "title": "You can use Claude to dictate text in other apps and websites now",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-   "date": "2026-12-17T18:12:25+00:00",
-   "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "source": "The Verge IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-17T19:12:45.588846+00:00",
-   "topics": []
-  },
-  {
-   "title": "La Agencia Tributaria reconoce consultas no autorizadas de nombres y apellidos a partir del NIF en la Sede electrónica",
-   "link": "https://www.xataka.com/seguridad/hacienda-ha-detectado-su-web-consultas-masivas-no-autorizadas-nombres-apellidos-usando-solo-nif",
-   "date": "2026-12-17T18:11:00+00:00",
-   "summary": "En plena oleada de ciberataques en España, la Agencia Tributaria ha informado de que alguien consultó de forma masiva nombres y apellidos de contribuyentes en su Sede electrónica. Según se indica en el comunicado, el incidente se produjo entre el 4 y el 9 de diciembre, cuando se…",
-   "image": "https://i.blogs.es/564446/agencia-tributaria/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-17T19:12:45.588846+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Lovable now lets you vibe-code native iOS and Android apps",
-   "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-   "date": "2026-12-17T18:09:35+00:00",
-   "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-   "image": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-17T19:12:45.588846+00:00",
    "topics": []
   }
  ]
