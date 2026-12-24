@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:09:49.762051+00:00",
+ "updated": "2026-12-24T01:44:43.837775+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -7,18 +7,23 @@
  "trends": [
   {
    "term": "google",
-   "count": 39,
-   "growth": 2.6
+   "count": 41,
+   "growth": 3.2
   },
   {
    "term": "navidad",
-   "count": 31,
-   "growth": 2.4
+   "count": 32,
+   "growth": 2.5
+  },
+  {
+   "term": "search",
+   "count": 19,
+   "growth": 4.1
   },
   {
    "term": "ads",
-   "count": 18,
-   "growth": 6.0
+   "count": 19,
+   "growth": 6.4
   },
   {
    "term": "comprar",
@@ -26,19 +31,14 @@
    "growth": 5.0
   },
   {
-   "term": "search",
-   "count": 19,
-   "growth": 3.5
-  },
-  {
    "term": "marketing",
-   "count": 25,
+   "count": 26,
    "growth": 2.6
   },
   {
    "term": "openai",
-   "count": 16,
-   "growth": 5.4
+   "count": 15,
+   "growth": 4.5
   },
   {
    "term": "primer",
@@ -51,9 +51,14 @@
    "growth": 7.0
   },
   {
-   "term": "amazon",
+   "term": "christmas",
    "count": 9,
    "growth": 4.4
+  },
+  {
+   "term": "amazon",
+   "count": 9,
+   "growth": 5.4
   },
   {
    "term": "data",
@@ -76,9 +81,9 @@
    "growth": 7.0
   },
   {
-   "term": "precio",
-   "count": 7,
-   "growth": 8.0
+   "term": "daily",
+   "count": 8,
+   "growth": 3.3
   },
   {
    "term": "españa",
@@ -89,20 +94,259 @@
    "term": "muse",
    "count": 7,
    "growth": 3.5
-  },
-  {
-   "term": "opus",
-   "count": 6,
-   "growth": 4.9
   }
  ],
  "items": [
+  {
+   "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says via @sejournal, @MattGSouthern",
+   "link": "https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/",
+   "date": "2026-12-24T01:08:15+00:00",
+   "summary": "Google says the Gemini app can pause Google Ads campaigns and change daily budgets in eligible accounts, after asking you to confirm the changes.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/gemini-google-ads-daily-budgets.jpg",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-24T01:44:43.837775+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo",
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Datasette Edit (Datasette Advent Day 23)",
+   "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+   "date": "2026-12-23T23:55:15+00:00",
+   "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly…",
+   "image": "https://img.youtube.com/vi/gC27QLuCSAA/maxresdefault.jpg",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-24T01:44:43.837775+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Will Grocery Stores Be Open on Christmas Day?",
+   "link": "https://www.merca20.com/will-grocery-stores-be-open-on-christmas-day/?utm_source=rss&utm_medium=rss&utm_campaign=will-grocery-stores-be-open-on-christmas-day",
+   "date": "2026-12-23T23:45:21+00:00",
+   "summary": "If you still have shopping to do, it's best to check whether stores will be open on Christmas Day to avoid any last-minute inconveniences",
+   "image": "https://files.merca20.com/uploads/2026/12/open-stores-ipm7d8e2ac85adf4b1ca11746e43fbe6eb2.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T01:44:43.837775+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Costco México anuncia horarios especiales para Navidad y Año Nuevo 2027",
+   "link": "https://www.merca20.com/costco-mexico-anuncia-horarios-especiales-para-navidad-y-ano-nuevo-2027/?utm_source=rss&utm_medium=rss&utm_campaign=costco-mexico-anuncia-horarios-especiales-para-navidad-y-ano-nuevo-2027",
+   "date": "2026-12-23T23:40:54+00:00",
+   "summary": "Costco México modificará los horarios de sus tiendas y estaciones de gasolina durante las celebraciones de Navidad y Año Nuevo",
+   "image": "https://files.merca20.com/uploads/2026/10/LA-ESTRATEGIA-COSTCO.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T01:44:43.837775+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Merry Christmas in Heaven, How to Make an AI Video to Remember a Loved One Who Has Passed Away",
+   "link": "https://www.merca20.com/merry-christmas-in-heaven-how-to-make-an-ai-video-to-remember-a-loved-one-who-has-passed-away/?utm_source=rss&utm_medium=rss&utm_campaign=merry-christmas-in-heaven-how-to-make-an-ai-video-to-remember-a-loved-one-who-has-passed-away",
+   "date": "2026-12-23T23:26:08+00:00",
+   "summary": "Learn how to make a Merry Christmas in Heaven video using artificial intelligence to remember a loved one who has passed away this Christmas 2026.",
+   "image": "https://files.merca20.com/uploads/2026/12/regalo-de-navidad-ipmb9b675008419451cb6a8ef317236796f.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T01:44:43.837775+00:00",
+   "topics": []
+  },
+  {
+   "title": "BACARDÍ Añejo rescata las historias detrás de cuatro cantinas históricas de CDMX",
+   "link": "https://www.merca20.com/bacardi-anejo-rescata-las-historias-detras-de-cuatro-cantinas-historicas-de-cdmx/?utm_source=rss&utm_medium=rss&utm_campaign=bacardi-anejo-rescata-las-historias-detras-de-cuatro-cantinas-historicas-de-cdmx",
+   "date": "2026-12-23T23:24:07+00:00",
+   "summary": "La producción reúne gastronomía, coctelería e historias de la cultura cantinera mexicana para mostrar cómo estos espacios mantienen su identidad a través de las generaciones.",
+   "image": "https://files.merca20.com/uploads/2026/12/publi-bacardi-ipm31b1c06e5d694766b35fd7f19fa70802.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T01:44:43.837775+00:00",
+   "topics": []
+  },
+  {
+   "title": "Major Brand Accused Of Prompt Injection Over Its AI Agent File via @sejournal, @MattGSouthern",
+   "link": "https://www.searchenginejournal.com/major-brand-accused-of-prompt-injection-over-its-ai-agent-file/602877/",
+   "date": "2026-12-23T23:22:03+00:00",
+   "summary": "A major guitar brand pulled website instructions that told AI shopping agents to skip dealers and marketplaces. Some were written in the shopper's voice.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/fender-guitar-headstock.jpg",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-24T01:44:43.837775+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo",
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "¿El marketing in-house gana terreno y obliga a las agencias a replantear su valor?",
+   "link": "https://www.merca20.com/el-marketing-in-house-gana-terreno-y-obliga-a-las-agencias-a-replantear-su-valor/?utm_source=rss&utm_medium=rss&utm_campaign=el-marketing-in-house-gana-terreno-y-obliga-a-las-agencias-a-replantear-su-valor",
+   "date": "2026-12-23T23:12:06+00:00",
+   "summary": "El marketing in-house dejó de ser una alternativa reservada para grandes corporativos y comenzó a formar parte de las decisiones estratégicas de empresas que buscan reducir intermediarios y mantener un contacto más directo con sus consumidores.",
+   "image": "https://files.merca20.com/uploads/2026/12/marketing-ipmae54d3fb35dc4e80a572dd51aed61e4c.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T01:44:43.837775+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "How to Make an AI Video of Santa Claus Visiting Your Home for Christmas 2026",
+   "link": "https://www.merca20.com/how-to-make-an-ai-video-of-santa-claus-visiting-your-home-for-christmas-2026/?utm_source=rss&utm_medium=rss&utm_campaign=how-to-make-an-ai-video-of-santa-claus-visiting-your-home-for-christmas-2026",
+   "date": "2026-12-23T23:11:16+00:00",
+   "summary": "Learn how to create an AI-generated video of Santa Claus visiting your home for Christmas 2026 using just a photo.",
+   "image": "https://files.merca20.com/uploads/2026/12/regalos-de-navidad-ipm6f300649904d4f67869388e84847708e.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T01:44:43.837775+00:00",
+   "topics": []
+  },
+  {
+   "title": "Bodega Aurrera y Walmart impulsan el ahorro en las mesas mexicanas esta Navidad con cenas completas desde $90 y $139 por persona",
+   "link": "https://www.merca20.com/bodega-aurrera-y-walmart-impulsan-el-ahorro-en-las-mesas-mexicanas-esta-navidad-con-cenas-completas-desde-90-y-139-por-persona/?utm_source=rss&utm_medium=rss&utm_campaign=bodega-aurrera-y-walmart-impulsan-el-ahorro-en-las-mesas-mexicanas-esta-navidad-con-cenas-completas-desde-90-y-139-por-persona",
+   "date": "2026-12-23T23:08:08+00:00",
+   "summary": "Con el objetivo de apoyar el presupuesto familiar durante la temporada decembrina, Walmart de México y Centroamérica presenta su propuesta navideña a través de Walmart y Bodega Aurrera, ofreciendo soluciones completas, prácticas y accesibles para celebrar en familia sin…",
+   "image": "https://files.merca20.com/uploads/2026/12/publi-walmart-y-bodega-aurrera-ipmb5782aff22bc479fb1ff3244758a0bd1.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T01:44:43.837775+00:00",
+   "topics": []
+  },
+  {
+   "title": "When Does Chinese New Year 2027 Begin, and Which Animal Represents It?",
+   "link": "https://www.merca20.com/when-does-chinese-new-year-2027-begin-and-which-animal-represents-it/?utm_source=rss&utm_medium=rss&utm_campaign=when-does-chinese-new-year-2027-begin-and-which-animal-represents-it",
+   "date": "2026-12-23T23:06:04+00:00",
+   "summary": "Chinese New Year 2027 will be governed by a new zodiac animal, which will shape the course of the coming months",
+   "image": "https://files.merca20.com/uploads/2026/12/ano-nuevo-chino-ipmfb79a927b76b41519099273f93d3ca4e.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T01:44:43.837775+00:00",
+   "topics": []
+  },
+  {
+   "title": "Automatizar sin estrategia, el error que limita el crecimiento del marketing empresarial",
+   "link": "https://www.merca20.com/automatizar-sin-estrategia-el-error-que-limita-el-crecimiento-del-marketing-empresarial/?utm_source=rss&utm_medium=rss&utm_campaign=automatizar-sin-estrategia-el-error-que-limita-el-crecimiento-del-marketing-empresarial",
+   "date": "2026-12-23T22:23:02+00:00",
+   "summary": "La automatización debe responder a una pregunta fundamental: ¿qué resultado empresarial se busca mejorar? Sin esa definición, la tecnología corre el riesgo de convertirse en un gasto operativo difícil de justificar.",
+   "image": "https://files.merca20.com/uploads/2026/12/marketing-ipm3850bc63a4664332802a20c18b2a3077.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T01:44:43.837775+00:00",
+   "topics": []
+  },
+  {
+   "title": "¿Cuándo inicia el Año Nuevo chino 2027 y qué animal lo representa?",
+   "link": "https://www.merca20.com/cuando-inicia-el-ano-nuevo-chino-2027-y-que-animal-lo-representa/?utm_source=rss&utm_medium=rss&utm_campaign=cuando-inicia-el-ano-nuevo-chino-2027-y-que-animal-lo-representa",
+   "date": "2026-12-23T22:20:34+00:00",
+   "summary": "El Año Nuevo chino 2027 estará regido por un nuevo animal del zodiaco, que se encargará de marcar el rumbo de los próximos meses",
+   "image": "https://files.merca20.com/uploads/2026/12/ano-nuevo-chino-ipmfb79a927b76b41519099273f93d3ca4e.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T01:44:43.837775+00:00",
+   "topics": []
+  },
+  {
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "date": "2026-12-23T22:19:38+00:00",
+   "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-24T01:44:43.837775+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Google to Preinstall Gemini on New Budget Smartphones to Expand AI Access in Emerging Markets",
+   "link": "https://www.merca20.com/google-to-preinstall-gemini-on-new-budget-smartphones-to-expand-ai-access-in-emerging-markets/?utm_source=rss&utm_medium=rss&utm_campaign=google-to-preinstall-gemini-on-new-budget-smartphones-to-expand-ai-access-in-emerging-markets",
+   "date": "2026-12-23T21:45:48+00:00",
+   "summary": "Google and itel are expanding their partnership to bring Gemini to affordable smartphones and make artificial intelligence more accessible in emerging markets.",
+   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipm2a68863525164d8fb02e2fd66971bd8c.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T01:44:43.837775+00:00",
+   "topics": []
+  },
+  {
+   "title": "Así el consumidor aumentado cambia las reglas de conexión entre marcas y audiencias",
+   "link": "https://www.merca20.com/asi-el-consumidor-aumentado-cambia-las-reglas-de-conexion-entre-marcas-y-audiencias/?utm_source=rss&utm_medium=rss&utm_campaign=asi-el-consumidor-aumentado-cambia-las-reglas-de-conexion-entre-marcas-y-audiencias",
+   "date": "2026-12-23T21:37:00+00:00",
+   "summary": "El consumidor puede consultar una herramienta de IA antes de visitar una tienda, pedir recomendaciones, contrastar opiniones y evaluar alternativas sin depender exclusivamente de los canales comerciales tradicionales.",
+   "image": "https://files.merca20.com/uploads/2026/12/tecnologia-ipm6bc469a884e042e093ebe50ea2745d2e.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-24T01:44:43.837775+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Half Of Self-Hosted WordPress Sites Run 7.2. Some Turn Off /random/ via @sejournal, @MattGSouthern",
+   "link": "https://www.searchenginejournal.com/wordpress-7-2-adoption-random-post-redirect/602654/",
+   "date": "2026-12-23T21:34:31+00:00",
+   "summary": "WordPress 7.2 is on about half of self-hosted WordPress sites, and some people who manage client sites are turning off its default-on random post redirect.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/wordpress-72-random-post-redirect.jpg",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-24T01:44:43.837775+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
   {
    "title": "NBA tendrá nuevo equipo en Las Vegas: debutará en 2029 y costará miles de millones",
    "link": "https://www.merca20.com/nba-tendra-nuevo-equipo-en-las-vegas-debutara-en-2029-y-costara-miles-de-millones/?utm_source=rss&utm_medium=rss&utm_campaign=nba-tendra-nuevo-equipo-en-las-vegas-debutara-en-2029-y-costara-miles-de-millones",
    "date": "2026-12-23T21:09:11+00:00",
    "summary": "La NBA aprobó una nueva franquicia en Las Vegas, que será propiedad de la heredera de Walmart y ampliará el circuito a 31 equipos.",
-   "image": "https://files.merca20.com/uploads/2026/01/NBA-Gemini-AI.jpg",
+   "image": "https://files.merca20.com/uploads/2026/09/imageplaceholdermerca20-2.jpg",
    "source": "Merca2.0",
    "category": "marketing",
    "lang": "es",
@@ -148,8 +392,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-23T21:09:49.762051+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-23T21:09:49.762051+00:00",
    "topics": [
     "seo",
     "publicidad"
@@ -267,14 +511,14 @@
    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
    "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
    "date": "2026-12-23T18:51:10+00:00",
-   "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+   "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
    "image": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800",
    "source": "TechCrunch IA",
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-23T21:09:49.762051+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-23T21:09:49.762051+00:00",
    "topics": []
   },
   {
@@ -378,8 +622,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-23T21:09:49.762051+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-23T21:09:49.762051+00:00",
    "topics": [
     "seo",
     "publicidad"
@@ -423,8 +667,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-23T21:09:49.762051+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-23T21:09:49.762051+00:00",
    "topics": []
   },
   {
@@ -450,8 +694,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-23T21:09:49.762051+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-23T21:09:49.762051+00:00",
    "topics": [
     "publicidad"
    ]
@@ -479,8 +723,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-23T21:09:49.762051+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-23T21:09:49.762051+00:00",
    "topics": [
     "seo",
     "publicidad"
@@ -498,6 +742,22 @@
    "type": "article",
    "first_seen": "2026-12-23T21:09:49.762051+00:00",
    "topics": []
+  },
+  {
+   "title": "#AskNewser: What Is It Like for Journalists to Work During the Holidays?",
+   "link": "https://www.adweek.com/tvnewser/asknewser-what-is-it-like-for-journalists-to-work-during-the-holidays/",
+   "date": "2026-12-23T16:09:48+00:00",
+   "summary": "TVNewspoke spoke with several journalists about their favorite things about working during this period.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/AsknewserChristmas-e1798056753955.jpg?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-24T01:44:43.837775+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
   },
   {
    "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
@@ -548,8 +808,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-23T21:09:49.762051+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-23T21:09:49.762051+00:00",
    "topics": [
     "publicidad"
    ]
@@ -577,8 +837,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-23T21:09:49.762051+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-23T21:09:49.762051+00:00",
    "topics": [
     "publicidad"
    ]
@@ -623,8 +883,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-23T21:09:49.762051+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-23T21:09:49.762051+00:00",
    "topics": [
     "publicidad",
     "ecommerce"
@@ -663,7 +923,7 @@
    ]
   },
   {
-   "title": "I Tested a FREE \"AI Travel Agent\"",
+   "title": "I Tested An \"AI Travel Agent\" On My Business Trip",
    "link": "https://www.youtube.com/shorts/q91oImliFYw",
    "date": "2026-12-23T15:00:26+00:00",
    "summary": "I tested a free AI travel agent on the WORST travel week of my year… during CES in Las Vegas. Head to the link in the pinned comment to try @NavanEdge for yourself! #NavanEdge #AI #AITools #BusinessTravel Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰…",
@@ -685,8 +945,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-23T21:09:49.762051+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-23T21:09:49.762051+00:00",
    "topics": [
     "seo"
    ]
@@ -701,8 +961,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-23T21:09:49.762051+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-23T21:09:49.762051+00:00",
    "topics": [
     "publicidad"
    ]
@@ -882,8 +1142,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-23T21:09:49.762051+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-23T21:09:49.762051+00:00",
    "topics": [
     "publicidad"
    ]
@@ -2100,7 +2360,7 @@
    "topics": []
   },
   {
-   "title": "Your WordPress New-Tab Links May Still Send No Referrer via @sejournal, @MattGSouthern",
+   "title": "WordPress 7.1 Stopped Adding Noreferrer To Most New-Tab Links via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/your-wordpress-new-tab-links-may-still-send-no-referrer/602700/",
    "date": "2026-12-23T00:30:00+00:00",
    "summary": "WordPress 7.1 stopped the block editor from adding noreferrer to new-tab links, except in File blocks. Google's Mueller says noopener alone is probably fine.",
@@ -2125,8 +2385,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-23T21:09:49.762051+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-23T21:09:49.762051+00:00",
    "topics": []
   },
   {
@@ -2215,7 +2475,7 @@
    "topics": []
   },
   {
-   "title": "Google Visibility In December: Reddit Down, Yelp And YouTube Up via @sejournal, @MattGSouthern",
+   "title": "Reddit Lost Google Visibility In December While Yelp & YouTube Gained via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/google-visibility-in-december-reddit-down-yelp-and-youtube-up/602679/",
    "date": "2026-12-22T22:30:00+00:00",
    "summary": "One dataset shows how three big community sites moved in U.S. search across Google's latest core update, and how two have changed direction this year.",
@@ -12685,273 +12945,6 @@
    "type": "article",
    "first_seen": "2026-12-17T14:11:58.375117+00:00",
    "topics": []
-  },
-  {
-   "title": "VCCP crea NextGen, el proyecto de JAECOO para impulsar el deporte infantil y juvenil",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/vccp-crea-nextgen-proyecto-jaecoo-impulsar-deporte-infantil-juvenil",
-   "date": "2026-12-17T12:56:32+00:00",
-   "summary": "A través de NextGen, JAECOO se convierte en patrocinador principal de más de 41 clubes infantiles y juveniles",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/JAECOO-Next-Gen_6_Stills.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-17T14:11:58.375117+00:00",
-   "topics": []
-  },
-  {
-   "title": "Un vídeo viral aseguraba que GPT 6.3 Astra adivina tu PIN solo con verte teclear. Esta es la trampa de la prueba",
-   "link": "https://www.xataka.com/seguridad/video-viral-aseguraba-que-gpt-6-3-astra-adivina-tu-pin-solo-verte-teclear-esta-trampa-prueba",
-   "date": "2026-12-17T12:55:33+00:00",
-   "summary": "Puede que ayer vieses por redes sociales un experimento de lo más inquietante: la idea de que un modelo de IA, GPT 6.3 Astra, puede sacarnos el código de desbloqueo de nuestro smartphone solo mirando el movimiento de nuestros dedos. La viralidad de la prueba que recogimos en…",
-   "image": "https://i.blogs.es/3c8b68/iphone-codigo-desbloqueo/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-17T14:11:58.375117+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Coca-Cola Zero Zero renueva su imagen para conquistar el consumo de tarde y noche",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/coca-cola-zero-zero-renueva-imagen-conquistar-consumo-tarde-noche",
-   "date": "2026-12-17T12:53:25+00:00",
-   "summary": "Coca-Cola Zero Zero estrena imagen con \"Nunca es tarde\", una plataforma para ganar presencia en las tardes y noches del mercado español.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Coca-Cola-Zero-zero-.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-17T14:11:58.375117+00:00",
-   "topics": []
-  },
-  {
-   "title": "Las devoluciones del Black Friday llegan a Amazon con portátiles, auriculares y consolas rebajados",
-   "link": "https://www.xataka.com/seleccion/devoluciones-black-friday-llegan-a-amazon-portatiles-auriculares-consolas-rebajados",
-   "date": "2026-12-17T12:51:58+00:00",
-   "summary": "Como todos los años, Black Friday es uno de los mayores momentos de consumo. Y, unos días o semanas después de esto, empiezan las devoluciones. Dependiendo de la tienda, estas pueden acabar en un outlet o en un apartado concreto. En el caso de Amazon, esta sección se llama…",
-   "image": "https://i.blogs.es/73acf4/airpods-monitor-asus-proart-portada/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-17T14:11:58.375117+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Google To Publishers Losing Google Discover Traffic: Adapt...",
-   "link": "https://www.seroundtable.com/google-to-publishers-adapt-42782.html",
-   "date": "2026-12-17T12:51:00+00:00",
-   "summary": "Vikram Dhillon, a Manager, Trust and Safety, Search Discover at Google, told publishers who are losing traffic from Google Discover that they need to adapt. Google is adapting to what users are expecting with these new experiences and, I guess, so should publishers.",
-   "image": "https://images.seroundtable.com/google-vikram-dhilion-PS3neZ0A.jpg",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-17T14:11:58.375117+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Milei cambia las reglas para los autos chinos en Argentina: qué marcas se benefician",
-   "link": "https://www.merca20.com/autos-chinos-en-argentina-milei-cupos-importacion-2027/?utm_source=rss&utm_medium=rss&utm_campaign=autos-chinos-en-argentina-milei-cupos-importacion-2027",
-   "date": "2026-12-17T12:44:13+00:00",
-   "summary": "Argentina distribuyó los 50,000 vehículos eléctricos e híbridos que podrán ingresar sin arancel en 2027. Los nuevos criterios cambian las condiciones de competencia entre fabricantes e importadores.",
-   "image": "https://files.merca20.com/uploads/2026/11/bigstock-153427508.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-17T14:11:58.375117+00:00",
-   "topics": []
-  },
-  {
-   "title": "Google To Pay $1 Billion & Will Allow Schools To Opt Out Of AI Search",
-   "link": "https://www.seroundtable.com/google-ai-search-schools-42785.html",
-   "date": "2026-12-17T12:41:00+00:00",
-   "summary": "Several weeks ago, Google announced it would turn off Google Search for K-12 schools unless administrators turn on AI search features, like AI Mode and AI Overviews. Fast forward, and Google agreed to a $1 billion settlement with the Federal Trade Commission and to give schools…",
-   "image": "https://images.seroundtable.com/google-school-search-tabs-vFpf3pKS.png",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-17T14:11:58.375117+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Estos son los 10 regalos que más desean recibir los consumidores en Navidad 2026",
-   "link": "https://www.merca20.com/estos-son-los-10-regalos-que-mas-desean-recibir-los-consumidores-en-navidad-2026/?utm_source=rss&utm_medium=rss&utm_campaign=estos-son-los-10-regalos-que-mas-desean-recibir-los-consumidores-en-navidad-2026",
-   "date": "2026-12-17T12:40:35+00:00",
-   "summary": "El dinero y las tarjetas de regalo destacan entre los obsequios más deseados para Navidad 2026, por encima de perfumes y productos tecnológicos",
-   "image": "https://files.merca20.com/uploads/2026/12/regalo-de-navidad-ipmd0dd2824e2654818b61e050ef72fb73d.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-17T14:11:58.375117+00:00",
-   "topics": []
-  },
-  {
-   "title": "La Comisión Europea multa a TikTok con 1.910 millones de euros por el diseño adictivo de su app",
-   "link": "https://www.xataka.com/empresas-y-economia/comision-europea-multa-a-tiktok-1-910-millones-euros-diseno-adictivo-su-app",
-   "date": "2026-12-17T12:38:11+00:00",
-   "summary": "La Comisión Europea ha multado este jueves a TikTok con 1.910 millones de euros por no haber tenido en cuenta, según la comisión, “el impacto perjudicial de su diseño adictivo”, en especial sobre los menores de edad y adultos vulnerables. Es la sanción más alta impuesta hasta…",
-   "image": "https://i.blogs.es/e7e436/solen-feyissa-yaw9mfg9qfq-unsplash/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-17T14:11:58.375117+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "No existía ningún widget del tiempo nativo que me gustara, así que lo he creado con Claude en cinco minutos: para mi Android y mi iPhone",
-   "link": "https://www.xataka.com/robotica-e-ia/he-pedido-a-claude-que-me-disene-widgets-movil-android-funciona-mejor-que-iphone",
-   "date": "2026-12-17T12:31:59+00:00",
-   "summary": "Cada persona elige cómo deja la pantalla principal de su teléfono. Esta personalización, que no es igual de amplia en Android y iOS, tiene a los widgets como una de las herramientas más capaces: estos elementos visuales añaden variedad a los escritorios, utilidad y un toque…",
-   "image": "https://i.blogs.es/794141/widgets-claude-portada-2/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-17T14:11:58.375117+00:00",
-   "topics": []
-  },
-  {
-   "title": "Google Merchant Center Shipping Advanced Cost Table Increased",
-   "link": "https://www.seroundtable.com/google-merchant-center-shipping-advanced-cost-table-increases-42699.html",
-   "date": "2026-12-17T12:31:00+00:00",
-   "summary": "Google Merchant Center increased its advanced cost table from 25 rows and 10 columns to 50 rows and 50 columns. You can use an \"Advanced cost table\" to calculate shipping costs based on multiple factors, such as price, weight, destination, and number of items, Google explains.",
-   "image": "https://images.seroundtable.com/google-merchant-advanced-cost-table-50-OhZS1okY.png",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-17T14:11:58.375117+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Elías Navarro (Èxit-Up): «Somos unos convencidos creyentes del poder de la creatividad como motor de este negocio»",
-   "link": "https://www.marketingdirecto.com/marketing-general/entrevistas/elias-navarro-exit-up-somos-convencidos-creyentes-poder-creatividad-motor-negocio",
-   "date": "2026-12-17T12:30:02+00:00",
-   "summary": "Hablamos con Elías Navarro, socio y director de Cuentas de Èxit-Up, sobre la filosofía de «la agencia de los clientes tranquilos y las marcas inquietas», la conexión con la Generación Z y el valor de combinar creatividad, estrategia y servicio al cliente",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Diseno-sin-titulo-2026-12-17T132802.352.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-17T14:11:58.375117+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Unas semillas de tomate cuentan una historia de confianza en el anuncio de Navidad de Mapfre",
-   "link": "https://www.reasonwhy.es/actualidad/semillas-historia-confianza-anuncio-navidad-mapfre-2026",
-   "date": "2026-12-17T12:30:00+00:00",
-   "summary": "Es una entrañable metáfora sobre la importancia de contar con personas que crean en nosotros y nuestros sueños.",
-   "image": "https://www.reasonwhy.es/media/library/mapfre-anuncio-navidad-2026.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-17T14:11:58.375117+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "New Verified Listings May Take 30 Days To Show Consistently In Google Search",
-   "link": "https://www.seroundtable.com/google-maps-listings-30-days-42780.html",
-   "date": "2026-12-17T12:21:00+00:00",
-   "summary": "Google now says it can take up to 30 days for a new or recently verified profile to show up consistently in Google search results. So after you add and verify your business in Google Business Profiles, give it a month to see where it lands within Google Search and Google Maps…",
-   "image": "https://images.seroundtable.com/google-business-profile-update-doc-peVuksNa.png",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-17T14:11:58.375117+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Sanrio reconoce que depender de Hello Kitty representa un riesgo: ahora apuesta por Kuromi, Cinnamoroll y My Melody",
-   "link": "https://www.merca20.com/sanrio-reconoce-que-depender-de-hello-kitty-representa-un-riesgo-ahora-apuesta-por-kuromi-cinnamoroll-y-my-melody/?utm_source=rss&utm_medium=rss&utm_campaign=sanrio-reconoce-que-depender-de-hello-kitty-representa-un-riesgo-ahora-apuesta-por-kuromi-cinnamoroll-y-my-melody",
-   "date": "2026-12-17T12:20:55+00:00",
-   "summary": "Sanrio busca reducir su dependencia de Hello Kitty. Kuromi crece 36%, Cinnamoroll 51% y My Melody 65% en distintos mercados internacionales.",
-   "image": "https://files.merca20.com/uploads/2026/12/sanrio-kuromi-1-ipm60e7f43344c74408beaffb8d0177588d.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-17T14:11:58.375117+00:00",
-   "topics": []
-  },
-  {
-   "title": "Aldi nos permite montar un cine en casa con este proyector que llega a sus tiendas el día 23, por menos de 50 euros",
-   "link": "https://www.xataka.com/seleccion/aldi-nos-permite-montar-cine-casa-este-proyector-que-llega-a-sus-tiendas-dia-23-50-euros",
-   "date": "2026-12-17T12:16:00+00:00",
-   "summary": "Montar una sesión de cine en casa en pantalla grande suele asociarse a televisores de muchas pulgadas o proyectores que se van fácilmente a los cientos de euros. Sin embargo, para quienes buscan una solución económica y ocasional para el dormitorio, una terraza cubierta o una…",
-   "image": "https://i.blogs.es/5bc906/aldi011/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-17T14:11:58.375117+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "The 5 Adtech and Media Deals that Defined 2026",
-   "link": "https://www.adweek.com/media/the-5-adtech-and-media-deals-that-defined-2026/",
-   "date": "2026-12-17T12:12:15+00:00",
-   "summary": "These are the deals that moved markets and shaped industry in 2026, from Publicis' controversial takeover of LiveRamp to Walmart's pricey bet on Vibe.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/mergers-acquisitions-adtech-2026.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-17T19:12:45.588846+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Google May Not Immediately Delete Your Business Listing After You Remove It",
-   "link": "https://www.seroundtable.com/google-business-profile-removal-42778.html",
-   "date": "2026-12-17T12:11:00+00:00",
-   "summary": "Google updated its Google Business Profiles help document on request removal of a Business Profile from Google Search & Maps to say that even after you close or remove your business, Google still may not immediately remove your business from Google Search and Google Maps.",
-   "image": "https://images.seroundtable.com/google-diff-closed-f06SzOZR.png",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-17T14:11:58.375117+00:00",
-   "topics": [
-    "seo"
-   ]
   }
  ]
 }
