@@ -1,21 +1,19 @@
 {
- "updated": "2026-12-24T21:25:05.520350+00:00",
- "sources_ok": 31,
+ "updated": "2026-12-25T01:38:15.857560+00:00",
+ "sources_ok": 32,
  "sources_total": 32,
- "sources_failed": [
-  "Marketing4eCommerce"
- ],
+ "sources_failed": [],
  "count": 900,
  "trends": [
   {
    "term": "google",
-   "count": 38,
-   "growth": 2.5
+   "count": 36,
+   "growth": 2.2
   },
   {
    "term": "ads",
-   "count": 19,
-   "growth": 5.6
+   "count": 17,
+   "growth": 4.1
   },
   {
    "term": "navidad",
@@ -23,14 +21,9 @@
    "growth": 2.0
   },
   {
-   "term": "comprar",
-   "count": 15,
-   "growth": 5.1
-  },
-  {
    "term": "search",
-   "count": 18,
-   "growth": 3.1
+   "count": 17,
+   "growth": 2.6
   },
   {
    "term": "marca",
@@ -58,29 +51,19 @@
    "growth": 4.3
   },
   {
+   "term": "agents",
+   "count": 7,
+   "growth": 4.3
+  },
+  {
+   "term": "comprar",
+   "count": 11,
+   "growth": 2.5
+  },
+  {
    "term": "marketing",
    "count": 19,
    "growth": 1.4
-  },
-  {
-   "term": "amazon",
-   "count": 8,
-   "growth": 3.3
-  },
-  {
-   "term": "lego",
-   "count": 6,
-   "growth": 4.9
-  },
-  {
-   "term": "funciona",
-   "count": 6,
-   "growth": 7.0
-  },
-  {
-   "term": "agents",
-   "count": 6,
-   "growth": 3.8
   },
   {
    "term": "daily",
@@ -96,9 +79,101 @@
    "term": "sigue",
    "count": 5,
    "growth": 4.2
+  },
+  {
+   "term": "funciona",
+   "count": 5,
+   "growth": 4.2
+  },
+  {
+   "term": "news",
+   "count": 6,
+   "growth": 3.1
+  },
+  {
+   "term": "casa",
+   "count": 6,
+   "growth": 3.1
   }
  ],
  "items": [
+  {
+   "title": "Mueller’s Worry About A New Affiliate Site: Single-Prompt Pages via @sejournal, @MattGSouthern",
+   "link": "https://www.searchenginejournal.com/asked-about-backlinks-googles-mueller-points-to-page-value-tools/603001/",
+   "date": "2026-12-25T00:52:47+00:00",
+   "summary": "A Google Search Advocate worries a new affiliate site contains many single-prompt pages that add little to the web, leaving little reason to index them.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ai-prompt-page-value.jpg",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-25T01:38:15.857560+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "Laura Bozzo Breaks Her Silence After Death Rumors and a Life-Threatening Medical Emergency",
+   "link": "https://www.merca20.com/laura-bozzo-breaks-her-silence-after-death-rumors-and-a-life-threatening-medical-emergency/?utm_source=rss&utm_medium=rss&utm_campaign=laura-bozzo-breaks-her-silence-after-death-rumors-and-a-life-threatening-medical-emergency",
+   "date": "2026-12-24T23:17:00+00:00",
+   "summary": "Laura Bozzo returns to Instagram ahead of Christmas 2026, thanks fans for their support, and hints at a comeback after experiencing serious health complications.",
+   "image": "https://files.merca20.com/uploads/2026/12/navidad-ipm25fdee9f5ae74a6098a1be624368f6b4.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-25T01:38:15.857560+00:00",
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+   "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+   "date": "2026-12-24T22:58:15+00:00",
+   "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration…",
+   "image": "https://img.youtube.com/vi/Vv4sgzu250g/maxresdefault.jpg",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-25T01:38:15.857560+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "Google: The Search Console MCP To Be Taken Down",
+   "link": "https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html",
+   "date": "2026-12-24T22:43:00+00:00",
+   "summary": "John Mueller, Search Relations team lead at Google, confirmed this afternoon that the Google Search Console MCP server will be taken down. He said this it is \"not an official MCP server yet,\" and \"it will be taken down again soon.\"",
+   "image": "https://images.seroundtable.com/bluesky-johnmu-mcp-4kPIi0i7.png",
+   "source": "Search Engine Roundtable",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-25T01:38:15.857560+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "date": "2026-12-24T22:32:42+00:00",
+   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-25T01:38:15.857560+00:00",
+   "og_tried": true,
+   "topics": []
+  },
   {
    "title": "Google Research Uses Tuples To Evaluate Sources In AI Answers via @sejournal, @martinibuster",
    "link": "https://www.searchenginejournal.com/google-research-uses-tuples-to-evaluate-sources-in-ai-answers/602992/",
@@ -109,8 +184,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-24T21:25:05.520350+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-24T21:25:05.520350+00:00",
    "topics": [
     "seo"
    ]
@@ -181,8 +256,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-24T21:25:05.520350+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-24T21:25:05.520350+00:00",
    "topics": [
     "seo"
    ]
@@ -1382,7 +1457,7 @@
    ]
   },
   {
-   "title": "Half Of Self-Hosted WordPress Sites Run 7.2. Some Turn Off /random/ via @sejournal, @MattGSouthern",
+   "title": "WordPress 7.2’s Random Post URL Can Be Turned Off Without Code via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/wordpress-7-2-adoption-random-post-redirect/602654/",
    "date": "2026-12-23T21:34:31+00:00",
    "summary": "WordPress 7.2 is on about half of self-hosted WordPress sites, and some people who manage client sites are turning off its default-on random post redirect.",
@@ -12866,71 +12941,6 @@
    "image": "https://files.merca20.com/uploads/2026/12/new-ipmb13decc1a8874e5db14849cf247e9235.jpg",
    "source": "Merca2.0",
    "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-17T22:59:09.206707+00:00",
-   "topics": []
-  },
-  {
-   "title": "Mientras Panam lleva Harry Potter a sus tenis, New Era presenta gorras de Pokémon con diseños de Pikachu, Charmander y Bulbasaur",
-   "link": "https://www.merca20.com/mientras-panam-lleva-harry-potter-a-sus-tenis-new-era-presenta-gorras-de-pokemon-con-disenos-de-pikachu-charmander-y-bulbasaur/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-panam-lleva-harry-potter-a-sus-tenis-new-era-presenta-gorras-de-pokemon-con-disenos-de-pikachu-charmander-y-bulbasaur",
-   "date": "2026-12-17T20:38:44+00:00",
-   "summary": "Las marcas de moda y accesorios encuentran en las franquicias de entretenimiento una oportunidad para ampliar sus catálogos y conectar con sus consumidores",
-   "image": "https://files.merca20.com/uploads/2026/09/Pokemon-30-aniversario-TCG-Pokemon.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-17T22:59:09.206707+00:00",
-   "topics": []
-  },
-  {
-   "title": "La era del ¿será verdad?: marcas que deben demostrar con hechos en un México que desconfía",
-   "link": "https://www.merca20.com/la-era-del-sera-verdad-marcas-que-deben-demostrar-con-hechos-en-un-mexico-que-desconfia/?utm_source=rss&utm_medium=rss&utm_campaign=la-era-del-sera-verdad-marcas-que-deben-demostrar-con-hechos-en-un-mexico-que-desconfia",
-   "date": "2026-12-17T20:32:26+00:00",
-   "summary": "La desconfianza también tiene una dimensión directamente relacionada con las decisiones de compra.",
-   "image": "https://files.merca20.com/uploads/2026/12/crisis-por-deepfakes-ipm802e8e0a0d184492a77074b74c5147fc.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-17T22:59:09.206707+00:00",
-   "topics": []
-  },
-  {
-   "title": "Mistral se ha aliado con NVIDIA para competir con China en la IA abierta. Los NemoChonks apuestan por hacer más con menos",
-   "link": "https://www.xataka.com/robotica-e-ia/mistral-se-ha-aliado-nvidia-para-competir-china-ia-abierta-nemochonks-apuestan-hacer",
-   "date": "2026-12-17T20:32:00+00:00",
-   "summary": "Europa tiene un problema en la carrera de la inteligencia artificial: buena parte de los modelos más destacados se desarrollan fuera de sus fronteras. Basta con echar un vistazo a los datos de Epoch AI recogidos en el informe AI Index 2026 de la Universidad de Stanford. Estados…",
-   "image": "https://i.blogs.es/986db7/nemochonks/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-17T22:59:09.206707+00:00",
-   "topics": []
-  },
-  {
-   "title": "Adidas aims to sell more products at full price, even as discounts put pressure on the sneaker market",
-   "link": "https://www.merca20.com/adidas-aims-to-sell-more-products-at-full-price-even-as-discounts-put-pressure-on-the-sneaker-market/?utm_source=rss&utm_medium=rss&utm_campaign=adidas-aims-to-sell-more-products-at-full-price-even-as-discounts-put-pressure-on-the-sneaker-market",
-   "date": "2026-12-17T20:20:24+00:00",
-   "summary": "Adidas is boosting its apparel sales through collections tailored to each market, regional design, and local sourcing; the division grew 35% during the quarter",
-   "image": "https://files.merca20.com/uploads/2026/12/cortesia-adidas-adizero-1-ipm5e1721d19fba475a9b9c5b4c39d4b711.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-17T22:59:09.206707+00:00",
-   "topics": []
-  },
-  {
-   "title": "España acaba de dar tres años más a sus plantas de biomasa: la transición energética también necesita tiempo para llegar a la red",
-   "link": "https://www.xataka.com/energia/espana-acaba-dar-tres-anos-a-sus-plantas-biomasa-transicion-energetica-tambien-necesita-tiempo-para-llegar-a-red",
-   "date": "2026-12-17T20:00:59+00:00",
-   "summary": "Construir una planta de energía renovable no solo es instalar maquinaria en un terreno y empezar a producir electricidad. También hacen falta otras cuestiones como conseguir los permisos, disponer de acceso a la red eléctrica y garantizar el suministro de combustible. Y esto no…",
-   "image": "https://i.blogs.es/75b381/wolfgang-weiser-23brp1we8n0-unsplash/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-17T22:59:09.206707+00:00",
