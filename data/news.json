@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:28:50.339296+00:00",
+ "updated": "2026-12-26T01:39:01.936641+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -31,17 +31,12 @@
    "growth": 6.0
   },
   {
-   "term": "marca",
-   "count": 6,
-   "growth": 3.1
-  },
-  {
-   "term": "search",
-   "count": 13,
-   "growth": 1.3
-  },
-  {
    "term": "santa",
+   "count": 5,
+   "growth": 3.2
+  },
+  {
+   "term": "personas",
    "count": 5,
    "growth": 3.2
   },
@@ -56,11 +51,6 @@
    "growth": 5.0
   },
   {
-   "term": "ai overviews",
-   "count": 3,
-   "growth": 4.0
-  },
-  {
    "term": "ai answers",
    "count": 3,
    "growth": 4.0
@@ -71,9 +61,9 @@
    "growth": 3.5
   },
   {
-   "term": "fix",
-   "count": 4,
-   "growth": 3.5
+   "term": "search",
+   "count": 12,
+   "growth": 1.2
   },
   {
    "term": "agents",
@@ -91,12 +81,49 @@
    "growth": 4.0
   },
   {
-   "term": "geo",
+   "term": "animal",
    "count": 3,
    "growth": 4.0
+  },
+  {
+   "term": "daily",
+   "count": 6,
+   "growth": 2.0
+  },
+  {
+   "term": "marca",
+   "count": 5,
+   "growth": 2.2
   }
  ],
  "items": [
+  {
+   "title": "Rosca de Reyes 2027, Pastelería Ideal nueva sucursal vende roscas desde 70 pesos y para hasta 50 personas cerca del Metro",
+   "link": "https://www.merca20.com/rosca-de-reyes-2027-pasteleria-ideal-nueva-sucursal-vende-roscas-desde-70-pesos-y-para-hasta-50-personas-cerca-del-metro/?utm_source=rss&utm_medium=rss&utm_campaign=rosca-de-reyes-2027-pasteleria-ideal-nueva-sucursal-vende-roscas-desde-70-pesos-y-para-hasta-50-personas-cerca-del-metro",
+   "date": "2026-12-26T01:33:51+00:00",
+   "summary": "Pastelería Ideal abrió una nueva sucursal en Ecatepec. Conoce qué línea del Metro debes tomar para llegar, dónde se encuentra y sus horarios.",
+   "image": "https://files.merca20.com/uploads/2026/11/rosca-reyes-costco-sams-chatgpt.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-26T01:39:01.936641+00:00",
+   "topics": []
+  },
+  {
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "date": "2026-12-25T23:25:29+00:00",
+   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-26T01:39:01.936641+00:00",
+   "og_tried": true,
+   "topics": []
+  },
   {
    "title": "Cada vez somos padres más tarde y eso está teniendo un coste enorme que solemos pasar por alto: la \"abuelidad\"",
    "link": "https://www.xataka.com/magnet/cada-vez-somos-padres-tarde-eso-esta-teniendo-coste-enorme-que-solemos-pasar-alto-abuelidad",
@@ -4487,7 +4514,7 @@
    "title": "Meta adds more data to help connect ads to conversions",
    "link": "https://www.socialmediatoday.com/news/meta-adds-more-data-to-help-connect-ads-to-conversions/886665/",
    "date": "2026-12-22T22:05:57+00:00",
-   "summary": "A new option is designed to match ad response events to individual customers across an extended timeframe.",
+   "summary": "A new feature is designed to match ad response events to individual customers across an extended time frame.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -4517,10 +4544,10 @@
    ]
   },
   {
-   "title": "Meta introduces whitepaper series exploring AI for marketers",
+   "title": "Meta introduces white paper series exploring AI for marketers",
    "link": "https://www.socialmediatoday.com/news/meta-introduces-whitepaper-series-exploring-ai-for-marketers/886654/",
    "date": "2026-12-22T21:22:25+00:00",
-   "summary": "The first publication takes a measured approach to effectively using artificial technology in combination with human expertise.",
+   "summary": "The first paper in the “From Output to Outcome” series looks at Meta’s approach to artificial intelligence development as it relates to marketing science.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -12910,34 +12937,6 @@
    "topics": [
     "redes"
    ]
-  },
-  {
-   "title": "Planificar en tiempos de inmediatez: el valor estratégico del calendario de Marketing",
-   "link": "https://www.reasonwhy.es/actualidad/calendario-marketing-2027-planificacion-estrategica-inteligencia-artificial",
-   "date": "2026-12-18T07:27:00+00:00",
-   "summary": "E-goi presenta su Calendario de Marketing 2027 con fechas estratégicas y la opción de crear campañas mediante agentes de lA.",
-   "image": "https://www.reasonwhy.es/media/library/2027.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T08:40:43.233574+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Llevamos siglos buscando la Estrella de Belén en el cielo. Un científico del MIT y 529 millones de simulaciones acaban de cerrar el caso",
-   "link": "https://www.xataka.com/espacio/llevamos-siglos-buscando-estrella-belen-cielo-cientifico-mit-529-millones-simulaciones-acaban-cerrar-caso",
-   "date": "2026-12-18T07:26:04+00:00",
-   "summary": "Cada mes de diciembre la ciencia intenta resolver uno de los grandes clásicos de la historia: ¿qué demonios vieron los Reyes Magos en el cielo? Durante décadas, los astrónomos del mundo han propuesto cometas, supernovas y conjunciones planetarias para que el relato bíblico tenga…",
-   "image": "https://i.blogs.es/220d8f/estrella-reyes/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T08:40:43.233574+00:00",
-   "topics": []
   }
  ]
 }
