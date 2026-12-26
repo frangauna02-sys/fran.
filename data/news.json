@@ -1,29 +1,21 @@
 {
- "updated": "2026-12-26T19:37:15.306196+00:00",
- "sources_ok": 32,
+ "updated": "2026-12-26T23:28:54.014411+00:00",
+ "sources_ok": 31,
  "sources_total": 32,
- "sources_failed": [],
+ "sources_failed": [
+  "Marketing4eCommerce"
+ ],
  "count": 900,
  "trends": [
   {
    "term": "christmas",
-   "count": 12,
-   "growth": 2.9
+   "count": 10,
+   "growth": 2.1
   },
   {
    "term": "navidad",
-   "count": 21,
-   "growth": 1.1
-  },
-  {
-   "term": "walmart",
-   "count": 4,
-   "growth": 3.5
-  },
-  {
-   "term": "google",
-   "count": 18,
-   "growth": 0.7
+   "count": 19,
+   "growth": 1.0
   },
   {
    "term": "publishers",
@@ -31,14 +23,9 @@
    "growth": 4.0
   },
   {
-   "term": "animal",
-   "count": 3,
-   "growth": 4.0
-  },
-  {
-   "term": "santa",
-   "count": 4,
-   "growth": 2.2
+   "term": "google",
+   "count": 16,
+   "growth": 0.6
   },
   {
    "term": "menos",
@@ -46,12 +33,7 @@
    "growth": 1.4
   },
   {
-   "term": "venta",
-   "count": 3,
-   "growth": 2.8
-  },
-  {
-   "term": "persona",
+   "term": "poder",
    "count": 3,
    "growth": 2.8
   },
@@ -61,19 +43,14 @@
    "growth": 2.8
   },
   {
-   "term": "home",
-   "count": 3,
-   "growth": 2.8
-  },
-  {
    "term": "free",
    "count": 3,
    "growth": 2.8
   },
   {
-   "term": "away",
-   "count": 3,
-   "growth": 2.8
+   "term": "personas",
+   "count": 4,
+   "growth": 1.8
   },
   {
    "term": "search",
@@ -81,22 +58,87 @@
    "growth": 0.8
   },
   {
+   "term": "walmart",
+   "count": 3,
+   "growth": 2.2
+  },
+  {
    "term": "puso",
    "count": 3,
    "growth": 2.2
   },
   {
-   "term": "video",
-   "count": 4,
-   "growth": 1.6
+   "term": "metro",
+   "count": 3,
+   "growth": 2.2
   },
   {
    "term": "empresas",
    "count": 3,
    "growth": 1.8
+  },
+  {
+   "term": "españa",
+   "count": 6,
+   "growth": 0.8
+  },
+  {
+   "term": "santa",
+   "count": 3,
+   "growth": 1.5
+  },
+  {
+   "term": "está",
+   "count": 5,
+   "growth": 0.8
+  },
+  {
+   "term": "era",
+   "count": 3,
+   "growth": 1.3
   }
  ],
  "items": [
+  {
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "date": "2026-12-26T21:30:32+00:00",
+   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "image": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-26T23:28:54.014411+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "En 1966, el ejército de EEUU soltó billones de bacterias en el metro de Nueva York. Un millón de personas las respiró sin saberlo",
+   "link": "https://www.xataka.com/medicina-y-salud/1966-ejercito-eeuu-solto-billones-bacterias-metro-nueva-york-millon-personas-respiro-saberlo",
+   "date": "2026-12-26T20:00:28+00:00",
+   "summary": "El 6 de junio de 1966, un grupo de investigadores del Ejército de Estados Unidos rompieron discretamente decenas de bombillas de cristal en las líneas del metro de Nueva York. Cada una de ellas contenía 175 gramos de una bacteria llamada Bacillus subtilis; es decir, 87 billones…",
+   "image": "https://i.blogs.es/400038/photo-1749250731745-c66b6ca117e9/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-26T23:28:54.014411+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mientras Coca-Cola personaliza sus envases, Spotify convierte tus hábitos en contenido y LEGO transforma tus ideas en productos: el poder del marketing",
+   "link": "https://www.merca20.com/mientras-coca-cola-personaliza-sus-envases-spotify-convierte-tus-habitos-en-contenido-y-lego-transforma-tus-ideas-en-productos-el-poder-del-marketing/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-coca-cola-personaliza-sus-envases-spotify-convierte-tus-habitos-en-contenido-y-lego-transforma-tus-ideas-en-productos-el-poder-del-marketing",
+   "date": "2026-12-26T19:43:49+00:00",
+   "summary": "Conoce la importancia del marketing en las empresas y los consumidores con cinco ejemplos reales de Coca-Cola, Spotify y LEGO.",
+   "image": "https://files.merca20.com/uploads/2026/12/lanzamientos-coca-cola-productos-2027-ipm0cd5ae53935e4ea082993bbbde1a761c.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-26T23:28:54.014411+00:00",
+   "topics": []
+  },
   {
    "title": "Europa lanza más cohetes que nunca en los últimos años. Su problema ahora es hacerlo cuando dijo que lo haría",
    "link": "https://www.xataka.com/espacio/europa-lanza-cohetes-que-nunca-ultimos-anos-su-problema-ahora-hacerlo-cuando-dijo-que-haria",
@@ -120,8 +162,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-26T19:37:15.306196+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-26T19:37:15.306196+00:00",
    "topics": []
   },
   {
@@ -354,6 +396,19 @@
    "lang": "en",
    "type": "article",
    "first_seen": "2026-12-26T15:09:41.225043+00:00",
+   "topics": []
+  },
+  {
+   "title": "Verificación vehicular Edomex 2027 cambia las reglas y establece nuevos requisitos para los automovilistas",
+   "link": "https://www.merca20.com/verificacion-vehicular-edomex-2027-cambia-las-reglas-y-establece-nuevos-requisitos-para-los-automovilistas/?utm_source=rss&utm_medium=rss&utm_campaign=verificacion-vehicular-edomex-2027-cambia-las-reglas-y-establece-nuevos-requisitos-para-los-automovilistas",
+   "date": "2026-12-26T09:26:45+00:00",
+   "summary": "Las disposiciones entrarán en vigor el 1 de enero de 2027 y aplicarán a los vehículos matriculados en la entidad",
+   "image": "https://files.merca20.com/uploads/2026/12/verificacion-vehicular-2027-ipmee65bba1f4464bc7adc172ec6dbcbe52.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-22T14:53:56.791382+00:00",
    "topics": []
   },
   {
@@ -5698,19 +5753,6 @@
    "date": "2026-12-22T14:20:55+00:00",
    "summary": "El Congreso Nacional de Mercadotecnia 2027 ofrece boletos al 2x1 desde $2,199 pesos. Aprovecha la promoción e invierte en capacitación y networking",
    "image": "https://files.merca20.com/uploads/2026/12/congreso-nacional-de-mercadotecnia-2027-1-ipm3eea8a8c59d54c0f8cd20097f6fd2ee3.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-22T14:53:56.791382+00:00",
-   "topics": []
-  },
-  {
-   "title": "Verificación vehicular Edomex 2027 cambia las reglas y establece nuevos requisitos para los automovilistas",
-   "link": "https://www.merca20.com/verificacion-vehicular-edomex-2027-cambia-las-reglas-y-establece-nuevos-requisitos-para-los-automovilistas/?utm_source=rss&utm_medium=rss&utm_campaign=verificacion-vehicular-edomex-2027-cambia-las-reglas-y-establece-nuevos-requisitos-para-los-automovilistas",
-   "date": "2026-12-22T14:11:45+00:00",
-   "summary": "Las disposiciones entrarán en vigor el 1 de enero de 2027 y aplicarán a los vehículos matriculados en la entidad",
-   "image": "https://files.merca20.com/uploads/2026/06/VERIFICACION-2026-SEGUNDO-SEMESTRE.jpg",
    "source": "Merca2.0",
    "category": "marketing",
    "lang": "es",
@@ -12889,46 +12931,6 @@
     "redes",
     "ecommerce"
    ]
-  },
-  {
-   "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-   "link": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
-   "date": "2026-12-18T11:00:00+00:00",
-   "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
-   "image": "https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg",
-   "source": "Wired IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
-  },
-  {
-   "title": "smart vuelve a las calles de Madrid de la mano de SOMOS Experiences",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/smart-vuelve-calles-madrid-de-mano-somos-experiences",
-   "date": "2026-12-18T10:58:15+00:00",
-   "summary": "Una invitación de 2,7 metros, una ciudad construida a medida y una fiesta en la que el propio coche pone la música. Así ha celebrado SOMOS Experiences el regreso de uno de los grandes iconos de la movilidad urbana",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/smart-2.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
-  },
-  {
-   "title": "Robert De Niro sobre el intelecto: “Quienes dicen que saben, no saben. Quienes saben, no hablan”",
-   "link": "https://www.merca20.com/robert-de-niro-sobre-el-intelecto-quienes-dicen-que-saben-no-saben-quienes-saben-no-hablan/?utm_source=rss&utm_medium=rss&utm_campaign=robert-de-niro-sobre-el-intelecto-quienes-dicen-que-saben-no-saben-quienes-saben-no-hablan",
-   "date": "2026-12-18T10:51:31+00:00",
-   "summary": "La frase de Robert de Niro plantea una relación entre el conocimiento, la experiencia y la manera en que las personas se expresan",
-   "image": "https://files.merca20.com/uploads/2026/11/robert-de-niro-cortesia-netflix-3.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
   }
  ]
 }
