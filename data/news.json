@@ -1,10 +1,8 @@
 {
- "updated": "2026-12-26T15:09:41.225043+00:00",
- "sources_ok": 31,
+ "updated": "2026-12-26T19:37:15.306196+00:00",
+ "sources_ok": 32,
  "sources_total": 32,
- "sources_failed": [
-  "Marketing4eCommerce"
- ],
+ "sources_failed": [],
  "count": 900,
  "trends": [
   {
@@ -14,31 +12,21 @@
   },
   {
    "term": "navidad",
-   "count": 23,
-   "growth": 1.3
+   "count": 21,
+   "growth": 1.1
   },
   {
    "term": "walmart",
-   "count": 5,
-   "growth": 6.0
+   "count": 4,
+   "growth": 3.5
   },
   {
    "term": "google",
-   "count": 19,
+   "count": 18,
    "growth": 0.7
   },
   {
-   "term": "transforma",
-   "count": 3,
-   "growth": 4.0
-  },
-  {
    "term": "publishers",
-   "count": 3,
-   "growth": 4.0
-  },
-  {
-   "term": "chino",
    "count": 3,
    "growth": 4.0
   },
@@ -48,17 +36,17 @@
    "growth": 4.0
   },
   {
-   "term": "video",
-   "count": 5,
-   "growth": 2.2
-  },
-  {
    "term": "santa",
    "count": 4,
    "growth": 2.2
   },
   {
-   "term": "supermercados",
+   "term": "menos",
+   "count": 6,
+   "growth": 1.4
+  },
+  {
+   "term": "venta",
    "count": 3,
    "growth": 2.8
   },
@@ -69,11 +57,6 @@
   },
   {
    "term": "page",
-   "count": 3,
-   "growth": 2.8
-  },
-  {
-   "term": "nochebuena",
    "count": 3,
    "growth": 2.8
   },
@@ -93,12 +76,123 @@
    "growth": 2.8
   },
   {
-   "term": "daily",
-   "count": 5,
-   "growth": 1.5
+   "term": "search",
+   "count": 9,
+   "growth": 0.8
+  },
+  {
+   "term": "puso",
+   "count": 3,
+   "growth": 2.2
+  },
+  {
+   "term": "video",
+   "count": 4,
+   "growth": 1.6
+  },
+  {
+   "term": "empresas",
+   "count": 3,
+   "growth": 1.8
   }
  ],
  "items": [
+  {
+   "title": "Europa lanza más cohetes que nunca en los últimos años. Su problema ahora es hacerlo cuando dijo que lo haría",
+   "link": "https://www.xataka.com/espacio/europa-lanza-cohetes-que-nunca-ultimos-anos-su-problema-ahora-hacerlo-cuando-dijo-que-haria",
+   "date": "2026-12-26T19:00:29+00:00",
+   "summary": "A Europa se le da cada vez mejor el negocio de lanzar cohetes. Hay más lanzadores europeos y se realizan más despegues al año. Sin embargo, sigue habiendo bastantes problemas para mantener los calendarios de lanzamiento. El aplazamiento de Ariane 6 es un buen ejemplo, no solo…",
+   "image": "https://i.blogs.es/4189be/ariane/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-26T19:37:15.306196+00:00",
+   "topics": []
+  },
+  {
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "date": "2026-12-26T18:25:12+00:00",
+   "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-26T19:37:15.306196+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Comemos peor que nunca, pero morimos menos por culpa de la dieta. La ciencia tiene una explicación",
+   "link": "https://www.xataka.com/medicina-y-salud/comemos-peor-que-nunca-morimos-culpa-dieta-ciencia-tiene-explicacion",
+   "date": "2026-12-26T18:00:31+00:00",
+   "summary": "Si nos ponemos a mirar el carro de la compra medio en buena parte del mundo, el diagnóstico que podemos sacar es que comemos mal, con cada vez más ultraprocesados y un aumento considerable de las grasas en nuestros platos. Pero de manera paradójica, si vemos los últimos grandes…",
+   "image": "https://i.blogs.es/c9bdb8/dietas-s/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-26T19:37:15.306196+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mientras Costco cierra pedidos de Rosca de Reyes este 27 de diciembre, Pastelería Ideal se alista para vender sus roscas en su nueva sucursal de Ecatepec",
+   "link": "https://www.merca20.com/mientras-costco-cierra-pedidos-de-rosca-de-reyes-este-27-de-diciembre-la-ideal-se-alista-para-vender-sus-roscas-en-su-nueva-sucursal-de-ecatepec/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-costco-cierra-pedidos-de-rosca-de-reyes-este-27-de-diciembre-la-ideal-se-alista-para-vender-sus-roscas-en-su-nueva-sucursal-de-ecatepec",
+   "date": "2026-12-26T17:53:58+00:00",
+   "summary": "La cuenta regresiva para el Día de Reyes ya comenzó y las panaderías y tiendas preparan su oferta para una de las temporadas de mayor demanda de enero",
+   "image": "https://files.merca20.com/uploads/2026/11/rosca-reyes-costco-sams-imagen-chatGPT.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-26T19:37:15.306196+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Mientras Suburbia lanza su Gran Venta de Liquidación con hasta 50% de descuento, adultos mayores con INAPAM también tienen 5% de beneficio",
+   "link": "https://www.merca20.com/mientras-suburbia-lanza-su-gran-venta-de-liquidacion-con-hasta-50-de-descuento-adultos-mayores-con-inapam-tambien-tienen-5-de-beneficio/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-suburbia-lanza-su-gran-venta-de-liquidacion-con-hasta-50-de-descuento-adultos-mayores-con-inapam-tambien-tienen-5-de-beneficio",
+   "date": "2026-12-26T17:24:44+00:00",
+   "summary": "La tienda departamental presenta su Gran Venta de Liquidación con rebajas de hasta 50% en diferentes categorías",
+   "image": "https://files.merca20.com/uploads/2026/07/suburbia-inapam-14-julio.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-26T19:37:15.306196+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "China ya tiene un \"DNI\" para robots: 20 caracteres para tener identificadas todas las máquinas que salen de sus fábricas",
+   "link": "https://www.xataka.com/robotica-e-ia/china-tiene-dni-para-robots-20-caracteres-para-tener-identificadas-todas-maquinas-que-salen-sus-fabricas",
+   "date": "2026-12-26T17:00:29+00:00",
+   "summary": "China está dando pasos de gigante en torno a la innovación de sus robots, pero también quiere trabajar bajo unos estándares definidos y unificados. Eso pasa por identificar cada uno de los robots que salen de sus fábricas. El organismo que supervisa el mercado en el país, la…",
+   "image": "https://i.blogs.es/276135/robots/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-26T19:37:15.306196+00:00",
+   "topics": []
+  },
+  {
+   "title": "La Guía Michelin tiene más de 20.000 restaurantes y un secreto mejor guardado que comienza a tambalearse: cuántos inspectores tiene realmente",
+   "link": "https://www.xataka.com/magnet/guia-michelin-tiene-20-000-restaurantes-secreto-mejor-guardado-que-comienza-a-tambalearse-cuantos-inspectores-tiene-realmente",
+   "date": "2026-12-26T16:00:37+00:00",
+   "summary": "Pensar en un restaurante de prestigio, de alta cocina, es hacerlo, casi inevitablemente, en la Guía Michelin. Sus famosas estrellas son uno de los mayores símbolos de excelencia gastronómica, capaces de llevar a un chef y a su restaurante a lo más alto. Durante décadas, buena…",
+   "image": "https://i.blogs.es/e1f980/la-guia-michelin-tiene-mas-de-20.000-restaurantes-y-un-secreto-mejor-guardado-que-comienza-a-tambalearse-cuantos-inspectores-tiene-realmente/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-26T19:37:15.306196+00:00",
+   "topics": []
+  },
   {
    "title": "Motorola Edge 70 Plus, análisis: la batería y la pantalla lo son casi todo, para bien y para mal",
    "link": "https://www.xataka.com/analisis/motorola-edge-70-plus-analisis-caracteristicas-precio-especificaciones",
@@ -113,9 +207,9 @@
    "topics": []
   },
   {
-   "title": "China va a lo grande: transforma la estación de tren de Nanjing con 4.000 obreros en solo siete horas",
+   "title": "China renueva la estación de Nanjing en menos de siete horas: más de 4.000 obreros para repetir su hazaña de 2018",
    "link": "https://www.xataka.com/movilidad/china-va-a-grande-transforma-estacion-tren-nanjing-siete-horas-4-000-obreros",
-   "date": "2026-12-26T14:30:31+00:00",
+   "date": "2026-12-26T14:30:00+00:00",
    "summary": "Lo de China con la construcción de infraestructuras a veces no son meros trabajos de albañilería sino algo parecido a la natación sincronizada, pero aplicado a la obra. Y para muestra, una que acaba de terminar hace apenas un par de días. Bueno, acaba de terminar y también acaba…",
    "image": "https://i.blogs.es/639afb/obras-ferroviarias-con-maquinaria-pesada/1024_2000.jpeg",
    "source": "Xataka",
@@ -202,8 +296,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-26T15:09:41.225043+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-26T15:09:41.225043+00:00",
    "topics": [
     "redes"
    ]
@@ -285,8 +379,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-26T15:09:41.225043+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-26T15:09:41.225043+00:00",
    "topics": [
     "redes",
     "seo"
@@ -12832,107 +12926,6 @@
    "source": "Merca2.0",
    "category": "marketing",
    "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
-  },
-  {
-   "title": "Cómo proteger tus envíos de botellas y mejorar la experiencia de cliente: 5 claves",
-   "link": "https://marketing4ecommerce.net/como-elegir-cajas-para-botellas/",
-   "date": "2026-12-18T10:41:42+00:00",
-   "summary": "Tamaño, sujeción, resistencia, reciclaje y unboxing: cinco aspectos esenciales para proteger tus botellas y mejorar la experiencia de compra.[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/cajas-botellas-1024x614.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Fiódor Dostoyevski sobre el conocimiento humano: “El hombre es un misterio. Hay que descifrarlo, y si pasas toda la vida descifrándolo, no digas que has perdido el tiempo”",
-   "link": "https://www.merca20.com/fiodor-dostoyevski-sobre-el-conocimiento-humano-el-hombre-es-un-misterio-hay-que-descifrarlo-y-si-pasas-toda-la-vida-descifrandolo-no-digas-que-has-perdido-el-tiempo/?utm_source=rss&utm_medium=rss&utm_campaign=fiodor-dostoyevski-sobre-el-conocimiento-humano-el-hombre-es-un-misterio-hay-que-descifrarlo-y-si-pasas-toda-la-vida-descifrandolo-no-digas-que-has-perdido-el-tiempo",
-   "date": "2026-12-18T10:41:07+00:00",
-   "summary": "Para Fiódor Dostoyevski, dedicar la vida a comprender la naturaleza humana no representa una pérdida de tiempo, sino una de las búsquedas intelectuales más significativas de la existencia",
-   "image": "https://files.merca20.com/uploads/2026/12/fiodor-dostoyevski-ipmbc83a8ece09e4c5eb6b6062cf8e23ca6.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Coca-Cola Zero Zero aspira a conquistar nuevos momentos de consumo con un rediseño y una nueva plataforma",
-   "link": "https://www.reasonwhy.es/actualidad/coca-cola-zero-zero-relanzamiento-nuevos-momentos-consumo",
-   "date": "2026-12-18T10:40:00+00:00",
-   "summary": "La marca ha desplegado un nuevo diseño y una nueva plataforma para posicionar la variedad como la mejor opción para el afterwork.",
-   "image": "https://www.reasonwhy.es/media/library/coca-cola-zero-zero-nueva-imagen.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
-  },
-  {
-   "title": "Awin se hace con una participación mayoritaria en Upfluence para reforzar su negocio de marketing de creadores",
-   "link": "https://marketing4ecommerce.net/awin-participacion-mayoritaria-upfluence/",
-   "date": "2026-12-18T10:39:57+00:00",
-   "summary": "Esta operación permite a Awin incorporar tecnología especializada en creadores, nuevas capacidades de IA y mayor presencia en EE.UU. […]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/awin-adquiere-una-participacion-mayoritaria-en-upfluence-1024x614.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": [
-    "redes",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Google December 2026 Core Update Has Completed Rolling Out",
-   "link": "https://www.seroundtable.com/google-december-2026-core-update-done-42784.html",
-   "date": "2026-12-18T10:35:00+00:00",
-   "summary": "Google's December 2026 broad core update has officially completed rolling out. Google updated the Search status incident report to say this update completed on December 18, 2026 at 5:09 am ET. The rollout took 16 days, but we don't know exactly what time it started on December…",
-   "image": "https://images.seroundtable.com/google-dec-2026-core-update-infographic-coz9J5CD.png",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Edgar Allan Poe sobre la inteligencia: “Los que sueñan de día conocen muchas cosas que escapan a quienes sueñan solamente de noche”",
-   "link": "https://www.merca20.com/edgar-allan-poe-sobre-la-inteligencia-los-que-suenan-de-dia-conocen-muchas-cosas-que-escapan-a-quienes-suenan-solamente-de-noche/?utm_source=rss&utm_medium=rss&utm_campaign=edgar-allan-poe-sobre-la-inteligencia-los-que-suenan-de-dia-conocen-muchas-cosas-que-escapan-a-quienes-suenan-solamente-de-noche",
-   "date": "2026-12-18T10:31:29+00:00",
-   "summary": "La reflexión de Edgar Allan Poe puede trasladarse al ámbito educativo y al desarrollo de las capacidades intelectuales",
-   "image": "https://files.merca20.com/uploads/2026/12/edgar-allan-poe-ipmfa51e9317a6d4138a926e682087b05aa.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
-  },
-  {
-   "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
-   "link": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
-   "date": "2026-12-18T10:30:00+00:00",
-   "summary": "As long as you’re honest about your polycule and don’t care if your mom finds out.",
-   "image": "https://media.wired.com/photos/6b24845fa270127231ddec95/master/pass/Politics_You%20Can%20Be%20A%20Polyamorous%20AI%20Researcher%20With%20A%20Top-Secret%20Clearance,%20Experts%20Say_v1.jpg",
-   "source": "Wired IA",
-   "category": "ia",
-   "lang": "en",
    "type": "article",
    "first_seen": "2026-12-18T15:40:14.014411+00:00",
    "topics": []
