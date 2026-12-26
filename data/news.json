@@ -1,24 +1,21 @@
 {
- "updated": "2026-12-26T08:24:59.804164+00:00",
- "sources_ok": 32,
+ "updated": "2026-12-26T15:09:41.225043+00:00",
+ "sources_ok": 31,
  "sources_total": 32,
- "sources_failed": [],
+ "sources_failed": [
+  "Marketing4eCommerce"
+ ],
  "count": 900,
  "trends": [
-  {
-   "term": "navidad",
-   "count": 31,
-   "growth": 2.1
-  },
-  {
-   "term": "google ads",
-   "count": 9,
-   "growth": 3.7
-  },
   {
    "term": "christmas",
    "count": 12,
    "growth": 2.9
+  },
+  {
+   "term": "navidad",
+   "count": 23,
+   "growth": 1.3
   },
   {
    "term": "walmart",
@@ -26,19 +23,14 @@
    "growth": 6.0
   },
   {
-   "term": "supermercados",
-   "count": 4,
-   "growth": 5.0
+   "term": "google",
+   "count": 19,
+   "growth": 0.7
   },
   {
-   "term": "conectar",
-   "count": 4,
-   "growth": 5.0
-  },
-  {
-   "term": "search",
-   "count": 12,
-   "growth": 1.2
+   "term": "transforma",
+   "count": 3,
+   "growth": 4.0
   },
   {
    "term": "publishers",
@@ -56,29 +48,9 @@
    "growth": 4.0
   },
   {
-   "term": "daily",
-   "count": 6,
-   "growth": 2.0
-  },
-  {
    "term": "video",
    "count": 5,
    "growth": 2.2
-  },
-  {
-   "term": "marca",
-   "count": 5,
-   "growth": 2.2
-  },
-  {
-   "term": "sigue",
-   "count": 4,
-   "growth": 2.7
-  },
-  {
-   "term": "local",
-   "count": 4,
-   "growth": 2.7
   },
   {
    "term": "santa",
@@ -86,21 +58,257 @@
    "growth": 2.2
   },
   {
-   "term": "agent",
-   "count": 4,
-   "growth": 2.2
+   "term": "supermercados",
+   "count": 3,
+   "growth": 2.8
+  },
+  {
+   "term": "persona",
+   "count": 3,
+   "growth": 2.8
   },
   {
    "term": "page",
    "count": 3,
    "growth": 2.8
+  },
+  {
+   "term": "nochebuena",
+   "count": 3,
+   "growth": 2.8
+  },
+  {
+   "term": "home",
+   "count": 3,
+   "growth": 2.8
+  },
+  {
+   "term": "free",
+   "count": 3,
+   "growth": 2.8
+  },
+  {
+   "term": "away",
+   "count": 3,
+   "growth": 2.8
+  },
+  {
+   "term": "daily",
+   "count": 5,
+   "growth": 1.5
   }
  ],
  "items": [
   {
-   "title": "Iberia e Ikea confirman la pesadilla en Navidad: ambos ciberataques dejan expuestos datos de clientes",
+   "title": "Motorola Edge 70 Plus, análisis: la batería y la pantalla lo son casi todo, para bien y para mal",
+   "link": "https://www.xataka.com/analisis/motorola-edge-70-plus-analisis-caracteristicas-precio-especificaciones",
+   "date": "2026-12-26T15:00:30+00:00",
+   "summary": "La gama media es un caramelo envenenado: es la franja de precios favorita de quienes se compran un móvil en España, pero hay tantos modelos que se corre el riesgo de ser uno más. No diferenciarse. A veces, ni siquiera del catálogo de tu propia marca. No obstante, también hay…",
+   "image": "https://i.blogs.es/fd30ef/img_6924-2/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-26T15:09:41.225043+00:00",
+   "topics": []
+  },
+  {
+   "title": "China va a lo grande: transforma la estación de tren de Nanjing con 4.000 obreros en solo siete horas",
+   "link": "https://www.xataka.com/movilidad/china-va-a-grande-transforma-estacion-tren-nanjing-siete-horas-4-000-obreros",
+   "date": "2026-12-26T14:30:31+00:00",
+   "summary": "Lo de China con la construcción de infraestructuras a veces no son meros trabajos de albañilería sino algo parecido a la natación sincronizada, pero aplicado a la obra. Y para muestra, una que acaba de terminar hace apenas un par de días. Bueno, acaba de terminar y también acaba…",
+   "image": "https://i.blogs.es/639afb/obras-ferroviarias-con-maquinaria-pesada/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-26T15:09:41.225043+00:00",
+   "topics": []
+  },
+  {
+   "title": "La NASA puso en pausa su estación lunar y Europa se ha cansado de esperar: la ESA han cancelado uno de sus módulos y reubicará lo que ya se había construido",
+   "link": "https://www.xataka.com/espacio/nasa-puso-pausa-su-estacion-lunar-europa-se-ha-cansado-esperar-esa-han-cancelado-uno-sus-modulos-reubicara-que-se-habia-construido",
+   "date": "2026-12-26T14:00:29+00:00",
+   "summary": "Cuando se desarrolló una primera estrategia para llevar a los astronautas del programa Artemis a la Luna, esta incluía una especie de estación de servicio. Igual que cuando realizamos un viaje largo en coche paramos para estirar las piernas, los astronautas iban a hacer escala…",
+   "image": "https://i.blogs.es/733082/gateway/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-26T15:09:41.225043+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mientras Aragón se llena de centros de datos, Barcelona los frena en seco: un año para pensar dónde le caben",
+   "link": "https://www.xataka.com/robotica-e-ia/aragon-se-llena-centros-datos-barcelona-frena-seco-ano-para-pensar-donde-le-caben",
+   "date": "2026-12-26T13:30:27+00:00",
+   "summary": "Son una de las construcciones más polémicas y, a la vez, más prolíficas y en el estado español hay unos cuantos y otros tantos que están por llegar en los próximos meses. Pero ni están distribuidos de forma uniforme ni todas las comunidades autónomas tienen tan claro como Aragón…",
+   "image": "https://i.blogs.es/2a81ff/arturo-martinez-milmgfafxvc-unsplash/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-26T15:09:41.225043+00:00",
+   "topics": []
+  },
+  {
+   "title": "Europa ha encontrado un motivo para reconciliarse con Reino Unido: que los hijos de sus ricos estudien en Oxford más barato",
+   "link": "https://www.xataka.com/magnet/europa-ha-encontrado-motivo-para-reconciliarse-reino-unido-que-hijos-sus-ricos-estudien-oxford-barato",
+   "date": "2026-12-26T13:00:37+00:00",
+   "summary": "El acercamiento entre Reino Unido y la Unión Europea tras años de desencuentros por el Brexit se ha encontrado con un obstáculo un tanto inesperado: el coste de cursar estudios universitarios en el país. Y es que, mientras ambos bloques han logrado avances en reuniones recientes…",
+   "image": "https://i.blogs.es/015ab0/europa-ha-encontrado-un-motivo-para-reconciliarse-con-reino-unido-que-los-hijos-de-sus-ricos-estudien-en-oxford-mas-barato/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-26T15:09:41.225043+00:00",
+   "topics": []
+  },
+  {
+   "title": "Subirnos al nuevo Lepas L6 Súper Híbrido nos deja una cosa muy clara: sólo la Unión Europea puede frenar a la hermana de Omoda",
+   "link": "https://www.xataka.com/movilidad/lepas-l6-super-hibrido-opiniones-primera-toma-contacto-fotos",
+   "date": "2026-12-26T12:00:35+00:00",
+   "summary": "2026 será recordado como un año clave en la expansión de Chery. El grupo chino ha puesto en la calle tantos Omoda y Jaecoo que, junto a BYD y MG, es uno de los principales causantes de que la Unión Europea haya puesto pie en pared y levantara cupos a los híbridos llegados desde…",
+   "image": "https://i.blogs.es/d9bce8/img_3504/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-26T15:09:41.225043+00:00",
+   "topics": []
+  },
+  {
+   "title": "Si tu móvil es un Pixel, puede que quieras ver menos recomendaciones de Google. En pocos pasos las quitas todas",
+   "link": "https://www.xataka.com/moviles/tu-movil-pixel-puede-que-quieras-ver-recomendaciones-google-pocos-pasos-quitas-todas",
+   "date": "2026-12-26T11:02:28+00:00",
+   "summary": "No, no nos hemos equivocado: los Pixel no tienen anuncios integrados en el SO que les pone Google, ni bloatware de terceros como ocurre con otros Android. Tampoco ves banners en sus ajustes o en apps del sistema: aquí lo que encontrarás y pueden molestar son avisos promocionales…",
+   "image": "https://i.blogs.es/219a84/google-pixel-11/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-26T15:09:41.225043+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Los 10 perfiles de Instagram que más pegaron el estirón en España durante el año 2026",
+   "link": "https://www.marketingdirecto.com/digital-general/social-media-marketing/perfiles-instagram-pegaron-estiron-espana-2026",
+   "date": "2026-12-26T11:00:00+00:00",
+   "summary": "La lista de perfiles de Instagram que más crecieron en España durante el último año está dominada por los futbolistas.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/instagram-espana-2026.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-26T15:09:41.225043+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+   "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+   "date": "2026-12-26T10:30:00+00:00",
+   "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+   "image": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
+   "source": "Wired IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-26T15:09:41.225043+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mientras una Rosca de Reyes de Pastelería Ideal para 4 personas cuesta 220 pesos, llevarte dos de las más pequeñas te cuesta solo 140 pesos",
+   "link": "https://www.merca20.com/mientras-una-rosca-de-reyes-de-pasteleria-ideal-para-4-personas-cuesta-220-pesos-llevarte-dos-de-las-mas-pequenas-te-cuesta-solo-140-pesos/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-una-rosca-de-reyes-de-pasteleria-ideal-para-4-personas-cuesta-220-pesos-llevarte-dos-de-las-mas-pequenas-te-cuesta-solo-140-pesos",
+   "date": "2026-12-26T10:14:44+00:00",
+   "summary": "Conoce los precios de la Rosca de Reyes 2027 en Pastelería Ideal, desde 70 pesos para dos personas hasta mil 600 pesos para 50 comensales.",
+   "image": "https://files.merca20.com/uploads/2026/12/rosca-de-reyes-ipm75b859257f744cb78beb4f5250affb1e.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-26T15:09:41.225043+00:00",
+   "topics": []
+  },
+  {
+   "title": "Eva Ivars, CEO de Afflelou España: \"Hoy ya sale más caro poner un agente de IA al teléfono que contratar a una persona\"",
+   "link": "https://www.xataka.com/robotica-e-ia/eva-ivars-ceo-afflelou-espana-hoy-sale-caro-poner-agente-ia-al-telefono-que-contratar-a-persona",
+   "date": "2026-12-26T10:00:29+00:00",
+   "summary": "Eva Ivars, consejera delegada de la cadena de ópticas Afflelou en España y Portugal, planteaba desde su cuenta de LinkedIn una pregunta sobre los agentes de IA. \"¿Por qué nadie está hablando de esto? Hoy ya sale más caro poner un agente de IA al teléfono que contratar a una…",
+   "image": "https://i.blogs.es/bcd149/eva-ivars/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-26T15:09:41.225043+00:00",
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "You’ll Need to Update Your Phone More Often Now",
+   "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+   "date": "2026-12-26T10:00:00+00:00",
+   "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+   "image": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/master/pass/Annoying-Reason-Keep-Updating-Phone-Security.jpg",
+   "source": "Wired IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-26T15:09:41.225043+00:00",
+   "topics": []
+  },
+  {
+   "title": "La paradoja de la innovación europea, en un mapa: tiene ciencia pero faltan empresas",
+   "link": "https://www.xataka.com/empresas-y-economia/paradoja-innovacion-europea-mapa-tiene-ciencia-faltan-empresas",
+   "date": "2026-12-26T09:00:27+00:00",
+   "summary": "Europa tiene universidades prestigiosas y grandes hallazgos (pasados y presentes) que demuestran el buen hacer de su investigación. Ahora bien, la I+D+i es una cosa y otra muy distinta que esas innovaciones se acaben convirtiendo en empresas punteras. El informe Draghi de 2024…",
+   "image": "https://i.blogs.es/3acf37/captura-de-pantalla-2026-12-22-a-las-8.23.00/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-26T15:09:41.225043+00:00",
+   "topics": []
+  },
+  {
+   "title": "¿Cómo aplicar SEO en Redes Sociales?",
+   "link": "https://www.marketingdirecto.com/imprescindibles/social-media/como-aplicar-seo-redes-sociales",
+   "date": "2026-12-26T09:00:00+00:00",
+   "summary": "Descubre cómo implementar técnicas de SEO en redes sociales para aumentar tu alcance, mejorar tu presencia online y conectar con tu audiencia.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2024/09/SEO-en-Redes-Sociales.jpg",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-26T15:09:41.225043+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes",
+    "seo"
+   ]
+  },
+  {
+   "title": "Microsoft lleva 15 años frenando los SSD: Windows 11 prepara su driver NVMe nativo con hasta un 65% más de velocidad",
+   "link": "https://www.xataka.com/aplicaciones/microsoft-lleva-15-anos-frenando-ssd-windows-11-prepara-su-driver-nvme-nativo-65-velocidad",
+   "date": "2026-12-26T08:43:03+00:00",
+   "summary": "Hace más o menos un año, Windows Server añadió la compatibilidad nativa con las operaciones de entrada y salida NVME. Eso es exactamente 14 años después de esta tecnología se lanzara. ¿El resultado? Se redujo el uso de CPU hasta un 47% y mejoró el rendimiento de lectura…",
+   "image": "https://i.blogs.es/5bd5a4/nvme-drive/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-26T15:09:41.225043+00:00",
+   "topics": []
+  },
+  {
+   "title": "Iberia e Ikea confirman la pesadilla en Navidad por los ciberataques: una maleta perdida o una reseña pueden acabar en fraude",
    "link": "https://www.xataka.com/seguridad/iberia-e-ikea-confirman-pesadilla-navidad-ambos-ciberataques-dejan-expuestos-datos-clientes",
-   "date": "2026-12-26T07:33:26+00:00",
+   "date": "2026-12-26T07:33:00+00:00",
    "summary": "Lo advirtió el CERT-EU y se está confirmando: los ciberataques no van a cesar en Navidad, más bien al contrario. En las últimas horas hemos conocido que Ikea ha sufrido un incidente de seguridad (aquí la novedad es el aviso a clientes en España, la brecha está confirmada desde…",
    "image": "https://i.blogs.es/7945e7/eric-prouzet-nthnc5-z334-unsplash/1024_2000.jpeg",
    "source": "Xataka",
@@ -133,8 +341,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-26T08:24:59.804164+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-26T08:24:59.804164+00:00",
    "topics": []
   },
   {
@@ -147,8 +355,8 @@
    "category": "ia",
    "lang": "en",
    "type": "newsletter",
-   "first_seen": "2026-12-26T08:24:59.804164+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-26T08:24:59.804164+00:00",
    "topics": []
   },
   {
@@ -768,6 +976,19 @@
    "topics": [
     "publicidad"
    ]
+  },
+  {
+   "title": "datasette-sparklines 0.1",
+   "link": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+   "date": "2026-12-25T08:57:27+00:00",
+   "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video. Tags: datasette",
+   "image": "https://static.simonwillison.net/static/2026/datasette-sparklines.webp",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-26T15:09:41.225043+00:00",
+   "topics": []
   },
   {
    "title": "Mientras Netflix impulsa KPop Demon Hunters, Mattel aprovecha el fenómeno para vender juguetes y fortalecer sus licencias",
@@ -4583,7 +4804,7 @@
    "title": "Meta adds more data to help connect ads to conversions",
    "link": "https://www.socialmediatoday.com/news/meta-adds-more-data-to-help-connect-ads-to-conversions/886665/",
    "date": "2026-12-22T22:05:57+00:00",
-   "summary": "A new feature is designed to match ad response events to individual customers across an extended time frame.",
+   "summary": "A new option is designed to match ad response events to individual customers across an extended timeframe.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -4613,10 +4834,10 @@
    ]
   },
   {
-   "title": "Meta introduces white paper series exploring AI for marketers",
+   "title": "Meta introduces whitepaper series exploring AI for marketers",
    "link": "https://www.socialmediatoday.com/news/meta-introduces-whitepaper-series-exploring-ai-for-marketers/886654/",
    "date": "2026-12-22T21:22:25+00:00",
-   "summary": "The first paper in the “From Output to Outcome” series looks at Meta’s approach to artificial intelligence development as it relates to marketing science.",
+   "summary": "The first publication takes a measured approach to effectively using artificial technology in combination with human expertise.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -11674,7 +11895,7 @@
    "date": "2026-12-18T16:00:00+00:00",
    "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12714,226 +12935,6 @@
    "lang": "en",
    "type": "article",
    "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
-  },
-  {
-   "title": "Rosa Sensat, pedagoga española sobre la educación: “La libertad es una conquista a la que el hombre llega por medio de la educación y la cultura”",
-   "link": "https://www.merca20.com/rosa-sensat-pedagoga-espanola-sobre-la-educacion-la-libertad-es-una-conquista-a-la-que-el-hombre-llega-por-medio-de-la-educacion-y-la-cultura/?utm_source=rss&utm_medium=rss&utm_campaign=rosa-sensat-pedagoga-espanola-sobre-la-educacion-la-libertad-es-una-conquista-a-la-que-el-hombre-llega-por-medio-de-la-educacion-y-la-cultura",
-   "date": "2026-12-18T10:21:44+00:00",
-   "summary": "Rosa Sensat i Vilà nació el 17 de junio de 1873 en El Masnou, Barcelona, España. Fue maestra, pedagoga y una de las figuras representativas de la renovación educativa catalana durante la primera mitad del siglo XX",
-   "image": "https://files.merca20.com/uploads/2026/12/rosa-sensat-pedagoga-espanola-ipmac3b82ab05bf4f99ab57f424c86feebb.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
-  },
-  {
-   "title": "Urbaser se incorpora al Consejo Asesor de Sostenibilidad de la Universidad Europea para impulsar el talento verde del futuro",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/urbaser-incorpora-consejo-asesor-sostenibilidad-universidad-europea-impulsar-talento-verde-del-futuro",
-   "date": "2026-12-18T10:19:59+00:00",
-   "summary": "Durante la sesión inaugural se destacó la urgencia de formar perfiles híbridos que combinen criterios ESG, visión de negocio, digitalización y gestión del cambio",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/DSC09019.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
-  },
-  {
-   "title": "Oreo cambia la receta de su logo: así es su nueva identidad visual",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/oreo-cambia-receta-logo-asi-es-nueva-identidad-visual",
-   "date": "2026-12-18T10:13:42+00:00",
-   "summary": "El nuevo logo de Oreo mantiene la paleta cromática de la marca, pero introduce notables cambios en la tipografía, que es más gruesa, redondeada y recta.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/oreo-nuevo-logo.jpg",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
-  },
-  {
-   "title": "León Tolstói sobre la educación: “El conocimiento solo es conocimiento cuando se adquiere mediante el esfuerzo del pensamiento y no de la memoria”",
-   "link": "https://www.merca20.com/leon-tolstoi-sobre-la-educacion-el-conocimiento-solo-es-conocimiento-cuando-se-adquiere-mediante-el-esfuerzo-del-pensamiento-y-no-de-la-memoria/?utm_source=rss&utm_medium=rss&utm_campaign=leon-tolstoi-sobre-la-educacion-el-conocimiento-solo-es-conocimiento-cuando-se-adquiere-mediante-el-esfuerzo-del-pensamiento-y-no-de-la-memoria",
-   "date": "2026-12-18T10:11:27+00:00",
-   "summary": "La reflexión de León Tolstói establece una diferencia entre recordar información y adquirir conocimientos mediante un proceso de razonamiento",
-   "image": "https://files.merca20.com/uploads/2026/08/LEON-TOLSTOI.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
-  },
-  {
-   "title": "El reto actual del ecommerce no es aumentar el tráfico, sino convertir mejor cada visita",
-   "link": "https://www.marketingdirecto.com/digital-general/digital/reto-actual-ecommerce-no-es-aumentar-trafico-sino-convertir-mejor-cada-visita",
-   "date": "2026-12-18T10:09:26+00:00",
-   "summary": "La consultora Boost explica cómo las marcas pueden crecer desde dentro, optimizando su experiencia digital sin aumentar la inversión en captación",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Portada-marketingdirecto-2400x1350-1.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Pablo Picasso sobre la creatividad: “Me llevó cuatro años pintar como Rafael, pero toda una vida aprender a dibujar como un niño”",
-   "link": "https://www.merca20.com/pablo-picasso-sobre-la-creatividad-me-llevo-cuatro-anos-pintar-como-rafael-pero-toda-una-vida-aprender-a-dibujar-como-un-nino/?utm_source=rss&utm_medium=rss&utm_campaign=pablo-picasso-sobre-la-creatividad-me-llevo-cuatro-anos-pintar-como-rafael-pero-toda-una-vida-aprender-a-dibujar-como-un-nino",
-   "date": "2026-12-18T10:01:24+00:00",
-   "summary": "Pablo Picasso plantea que dominar una disciplina no necesariamente significa alcanzar la libertad creativa. Una persona puede conocer las reglas, reproducir modelos y ejecutar procedimientos con gran precisión sin desarrollar una perspectiva original",
-   "image": "https://files.merca20.com/uploads/2026/12/pablo-picasso-ipm56174a0e46ab445a8d958401516e08fe.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
-  },
-  {
-   "title": "Claude digs up biology’s hidden secrets",
-   "link": "https://therundownai.beehiiv.com/p/claude-digs-up-biology-s-hidden-secrets",
-   "date": "2026-12-18T10:00:00+00:00",
-   "summary": "PLUS: Get better AI drafts with five questions",
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/0c5ac42c-73ff-43f4-8404-e116b6a9a176/Genome_Gazing__Violet_Glow.png",
-   "source": "The Rundown AI",
-   "category": "ia",
-   "lang": "en",
-   "type": "newsletter",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
-  },
-  {
-   "title": "The social marketing trends that took over our feeds in 2026",
-   "link": "https://www.marketingbrew.com/stories/biggest-social-marketing-trends-2026?utm_source=&utm_medium=syndication&utm_campaign=feed",
-   "date": "2026-12-18T10:00:00+00:00",
-   "summary": "Craftsmanship, in-person connections, and logging off were just some of the strategies deployed in 2026.",
-   "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=78;0;78;0/https://storage.morningbrew.com/image/2026-12-15/image-5d309b64e8dd6801519cc8defa6b8e9b76d65bc9-1500x1000-jpg/MKB_Socialtrends26_SM_121426.jpg",
-   "source": "Marketing Brew",
-   "category": "marketing",
-   "lang": "en",
-   "type": "newsletter",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
-  },
-  {
-   "title": "Casa del Libro llega a TikTok Shop para acercar la lectura a nuevas generaciones",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/casa-libro-llega-tiktok-shop-acercar-lectura-nuevas-generaciones",
-   "date": "2026-12-18T09:50:51+00:00",
-   "summary": "La librería pone en marcha su tienda oficial en la plataforma, con un LIVE Shopping desde su establecimiento de Gran Vía.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/casa-del-libro-tiktok-shop.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": [
-    "redes",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "¿Papá Noel es real o una simulación de IA? Sixt aborda el debate en su anuncio de Navidad",
-   "link": "https://www.reasonwhy.es/actualidad/papa-noel-debate-existencia-anuncio-navidad-sixt-2026",
-   "date": "2026-12-18T09:12:00+00:00",
-   "summary": "La compañía juega con la tecnología para destacar su flota de vehículos premium y la experiencia de conducirlos.",
-   "image": "https://www.reasonwhy.es/media/library/sixt-anuncio-navidad-2026.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Francisco José Girao, analista de Defensa: “Se han interceptado señales de la Armada marroquí ordenando a sus pesqueros civiles entrar en aguas españolas”",
-   "link": "https://www.xataka.com/magnet/francisco-jose-girao-analista-defensa-se-han-interceptado-senales-armada-marroqui-ordenando-a-sus-pesqueros-civiles-entrar-aguas-espanolas",
-   "date": "2026-12-18T08:13:00+00:00",
-   "summary": "A finales de julio, mientras Ceuta afrontaba una nueva crisis migratoria en su frontera con Marruecos, en el mar se habría producido un movimiento mucho menos visible. Según el analista de Defensa Francisco José Girao, la inteligencia española interceptó comunicaciones de la…",
-   "image": "https://i.blogs.es/1f6e7e/daily-20261126-1430-1-1348x900/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T08:40:43.233574+00:00",
-   "topics": []
-  },
-  {
-   "title": "Oreo renuncia a los característicos relieve e inclinación en su nueva identidad visual",
-   "link": "https://www.reasonwhy.es/actualidad/oreo-despliega-nueva-identidad-visual-estrategia-relanzamiento",
-   "date": "2026-12-18T08:07:00+00:00",
-   "summary": "La marca de galletas se desprende del relieve y la inclinación en un logotipo que ya se está aplicando en algunos mercados.",
-   "image": "https://www.reasonwhy.es/media/library/oreo-nueva-identidad-visual.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T08:40:43.233574+00:00",
-   "topics": []
-  },
-  {
-   "title": "Han elegido a la IA como el gran avance científico de 2026. El motivo es que en 48 días han puesto patas arriba las matemáticas",
-   "link": "https://www.xataka.com/investigacion/han-elegido-a-ia-como-gran-avance-cientifico-2026-motivo-que-48-dias-han-puesto-patas-arriba-matematicas",
-   "date": "2026-12-18T08:06:44+00:00",
-   "summary": "La inteligencia artificial está extendiéndose por todo lo que conocemos en nuestro entorno, y ha hecho especial hincapié en el mundo científico al permitirnos crear vacunas personalizadas para tratar el cáncer o incluso resolver problemas a los que ningún humano había podido…",
-   "image": "https://i.blogs.es/c33f8e/matematicas/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T08:40:43.233574+00:00",
-   "topics": []
-  },
-  {
-   "title": "Quoting Hang Xu",
-   "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-   "date": "2026-12-18T08:03:51+00:00",
-   "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which…",
-   "image": "https://static.simonwillison.net/static/2026-12-17/IMG_0670.webp",
-   "source": "Simon Willison",
-   "category": "ia",
-   "lang": "en",
-   "type": "newsletter",
-   "first_seen": "2026-12-18T08:40:43.233574+00:00",
-   "topics": []
-  },
-  {
-   "title": "Weekend de Suburbia cumple 50 años y Liverpool revela que se encuentra entre las 5 marcas más comercializadas del país en la categoría",
-   "link": "https://www.merca20.com/weekend-de-suburbia-cumple-50-anos-y-liverpool-revela-que-se-encuentra-entre-las-5-marcas-mas-comercializadas-del-pais-en-la-categoria/?utm_source=rss&utm_medium=rss&utm_campaign=weekend-de-suburbia-cumple-50-anos-y-liverpool-revela-que-se-encuentra-entre-las-5-marcas-mas-comercializadas-del-pais-en-la-categoria",
-   "date": "2026-12-18T08:00:28+00:00",
-   "summary": "Liverpool identificó a Weekend como una marca estratégica dentro del portafolio de Suburbia, cuya permanencia durante cinco décadas refleja la importancia que han adquirido las marcas propias dentro de la industria minorista",
-   "image": "https://files.merca20.com/uploads/2026/12/foto-laura-islas-suburbia-weekend-1-ipmc063850cc8784aca8240e9f1f86856cb.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T08:40:43.233574+00:00",
-   "topics": []
-  },
-  {
-   "title": "How we built Intelligent UI in ChatGPT",
-   "link": "https://openai.com/index/how-we-built-intelligent-ui",
-   "date": "2026-12-18T08:00:00+00:00",
-   "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T20:25:12.826667+00:00",
    "topics": []
   }
  ]
