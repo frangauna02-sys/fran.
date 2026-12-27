@@ -1,36 +1,22 @@
 {
- "updated": "2026-12-27T09:58:07.482619+00:00",
- "sources_ok": 31,
+ "updated": "2026-12-27T16:54:30.760109+00:00",
+ "sources_ok": 30,
  "sources_total": 32,
  "sources_failed": [
+  "Social Media Examiner",
   "Marketing4eCommerce"
  ],
  "count": 900,
  "trends": [
   {
+   "term": "personas",
+   "count": 5,
+   "growth": 2.2
+  },
+  {
    "term": "christmas",
-   "count": 9,
-   "growth": 1.8
-  },
-  {
-   "term": "navidad",
-   "count": 17,
-   "growth": 0.9
-  },
-  {
-   "term": "puso",
-   "count": 4,
-   "growth": 2.7
-  },
-  {
-   "term": "menos",
-   "count": 6,
-   "growth": 1.4
-  },
-  {
-   "term": "google",
-   "count": 15,
-   "growth": 0.6
+   "count": 7,
+   "growth": 1.2
   },
   {
    "term": "poder",
@@ -38,24 +24,9 @@
    "growth": 2.8
   },
   {
-   "term": "page",
+   "term": "lunar",
    "count": 3,
    "growth": 2.8
-  },
-  {
-   "term": "personas",
-   "count": 4,
-   "growth": 1.8
-  },
-  {
-   "term": "search",
-   "count": 9,
-   "growth": 0.8
-  },
-  {
-   "term": "walmart",
-   "count": 3,
-   "growth": 2.2
   },
   {
    "term": "metro",
@@ -63,9 +34,29 @@
    "growth": 2.2
   },
   {
-   "term": "empresas",
+   "term": "navidad",
+   "count": 11,
+   "growth": 0.5
+  },
+  {
+   "term": "está",
+   "count": 6,
+   "growth": 0.9
+  },
+  {
+   "term": "puso",
    "count": 3,
    "growth": 1.8
+  },
+  {
+   "term": "menos",
+   "count": 5,
+   "growth": 1.1
+  },
+  {
+   "term": "google",
+   "count": 11,
+   "growth": 0.4
   },
   {
    "term": "santa",
@@ -73,37 +64,283 @@
    "growth": 1.5
   },
   {
-   "term": "business",
+   "term": "empresas",
    "count": 3,
-   "growth": 1.3
+   "growth": 1.5
+  },
+  {
+   "term": "search",
+   "count": 6,
+   "growth": 0.5
+  },
+  {
+   "term": "dónde",
+   "count": 3,
+   "growth": 0.8
   },
   {
    "term": "españa",
-   "count": 5,
-   "growth": 0.7
-  },
-  {
-   "term": "meta",
-   "count": 3,
-   "growth": 0.9
-  },
-  {
-   "term": "está",
    "count": 4,
-   "growth": 0.7
-  },
-  {
-   "term": "amazon",
-   "count": 3,
-   "growth": 0.8
+   "growth": 0.6
   }
  ],
  "items": [
   {
-   "title": "El Pentágono estaciona 22 aviones en Florida. No son cazas ni bombarderos, pero su presencia inquieta a Cuba",
+   "title": "Los parques eólicos del Estrecho ya reciben alertas en tiempo real para evitar que sus aerogeneradores maten aves migratorias",
+   "link": "https://www.xataka.com/energia/parques-eolicos-estrecho-reciben-alertas-tiempo-real-para-evitar-que-sus-aerogeneradores-maten-aves-migratorias",
+   "date": "2026-12-27T16:00:26+00:00",
+   "summary": "Uno de los principales problemas que tienen las energías renovables no tiene nada que ver con la electricidad y mucho con el entorno. Con frecuencia se discute sobre si su despliegue puede afectar a cuestiones como el territorio, el paisaje o la biodiversidad. Sobre esto último,…",
+   "image": "https://i.blogs.es/74c9e6/timusic-photographs-x_yzctgx0vi-unsplash/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-27T16:54:30.760109+00:00",
+   "topics": []
+  },
+  {
+   "title": "El diamante era escaso hasta que China aprendió a fabricarlo en masa",
+   "link": "https://www.xataka.com/materiales/diamante-era-escaso-que-china-aprendio-a-fabricarlo-masa",
+   "date": "2026-12-27T15:30:29+00:00",
+   "summary": "Lo hemos visto con los paneles solares, también con el coche eléctrico y ahora China ha puesto en marcha su maquinaria para dominar una industria hasta ahora sustentada en el lujo y la escasez: los diamantes. Y además es que golpea a esta industria por los dos extremos: por un…",
+   "image": "https://i.blogs.es/4f70de/tahlia-doyle-r13rjx_v42a-unsplash/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-27T16:54:30.760109+00:00",
+   "topics": []
+  },
+  {
+   "title": "510.000 personas se inscribieron para la preventa de una gira. 300.000 no eran humanos",
+   "link": "https://www.xataka.com/musica/510-000-personas-se-inscribieron-para-preventa-gira-300-000-no-eran-humanos",
+   "date": "2026-12-27T15:00:29+00:00",
+   "summary": "330.000 de los 510.000 registros para la preventa de una gira de un artista de primera fila (solo las grandes estrellas manejan esas cifras) eran bots. El artista al que pertenecían las entradas no ha sido identificado, pero el comportamiento de los bots nos deja ver dónde está…",
+   "image": "https://i.blogs.es/b0f565/danny-howe-bn-d2bcvpik-unsplash/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-27T16:54:30.760109+00:00",
+   "topics": []
+  },
+  {
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "date": "2026-12-27T14:50:31+00:00",
+   "summary": "",
+   "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
+   "source": "Google DeepMind",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-27T16:54:30.760109+00:00",
+   "topics": []
+  },
+  {
+   "title": "El problema de la basura espacial tiene un aliado inesperado: el cambio climático",
+   "link": "https://www.xataka.com/espacio/problema-basura-espacial-tiene-aliado-inesperado-cambio-climatico",
+   "date": "2026-12-27T14:00:28+00:00",
+   "summary": "Si hay algo que nunca deja de sorprendernos es sin duda el cambio climático. Y es que algunos de sus efectos son sobradamente conocidos, pero otros quizás no se nos habrían pasado por la cabeza si no nos los contaran. Es el caso de los efectos que puede tener sobre la basura…",
+   "image": "https://i.blogs.es/4d311b/basura-espacial-esa/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-27T16:54:30.760109+00:00",
+   "topics": []
+  },
+  {
+   "title": "La oleada de ciberataques deja como ganadora inesperada a una empresa con 120 años de historia: Xerox y sus impresoras",
+   "link": "https://www.xataka.com/empresas-y-economia/oleada-ciberataques-deja-como-ganadora-inesperada-a-empresa-120-anos-historia-xerox-sus-impresoras",
+   "date": "2026-12-27T13:30:29+00:00",
+   "summary": "\"Los negocios de verdad se hacen en papel\". Lo dijo Michael Scott en un episodio de The Office hace prácticamente 20 años y el tiempo le ha dado la razón: la veterana Xerox se ha disparado en bolsa subiendo más de un 110% en solo cinco días porque los inversores están volviendo…",
+   "image": "https://i.blogs.es/d33786/impresora-xerox-con-alerta-cibernetica/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-27T16:54:30.760109+00:00",
+   "topics": []
+  },
+  {
+   "title": "En 1971 la URSS logró posar por primera vez una nave en Marte. La NASA lleva 40 años sin saber con seguridad dónde está",
+   "link": "https://www.xataka.com/espacio/1971-urss-logro-posar-primera-vez-nave-marte-nasa-lleva-40-anos-saber-seguridad-donde-esta",
+   "date": "2026-12-27T13:00:30+00:00",
+   "summary": "Tras varios fracasos iniciales frente a los avances de Estados Unidos con las sondas Mariner, la Unión Soviética logró el 2 de diciembre de 1971 que Mars 3 se convirtiera en la primera nave en aterrizar suavemente en Marte. Sin embargo, apenas 14,5 segundos después de comenzar a…",
+   "image": "https://i.blogs.es/033d43/en-1971-la-urss-logro-posar-por-primera-vez-una-nave-en-marte.-la-nasa-lleva-40-anos-sin-saber-con-seguridad-donde-esta/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-27T16:54:30.760109+00:00",
+   "topics": []
+  },
+  {
+   "title": "Arrancar iOS directamente en el hardware de un Android parecía imposible. La IA ha ayudado a cambiar eso",
+   "link": "https://www.xataka.com/moviles/arrancar-ios-directamente-hardware-android-parecia-imposible-ia-ha-ayudado-a-cambiar-eso",
+   "date": "2026-12-27T12:30:28+00:00",
+   "summary": "Conseguir que iOS funcione en un móvil Android ha sido desde siempre una frontera imposible de cruzar para la escena independiente. Aunque ambos sistemas operativos comparten la misma arquitectura de chips, ARM, la naturaleza cerrada de iOS (no solo el sistema, sino también los…",
+   "image": "https://i.blogs.es/dcd6d5/ios-en-android-1-/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-27T16:54:30.760109+00:00",
+   "topics": []
+  },
+  {
+   "title": "Publishing Git repos with a static site generator",
+   "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+   "date": "2026-12-27T12:25:25+00:00",
+   "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static…",
+   "image": "",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-27T16:54:30.760109+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Cristian Bodnar, cofundador de Prometheus: \"El mundo físico será el cuello de botella de la IA, necesitas construir para saber si funciona\"",
+   "link": "https://www.xataka.com/robotica-e-ia/cristian-bodnar-cofundador-prometheus-mundo-fisico-sera-cuello-botella-ia-necesitas-construir-para-saber-funciona",
+   "date": "2026-12-27T12:00:28+00:00",
+   "summary": "Más allá de los LLMs, de los asistentes de IA, de los agentes, está la realidad física. Y para entenderla se han creado los modelos de mundo. Son IAs orientadas a jugar según las reglas de las leyes físicas. Entienden la percepción de los objetos y cómo se forma el movimiento.…",
+   "image": "https://i.blogs.es/cde1b6/bodnar-ai-prometheus/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-27T16:54:30.760109+00:00",
+   "topics": []
+  },
+  {
+   "title": "Endings and Beginnings",
+   "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+   "date": "2026-12-27T11:54:04+00:00",
+   "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices…",
+   "image": "",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-27T16:54:30.760109+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Samsung patenta un sistema de aparcamiento que aparca sin líneas en el suelo: se guía por los coches que ya están aparcados",
+   "link": "https://www.xataka.com/movilidad/samsung-patenta-coche-que-aparca-lineas-suelo-se-guia-coches-que-estan-aparcados",
+   "date": "2026-12-27T11:30:27+00:00",
+   "summary": "Samsung Electronics acaba de patentar en Estados Unidos algo curioso y que básicamente sirve para que un coche encuentre un sitio donde aparcar sin mirar las líneas del suelo. No necesita más que tener otros coches aparcados que le sirvan como referencia. El coche detecta con…",
+   "image": "https://i.blogs.es/e679fc/aparcamiento-inteligente-con-deteccion-visual/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-27T16:54:30.760109+00:00",
+   "topics": []
+  },
+  {
+   "title": "While OXXO Expands Its Financial Services in Mexico, Japan’s 7-Eleven Offers Everything From Insurance to Government Documents",
+   "link": "https://www.merca20.com/while-oxxo-expands-its-financial-services-in-mexico-japans-7-eleven-offers-everything-from-insurance-to-government-documents/?utm_source=rss&utm_medium=rss&utm_campaign=while-oxxo-expands-its-financial-services-in-mexico-japans-7-eleven-offers-everything-from-insurance-to-government-documents",
+   "date": "2026-12-27T11:18:12+00:00",
+   "summary": "As OXXO surpasses 24,000 stores in Mexico, Japan’s convenience stores offer government services, insurance, and event tickets at locations known as konbini.",
+   "image": "https://files.merca20.com/uploads/2026/12/foto-laura-islas-tienda-oxxo-1-ipm8abd496a0e6d44e3811489b26f2e0b33.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-27T16:54:30.760109+00:00",
+   "topics": []
+  },
+  {
+   "title": "Todos los estrenos de cine y series que llegan a Movistar Plus en enero",
+   "link": "https://www.xataka.com/internet-y-television/todos-estrenos-cine-series-que-llegan-a-movistar-plus-enero",
+   "date": "2026-12-27T11:00:32+00:00",
+   "summary": "Aunque Movistar Plus nos ha hecho un breve adelanto de algunos estrenos que llegarán a lo largo de 2027, ya ha confirmado todas las películas, series y documentales que aterrizarán en la plataforma en enero. Empezando, cómo no, por 'La bola negra' de los Javis, que podremos ver…",
+   "image": "https://i.blogs.es/ea0f72/movistar-plus-estrenos-enero-2027/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-27T16:54:30.760109+00:00",
+   "topics": []
+  },
+  {
+   "title": "Vibe Printing Is the Future of Manufacturing",
+   "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+   "date": "2026-12-27T11:00:00+00:00",
+   "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+   "image": "https://media.wired.com/photos/6b230a3cc79e9882e33746d1/master/pass/Home%20Factory%20final.jpg",
+   "source": "Wired IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-27T16:54:30.760109+00:00",
+   "topics": []
+  },
+  {
+   "title": "Kim Kardashian reaparece en Fortnite con una nueva versión navideña",
+   "link": "https://www.marketingdirecto.com/marketing-general/agencias/kim-kardashian-fortnite-winterfest-navidad",
+   "date": "2026-12-27T11:00:00+00:00",
+   "summary": "El videojuego presenta nuevas versiones de la empresaria estadounidense como parte de su especial Winterfest 2026, con pijamas, accesorios y actividades navideñas.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/kim-kardashian-fortnite-1.jpg",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-27T16:54:30.760109+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "It’s Official. I’m a Widget Guy Now",
+   "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+   "date": "2026-12-27T10:30:00+00:00",
+   "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+   "image": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/master/pass/GettyImages-2306943809.jpg",
+   "source": "Wired IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-27T16:54:30.760109+00:00",
+   "topics": []
+  },
+  {
+   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+   "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+   "date": "2026-12-27T10:05:56+00:00",
+   "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a…",
+   "image": "",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-27T16:54:30.760109+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Las empresas deberían pedirnos menos datos",
+   "link": "https://www.xataka.com/opinion/empresas-deberian-pedirnos-datos",
+   "date": "2026-12-27T10:00:26+00:00",
+   "summary": "Esta semana mi jefa quiso cargar un coche eléctrico y le pidieron matrícula, marca y modelo. Me lo contó recordando un episodio que vivimos juntos en un hotel de Madrid en 2019: en la recepción me pusieron delante una hojita para autorizarles a usar mis datos y me negué a…",
+   "image": "https://i.blogs.es/0e75a4/xataka-opinion-menos-datos-original-ajustada/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-27T16:54:30.760109+00:00",
+   "topics": []
+  },
+  {
+   "title": "El Pentágono planta 22 aviones cisterna en Florida. No son caza ni bombarderos, pero su presencia inquieta a Cuba",
    "link": "https://www.xataka.com/magnet/pentagono-despliega-22-aviones-florida-no-cazas-bombarderos-su-presencia-inquieta-a-cuba",
    "date": "2026-12-27T09:52:00+00:00",
-   "summary": "En apenas un día, Estados Unidos ha concentrado una gran flota de aviones cisterna en Florida, el estado dentro de su territorio más próximo a Cuba, en apenas unas horas. El Miami Herald recogió primero la llegada de más de una docena, pero en este análisis de la agencia de…",
+   "summary": "En apenas un día, Estados Unidos ha concentrado una gran flota de aviones cisterna en Florida, el estado dentro de su territorio más próximo a Cuba. El Miami Herald recogió primero la llegada de más de una docena, pero en este análisis de la agencia de prensa AFP, la cifra…",
    "image": "https://i.blogs.es/6cb27f/n461ft_4_boeing_767-2c-2lk--kc-46a_boeing_aircraft_co_-usaf-_pae_29jul15/1024_2000.jpeg",
    "source": "Xataka",
    "category": "tech",
@@ -130,9 +367,23 @@
    ]
   },
   {
-   "title": "WhatsApp cambia el cifrado de sus mensajes para una amenaza que aún no existe: el ordenador cuántico",
+   "title": "Adidas diseña una colección para mascotas por el Año Nuevo Lunar chino",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/adidas-coleccion-mascotas-ano-nuevo-lunar-2027-chino",
+   "date": "2026-12-27T09:00:00+00:00",
+   "summary": "La propuesta recupera la chaqueta de inspiración tradicional china de la marca, con cierres de nudo y cuello mao, adaptada al tamaño de perros y gatos.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/adidas-originals-pet-mascotas-2027-6.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-27T16:54:30.760109+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Ya es oficial: WhatsApp está cambiando el cifrado de tus chats para blindarlos contra el ordenador cuántico",
    "link": "https://www.xataka.com/aplicaciones/whatsapp-cambia-cifrado-sus-mensajes-para-amenaza-que-no-existe-ordenador-cuantico",
-   "date": "2026-12-27T08:00:27+00:00",
+   "date": "2026-12-27T08:00:00+00:00",
    "summary": "En plena oleada de ciberataques y tras la advertencia de la NSA para migrar absolutamente todo hacia la criptografía poscuántica, Meta ha hecho los deberes con WhatsApp y ha anunciado que está desplegando la protección poscuántica híbrida en el cifrado de extremo a extremo de la…",
    "image": "https://i.blogs.es/070262/whatsapp-entre-orbitas-digitales-1-/1024_2000.jpeg",
    "source": "Xataka",
@@ -167,8 +418,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-27T09:58:07.482619+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-27T09:58:07.482619+00:00",
    "topics": [
     "ecommerce"
    ]
@@ -12133,7 +12384,7 @@
    "date": "2026-12-18T16:00:00+00:00",
    "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12624,308 +12875,6 @@
    "first_seen": "2026-12-18T15:40:14.014411+00:00",
    "topics": [
     "ecommerce"
-   ]
-  },
-  {
-   "title": "Unos científicos han creado un gemelo digital del James Webb con algo muy parecido a la IA",
-   "link": "https://www.xataka.com/espacio/crearon-gemelo-digital-james-webb-para-restar-brillo-estrellas-tecnicas-ia-ia",
-   "date": "2026-12-18T12:55:00+00:00",
-   "summary": "El brillo de las estrellas es mucho más intenso que el de los planetas que giran en torno a ellas, por lo que a menudo detectarlos puede ser muy complicado. Ni siquiera el potentísimo James Webb es capaz de detectar algunos exoplanetas cuya estrella sí distingue con claridad. A…",
-   "image": "https://i.blogs.es/b172cf/james-webb-jw/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
-  },
-  {
-   "title": "Ac2ality llega a la publicidad exterior: las «5 cosas de hoy» en más de 2.000 pantallas digitales",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/ac2ality-llega-publicidad-exterior-5-cosas-hoy-2-000-pantallas-digitales",
-   "date": "2026-12-18T12:52:23+00:00",
-   "summary": "El medio informativo se alía con Amvia para trasladar sus contenidos de actualidad, cultura, ciencia y entretenimiento de las redes sociales al entorno urbano.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/AC2ALITY-AMVIA-PUBLI-EXTERIOR-1.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": [
-    "redes",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Google Search Product Details With How To Style Section",
-   "link": "https://www.seroundtable.com/google-search-products-how-to-style-section-42791.html",
-   "date": "2026-12-18T12:51:00+00:00",
-   "summary": "Google seems to have added a new \"How to style\" section to the Google Search product detail overlay screens. The How to style box shows up for some searchers when you click on a product result within the Google Search results.",
-   "image": "https://images.seroundtable.com/google-how-to-style-product-detail-screen-Ts9muF3y.png",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Freixenet se prepara para dar las Campanadas en Cataluña con su icónico Cordón Negro",
-   "link": "https://www.marketingdirecto.com/campanas-navidenas/freixenet-prepara-campanadas-cataluna-iconico-cordon-negro",
-   "date": "2026-12-18T12:44:26+00:00",
-   "summary": "Freixenet lleva su icónica botella negra a las Campanadas de 3Cat con \"Mucho por brindar\", su gran apuesta para esta Navidad.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Freixenet-Navidad.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
-  },
-  {
-   "title": "Google Ads Updates Location Groups & GBP Link Filtering Doc",
-   "link": "https://www.seroundtable.com/google-ads-updates-location-groups-gbp-link-filtering-42700.html",
-   "date": "2026-12-18T12:41:00+00:00",
-   "summary": "Google has made a lot of textual changes to the About location groups and GBP link filtering help document, which was previously named about location groups and filtering. The document was last updated in September 2025; it was updated again this week when Google pushed updates…",
-   "image": "https://images.seroundtable.com/google-location-groups-ads-diff-kK2G15Yt.png",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": [
-    "seo",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Un villancico en Twitch o una serie en Prime Video: campañas más innovadoras de Amazon Ads en 2026",
-   "link": "https://www.marketingdirecto.com/creacion/amazon-ads-campanas-innovadoras-2026-villancico-alexa",
-   "date": "2026-12-18T12:40:55+00:00",
-   "summary": "Coca-Cola, NIVEA, Holded, Smileat y Samsung han apostado por innovadoras fórmulas publicitarias de la mano de Amazon Ads para incrementar su notoriedad, conectar con nuevas audiencias e impulsar sus ventas.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/amazon-ads-cocacola.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": [
-    "publicidad",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Google Abruptly Drops Lawsuit Against SerpApi After Multiple Court Setbacks",
-   "link": "https://www.seroundtable.com/google-drops-lawsuit-against-serpapi-42792.html",
-   "date": "2026-12-18T12:33:00+00:00",
-   "summary": "Google has dropped its lawsuit against SerpApi according to a court filing last night. The filing says, \"Plaintiff Google hereby voluntarily dismisses this action, including all claims asserted in the Second Amended Complaint, without prejudice.\" This comes after Google had…",
-   "image": "https://images.seroundtable.com/google-lawsuit-346cxHhh.png",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Orange se ha empeñado en acelerar la llegada del 6G a España. El primer paso lo ha dado en Sevilla",
-   "link": "https://www.xataka.com/telecomunicaciones/orange-se-ha-empenado-acelerar-llegada-6g-a-espana-primer-paso-ha-dado-sevilla",
-   "date": "2026-12-18T12:31:16+00:00",
-   "summary": "Un paso más hacia el futuro 6G. Orange ha logrado superar en una prueba los 6 Gbps de velocidad agregada en la banda de 6 GHz, que será clave para el desarrollo de la próxima generación de redes móviles (igual que la banda de 3,5 GHz lo ha sido para el despliegue del 5G). Y esa…",
-   "image": "https://i.blogs.es/6b7ad5/prueba-la-cartuja-orange/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
-  },
-  {
-   "title": "Google Business Profiles Reviews API v1 Alpha",
-   "link": "https://www.seroundtable.com/google-business-profiles-reviews-api-v1alpha-42790.html",
-   "date": "2026-12-18T12:31:00+00:00",
-   "summary": "Google has released an alpha version, v1alpha, of a new Google Business Profiles API. Compared to the stable v4.9 Reviews methods in the legacy Google My Business API, it breaks reviews out into a standalone service, introduces a dedicated review summary endpoint, simplifies…",
-   "image": "https://images.seroundtable.com/google-reviews-api-alpha-Oaqs5Xbp.png",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Google AI Mode Tests Time Stamping Queries",
-   "link": "https://www.seroundtable.com/google-ai-mode-time-stamping-42748.html",
-   "date": "2026-12-18T12:21:00+00:00",
-   "summary": "Google is testing time-stamping the query in the AI Mode results. This way, you know when you asked or queried AI Mode, and it shows you the time you conducted the search.",
-   "image": "https://images.seroundtable.com/google-ai-mode-time-stamping-anWvYGQi.jpg",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Porsche recupera 22 años después al protagonista de uno de sus anuncios más icónicos",
-   "link": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/porsche-recupera-anos-despues-protagonista-anuncios-iconicos",
-   "date": "2026-12-18T12:20:03+00:00",
-   "summary": "En \"A Decade or Two in Between\", la secuela del emblemático spot de Porsche \"Business Card\", reaparece el protagonista del anuncio original.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/porsche-a-decade-or-two-in-between.jpg",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Google Business Profiles Logos Near Order Online Links",
-   "link": "https://www.seroundtable.com/google-local-order-online-logo-links-42788.html",
-   "date": "2026-12-18T12:11:00+00:00",
-   "summary": "Did you know you can add logos to the order online links within Google local results and your Google Business Profiles? I think this became a thing recently with the new local ordering controls a couple of months ago.",
-   "image": "https://images.seroundtable.com/google-local-order-online-logo-links-BzpeslAq.jpg",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "With ChatGPT for Marketing, OpenAI Makes a Direct Play for the Marketing Department",
-   "link": "https://www.adweek.com/media/with-chatgpt-for-marketing-openai-makes-a-direct-play-for-the-marketing-department/",
-   "date": "2026-12-18T12:00:11+00:00",
-   "summary": "OpenAI is pitching ChatGPT as the place where campaigns get planned, launching a marketing product that ties into dozens of tools marketers already use.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/chatgpt-marketing-2026.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T20:25:12.826667+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-   "link": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
-   "date": "2026-12-18T12:00:00+00:00",
-   "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
-   "image": "https://media.wired.com/photos/6b21af7a788d566e3eca03ae/master/pass/Duolingo-Mass-Exodus-Business.jpg",
-   "source": "Wired IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
-  },
-  {
-   "title": "La autopista AP-9 es un pozo sin fondo de peajes. Abel Caballero cree que la UE ha puesto en bandeja suprimirlos",
-   "link": "https://www.xataka.com/magnet/autopista-ap-9-pozo-fondo-peajes-abel-caballero-cree-que-ue-ha-puesto-bandeja-suprimirlos",
-   "date": "2026-12-18T12:00:00+00:00",
-   "summary": "Subirte a tu coche en Vigo y conducir poco más de 150 kilómetros hasta A Coruña cuesta 21,4 euros. Esa cifra no es una estimación de lo que te gastarás entre gasolina, desgaste del vehículo y peajes. No. Es solo lo que tendrás que abonar a Audasa, la concesionaria de la AP-9,…",
-   "image": "https://i.blogs.es/69ee53/circunvalacion_ap-9_-teis-/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
-  },
-  {
-   "title": "Un ucraniano acaba de resolver uno de los grandes problemas de las guerras en el frente: cómo disparar sin asomar la cabeza por las esquinas",
-   "link": "https://www.xataka.com/magnet/ucraniano-acaba-resolver-uno-grandes-problemas-guerras-frente-como-disparar-asomar-cabeza-esquinas",
-   "date": "2026-12-18T11:54:51+00:00",
-   "summary": "En una guerra donde buena parte de los combates se desarrolla entre trincheras, edificios y posiciones fortificadas, asomarse por una esquina puede significar la diferencia entre vivir y morir. Un veterano de guerra ucraniano ha desarrollado un dispositivo que apunta a resolver…",
-   "image": "https://i.blogs.es/ffd145/retrato-tactico-entre-arboles-y-neumaticos/1024_2000.png",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
-  },
-  {
-   "title": "Láserum encuentra el negocio que faltaba en el belén: un centro de depilación láser",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/laserum-encuentra-negocio-faltaba-belen-centro-depilacion-laser",
-   "date": "2026-12-18T11:32:05+00:00",
-   "summary": "Junto a la agencia Fácil, la marca crea una réplica en miniatura fabricada a mano para explicar por qué ninguna figurita del belén tiene pelos.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Facil_Laserum_La_Pieza_Que_Faltaba_Still_03.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "La propuesta de la compañía española Horus ML se corona como ganadora de la iniciativa «Go Healthy with Taiwan»",
-   "link": "https://www.marketingdirecto.com/marketing-general/eventos-y-formacion/propuesta-compania-espanola-horus-ml-corona-ganadora-iniciativa-go-healthy-with-taiwan",
-   "date": "2026-12-18T11:30:00+00:00",
-   "summary": "Gracias a su proyecto con el cual permite una detección rápida del riesgo cardiovascular, combinando Inteligencia Artificial y tecnología taiwanesa, en un certamen que ha conseguido un total de 832 proyectos de 62 países",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/TITA-and-TAITRA-welcomed-distinguished-guests-from-the-health-industry-diplomatic-representatives-from-nine-countries_.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
-  },
-  {
-   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "link": "https://openai.com/index/human-oversight-of-ai-research",
-   "date": "2026-12-18T11:30:00+00:00",
-   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T20:25:12.826667+00:00",
-   "topics": []
-  },
-  {
-   "title": "Las brechas de datos en España del primer semestre de 2026 superan a las recibidas durante todo 2025",
-   "link": "https://www.marketingdirecto.com/digital-general/digital/brechas-datos-espana-2026-superan-2025-ciberseguridad",
-   "date": "2026-12-18T11:16:44+00:00",
-   "summary": "Así lo reflejan los incidentes registrados por la Agencia Española de Protección de Datos (AEPD), una cifra que podría no recoger todas las producidas en este periodo, si no han sido notificadas.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Ciberseguridad-brecha-riesgo-datos.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": [
-    "publicidad"
    ]
   }
  ]
