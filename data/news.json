@@ -1,22 +1,14 @@
 {
- "updated": "2026-12-27T16:54:30.760109+00:00",
- "sources_ok": 30,
+ "updated": "2026-12-27T21:19:06.167446+00:00",
+ "sources_ok": 32,
  "sources_total": 32,
- "sources_failed": [
-  "Social Media Examiner",
-  "Marketing4eCommerce"
- ],
+ "sources_failed": [],
  "count": 900,
  "trends": [
   {
    "term": "personas",
    "count": 5,
    "growth": 2.2
-  },
-  {
-   "term": "christmas",
-   "count": 7,
-   "growth": 1.2
   },
   {
    "term": "poder",
@@ -29,14 +21,14 @@
    "growth": 2.8
   },
   {
+   "term": "christmas",
+   "count": 7,
+   "growth": 1.1
+  },
+  {
    "term": "metro",
    "count": 3,
    "growth": 2.2
-  },
-  {
-   "term": "navidad",
-   "count": 11,
-   "growth": 0.5
   },
   {
    "term": "está",
@@ -59,9 +51,9 @@
    "growth": 0.4
   },
   {
-   "term": "santa",
-   "count": 3,
-   "growth": 1.5
+   "term": "navidad",
+   "count": 10,
+   "growth": 0.5
   },
   {
    "term": "empresas",
@@ -79,12 +71,102 @@
    "growth": 0.8
   },
   {
+   "term": "gemini",
+   "count": 3,
+   "growth": 0.7
+  },
+  {
    "term": "españa",
-   "count": 4,
-   "growth": 0.6
+   "count": 3,
+   "growth": 0.5
   }
  ],
  "items": [
+  {
+   "title": "En 1998, Barbie tuvo una máquina para enviar mensajes en clave que los niños podían utilizar. Casi nadie se enteró",
+   "link": "https://www.xataka.com/magnet/1998-barbie-tuvo-maquina-para-enviar-mensajes-clave-que-ninos-podian-utilizar-casi-nadie-se-entero",
+   "date": "2026-12-27T20:00:25+00:00",
+   "summary": "Si te dijeran que la máquina de escribir infantil de Barbie que regalaste a tus hijos aquellas navidades era en realidad una especie de máquina Enigma que podía producir mensajes secretos, pensarías que se han vuelto locos. Pero lo cierto es que Mattel, una de las mayores…",
+   "image": "https://i.blogs.es/14129e/maquina-barbie/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-27T21:19:06.167446+00:00",
+   "topics": []
+  },
+  {
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "date": "2026-12-27T19:32:22+00:00",
+   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-27T21:19:06.167446+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Reports Of Spike In Google Business Profile Suspensions Over Christmas",
+   "link": "https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html",
+   "date": "2026-12-27T18:24:00+00:00",
+   "summary": "I am hearing reports of a large spike in the number of businesses receiving suspension notices for their Google Business Profiles. This seems to have started around December 23rd and continued through the Christmas holiday.",
+   "image": "https://images.seroundtable.com/google-suspensions-chart-L4Pf9PVE.png",
+   "source": "Search Engine Roundtable",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-27T21:19:06.167446+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "Rusia cree haber encontrado un buen sitio para sus centros de datos: las minas de carbón del Ártico",
+   "link": "https://www.xataka.com/ingenieria-y-megaconstrucciones/rusia-cree-haber-encontrado-buen-sitio-para-sus-centros-datos-minas-carbon-artico",
+   "date": "2026-12-27T18:00:32+00:00",
+   "summary": "Rusia quiere aprovechar sus minas de carbón para alojar centros de datos subterráneos, invitando a las tecnológicas estadounidenses a participar. Vladímir Putin defendió la idea durante su sesión anual de preguntas y respuestas televisada. Por ahora hay respaldo político y un…",
+   "image": "https://i.blogs.es/ee668b/dominik-vanyi-mk2ls9ubo2e-unsplash/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-27T21:19:06.167446+00:00",
+   "topics": []
+  },
+  {
+   "title": "La ciencia lleva 25 años desmontando la multitarea. El problema es que a nuestro cerebro le encanta el engaño",
+   "link": "https://www.xataka.com/investigacion/ciencia-lleva-25-anos-desmontando-multitarea-problema-que-a-nuestro-cerebro-le-encanta-engano",
+   "date": "2026-12-27T17:00:28+00:00",
+   "summary": "Tienes abiertas quince pestañas en el navegador, Slack parpadea en una esquina, contestas un WhatsApp mientras escuchas un pódcast y, en teoría, estás terminando un informe. La escena es tan cotidiana que casi parece el estado natural del trabajador moderno, pero el problema es…",
+   "image": "https://i.blogs.es/b2bbbb/multitarea/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-27T21:19:06.167446+00:00",
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "date": "2026-12-27T17:00:00+00:00",
+   "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+   "image": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-27T21:19:06.167446+00:00",
+   "og_tried": true,
+   "topics": []
+  },
   {
    "title": "Los parques eólicos del Estrecho ya reciben alertas en tiempo real para evitar que sus aerogeneradores maten aves migratorias",
    "link": "https://www.xataka.com/energia/parques-eolicos-estrecho-reciben-alertas-tiempo-real-para-evitar-que-sus-aerogeneradores-maten-aves-migratorias",
@@ -199,8 +281,8 @@
    "category": "ia",
    "lang": "en",
    "type": "newsletter",
-   "first_seen": "2026-12-27T16:54:30.760109+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-27T16:54:30.760109+00:00",
    "topics": []
   },
   {
@@ -226,8 +308,8 @@
    "category": "ia",
    "lang": "en",
    "type": "newsletter",
-   "first_seen": "2026-12-27T16:54:30.760109+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-27T16:54:30.760109+00:00",
    "topics": []
   },
   {
@@ -292,8 +374,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-27T16:54:30.760109+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-27T16:54:30.760109+00:00",
    "topics": []
   },
   {
@@ -319,8 +401,8 @@
    "category": "ia",
    "lang": "en",
    "type": "newsletter",
-   "first_seen": "2026-12-27T16:54:30.760109+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-27T16:54:30.760109+00:00",
    "topics": []
   },
   {
@@ -376,8 +458,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-27T16:54:30.760109+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-27T16:54:30.760109+00:00",
    "topics": []
   },
   {
@@ -12384,7 +12466,7 @@
    "date": "2026-12-18T16:00:00+00:00",
    "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
-   "source": "Google AI",
+   "source": "Google DeepMind",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12783,97 +12865,6 @@
    "first_seen": "2026-12-18T15:40:14.014411+00:00",
    "topics": [
     "seo",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Search News Buzz Video Recap: Google December Core Update Surprise, Preannounced January Core Update, Google Hits Scrapers On Page Four...",
-   "link": "https://www.seroundtable.com/video-12-18-2026-42789.html",
-   "date": "2026-12-18T13:01:00+00:00",
-   "summary": "This week, Google told us, to our surprise, that the December 2026 core update started to roll out on December 2nd, yea, two weeks late. But Google preannounced the January 2027 core update a few hours later...",
-   "image": "https://img.youtube.com/vi/Ga5Db5BMXxI/maxresdefault.jpg",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Héctor Chamizo reunirá en su 5º Especial Fin de Año a expertos de BlackRock, JPMorgan AM, Invesco y Creand",
-   "link": "https://www.marketingdirecto.com/marketing-general/hector-chamizo-reunira-5o-especial-fin-ano-expertos-blackrock-jpmorgan-am-invesco-creand",
-   "date": "2026-12-18T13:00:53+00:00",
-   "summary": "El analista y divulgador financiero celebrará el 29 de diciembre la quinta edición de su Especial Fin de Año, ocho horas de análisis económico en streaming y gratuito, con la participación de destacados economistas y un mayor protagonismo de la audiencia",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Hector-Chamizo_Especial-Fin-de-ano-26-1.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
-  },
-  {
-   "title": "How Many Conversions Sell A Car – The PPC Measurement Question To Ask via @sejournal, @gregjarboe",
-   "link": "https://www.searchenginejournal.com/how-many-conversions-sell-a-car-the-ppc-measurement-question-to-ask/601361/",
-   "date": "2026-12-18T13:00:27+00:00",
-   "summary": "Your cost per lead can drop while sales stall if Google Ads treats every form submission like a booked appointment.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ppc-measurement.webp",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": [
-    "seo",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-   "date": "2026-12-18T13:00:03+00:00",
-   "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so.…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "source": "The Verge IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
-  },
-  {
-   "title": "This 72andSunny Offshoot Quietly Launched This Year. Now It’s Shooting for the Moon.",
-   "link": "https://www.adweek.com/agencies/this-72andsunny-offshoot-quietly-launched-this-year-now-its-shooting-for-the-moon/",
-   "date": "2026-12-18T13:00:00+00:00",
-   "summary": "Today on the Moon is Stagwell's latest AI-centric creative agency.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/today-on-the-moon-launch.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T20:25:12.826667+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "La AEAT, SEUR, Booking y Milanuncios también han sido objetivo de ciberataques: explicación y riesgos derivados",
-   "link": "https://marketing4ecommerce.net/aeat-seur-booking-milanuncios-ciberataques/",
-   "date": "2026-12-18T12:57:10+00:00",
-   "summary": "El aumento de ataques informáticos hace más necesario que nunca extremar la precaución ante posibles estafas online.[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/aeat-seur-booking-milanuncios-ciberataques--1024x614.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": [
     "ecommerce"
    ]
   }
