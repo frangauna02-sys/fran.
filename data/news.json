@@ -1,8 +1,10 @@
 {
- "updated": "2026-12-27T21:19:06.167446+00:00",
- "sources_ok": 32,
+ "updated": "2026-12-28T01:32:03.824832+00:00",
+ "sources_ok": 31,
  "sources_total": 32,
- "sources_failed": [],
+ "sources_failed": [
+  "Marketing4eCommerce"
+ ],
  "count": 900,
  "trends": [
   {
@@ -46,11 +48,6 @@
    "growth": 1.1
   },
   {
-   "term": "google",
-   "count": 11,
-   "growth": 0.4
-  },
-  {
    "term": "navidad",
    "count": 10,
    "growth": 0.5
@@ -61,14 +58,19 @@
    "growth": 1.5
   },
   {
-   "term": "search",
-   "count": 6,
-   "growth": 0.5
+   "term": "google",
+   "count": 10,
+   "growth": 0.4
   },
   {
    "term": "dónde",
    "count": 3,
    "growth": 0.8
+  },
+  {
+   "term": "search",
+   "count": 5,
+   "growth": 0.4
   },
   {
    "term": "gemini",
@@ -82,6 +84,33 @@
   }
  ],
  "items": [
+  {
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "date": "2026-12-27T22:15:00+00:00",
+   "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-28T01:32:03.824832+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Susana Zabaleta, cantante y actriz: “Uno no tendría que defenderse de su familia, uno no puede defenderse de quien ama, sería ridículo”",
+   "link": "https://www.merca20.com/susana-zabaleta-cantante-y-actriz-uno-no-tendria-que-defenderse-de-su-familia-uno-no-puede-defenderse-de-quien-ama-seria-ridiculo/?utm_source=rss&utm_medium=rss&utm_campaign=susana-zabaleta-cantante-y-actriz-uno-no-tendria-que-defenderse-de-su-familia-uno-no-puede-defenderse-de-quien-ama-seria-ridiculo",
+   "date": "2026-12-27T21:57:02+00:00",
+   "summary": "La frase de Susana Zabaleta en Secreto Millonario de Netflix invita a reflexionar sobre la familia, la confianza, la lealtad y los vínculos afectivos.",
+   "image": "https://files.merca20.com/uploads/2026/12/color-de-la-suerte-ipm7211de8bb2d84aabbffdba733e11507d.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-28T01:32:03.824832+00:00",
+   "topics": []
+  },
   {
    "title": "En 1998, Barbie tuvo una máquina para enviar mensajes en clave que los niños podían utilizar. Casi nadie se enteró",
    "link": "https://www.xataka.com/magnet/1998-barbie-tuvo-maquina-para-enviar-mensajes-clave-que-ninos-podian-utilizar-casi-nadie-se-entero",
@@ -105,8 +134,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-27T21:19:06.167446+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-27T21:19:06.167446+00:00",
    "topics": []
   },
   {
@@ -119,8 +148,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-27T21:19:06.167446+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-27T21:19:06.167446+00:00",
    "topics": [
     "seo"
    ]
@@ -163,8 +192,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-27T21:19:06.167446+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-27T21:19:06.167446+00:00",
    "topics": []
   },
   {
@@ -5388,7 +5417,7 @@
    "title": "Meta adds more data to help connect ads to conversions",
    "link": "https://www.socialmediatoday.com/news/meta-adds-more-data-to-help-connect-ads-to-conversions/886665/",
    "date": "2026-12-22T22:05:57+00:00",
-   "summary": "A new option is designed to match ad response events to individual customers across an extended timeframe.",
+   "summary": "A new feature is designed to match ad response events to individual customers across an extended time frame.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -5418,10 +5447,10 @@
    ]
   },
   {
-   "title": "Meta introduces whitepaper series exploring AI for marketers",
+   "title": "Meta introduces white paper series exploring AI for marketers",
    "link": "https://www.socialmediatoday.com/news/meta-introduces-whitepaper-series-exploring-ai-for-marketers/886654/",
    "date": "2026-12-22T21:22:25+00:00",
-   "summary": "The first publication takes a measured approach to effectively using artificial technology in combination with human expertise.",
+   "summary": "The first paper in the “From Output to Outcome” series looks at Meta’s approach to artificial intelligence development as it relates to marketing science.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -12466,7 +12495,7 @@
    "date": "2026-12-18T16:00:00+00:00",
    "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
-   "source": "Google DeepMind",
+   "source": "Google AI",
    "category": "ia",
    "lang": "en",
    "type": "article",
@@ -12837,35 +12866,6 @@
    "first_seen": "2026-12-18T15:40:14.014411+00:00",
    "topics": [
     "seo"
-   ]
-  },
-  {
-   "title": "\"Si no frenamos la IA, los seres humanos quedarán obsoletos\", un investigador de Anthropic advierte sobre el futuro del empleo",
-   "link": "https://www.xataka.com/empresas-y-economia/no-frenamos-ia-seres-humanos-quedaran-obsoletos-investigador-anthropic-advierte-futuro-empleo",
-   "date": "2026-12-18T13:07:00+00:00",
-   "summary": "El mensaje de una ingeniera de software en su perfil de X reflejaba el sentir de muchos empleados tecnológicos. En él reflexionaba sobre el que la IA pronto podría dejar obsoleto su trabajo como programadora. La ingeniera se consolaba recordando que, a los tejedores, a las…",
-   "image": "https://i.blogs.es/01806f/gemini_generated_image_aaef1613f3908842/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
-  },
-  {
-   "title": "Google concluye el despliegue de su core update de diciembre",
-   "link": "https://marketing4ecommerce.net/google-concluye-el-despliegue-de-su-core-update-de-diciembre/",
-   "date": "2026-12-18T13:01:56+00:00",
-   "summary": "Google termina su última core update del año, que ha tardado poco más de dos semanas en completarse. En enero llegará otra más.[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/google-core-update-diciembre-1-1024x614.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": [
-    "seo",
-    "ecommerce"
    ]
   }
  ]
