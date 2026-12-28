@@ -1,21 +1,14 @@
 {
- "updated": "2026-12-28T01:32:03.824832+00:00",
- "sources_ok": 31,
+ "updated": "2026-12-28T09:33:13.906319+00:00",
+ "sources_ok": 32,
  "sources_total": 32,
- "sources_failed": [
-  "Marketing4eCommerce"
- ],
+ "sources_failed": [],
  "count": 900,
  "trends": [
   {
    "term": "personas",
    "count": 5,
    "growth": 2.2
-  },
-  {
-   "term": "poder",
-   "count": 3,
-   "growth": 2.8
   },
   {
    "term": "lunar",
@@ -28,14 +21,19 @@
    "growth": 1.1
   },
   {
+   "term": "menos",
+   "count": 6,
+   "growth": 1.2
+  },
+  {
    "term": "metro",
    "count": 3,
    "growth": 2.2
   },
   {
-   "term": "está",
-   "count": 6,
-   "growth": 0.9
+   "term": "deja",
+   "count": 3,
+   "growth": 2.2
   },
   {
    "term": "puso",
@@ -43,14 +41,9 @@
    "growth": 1.8
   },
   {
-   "term": "menos",
-   "count": 5,
-   "growth": 1.1
-  },
-  {
-   "term": "navidad",
-   "count": 10,
-   "growth": 0.5
+   "term": "horas",
+   "count": 3,
+   "growth": 1.8
   },
   {
    "term": "empresas",
@@ -58,32 +51,274 @@
    "growth": 1.5
   },
   {
-   "term": "google",
-   "count": 10,
-   "growth": 0.4
-  },
-  {
-   "term": "dónde",
+   "term": "tres",
    "count": 3,
-   "growth": 0.8
+   "growth": 1.1
   },
   {
-   "term": "search",
-   "count": 5,
-   "growth": 0.4
+   "term": "google",
+   "count": 8,
+   "growth": 0.3
+  },
+  {
+   "term": "navidad",
+   "count": 7,
+   "growth": 0.3
   },
   {
    "term": "gemini",
    "count": 3,
-   "growth": 0.7
+   "growth": 0.8
   },
   {
    "term": "españa",
    "count": 3,
    "growth": 0.5
+  },
+  {
+   "term": "marketing",
+   "count": 3,
+   "growth": 0.2
   }
  ],
  "items": [
+  {
+   "title": "Un programador quiso averiguar por qué Claude le cerró dos cuentas. Terminó descubriendo cómo Anthropic espiaba a sus usuarios",
+   "link": "https://www.xataka.com/robotica-e-ia/programador-quiso-averiguar-que-claude-le-cerro-dos-cuentas-termino-descubriendo-como-anthropic-espiaba-a-sus-usuarios",
+   "date": "2026-12-28T09:30:33+00:00",
+   "summary": "Anthropic es uno de los laboratorios de IA más importantes del mundo y también de los más criticados; no en vano, se está ganando opiniones contrarias debido a sus últimos movimientos: desde el boicot de Claude a los investigadores a la prohibición de entrenar con su IA a otros…",
+   "image": "https://i.blogs.es/3e5c75/agente-investigando-ordenador-portada/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-28T09:33:13.906319+00:00",
+   "topics": []
+  },
+  {
+   "title": "José María Lassalle sobre la IA: \"Es una mediocridad excelente\"",
+   "link": "https://www.xataka.com/inteligencia-artificial/jose-maria-lassalle-ia-mediocridad-excelente",
+   "date": "2026-12-28T09:26:26+00:00",
+   "summary": "Los estrenos de 'Vengadores: Doomsday' y la nueva serie de 'Harry Potter' han despertado en redes sociales una fiebre por crear narrativas alternativas a las presentadas por sus autores, con vídeos que resultan tan sorprendentes como simpáticos. La inteligencia artificial ha…",
+   "image": "https://i.blogs.es/b87d9b/jose-maria-lassalle-sobre-la-ia-22es-una-mediocridad-excelente-22/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-28T09:33:13.906319+00:00",
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "Científicos franceses apuntan a que el azúcar es fundamental para consolidar recuerdos y demuestra que el hambre y la memoria están conectados",
+   "link": "https://www.xataka.com/medicina-y-salud/cientificos-franceses-apuntan-a-que-azucar-fundamental-para-consolidar-recuerdos-demuestra-que-hambre-memoria-estan-conectados",
+   "date": "2026-12-28T08:39:24+00:00",
+   "summary": "Generar nuevos recuerdos no es algo que salga completamente gratis, puesto que consolidar una memoria a largo plazo exige al cerebro sintetizar proteínas, reforzar conexiones y quemar una cantidad considerable de energía. Y cuando el combustible escasea, el organismo tiene que…",
+   "image": "https://i.blogs.es/344bd0/azucarr/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-28T09:33:13.906319+00:00",
+   "topics": []
+  },
+  {
+   "title": "Un intruso entró en Mistral AI en noviembre y la empresa avisó en Nochebuena: qué se sabe (y qué no) del ataque a Vibe",
+   "link": "https://www.xataka.com/seguridad/intruso-entro-mistral-ai-noviembre-empresa-aviso-nochebuena-que-se-sabe-que-no-ataque-a-vibe",
+   "date": "2026-12-28T08:14:06+00:00",
+   "summary": "Apenas unas horas después de conocerse el acceso no autorizado a los datos de clientes de Vodafone en Reino Unido, la oleada de incidentes de ciberseguridad con la que se cierra el año nos deja uno más: la francesa Mistral AI ha confirmado que sufrió un ataque a principios de…",
+   "image": "https://i.blogs.es/f77625/mistral-ataque/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-28T09:33:13.906319+00:00",
+   "topics": []
+  },
+  {
+   "title": "Tu televisor presume de cubrir más del 100% del espacio BT.2020, pero eso no significa que pueda reproducir todos sus colores",
+   "link": "https://www.xataka.com/televisores/tu-televisor-presume-cubrir-100-espacio-bt-2020-eso-no-significa-que-pueda-reproducir-todos-sus-colores",
+   "date": "2026-12-28T08:00:28+00:00",
+   "summary": "Tras algunos años de relativo estancamiento, el sector de los televisores está viviendo su propia revolución que tiene a las pantallas como principal protagonista. La tecnología RGB MiniLED ha disparado la capacidad de representación del color y con ello la creatividad en los…",
+   "image": "https://i.blogs.es/af8db3/portada/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-28T09:33:13.906319+00:00",
+   "topics": []
+  },
+  {
+   "title": "Los mejores generadores de texto con inteligencia artificial",
+   "link": "https://www.marketingdirecto.com/imprescindibles/inteligencia-artificial/generadores-texto-ia-inteligencia-artificial",
+   "date": "2026-12-28T08:00:00+00:00",
+   "summary": "Desde MarketingDirecto.com recopilamos un listado de los mejores generadores de texto con inteligencia artificial para los profesionales del marketing.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2024/08/generadores-de-texto-ia.jpg",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-28T09:33:13.906319+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Nivea lleva meses perdiendo ventas y ahora Beiersdorf prepara un plan de 18 meses para recuperar a sus consumidores",
+   "link": "https://www.merca20.com/nivea-lleva-meses-perdiendo-ventas-y-ahora-beiersdorf-prepara-un-plan-de-18-meses-para-recuperar-a-sus-consumidores/?utm_source=rss&utm_medium=rss&utm_campaign=nivea-lleva-meses-perdiendo-ventas-y-ahora-beiersdorf-prepara-un-plan-de-18-meses-para-recuperar-a-sus-consumidores",
+   "date": "2026-12-28T08:00:00+00:00",
+   "summary": "Además de renovar su portafolio, Beiersdorf busca fortalecer la presencia de Nivea mediante patrocinios deportivos y publicidad.",
+   "image": "https://files.merca20.com/uploads/2026/12/foto-nivea-beiersdorf-1-ipmb9aa16e2de884fee8532a1a5601490e2.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-28T09:33:13.906319+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Gabriel Bernal, dueño de siete camiones eléctricos: \"Comprarlos cuesta el doble pero cargarlo es tres veces más barato que el diésel\"",
+   "link": "https://www.xataka.com/movilidad/gabriel-bernal-dueno-siete-camiones-electricos-comprarlos-cuesta-doble-cargarlo-tres-veces-barato-que-diesel-1",
+   "date": "2026-12-28T07:52:54+00:00",
+   "summary": "Si estás leyendo mientras viajas de Zaragoza a Lleida, lo primero que te pido es que sueltes el móvil si vas conduciendo. Si eres el copiloto o cualquier otro pasajero, te pido otra cosa: busca un camión de Transbernal. Esta empresa de logística realiza cada día una ruta entre…",
+   "image": "https://i.blogs.es/591ccb/camion-electrico-transbernal-en-carga/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-28T09:33:13.906319+00:00",
+   "topics": []
+  },
+  {
+   "title": "De Chedraui Selecto a Supercito: la estrategia de la cadena mexicana para atender diferentes perfiles de consumidores",
+   "link": "https://www.merca20.com/de-chedraui-selecto-a-supercito-la-estrategia-de-la-cadena-mexicana-para-atender-diferentes-perfiles-de-consumidores/?utm_source=rss&utm_medium=rss&utm_campaign=de-chedraui-selecto-a-supercito-la-estrategia-de-la-cadena-mexicana-para-atender-diferentes-perfiles-de-consumidores",
+   "date": "2026-12-28T07:40:46+00:00",
+   "summary": "De Chedraui Selecto a Supercito, la compañía busca fortalecer su competitividad mediante formatos comerciales diferenciados, en un mercado donde los precios, la cercanía y la experiencia de compra influyen en las decisiones de los consumidores",
+   "image": "https://files.merca20.com/uploads/2026/12/foto-laura-islas-chedraui-1-ipmae19740fca174549a8cf49ea24c31c69.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-28T09:33:13.906319+00:00",
+   "topics": []
+  },
+  {
+   "title": "Colgate, Nivea y Dove encabezan las marcas de cuidado personal que más compran los mexicanos",
+   "link": "https://www.merca20.com/colgate-nivea-y-dove-encabezan-las-marcas-de-cuidado-personal-que-mas-compran-los-mexicanos/?utm_source=rss&utm_medium=rss&utm_campaign=colgate-nivea-y-dove-encabezan-las-marcas-de-cuidado-personal-que-mas-compran-los-mexicanos",
+   "date": "2026-12-28T07:40:06+00:00",
+   "summary": "La presencia de estas marcas permite observar la importancia de los productos de cuidado personal para el comercio minorista",
+   "image": "https://files.merca20.com/uploads/2026/02/ESPEJO-INTELIGENTE-ARTMU.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-28T09:33:13.906319+00:00",
+   "topics": []
+  },
+  {
+   "title": "Walmart ya puede entregar productos en menos de tres horas al 96% de los hogares de Estados Unidos: así aprovecha sus más de 5,000 tiendas y clubes",
+   "link": "https://www.merca20.com/walmart-ya-puede-entregar-productos-en-menos-de-tres-horas-al-96-de-los-hogares-de-estados-unidos-asi-aprovecha-sus-mas-de-5000-tiendas-y-clubes/?utm_source=rss&utm_medium=rss&utm_campaign=walmart-ya-puede-entregar-productos-en-menos-de-tres-horas-al-96-de-los-hogares-de-estados-unidos-asi-aprovecha-sus-mas-de-5000-tiendas-y-clubes",
+   "date": "2026-12-28T07:20:07+00:00",
+   "summary": "El modelo de Walmart consiste en integrar sus tiendas físicas con plataformas digitales y servicios de distribución de última milla",
+   "image": "https://files.merca20.com/uploads/2026/12/foto-laura-islas-walmart-bodega-aurrera-walmex-1-ipm8f60f2d5440a4bd9a767f4340c492ab3.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-28T09:33:13.906319+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Grupo Bimbo apuesta por la inteligencia artificial para anticipar el consumo de pan, mejorar sus rutas de entrega y reducir costos de producción",
+   "link": "https://www.merca20.com/grupo-bimbo-apuesta-por-la-inteligencia-artificial-para-anticipar-el-consumo-de-pan-mejorar-sus-rutas-de-entrega-y-reducir-costos-de-produccion/?utm_source=rss&utm_medium=rss&utm_campaign=grupo-bimbo-apuesta-por-la-inteligencia-artificial-para-anticipar-el-consumo-de-pan-mejorar-sus-rutas-de-entrega-y-reducir-costos-de-produccion",
+   "date": "2026-12-28T07:01:08+00:00",
+   "summary": "Una de las principales aplicaciones identificadas por Grupo Bimbo es la predicción de la demanda mediante herramientas de inteligencia artificial",
+   "image": "https://files.merca20.com/uploads/2026/09/GRUPO-BIMBO-gemini-1.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-28T09:33:13.906319+00:00",
+   "topics": []
+  },
+  {
+   "title": "Vodafone confirma un ciberataque con acceso no autorizado a los datos de casi 25.000 clientes en el Reino Unido",
+   "link": "https://www.xataka.com/telecomunicaciones/vodafone-confirma-ciberataque-acceso-no-autorizado-a-datos-casi-25-000-clientes-reino-unido",
+   "date": "2026-12-28T06:36:00+00:00",
+   "summary": "Sigue la oleada de ciberataques: Vodafone ha confirmado que el pasado 22 de diciembre detectó un acceso no autorizado a \"información limitada\" de algunos clientes, como explicaba un portavoz de la teleco y recoge ITV News. Detalla que en ese momento desconectó inmediatamente los…",
+   "image": "https://i.blogs.es/cde158/pasarela-digital-bajo-amenaza-cibernetica/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-28T09:33:13.906319+00:00",
+   "topics": []
+  },
+  {
+   "title": "2026 en palabras: las 20 frases que nos deja la industria del marketing",
+   "link": "https://www.marketingdirecto.com/marketing-general/2026-palabras-frases-que-nos-deja-industria-marketing",
+   "date": "2026-12-28T06:30:00+00:00",
+   "summary": "Repasamos las declaraciones más memorables de los profesionales del marketing y la publicidad que nos ha dejado este 2026.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Mejores-frases-marketing-2026.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-28T09:33:13.906319+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Así sería el calendario de pago Pensión Bienestar enero 2027, qué adultos mayores cobrarían primero con aumento confirmado",
+   "link": "https://www.merca20.com/asi-seria-el-calendario-de-pago-pension-bienestar-enero-2027-que-adultos-mayores-cobrarian-primero-con-aumento-confirmado/?utm_source=rss&utm_medium=rss&utm_campaign=asi-seria-el-calendario-de-pago-pension-bienestar-enero-2027-que-adultos-mayores-cobrarian-primero-con-aumento-confirmado",
+   "date": "2026-12-28T05:24:27+00:00",
+   "summary": "Conoce las posibles fechas de depósito de la Pensión Bienestar de enero 2027, de acuerdo con la primera letra del apellido de los adultos mayores.",
+   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipm3b28eeb770544ea0a2ac029984c589d8.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-28T09:33:13.906319+00:00",
+   "topics": []
+  },
+  {
+   "title": "A timeline of the major deals between publishers and AI tech companies in 2026",
+   "link": "https://digiday.com/media/a-timeline-of-the-major-deals-between-publishers-and-ai-tech-companies-in-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-28T05:01:00+00:00",
+   "summary": "Here’s a list of all the major deals signed between publishers and AI tech companies in 2026, as commercial relationships expanded.",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2025/11/google-ai-deal-digiday.jpg",
+   "source": "Digiday",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-28T09:33:13.906319+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Publicis investment vet John Muszynski finally goes on the record before stepping down",
+   "link": "https://digiday.com/media-buying/publicis-investment-vet-john-muszynski-finally-goes-on-the-record-before-stepping-down/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-28T05:01:00+00:00",
+   "summary": "The veteran media buyer shares his thoughts on the changing nature of investment, and what's not changed over 40 years.",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/11/02.jpg",
+   "source": "Digiday",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-28T09:33:13.906319+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
   {
    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
    "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
@@ -94,8 +329,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-28T01:32:03.824832+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T01:32:03.824832+00:00",
    "topics": []
   },
   {
@@ -210,9 +445,9 @@
    "topics": []
   },
   {
-   "title": "El diamante era escaso hasta que China aprendió a fabricarlo en masa",
+   "title": "China está fabricando tantos diamantes que ha roto su mayor regla: han dejado de ser escasos y exclusivos",
    "link": "https://www.xataka.com/materiales/diamante-era-escaso-que-china-aprendio-a-fabricarlo-masa",
-   "date": "2026-12-27T15:30:29+00:00",
+   "date": "2026-12-27T15:30:00+00:00",
    "summary": "Lo hemos visto con los paneles solares, también con el coche eléctrico y ahora China ha puesto en marcha su maquinaria para dominar una industria hasta ahora sustentada en el lujo y la escasez: los diamantes. Y además es que golpea a esta industria por los dos extremos: por un…",
    "image": "https://i.blogs.es/4f70de/tahlia-doyle-r13rjx_v42a-unsplash/1024_2000.jpeg",
    "source": "Xataka",
@@ -5417,7 +5652,7 @@
    "title": "Meta adds more data to help connect ads to conversions",
    "link": "https://www.socialmediatoday.com/news/meta-adds-more-data-to-help-connect-ads-to-conversions/886665/",
    "date": "2026-12-22T22:05:57+00:00",
-   "summary": "A new feature is designed to match ad response events to individual customers across an extended time frame.",
+   "summary": "A new option is designed to match ad response events to individual customers across an extended timeframe.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -5447,10 +5682,10 @@
    ]
   },
   {
-   "title": "Meta introduces white paper series exploring AI for marketers",
+   "title": "Meta introduces whitepaper series exploring AI for marketers",
    "link": "https://www.socialmediatoday.com/news/meta-introduces-whitepaper-series-exploring-ai-for-marketers/886654/",
    "date": "2026-12-22T21:22:25+00:00",
-   "summary": "The first paper in the “From Output to Outcome” series looks at Meta’s approach to artificial intelligence development as it relates to marketing science.",
+   "summary": "The first publication takes a measured approach to effectively using artificial technology in combination with human expertise.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -12611,254 +12846,6 @@
    "summary": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. Google's December 2026 core update finished rolling out this morning, after 16 days. Google dropped its lawsuit against SerpApi...",
    "image": "https://www.seroundtable.com/images/ser-feature-graphic-recap.png",
    "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "How Target is tailoring its holiday ads to reach last-minute shoppers",
-   "link": "https://www.marketingdive.com/news/how-target-is-tailoring-its-holiday-ads-to-reach-last-minute-shoppers/886280/",
-   "date": "2026-12-18T15:00:00+00:00",
-   "summary": "“Hacks” scribe Pat Regan, who stars in a new spot aimed at procrastinators, shares his thoughts around using humor to connect with consumers.",
-   "image": "",
-   "source": "Marketing Dive",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T20:25:12.826667+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Marketing salaries reflect AI premium: What the numbers say",
-   "link": "https://www.marketingdive.com/news/marketing-salaries-reflect-ai-premium-what-the-numbers-say/886288/",
-   "date": "2026-12-18T14:56:00+00:00",
-   "summary": "AI, smaller talent pools and specialized skills are making offers for marketing jobs more competitive, per research from Robert Half.",
-   "image": "https://imgproxy.divecdn.com/zXZSjT-qqEYVUkqwOpkgmvw9_cRK50Og9E3RKZkVbWU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTcwMTQ2NDY0X1ZFZE5lVVcuanBn.webp",
-   "source": "Marketing Dive",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
-  },
-  {
-   "title": "50 millones de móviles tendrán RAM reacondicionada en 2027. Ya sabes por qué",
-   "link": "https://www.xataka.com/moviles/50-millones-moviles-tendran-ram-reacondicionada-2027-sabes-que",
-   "date": "2026-12-18T14:31:17+00:00",
-   "summary": "Imagina estrenar móvil el año que viene y que su memoria RAM, o incluso su almacenamiento, haya tenido otra vida dentro de otro teléfono. No es una rareza ni un caso aislado: según Counterpoint, los envíos de smartphones con memorias reacondicionadas pasarán de alrededor de 20…",
-   "image": "https://i.blogs.es/2c90e6/moviles/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
-  },
-  {
-   "title": "Harry Potter’s Hedwig Flies Across Uber’s Map in a New Ad Feature",
-   "link": "https://www.adweek.com/commerce/harry-potters-hedwig-flies-across-ubers-map-in-a-new-ad-feature/",
-   "date": "2026-12-18T14:23:23+00:00",
-   "summary": "Uber is testing a way for brands to take over more of its user experience, beginning with a partnership with Harry Potter that will bring a flying owl to its in-app map.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/Uber-Harry-Potter.jpg?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T20:25:12.826667+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Terremoto de magnitud 7.2 sacude Japón y autoridades descartan tsunami",
-   "link": "https://www.merca20.com/terremoto-de-magnitud-7-2-sacude-japon-y-autoridades-descartan-tsunami/?utm_source=rss&utm_medium=rss&utm_campaign=terremoto-de-magnitud-7-2-sacude-japon-y-autoridades-descartan-tsunami",
-   "date": "2026-12-18T14:22:04+00:00",
-   "summary": "Un terremoto de magnitud preliminar 7.2 sacudió este viernes 18 de diciembre la costa oriental de Hokkaido, al norte de Japón, informó la Agencia Meteorológica de Japón (JMA)",
-   "image": "https://files.merca20.com/uploads/2026/08/sismo.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Martin Splitt Leaves Google After 8 Years After Not Feeling At Home Anymore",
-   "link": "https://www.seroundtable.com/martin-splitt-leaves-google-42794.html",
-   "date": "2026-12-18T14:15:00+00:00",
-   "summary": "Martin Splitt from the Google Search Relations team, someone we have covered here countless times, someone who I have spoken with countless times, is leaving Google after 8 years. He said the reason is that \"leadership and the search organization at Google have changed,\" which…",
-   "image": "https://images.seroundtable.com/splitt-blog-post-omWRxAsd.jpg",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Agustín Conde, secretario de Defensa español: “Hoy el salario mínimo de cualquier oficio civil gana más que un soldado que se juega la vida”",
-   "link": "https://www.xataka.com/magnet/agustin-conde-secretario-defensa-espanol-hoy-salario-minimo-cualquier-oficio-civil-gana-que-soldado-que-se-juega-vida",
-   "date": "2026-12-18T14:14:05+00:00",
-   "summary": "España está inmersa en uno de los mayores procesos de modernización militar de su historia reciente. Sin embargo, mientras el país compromete miles de millones de euros en nuevos sistemas de armas, existe otro problema mucho menos vistoso: encontrar suficientes soldados para…",
-   "image": "https://i.blogs.es/4aa7d4/49089998017_bba44c702e_k/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
-  },
-  {
-   "title": "Europa ya está trabajando en una red rival de Starlink y uno de sus creadores aseguran que también plantará cara a la red militar de Elon Musk",
-   "link": "https://www.xataka.com/espacio/europa-esta-trabajando-red-rival-starlink-uno-sus-creadores-aseguran-que-tambien-plantara-cara-a-red-militar-elon-musk",
-   "date": "2026-12-18T14:08:07+00:00",
-   "summary": "Ucrania ya no quiere que sus telecomunicaciones dependan de SpaceX, pero no es la única. Europa, en general, también quiere independizarse de la compañía de Elon Musk, por lo que hace años que la Unión Europea comenzó a desarrollar su propia alternativa a Starlink: IRIS². Ahora,…",
-   "image": "https://i.blogs.es/f4cd34/one-web/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Martin Splitt Has Left Google After More Than Eight Years via @sejournal, @MattGSouthern",
-   "link": "https://www.searchenginejournal.com/martin-splitt-leaves-google/602159/",
-   "date": "2026-12-18T14:01:14+00:00",
-   "summary": "Martin Splitt has left Google, saying its leadership and Search organization changed 'not in bad ways' but he no longer feels at home.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-zurich-2788383463.jpg",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Iba a ser un bulevar y ahora es un pasillo de 3,5 metros: nadie está contento con lo que ha hecho el Ayuntamiento de Madrid",
-   "link": "https://www.xataka.com/magnet/iba-a-ser-bulebar-ahora-pasillo-3-5-metros-nadie-esta-contento-que-ha-hecho-ayuntamiento-madrid",
-   "date": "2026-12-18T14:00:00+00:00",
-   "summary": "\"Una vergüenza urbanística de 6 millones de euros\", decían en la SER. \"Ni bulevar, ni espacio para caminar, decían desde la federación vecinal. \"Hay nichos más anchos que esto\", argumentan algunos peatones. ¿Qué es lo que está pasando entre Cibeles y Alcalá? Madrid lleva semanas…",
-   "image": "https://i.blogs.es/4a4e96/hum16sywkaa_je5/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
-  },
-  {
-   "title": "Citröen promociona Ami entre los jóvenes por Navidad con una microserie estilo manga para TikTok",
-   "link": "https://www.reasonwhy.es/actualidad/citroen-ami-microserie-manga-tiktok-anuncio-navidad-2026",
-   "date": "2026-12-18T14:00:00+00:00",
-   "summary": "La automovilística busca conectar con los jóvenes a través de una comedia romántica navideña para TikTok.",
-   "image": "https://www.reasonwhy.es/media/library/citroen-ami-miniserie.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Más de 60.000 ejemplares en una operación mundial contra el tráfico ilegal de especies: 1.100 sospechosos y un cambio de modus operandi",
-   "link": "https://www.xataka.com/ecologia-y-naturaleza/60-000-ejemplares-operacion-mundial-trafico-ilegal-especies-1-100-sospechosos-cambio-modus-operandi",
-   "date": "2026-12-18T13:47:32+00:00",
-   "summary": "Por fuera y a simple vista, eran tablones de madera. Posiblemente, la mercancía más triste y aburrida que puede pasar por una aduana. Pero dentro, los funcionarios tailandeses que los abrieron este otoño se encontraron con 469 colmillos y secciones de colmillo de elefante y…",
-   "image": "https://i.blogs.es/82e88d/shakil-chowdhury-rzmkglykhxu-unsplash/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
-  },
-  {
-   "title": "El agente de Gemini no ha llegado a España, pero hay un atajo para probarlo: te cuento cómo lo he activado",
-   "link": "https://www.xataka.com/robotica-e-ia/agente-gemini-no-ha-llegado-a-espana-hay-atajo-para-probarlo-te-cuento-como-he-activado",
-   "date": "2026-12-18T13:31:13+00:00",
-   "summary": "Faltaba Google por llegar a la gran fiesta de los agentes de IA, y eso que ya tenía varios en el camino. Con el más reciente Gemini Agent, Google ha querido ponerse a la altura de Muse, Instinct y Dots, los tres más populares actualmente. Y creo que lo ha conseguido: tras probar…",
-   "image": "https://i.blogs.es/d17f42/gemini-agent-portada-2/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
-  },
-  {
-   "title": "Tuesday, Dec. 15 Daily Cable News Ratings: Jesse Watters Primetime is Most-Watched",
-   "link": "https://www.adweek.com/tvnewser/tuesday-dec-15-2026-daily-cable-news-ratings/",
-   "date": "2026-12-18T13:24:56+00:00",
-   "summary": "Hannity earned the most primetime viewers in the demo.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/09/Overnight-Ratings-Tue-e1791240862434.jpg?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T20:25:12.826667+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "30,000 Papa John’s Customers Sent In Pizza Pics. Here’s What the Brand Learned.",
-   "link": "https://www.adweek.com/brand-marketing/30000-papa-johns-customers-sent-in-pizza-pics-heres-what-the-brand-learned/",
-   "date": "2026-12-18T13:14:05+00:00",
-   "summary": "Papa John's CMO explains how a promo is feeding its push to make pies more consistent.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/Hero-Papa.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-18T20:25:12.826667+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "EEUU ha introducido escombros de obra en un horno a 1.800 ºC y en solo 60 segundos lo han convertirlo en cemento comercial",
-   "link": "https://www.xataka.com/ecologia-y-naturaleza/eeuu-ha-introducido-escombros-obra-horno-a-1-800-oc-solo-60-segundos-han-convertirlo-cemento-comercial",
-   "date": "2026-12-18T13:09:10+00:00",
-   "summary": "Cada vez que derribamos un edificio, hacemos una obra o arreglamos una carretera, se produce una gran cantidad de escombros que al final van a acabar en un contenidor con destino al vertedero. Hasta ahora, lo único que conseguíamos reciclar de todo esto era la grava y la arena…",
-   "image": "https://i.blogs.es/8185f4/escombro/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-18T15:40:14.014411+00:00",
-   "topics": []
-  },
-  {
-   "title": "Google’s December 2026 Core Update Finishes Rolling Out via @sejournal, @MattGSouthern",
-   "link": "https://www.searchenginejournal.com/google-december-2026-core-update-complete/602140/",
-   "date": "2026-12-18T13:07:30+00:00",
-   "summary": "Google's December core update is done. The nearest full weeks on either side of the rollout fall on holidays, and the feedback hashtag is posted.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-december-2026-core-update-complete.jpg",
-   "source": "Search Engine Journal",
    "category": "marketing",
    "lang": "en",
    "type": "article",
