@@ -3,104 +3,205 @@
   "intro": "Los titulares más recientes de IA y marketing.",
   "stories": [
    {
-    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-    "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese…",
     "why": "",
-    "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-    "source": "TechCrunch IA",
-    "category": "ia",
-    "original_title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027"
-   },
-   {
-    "title": "Los gusanos de arena de “Dune” ya tienen su versión real: un robot suizo que excava mientras analiza el suelo",
-    "summary": "Los gusanos de arena de Dune son a la vez el terror y la mayor esperanza de Arrakis, pero también la inspiración de muchos científicos aquí en la Tierra. El último caso es el de un equipo de la ETH Zúrich, cuyo robot inspirado en este monstruo de la ficción es capaz de explorar…",
-    "why": "",
-    "link": "https://www.xataka.com/magnet/gusanos-arena-dune-tienen-su-version-real-robot-suizo-que-excava-analiza-suelo",
-    "source": "Xataka",
-    "category": "ia",
-    "original_title": "Los gusanos de arena de “Dune” ya tienen su versión real: un robot suizo que excava mientras analiza el suelo"
-   },
-   {
-    "title": "Satya Nadella, CEO de Microsoft, sobre la IA: \"A veces me sorprendo preguntándome si algo de todo esto hará realmente que la gente viva mejor\"",
-    "summary": "Satya Nadella, CEO de Microsoft, lleva unas semanas un tanto activo en redes y ha tenido tiempo para filosofar acerca de la IA. Hace tan solo unos días destacábamos sus palabras acerca de la proliferación de ciberataques por medio de IA, asegurando que “la barrera para lanzar…",
-    "why": "",
-    "link": "https://www.xataka.com/empresas-y-economia/satya-nadella-ceo-microsoft-ia-a-veces-me-sorprendo-preguntandome-algo-todo-esto-hara-realmente-que-gente-viva-mejor",
-    "source": "Xataka",
-    "category": "ia",
-    "original_title": "Satya Nadella, CEO de Microsoft, sobre la IA: \"A veces me sorprendo preguntándome si algo de todo esto hará realmente que la gente viva mejor\""
-   },
-   {
-    "title": "Muse acaba de activar las cuentas de correo: así puedes tener tu propio email antes de que vuele",
-    "summary": "Los agentes de IA pueden comunicarse con otros servicios a través del correo electrónico, por eso es bueno que tengan su propia bandeja: no molestarán en la tuya y existe un menor riesgo de que envíen mails por error. Y Meta acaba de incluir esta posibilidad en Muse, el agente…",
-    "why": "",
-    "link": "https://www.xataka.com/robotica-e-ia/muse-acaba-activar-cuentas-correo-asi-puedes-tener-tu-propio-email-vuele",
-    "source": "Xataka",
-    "category": "ia",
-    "original_title": "Muse acaba de activar las cuentas de correo: así puedes tener tu propio email antes de que vuele"
-   },
-   {
-    "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-    "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do…",
-    "why": "",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
     "source": "The Verge IA",
     "category": "ia",
-    "original_title": "Trump refuses to sign tougher AI export control bill — but will let it become law"
+    "original_title": "Anthropic removes Claude feature that silently scanned your devices"
    },
    {
-    "title": "Essential WordPress Plugins Worth Installing In 2027 via @sejournal, @martinibuster",
-    "summary": "These are plugins worth installing in 2027 across nine categories, selected on features, reliability, and 2026 vulnerability records.",
+    "title": "Get Ready for AI in Your Brain",
+    "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
     "why": "",
-    "link": "https://www.searchenginejournal.com/essential-wordpress-plugins-worth-installing-in-2027/599502/",
+    "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+    "source": "Wired IA",
+    "category": "ia",
+    "original_title": "Get Ready for AI in Your Brain"
+   },
+   {
+    "title": "The Worst Hacks of 2026",
+    "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+    "why": "",
+    "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+    "source": "Wired IA",
+    "category": "ia",
+    "original_title": "The Worst Hacks of 2026"
+   },
+   {
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+    "why": "",
+    "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "source": "TechCrunch IA",
+    "category": "ia",
+    "original_title": "AI’s gift to workers in 2027 could be more security holes to patch"
+   },
+   {
+    "title": "Can a word-guessing game keep AI under control?",
+    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+    "why": "",
+    "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "source": "TechCrunch IA",
+    "category": "ia",
+    "original_title": "Can a word-guessing game keep AI under control?"
+   },
+   {
+    "title": "Mientras los mexicanos compran calzones amarillos para atraer dinero, en China las familias entregan sobres rojos con billetes para desear prosperidad durante el Año Nuevo lunar",
+    "summary": "En México, los calzones amarillos simbolizan dinero en Año Nuevo; en China, las familias entregan sobres rojos con billetes durante el Festival de Primavera",
+    "why": "",
+    "link": "https://www.merca20.com/mientras-los-mexicanos-compran-calzones-amarillos-para-atraer-dinero-en-china-las-familias-entregan-sobres-rojos-con-billetes-para-desear-prosperidad-durante-el-ano-nuevo-lunar/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-compran-calzones-amarillos-para-atraer-dinero-en-china-las-familias-entregan-sobres-rojos-con-billetes-para-desear-prosperidad-durante-el-ano-nuevo-lunar",
+    "source": "Merca2.0",
+    "category": "marketing",
+    "original_title": "Mientras los mexicanos compran calzones amarillos para atraer dinero, en China las familias entregan sobres rojos con billetes para desear prosperidad durante el Año Nuevo lunar"
+   },
+   {
+    "title": "WordPress Ecosystem In 2027 Will Be Shaped By These 5 Trends via @sejournal, @martinibuster",
+    "summary": "The WordPress ecosystem is facing five trends in 2027, including declining market share, shrinking plugin sales, and AI-generated websites.",
+    "why": "",
+    "link": "https://www.searchenginejournal.com/wordpress-ecosystem-in-2027-will-be-shaped-by-these-5-trends/603146/",
     "source": "Search Engine Journal",
     "category": "marketing",
-    "original_title": "Essential WordPress Plugins Worth Installing In 2027 via @sejournal, @martinibuster"
+    "original_title": "WordPress Ecosystem In 2027 Will Be Shaped By These 5 Trends via @sejournal, @martinibuster"
    },
    {
-    "title": "Why Did Trump Order Strikes on Cuba? What We Know About the Conflict, the Oil Crisis, and Mexico’s Response",
-    "summary": "Why did the U.S. attack Cuba? Explore Trump’s military offensive, Cuba’s oil crisis, decades of diplomatic tensions, and Mexico’s response.",
+    "title": "Mientras los mexicanos comen 12 uvas para pedir deseos durante las campanadas de Año Nuevo, en Alemania algunas familias derriten cera y observan sus figuras para interpretar el futuro",
+    "summary": "En México, las doce uvas representan deseos de Año Nuevo; en Alemania, algunas familias derriten cera y observan sus figuras para interpretar el futuro",
     "why": "",
-    "link": "https://www.merca20.com/why-did-trump-order-strikes-on-cuba-what-we-know-about-the-conflict-the-oil-crisis-and-mexicos-response/?utm_source=rss&utm_medium=rss&utm_campaign=why-did-trump-order-strikes-on-cuba-what-we-know-about-the-conflict-the-oil-crisis-and-mexicos-response",
+    "link": "https://www.merca20.com/mientras-los-mexicanos-comen-doce-uvas-para-pedir-deseos-durante-las-campanadas-de-ano-nuevo-en-alemania-algunas-familias-derriten-cera-y-observan-sus-figuras-para-interpretar-el-futuro/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-comen-doce-uvas-para-pedir-deseos-durante-las-campanadas-de-ano-nuevo-en-alemania-algunas-familias-derriten-cera-y-observan-sus-figuras-para-interpretar-el-futuro",
     "source": "Merca2.0",
     "category": "marketing",
-    "original_title": "Why Did Trump Order Strikes on Cuba? What We Know About the Conflict, the Oil Crisis, and Mexico’s Response"
+    "original_title": "Mientras los mexicanos comen 12 uvas para pedir deseos durante las campanadas de Año Nuevo, en Alemania algunas familias derriten cera y observan sus figuras para interpretar el futuro"
    },
    {
-    "title": "Elige tu boleto al 2×1: Congreso Nacional de Mercadotecnia 2027 ofrece opciones de acceso para dos personas",
-    "summary": "Elige tu boleto al 2x1 para el Congreso Nacional de Mercadotecnia 2027 de Merca2.0. Accesos General, Plus, VIP y Premium desde $2,199 por dos personas",
+    "title": "Mientras los mexicanos comen doce uvas para pedir deseos en Año Nuevo, en Chequia las familias cortan manzanas durante Navidad para interpretar su futuro",
+    "summary": "En México, las doce uvas representan deseos de Año Nuevo; en Chequia, una manzana cortada en Navidad simboliza salud, suerte y el futuro familiar",
     "why": "",
-    "link": "https://www.merca20.com/elige-tu-boleto-al-2x1-congreso-nacional-de-mercadotecnia-2027-ofrece-opciones-de-acceso-para-dos-personas/?utm_source=rss&utm_medium=rss&utm_campaign=elige-tu-boleto-al-2x1-congreso-nacional-de-mercadotecnia-2027-ofrece-opciones-de-acceso-para-dos-personas",
+    "link": "https://www.merca20.com/mientras-los-mexicanos-comen-doce-uvas-para-pedir-deseos-en-ano-nuevo-en-chequia-las-familias-cortan-manzanas-durante-navidad-para-interpretar-su-futuro/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-comen-doce-uvas-para-pedir-deseos-en-ano-nuevo-en-chequia-las-familias-cortan-manzanas-durante-navidad-para-interpretar-su-futuro",
     "source": "Merca2.0",
     "category": "marketing",
-    "original_title": "Elige tu boleto al 2×1: Congreso Nacional de Mercadotecnia 2027 ofrece opciones de acceso para dos personas"
+    "original_title": "Mientras los mexicanos comen doce uvas para pedir deseos en Año Nuevo, en Chequia las familias cortan manzanas durante Navidad para interpretar su futuro"
    },
    {
-    "title": "Sephora cierra el año en Madrid con sesiones de maquillaje y experiencias gratuitas con su Sephora Beauty House",
-    "summary": "Sephora Beauty House despide el año en Madrid con sesiones de maquillaje de Tarte y Too Faced y actividades gratuitas.",
+    "title": "You Film, AI Does the Rest: How to Edit Video With AI",
+    "summary": "Do you put off making videos because editing takes too long? Wish you could hand off the cuts, animations, and music and still end up with a video that feels like yours? In this article, you’ll discover how to plan and script your videos with Claude, then train Claude Code to…",
     "why": "",
-    "link": "https://www.marketingdirecto.com/anunciantes-general/sephora-cierra-ano-madrid-sesiones-maquillaje-experiencias-gratuitas-sephora-beauty-house",
-    "source": "MarketingDirecto",
+    "link": "https://www.socialmediaexaminer.com/you-film-ai-does-the-rest-how-to-edit-video-with-ai/",
+    "source": "Social Media Examiner",
     "category": "marketing",
-    "original_title": "Sephora cierra el año en Madrid con sesiones de maquillaje y experiencias gratuitas con su Sephora Beauty House"
-   },
-   {
-    "title": "6 ways to stick to your 2027 resolutions with Search",
-    "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
-    "why": "",
-    "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-    "source": "Google Ads & Commerce",
-    "category": "marketing",
-    "original_title": "6 ways to stick to your 2027 resolutions with Search"
+    "original_title": "You Film, AI Does the Rest: How to Edit Video With AI"
    }
   ],
   "trend_note": "",
   "action_idea": "",
   "ai": false,
-  "date": "2026-12-28",
-  "label": "lunes 28 de diciembre",
-  "created": "2026-12-28T20:41:45.595624+00:00"
+  "date": "2026-12-29",
+  "label": "martes 29 de diciembre",
+  "created": "2026-12-29T12:09:56.243724+00:00"
  },
  "archive": [
+  {
+   "intro": "Los titulares más recientes de IA y marketing.",
+   "stories": [
+    {
+     "title": "Anthropic removes Claude feature that silently scanned your devices",
+     "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese…",
+     "why": "",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+     "source": "The Verge IA",
+     "category": "ia",
+     "original_title": "Anthropic removes Claude feature that silently scanned your devices"
+    },
+    {
+     "title": "Get Ready for AI in Your Brain",
+     "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+     "why": "",
+     "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+     "source": "Wired IA",
+     "category": "ia",
+     "original_title": "Get Ready for AI in Your Brain"
+    },
+    {
+     "title": "The Worst Hacks of 2026",
+     "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+     "why": "",
+     "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+     "source": "Wired IA",
+     "category": "ia",
+     "original_title": "The Worst Hacks of 2026"
+    },
+    {
+     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+     "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+     "why": "",
+     "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+     "source": "TechCrunch IA",
+     "category": "ia",
+     "original_title": "AI’s gift to workers in 2027 could be more security holes to patch"
+    },
+    {
+     "title": "Can a word-guessing game keep AI under control?",
+     "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+     "why": "",
+     "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+     "source": "TechCrunch IA",
+     "category": "ia",
+     "original_title": "Can a word-guessing game keep AI under control?"
+    },
+    {
+     "title": "Mientras los mexicanos compran calzones amarillos para atraer dinero, en China las familias entregan sobres rojos con billetes para desear prosperidad durante el Año Nuevo lunar",
+     "summary": "En México, los calzones amarillos simbolizan dinero en Año Nuevo; en China, las familias entregan sobres rojos con billetes durante el Festival de Primavera",
+     "why": "",
+     "link": "https://www.merca20.com/mientras-los-mexicanos-compran-calzones-amarillos-para-atraer-dinero-en-china-las-familias-entregan-sobres-rojos-con-billetes-para-desear-prosperidad-durante-el-ano-nuevo-lunar/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-compran-calzones-amarillos-para-atraer-dinero-en-china-las-familias-entregan-sobres-rojos-con-billetes-para-desear-prosperidad-durante-el-ano-nuevo-lunar",
+     "source": "Merca2.0",
+     "category": "marketing",
+     "original_title": "Mientras los mexicanos compran calzones amarillos para atraer dinero, en China las familias entregan sobres rojos con billetes para desear prosperidad durante el Año Nuevo lunar"
+    },
+    {
+     "title": "WordPress Ecosystem In 2027 Will Be Shaped By These 5 Trends via @sejournal, @martinibuster",
+     "summary": "The WordPress ecosystem is facing five trends in 2027, including declining market share, shrinking plugin sales, and AI-generated websites.",
+     "why": "",
+     "link": "https://www.searchenginejournal.com/wordpress-ecosystem-in-2027-will-be-shaped-by-these-5-trends/603146/",
+     "source": "Search Engine Journal",
+     "category": "marketing",
+     "original_title": "WordPress Ecosystem In 2027 Will Be Shaped By These 5 Trends via @sejournal, @martinibuster"
+    },
+    {
+     "title": "Mientras los mexicanos comen 12 uvas para pedir deseos durante las campanadas de Año Nuevo, en Alemania algunas familias derriten cera y observan sus figuras para interpretar el futuro",
+     "summary": "En México, las doce uvas representan deseos de Año Nuevo; en Alemania, algunas familias derriten cera y observan sus figuras para interpretar el futuro",
+     "why": "",
+     "link": "https://www.merca20.com/mientras-los-mexicanos-comen-doce-uvas-para-pedir-deseos-durante-las-campanadas-de-ano-nuevo-en-alemania-algunas-familias-derriten-cera-y-observan-sus-figuras-para-interpretar-el-futuro/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-comen-doce-uvas-para-pedir-deseos-durante-las-campanadas-de-ano-nuevo-en-alemania-algunas-familias-derriten-cera-y-observan-sus-figuras-para-interpretar-el-futuro",
+     "source": "Merca2.0",
+     "category": "marketing",
+     "original_title": "Mientras los mexicanos comen 12 uvas para pedir deseos durante las campanadas de Año Nuevo, en Alemania algunas familias derriten cera y observan sus figuras para interpretar el futuro"
+    },
+    {
+     "title": "Mientras los mexicanos comen doce uvas para pedir deseos en Año Nuevo, en Chequia las familias cortan manzanas durante Navidad para interpretar su futuro",
+     "summary": "En México, las doce uvas representan deseos de Año Nuevo; en Chequia, una manzana cortada en Navidad simboliza salud, suerte y el futuro familiar",
+     "why": "",
+     "link": "https://www.merca20.com/mientras-los-mexicanos-comen-doce-uvas-para-pedir-deseos-en-ano-nuevo-en-chequia-las-familias-cortan-manzanas-durante-navidad-para-interpretar-su-futuro/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-comen-doce-uvas-para-pedir-deseos-en-ano-nuevo-en-chequia-las-familias-cortan-manzanas-durante-navidad-para-interpretar-su-futuro",
+     "source": "Merca2.0",
+     "category": "marketing",
+     "original_title": "Mientras los mexicanos comen doce uvas para pedir deseos en Año Nuevo, en Chequia las familias cortan manzanas durante Navidad para interpretar su futuro"
+    },
+    {
+     "title": "You Film, AI Does the Rest: How to Edit Video With AI",
+     "summary": "Do you put off making videos because editing takes too long? Wish you could hand off the cuts, animations, and music and still end up with a video that feels like yours? In this article, you’ll discover how to plan and script your videos with Claude, then train Claude Code to…",
+     "why": "",
+     "link": "https://www.socialmediaexaminer.com/you-film-ai-does-the-rest-how-to-edit-video-with-ai/",
+     "source": "Social Media Examiner",
+     "category": "marketing",
+     "original_title": "You Film, AI Does the Rest: How to Edit Video With AI"
+    }
+   ],
+   "trend_note": "",
+   "action_idea": "",
+   "ai": false,
+   "date": "2026-12-29",
+   "label": "martes 29 de diciembre",
+   "created": "2026-12-29T12:09:56.243724+00:00"
+  },
   {
    "intro": "Los titulares más recientes de IA y marketing.",
    "stories": [
@@ -1404,107 +1505,6 @@
    "date": "2026-12-16",
    "label": "miércoles 16 de diciembre",
    "created": "2026-12-16T18:17:23.154803+00:00"
-  },
-  {
-   "intro": "Los titulares más recientes de IA y marketing.",
-   "stories": [
-    {
-     "title": "Nvidia reportedly pauses AI chip shipments to China",
-     "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
-     "why": "",
-     "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-     "source": "TechCrunch IA",
-     "category": "ia",
-     "original_title": "Nvidia reportedly pauses AI chip shipments to China"
-    },
-    {
-     "title": "How scientists really use AI, according to new data",
-     "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
-     "why": "",
-     "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-     "source": "Google AI",
-     "category": "ia",
-     "original_title": "How scientists really use AI, according to new data"
-    },
-    {
-     "title": "Nvidia cierra el grifo de chips de IA a China, incluso para aquellos que cumplen con las normas de exportación de EEUU",
-     "summary": "Tras develarse que algunos de sus procesadores avanzados para la IA terminaron en centros de datos de China, Nvidia ha entrado en modo estricto y, según recogía una exclusiva de Reuters, ha comunicado a sus clientes chinos que dejará de enviarles varios modelos de chips de IA.…",
-     "why": "",
-     "link": "https://www.xataka.com/robotica-e-ia/nvidia-cierra-grifo-chips-ia-a-china-incluso-cumplen-normas-exportacion-eeuu",
-     "source": "Xataka",
-     "category": "ia",
-     "original_title": "Nvidia cierra el grifo de chips de IA a China, incluso para aquellos que cumplen con las normas de exportación de EEUU"
-    },
-    {
-     "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-     "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-     "why": "",
-     "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-     "source": "TechCrunch IA",
-     "category": "ia",
-     "original_title": "Freebuff raises $15M as it bets ads can pay for free AI tools"
-    },
-    {
-     "title": "3 things we learned from 60 million AI interactions",
-     "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
-     "why": "",
-     "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-     "source": "Google AI",
-     "category": "ia",
-     "original_title": "3 things we learned from 60 million AI interactions"
-    },
-    {
-     "title": "Hoy No Circula podría cambiar tras las contingencias ambientales; Semarnat propone revisar el programa",
-     "summary": "El programa Hoy No Circula podría enfrentar modificaciones ante el aumento de la contaminación y las contingencias ambientales registradas en el Valle de México",
-     "why": "",
-     "link": "https://www.merca20.com/hoy-no-circula-podria-cambiar-tras-las-contingencias-ambientales-semarnat-propone-revisar-el-programa/?utm_source=rss&utm_medium=rss&utm_campaign=hoy-no-circula-podria-cambiar-tras-las-contingencias-ambientales-semarnat-propone-revisar-el-programa",
-     "source": "Merca2.0",
-     "category": "marketing",
-     "original_title": "Hoy No Circula podría cambiar tras las contingencias ambientales; Semarnat propone revisar el programa"
-    },
-    {
-     "title": "Google Search Profiles Go Worldwide – Claim Yours & Track Social Content In Search Console via @sejournal, @ClaraSoteras",
-     "summary": "See which social posts draw traffic from Google and use Search Console data to guide your next videos, captions, and topics.",
-     "why": "",
-     "link": "https://www.searchenginejournal.com/google-search-profiles-go-worldwide-claim-yours-track-social-content-in-search-console/597449/",
-     "source": "Search Engine Journal",
-     "category": "marketing",
-     "original_title": "Google Search Profiles Go Worldwide – Claim Yours & Track Social Content In Search Console via @sejournal, @ClaraSoteras"
-    },
-    {
-     "title": "Corona boosts nonalcoholic brand with Dry January snail mail club",
-     "summary": "Dry-ish Dispatch, created in partnership with the founder of The Tiny Project, will send a weekly mailer filled with items meant to help members spend more time away from screens.",
-     "why": "",
-     "link": "https://www.marketingdive.com/news/corona-boosts-non-alcoholic-brand-with-dry-january-snail-mail-club/877277/",
-     "source": "Marketing Dive",
-     "category": "marketing",
-     "original_title": "Corona boosts nonalcoholic brand with Dry January snail mail club"
-    },
-    {
-     "title": "Netflix taps Kieran Culkin to redefine what counts as a holiday film",
-     "summary": "The campaign will be amplified with a content hub, New York City pop-up events and a social media series featuring Cardi B, Romy Mars and Julia Fox.",
-     "why": "",
-     "link": "https://www.marketingdive.com/news/netflix-taps-kieran-culkin-to-redefine-what-counts-as-a-holiday-film/877185/",
-     "source": "Marketing Dive",
-     "category": "marketing",
-     "original_title": "Netflix taps Kieran Culkin to redefine what counts as a holiday film"
-    },
-    {
-     "title": "Mientras Suburbia anuncia su Gran Venta de Liquidación, Liverpool lanzaría su Gran Barata 2026-2027 el 25 de diciembre",
-     "summary": "La temporada de descuentos de fin de año ya comienza a tomar fuerza en las tiendas departamentales",
-     "why": "",
-     "link": "https://www.merca20.com/mientras-suburbia-anuncia-su-gran-venta-de-liquidacion-liverpool-lanzaria-su-gran-barata-2026-2027-el-25-de-diciembre/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-suburbia-anuncia-su-gran-venta-de-liquidacion-liverpool-lanzaria-su-gran-barata-2026-2027-el-25-de-diciembre",
-     "source": "Merca2.0",
-     "category": "marketing",
-     "original_title": "Mientras Suburbia anuncia su Gran Venta de Liquidación, Liverpool lanzaría su Gran Barata 2026-2027 el 25 de diciembre"
-    }
-   ],
-   "trend_note": "",
-   "action_idea": "",
-   "ai": false,
-   "date": "2026-12-15",
-   "label": "martes 15 de diciembre",
-   "created": "2026-12-15T15:19:56.436081+00:00"
   }
  ]
 }
