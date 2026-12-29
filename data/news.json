@@ -1,8 +1,10 @@
 {
- "updated": "2026-12-28T20:41:40.118213+00:00",
- "sources_ok": 32,
+ "updated": "2026-12-29T03:32:20.559884+00:00",
+ "sources_ok": 31,
  "sources_total": 32,
- "sources_failed": [],
+ "sources_failed": [
+  "Dot CSV (YouTube)"
+ ],
  "count": 900,
  "trends": [
   {
@@ -31,19 +33,19 @@
    "growth": 2.7
   },
   {
+   "term": "google",
+   "count": 15,
+   "growth": 0.6
+  },
+  {
    "term": "lunar",
    "count": 3,
    "growth": 2.8
   },
   {
-   "term": "google",
-   "count": 14,
-   "growth": 0.6
-  },
-  {
    "term": "menos",
    "count": 6,
-   "growth": 1.1
+   "growth": 1.2
   },
   {
    "term": "puso",
@@ -62,6 +64,11 @@
   },
   {
    "term": "personas",
+   "count": 4,
+   "growth": 1.4
+  },
+  {
+   "term": "era",
    "count": 4,
    "growth": 1.4
   },
@@ -89,14 +96,95 @@
    "term": "gemini",
    "count": 3,
    "growth": 1.3
-  },
-  {
-   "term": "tres",
-   "count": 3,
-   "growth": 1.1
   }
  ],
  "items": [
+  {
+   "title": "Sanrio is preparing 10 video games featuring Hello Kitty and other characters",
+   "link": "https://www.merca20.com/sanrio-is-preparing-10-video-games-featuring-hello-kitty-and-other-characters/?utm_source=rss&utm_medium=rss&utm_campaign=sanrio-is-preparing-10-video-games-featuring-hello-kitty-and-other-characters",
+   "date": "2026-12-29T01:30:33+00:00",
+   "summary": "Sanrio Games, the brand established to develop and promote its own video games, began this new chapter with the launch of Hello Kitty Party Land, available since October 29, 2026, for Nintendo Switch and Nintendo Switch 2",
+   "image": "https://files.merca20.com/uploads/2026/12/foto-laura-islas-sanrio-hello-kitty-1-ipm72f82a934c3f46e8815b95049382b7b5.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-29T03:32:20.559884+00:00",
+   "topics": []
+  },
+  {
+   "title": "LinkedIn Company Page Rankings Hit In Google Search",
+   "link": "https://www.seroundtable.com/linkedin-company-pages-hit-google-42868.html",
+   "date": "2026-12-28T23:50:00+00:00",
+   "summary": "Recent Google updates, including the November 2026 core update, the December 2026 core update, and the December 2026 spam update, seem to have taken a toll on LinkedIn's ranking in Google Search. Reports say that LinkedIn company pages took the biggest hit.",
+   "image": "https://images.seroundtable.com/chart1-yuSwwH51.jpg",
+   "source": "Search Engine Roundtable",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-29T03:32:20.559884+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes",
+    "seo"
+   ]
+  },
+  {
+   "title": "Julián Quiñones’ Wife Dies Four Years After Their Wedding: Who Was Ana Gabriela Amato?",
+   "link": "https://www.merca20.com/julian-quinones-wife-dies-four-years-after-their-wedding-who-was-ana-gabriela-amato/?utm_source=rss&utm_medium=rss&utm_campaign=julian-quinones-wife-dies-four-years-after-their-wedding-who-was-ana-gabriela-amato",
+   "date": "2026-12-28T22:45:02+00:00",
+   "summary": "Ana Gabriela Amato, the wife of Mexican soccer player Julián Quiñones, has died. Al Qadsiah confirmed the news on December 28, 2026. Here’s what we know.",
+   "image": "https://files.merca20.com/uploads/2026/06/luto-Gemini-AI.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-29T03:32:20.559884+00:00",
+   "topics": []
+  },
+  {
+   "title": "Muere esposa de Julián Quiñones: quién era Ana Gabriela Amato y qué se sabe de su fallecimiento",
+   "link": "https://www.merca20.com/muere-esposa-de-julian-quinones-quien-era-ana-gabriela-amato-y-que-se-sabe-de-su-fallecimiento/?utm_source=rss&utm_medium=rss&utm_campaign=muere-esposa-de-julian-quinones-quien-era-ana-gabriela-amato-y-que-se-sabe-de-su-fallecimiento",
+   "date": "2026-12-28T22:35:33+00:00",
+   "summary": "Fallece Ana Gabriela Amato, esposa de Julián Quiñones. El Al Qadsiah confirmó la noticia este 28 de diciembre de 2026. Esto es lo que se sabe.",
+   "image": "https://files.merca20.com/uploads/2025/12/LUTO-MUERTE-_2026.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-29T03:32:20.559884+00:00",
+   "topics": []
+  },
+  {
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "date": "2026-12-28T22:30:28+00:00",
+   "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+   "image": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-29T03:32:20.559884+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Can a word-guessing game keep AI under control?",
+   "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "date": "2026-12-28T21:27:00+00:00",
+   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-29T03:32:20.559884+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
   {
    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
    "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
@@ -107,8 +195,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": []
   },
   {
@@ -134,8 +222,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": [
     "seo"
    ]
@@ -193,6 +281,22 @@
    "topics": []
   },
   {
+   "title": "Keep the Messy Middle Human ft. Ollie’s Allison Stadd",
+   "link": "https://www.adweek.com/brand-marketing/keep-the-messy-middle-human-ft-ollies-allison-stadd/",
+   "date": "2026-12-28T16:30:35+00:00",
+   "summary": "AI should learn your brand before your brand learns AI.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/marketing-vanguard-allison-stadd-ollie.png?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-29T03:32:20.559884+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
    "title": "Elige tu boleto al 2×1: Congreso Nacional de Mercadotecnia 2027 ofrece opciones de acceso para dos personas",
    "link": "https://www.merca20.com/elige-tu-boleto-al-2x1-congreso-nacional-de-mercadotecnia-2027-ofrece-opciones-de-acceso-para-dos-personas/?utm_source=rss&utm_medium=rss&utm_campaign=elige-tu-boleto-al-2x1-congreso-nacional-de-mercadotecnia-2027-ofrece-opciones-de-acceso-para-dos-personas",
    "date": "2026-12-28T16:20:12+00:00",
@@ -215,8 +319,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": []
   },
   {
@@ -271,14 +375,14 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": []
   },
   {
-   "title": "Muse acaba de activar las cuentas de correo: así puedes tener tu propio email antes de que vuele",
+   "title": "Ya puedes pedir un correo con tu nombre desde WhatsApp. Es para Muse y lo perderás si no lo reservas",
    "link": "https://www.xataka.com/robotica-e-ia/muse-acaba-activar-cuentas-correo-asi-puedes-tener-tu-propio-email-vuele",
-   "date": "2026-12-28T15:30:47+00:00",
+   "date": "2026-12-28T15:30:00+00:00",
    "summary": "Los agentes de IA pueden comunicarse con otros servicios a través del correo electrónico, por eso es bueno que tengan su propia bandeja: no molestarán en la tuya y existe un menor riesgo de que envíen mails por error. Y Meta acaba de incluir esta posibilidad en Muse, el agente…",
    "image": "https://i.blogs.es/ff131d/muse-correo/1024_2000.jpeg",
    "source": "Xataka",
@@ -286,7 +390,9 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-28T20:41:40.118213+00:00",
-   "topics": []
+   "topics": [
+    "redes"
+   ]
   },
   {
    "title": "La Ley de Atención al Cliente cambia las reglas: menos esperas y atención humana obligatoria",
@@ -298,8 +404,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": []
   },
   {
@@ -312,8 +418,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": [
     "publicidad"
    ]
@@ -387,8 +493,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": [
     "seo",
     "publicidad"
@@ -404,8 +510,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": [
     "seo"
    ]
@@ -448,8 +554,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": [
     "publicidad"
    ]
@@ -503,8 +609,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": [
     "redes",
     "seo",
@@ -534,8 +640,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": []
   },
   {
@@ -548,19 +654,6 @@
    "category": "marketing",
    "lang": "en",
    "type": "newsletter",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
-   "topics": []
-  },
-  {
-   "title": "Cada vez que grabas un vídeo puedes estar dejando una pista invisible sobre cuándo lo hiciste. Esta aplicación promete averiguarlo",
-   "link": "https://www.xataka.com/aplicaciones/cada-vez-que-grabas-video-puedes-estar-dejando-pista-invisible-cuando-hiciste-esta-aplicacion-promete-averiguarlo",
-   "date": "2026-12-28T13:00:52+00:00",
-   "summary": "Por la naturaleza de la corriente eléctrica que pasa por nuestros cables, su frecuencia fluctúa de forma continua. Las fluctuaciones no son constantes, sino que varían dependiendo de la red eléctrica, del día y del momento. Lo que no es tan conocido es que esto puede dejar…",
-   "image": "https://i.blogs.es/954e7c/huella-digital-grabaciones-portada/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
    "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": []
   },
@@ -587,11 +680,24 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": [
     "seo"
    ]
+  },
+  {
+   "title": "He probado un programa que mira la luz de casa para saber cuándo grabaste un vídeo. Con algunos clavó hasta la hora",
+   "link": "https://www.xataka.com/aplicaciones/cada-vez-que-grabas-video-puedes-estar-dejando-pista-invisible-cuando-hiciste-esta-aplicacion-promete-averiguarlo",
+   "date": "2026-12-28T13:00:00+00:00",
+   "summary": "Por la naturaleza de la corriente eléctrica que pasa por nuestros cables, su frecuencia fluctúa de forma continua. Las fluctuaciones no son constantes, sino que varían dependiendo de la red eléctrica, del día y del momento. Lo que no es tan conocido es que esto puede dejar…",
+   "image": "https://i.blogs.es/954e7c/huella-digital-grabaciones-portada/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
+   "topics": []
   },
   {
    "title": "I’m ready to hand my inbox over to AI",
@@ -616,8 +722,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": [
     "seo"
    ]
@@ -645,8 +751,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": [
     "redes",
     "seo"
@@ -690,8 +796,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": [
     "seo",
     "publicidad"
@@ -746,8 +852,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": [
     "seo"
    ]
@@ -775,8 +881,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": [
     "seo"
    ]
@@ -804,8 +910,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": []
   },
   {
@@ -818,8 +924,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": [
     "seo"
    ]
@@ -834,8 +940,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": [
     "publicidad"
    ]
@@ -915,8 +1021,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": [
     "redes",
     "ecommerce"
@@ -988,8 +1094,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": [
     "seo"
    ]
@@ -1017,8 +1123,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": [
     "publicidad"
    ]
@@ -1048,8 +1154,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": [
     "redes",
     "publicidad"
@@ -1065,8 +1171,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": [
     "seo",
     "ecommerce"
@@ -1082,8 +1188,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": [
     "publicidad"
    ]
@@ -1115,7 +1221,7 @@
    "topics": []
   },
   {
-   "title": "Anthropic Confirms Claude Desktop Spying Was A Test via @sejournal, @martinibuster",
+   "title": "Anthropic Faces Backlash After Confirming Claude Desktop Spying via @sejournal, @martinibuster",
    "link": "https://www.searchenginejournal.com/anthropic-confirms-claude-desktop-spying-was-a-test/603119/",
    "date": "2026-12-28T09:59:49+00:00",
    "summary": "Claude Desktop reportedly reviewed 153 types of system information. Anthropic says it was looking for people sharing accounts.",
@@ -1124,8 +1230,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": [
     "seo"
    ]
@@ -1140,8 +1246,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": []
   },
   {
@@ -1210,8 +1316,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": []
   },
   {
@@ -1390,8 +1496,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": [
     "redes",
     "publicidad"
@@ -1407,8 +1513,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-28T20:41:40.118213+00:00",
    "topics": [
     "publicidad",
     "ecommerce"
@@ -8763,6 +8869,21 @@
    "topics": []
   },
   {
+   "title": "I Asked Claude Opus 5.6 to Impress Me...",
+   "link": "https://www.youtube.com/watch?v=JZEhiOPv0Fs",
+   "date": "2026-12-22T06:20:38+00:00",
+   "summary": "Claude Opus and Sonnet 5.6 are here. Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Instagram: https://instagram.com/mr.eflow 🧵 Threads:…",
+   "image": "https://www.youtube.com/v/JZEhiOPv0Fs?version=3",
+   "source": "Matt Wolfe (YouTube)",
+   "category": "ia",
+   "lang": "en",
+   "type": "video",
+   "first_seen": "2026-12-29T03:32:20.559884+00:00",
+   "topics": [
+    "redes"
+   ]
+  },
+  {
    "title": "La exclusión de los jóvenes es causa del rezago laboral en los estados de México",
    "link": "https://www.merca20.com/la-exclusion-de-los-jovenes-es-causa-del-rezago-laboral-en-los-estados-de-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=la-exclusion-de-los-jovenes-es-causa-del-rezago-laboral-en-los-estados-de-mexico",
    "date": "2026-12-22T06:20:23+00:00",
@@ -12794,120 +12915,6 @@
    "topics": [
     "publicidad"
    ]
-  },
-  {
-   "title": "Todo el metro de Valencia pasa inevitablemente por el centro: su solución es una línea circular para 2050",
-   "link": "https://www.xataka.com/movilidad/valencia-tiene-problema-su-metro-todo-pasa-centro-su-solucion-linea-circular-para-2050",
-   "date": "2026-12-19T12:01:09+00:00",
-   "summary": "La Generalitat Valenciana quiere que ir en metro de un barrio a otro de Valencia deje de exigir pasar por el centro. Para ello ha presentado una línea circular de 17 kilómetros como pieza principal del ‘Plan de Expansión de Metrovalencia 2030-2050’. El plan cuenta con un…",
-   "image": "https://i.blogs.es/2dd774/unidad-l10-nuevodiseno/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-19T15:44:30.389846+00:00",
-   "topics": []
-  },
-  {
-   "title": "Las tiendas fraudulentas compran hasta 400 envíos falsos diarios para estafar a los compradores",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/tiendas-fraudulentas-compran-400-envios-falsos-diarios-estafar-compradores",
-   "date": "2026-12-19T12:00:00+00:00",
-   "summary": "NordVPN ha descubierto más de 50 marcas de mensajería falsas que venden envíos inventados para que los estafadores puedan quedarse con el dinero de los compradores",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2022/05/ecommerce-retail.jpg",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-19T15:44:30.389846+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "El pueblo de Aragón de 271 habitantes donde el Gordo de Navidad tocó a todos menos a un vecino",
-   "link": "https://www.xataka.com/magnet/pueblo-aragon-271-habitantes-donde-gordo-navidad-toco-a-todos-a-vecino",
-   "date": "2026-12-19T11:31:07+00:00",
-   "summary": "Con un décimo, la probabilidad de que te toque el Gordo es de 1 entre 100.000. En Sodeto, un pueblo de Los Monegros (Huesca) con 181 habitantes, tocó en casi todas las casas a la vez. Fue el 22 de diciembre de 2011. Cada participación de 6 euros generó un retorno de 100.000. Las…",
-   "image": "https://i.blogs.es/518a2d/captura-de-pantalla-2026-12-16-a-las-12.34.38/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-19T15:44:30.389846+00:00",
-   "topics": []
-  },
-  {
-   "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-   "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-   "date": "2026-12-19T11:00:00+00:00",
-   "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
-   "image": "https://media.wired.com/photos/6b185250bd095ab69d2dd6bb/master/pass/What-Dune-Teaches-Us-About-AI-Warfare-Culture.jpg",
-   "source": "Wired IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-19T15:44:30.389846+00:00",
-   "topics": []
-  },
-  {
-   "title": "España vive una oleada de ciberataques, así que un programador ha hecho un registro público para seguirlos todos",
-   "link": "https://www.xataka.com/seguridad/espana-vive-oleada-ciberataques-asi-que-dev-ha-hecho-registro-publico-para-seguirlos-todos",
-   "date": "2026-12-19T11:00:00+00:00",
-   "summary": "Estos días me he visto a mí misma reproduciendo una frase clásica de mi madre: \"no gano para disgustos\". Y es que entre el ciberataque a Redsys, el de la Agencia Tributaria y el de Booking, los hackers deben saber ya hasta qué he desayunado hoy. Desgraciadamente, nos está…",
-   "image": "https://i.blogs.es/14fa3f/escritorio-moderno-con-brechas.es-en-pantalla/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-19T15:44:30.389846+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "En esta brutal campaña padres y madres hablan a sus hijos como si fueran desalmados chatbots de IA",
-   "link": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/brutal-campana-padres-madres-hablan-hijos-fueran-desalmados-chatbots-ia",
-   "date": "2026-12-19T11:00:00+00:00",
-   "summary": "Child First Policy Centre y BBH USA han alumbrado una campaña que muestra las demoledoras consecuencias de las interacciones de los menores con la IA.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/ia-whos-parenting-your-kids.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-19T15:44:30.389846+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Firehouse Subs convierte a los Santa Claus de los centros comerciales en críticos gastronómicos",
-   "link": "https://www.merca20.com/firehouse-subs-santa-claus-campana-navidad/?utm_source=rss&utm_medium=rss&utm_campaign=firehouse-subs-santa-claus-campana-navidad",
-   "date": "2026-12-19T10:53:57+00:00",
-   "summary": "Una cadena de comida rápida encontró a los protagonistas de su campaña navideña entre los profesionales que interpretan a Santa Claus en los centros comerciales de São Paulo.",
-   "image": "https://files.merca20.com/uploads/2026/12/firehouse-subs-convierte-a-los-santa-claus-de-los-centros-comerciales-en-critico-ipm648dd81a83024fe78f4d8a144b40f6d7.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-19T15:44:30.389846+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Tiene 8.700 kilómetros, amarra en cuatro puntos de España y estará listo en junio de 2027: es el cable submarino Medusa",
-   "link": "https://www.xataka.com/telecomunicaciones/tiene-8-700-kilometros-amarra-cuatro-puntos-espana-estara-listo-junio-2027-cable-submarino-medusa",
-   "date": "2026-12-19T10:31:10+00:00",
-   "summary": "Aunque solemos asociar internet a las redes inalámbricas, torres de telefonía y satélites, lo cierto es que el 98% del tráfico mundial de datos viaja bajo el océano a través de cables de fibra ópticas submarinos. En ese despliegue, Andalucía y Cataluña concentran buena parte de…",
-   "image": "https://i.blogs.es/81dd87/cable-submarino-medusa/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-19T10:32:16.172964+00:00",
-   "topics": []
   }
  ]
 }
