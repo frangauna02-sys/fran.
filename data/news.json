@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:19:46.807753+00:00",
+ "updated": "2026-12-30T01:28:50.853022+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
@@ -17,7 +17,7 @@
   },
   {
    "term": "google",
-   "count": 21,
+   "count": 22,
    "growth": 0.9
   },
   {
@@ -34,6 +34,11 @@
    "term": "después",
    "count": 4,
    "growth": 5.0
+  },
+  {
+   "term": "inteligencia artificial",
+   "count": 3,
+   "growth": 4.0
   },
   {
    "term": "redes sociales",
@@ -56,14 +61,19 @@
    "growth": 4.0
   },
   {
-   "term": "inteligencia artificial",
-   "count": 3,
-   "growth": 2.8
-  },
-  {
    "term": "trump",
    "count": 4,
    "growth": 2.7
+  },
+  {
+   "term": "gemini",
+   "count": 5,
+   "growth": 1.9
+  },
+  {
+   "term": "primer",
+   "count": 6,
+   "growth": 1.6
   },
   {
    "term": "news",
@@ -84,19 +94,120 @@
    "term": "tres",
    "count": 5,
    "growth": 1.7
-  },
-  {
-   "term": "claude",
-   "count": 5,
-   "growth": 1.7
-  },
-  {
-   "term": "plan",
-   "count": 3,
-   "growth": 2.8
   }
  ],
  "items": [
+  {
+   "title": "Quoting Amos Wenger",
+   "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+   "date": "2026-12-30T01:19:23+00:00",
+   "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a…",
+   "image": "",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-30T01:28:50.853022+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "date": "2026-12-30T00:02:26+00:00",
+   "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-30T01:28:50.853022+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "date": "2026-12-29T23:23:56+00:00",
+   "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?resize=1200,933",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-30T01:28:50.853022+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "date": "2026-12-29T22:44:41+00:00",
+   "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper,…",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "source": "The Verge IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-30T01:28:50.853022+00:00",
+   "topics": []
+  },
+  {
+   "title": "Google Confirms Gemini Code Theft And Anti-Distillation Sampling via @sejournal, @martinibuster",
+   "link": "https://www.searchenginejournal.com/google-confirms-gemini-code-theft-and-anti-distillation-sampling/603156/",
+   "date": "2026-12-29T21:25:48+00:00",
+   "summary": "Google confirms the theft of AI model code and describes measures it takes to prevent the unauthorized replication of its AI capabilities.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-code-theft-702.jpg",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-30T01:28:50.853022+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "Mientras los mexicanos utilizan calzones amarillos para atraer dinero en 2027, en Escocia una tradición recomienda que el primer visitante del año lleve regalos para asegurar la abundancia",
+   "link": "https://www.merca20.com/mientras-los-mexicanos-utilizan-calzones-amarillos-para-atraer-dinero-en-2027-en-escocia-una-tradicion-recomienda-que-el-primer-visitante-del-ano-lleve-regalos-para-asegurar-la-abundancia/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-utilizan-calzones-amarillos-para-atraer-dinero-en-2027-en-escocia-una-tradicion-recomienda-que-el-primer-visitante-del-ano-lleve-regalos-para-asegurar-la-abundancia",
+   "date": "2026-12-29T21:17:50+00:00",
+   "summary": "Los rituales de México y Escocia muestran cómo determinados productos adquieren significados diferentes durante el Año Nuevo",
+   "image": "https://files.merca20.com/uploads/2026/12/regalo-de-navidad-ipmb9b675008419451cb6a8ef317236796f.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-30T01:28:50.853022+00:00",
+   "topics": []
+  },
+  {
+   "title": "Datasette video advent calendar retrospective",
+   "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+   "date": "2026-12-29T20:24:35+00:00",
+   "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent…",
+   "image": "https://static.simonwillison.net/static/2026/datasette-advent-grid.webp",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-30T01:28:50.853022+00:00",
+   "topics": []
+  },
+  {
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "date": "2026-12-29T20:15:00+00:00",
+   "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800",
+   "source": "TechCrunch IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-30T01:28:50.853022+00:00",
+   "og_tried": true,
+   "topics": []
+  },
   {
    "title": "Why I have mixed feelings about Anthropic...",
    "link": "https://www.youtube.com/shorts/JvNhxEwfWo4",
@@ -135,8 +246,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "topics": [
     "redes",
     "seo"
@@ -152,8 +263,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "topics": [
     "redes",
     "seo"
@@ -221,8 +332,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "topics": []
   },
   {
@@ -248,8 +359,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "topics": []
   },
   {
@@ -262,8 +373,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "topics": []
   },
   {
@@ -289,8 +400,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "topics": []
   },
   {
@@ -348,8 +459,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "topics": [
     "redes"
    ]
@@ -416,8 +527,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "topics": [
     "seo"
    ]
@@ -529,8 +640,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "topics": [
     "publicidad"
    ]
@@ -558,8 +669,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "topics": [
     "seo"
    ]
@@ -600,8 +711,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "topics": [
     "seo"
    ]
@@ -616,8 +727,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "topics": []
   },
   {
@@ -643,8 +754,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "topics": [
     "seo"
    ]
@@ -672,8 +783,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "topics": [
     "seo",
     "publicidad"
@@ -702,8 +813,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "topics": [
     "seo",
     "publicidad",
@@ -733,8 +844,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "topics": [
     "seo",
     "publicidad"
@@ -763,8 +874,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "topics": []
   },
   {
@@ -820,7 +931,7 @@
    "topics": []
   },
   {
-   "title": "WordPress Ecosystem In 2027 Will Be Shaped By These 5 Trends via @sejournal, @martinibuster",
+   "title": "WordPress Ecosystem In 2027 Will Be Shaped By These AI Trends via @sejournal, @martinibuster",
    "link": "https://www.searchenginejournal.com/wordpress-ecosystem-in-2027-will-be-shaped-by-these-5-trends/603146/",
    "date": "2026-12-29T11:30:16+00:00",
    "summary": "The WordPress ecosystem is facing five trends in 2027, including declining market share, shrinking plugin sales, and AI-generated websites.",
@@ -1157,8 +1268,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-29T20:19:46.807753+00:00",
    "topics": [
     "publicidad"
    ]
@@ -12841,125 +12952,6 @@
    "topics": [
     "publicidad"
    ]
-  },
-  {
-   "title": "The next generation of game development",
-   "link": "https://openai.com/index/next-generation-game-development",
-   "date": "2026-12-21T05:44:00+00:00",
-   "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": []
-  },
-  {
-   "title": "Nike finds a win in ‘Grand Theft Auto’ merch, even as it reports revenue miss",
-   "link": "https://digiday.com/marketing/nike-finds-a-win-in-grand-theft-auto-merch-even-as-it-reports-revenue-miss/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-12-21T05:01:00+00:00",
-   "summary": "On its Dec. 17 earnings call, the Swoosh reported strong demand for its “Vice City” collection.",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/11/GTA_MR_5.jpg",
-   "source": "Digiday",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-21T07:49:02.748109+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Media Buying Briefing: Agency leaders predict what to expect in 2027",
-   "link": "https://digiday.com/media-buying/media-buying-briefing-agency-leaders-predict-what-to-expect-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-12-21T05:01:00+00:00",
-   "summary": "Digiday asked industry leaders one question: What’s going to have the biggest influence on media agencies in 2027, and why? Here are their answers.",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2017/04/money-1.jpg",
-   "source": "Digiday",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-21T07:49:02.748109+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "The YouTube view count change is yet another reminder to ditch vanity metrics",
-   "link": "https://digiday.com/media/the-youtube-view-count-change-is-yet-another-reminder-to-ditch-vanity-metrics/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-12-21T05:01:00+00:00",
-   "summary": "Earlier this year, YouTube changed how it counts views. CPMs dropped and the creator economy is still catching up.",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2025/04/youtube-counter-digiday.gif",
-   "source": "Digiday",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-21T07:49:02.748109+00:00",
-   "topics": [
-    "redes",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Digiday Programmatic Marketing Summit December 2026 recap: As AI reshapes programmatic, the buy side wants control",
-   "link": "https://digiday.com/media-buying/digiday-programmatic-marketing-summit-december-2026-recap-as-ai-reshapes-programmatic-the-buy-side-wants-control/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-12-21T05:01:00+00:00",
-   "summary": "How brands and agencies are reshaping the programmatic supply chain.",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/05/agentic-buy-digiday.jpg",
-   "source": "Digiday",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-21T07:49:02.748109+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Fetching and streaming user-provided URLs with safehttpx",
-   "link": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
-   "date": "2026-12-21T04:55:00+00:00",
-   "summary": "Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem. You need to consider attacks like Server-side request forgery, where an attacker uses your server to proxy…",
-   "image": "",
-   "source": "Simon Willison",
-   "category": "ia",
-   "lang": "en",
-   "type": "newsletter",
-   "og_tried": true,
-   "first_seen": "2026-12-23T01:09:27.545120+00:00",
-   "topics": []
-  },
-  {
-   "title": "Si tu empresa no te pagó el aguinaldo 2026, el Gobierno de México cuenta con abogados que pueden ayudarte gratis",
-   "link": "https://www.merca20.com/si-tu-empresa-no-te-pago-el-aguinaldo-2026-el-gobierno-de-mexico-cuenta-con-abogados-que-pueden-ayudarte-gratis/?utm_source=rss&utm_medium=rss&utm_campaign=si-tu-empresa-no-te-pago-el-aguinaldo-2026-el-gobierno-de-mexico-cuenta-con-abogados-que-pueden-ayudarte-gratis",
-   "date": "2026-12-21T04:14:06+00:00",
-   "summary": "Si tu empresa no te depositó el aguinaldo 2026 antes del 20 de diciembre, conoce cómo reclamar tu dinero y recibir asesoría jurídica gratuita.",
-   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipm3b28eeb770544ea0a2ac029984c589d8.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-21T07:49:02.748109+00:00",
-   "topics": []
-  },
-  {
-   "title": "De animar tus fotos familiares a preparar la cena de Nochebuena, 5 cosas que puedes hacer con inteligencia artificial esta Navidad",
-   "link": "https://www.merca20.com/de-animar-tus-fotos-familiares-a-preparar-la-cena-de-nochebuena-5-cosas-que-puedes-hacer-con-inteligencia-artificial-esta-navidad/?utm_source=rss&utm_medium=rss&utm_campaign=de-animar-tus-fotos-familiares-a-preparar-la-cena-de-nochebuena-5-cosas-que-puedes-hacer-con-inteligencia-artificial-esta-navidad",
-   "date": "2026-12-21T03:59:24+00:00",
-   "summary": "Descubre cinco cosas que puedes hacer con inteligencia artificial esta Navidad 2026 y cómo aprovechar las funciones de ChatGPT y Gemini.",
-   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipm2a68863525164d8fb02e2fd66971bd8c.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-21T07:49:02.748109+00:00",
-   "topics": []
   }
  ]
 }
