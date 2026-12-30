@@ -1,10 +1,25 @@
 {
- "updated": "2026-12-30T01:28:50.853022+00:00",
+ "updated": "2026-12-30T08:30:30.672909+00:00",
  "sources_ok": 32,
  "sources_total": 32,
  "sources_failed": [],
  "count": 900,
  "trends": [
+  {
+   "term": "google",
+   "count": 24,
+   "growth": 1.0
+  },
+  {
+   "term": "china",
+   "count": 9,
+   "growth": 2.5
+  },
+  {
+   "term": "inteligencia artificial",
+   "count": 4,
+   "growth": 5.0
+  },
   {
    "term": "saber",
    "count": 5,
@@ -14,16 +29,6 @@
    "term": "cuba",
    "count": 5,
    "growth": 6.0
-  },
-  {
-   "term": "google",
-   "count": 22,
-   "growth": 0.9
-  },
-  {
-   "term": "china",
-   "count": 8,
-   "growth": 2.2
   },
   {
    "term": "pedir",
@@ -36,11 +41,6 @@
    "growth": 5.0
   },
   {
-   "term": "inteligencia artificial",
-   "count": 3,
-   "growth": 4.0
-  },
-  {
    "term": "redes sociales",
    "count": 4,
    "growth": 2.7
@@ -51,14 +51,19 @@
    "growth": 3.5
   },
   {
-   "term": "mayores",
-   "count": 5,
-   "growth": 2.6
-  },
-  {
    "term": "inesperado",
    "count": 3,
    "growth": 4.0
+  },
+  {
+   "term": "cartas",
+   "count": 3,
+   "growth": 4.0
+  },
+  {
+   "term": "dos",
+   "count": 7,
+   "growth": 1.6
   },
   {
    "term": "trump",
@@ -69,11 +74,6 @@
    "term": "gemini",
    "count": 5,
    "growth": 1.9
-  },
-  {
-   "term": "primer",
-   "count": 6,
-   "growth": 1.6
   },
   {
    "term": "news",
@@ -91,12 +91,227 @@
    "growth": 2.2
   },
   {
-   "term": "tres",
-   "count": 5,
-   "growth": 1.7
+   "term": "primer",
+   "count": 6,
+   "growth": 1.4
   }
  ],
  "items": [
+  {
+   "title": "¿Cuánto crecerá la economía mexicana en 2027? Esto prevén los especialistas",
+   "link": "https://www.merca20.com/cuanto-crecera-la-economia-mexicana-en-2027-esto-preven-los-especialistas/?utm_source=rss&utm_medium=rss&utm_campaign=cuanto-crecera-la-economia-mexicana-en-2027-esto-preven-los-especialistas",
+   "date": "2026-12-30T08:05:06+00:00",
+   "summary": "Especialistas consultados por Banxico, BBVA, la OCDE y el FMI anticipan un crecimiento moderado de la economía mexicana en 2027. Estas son sus previsiones",
+   "image": "https://files.merca20.com/uploads/2026/12/fotos-de-billetes-dinero-efectivo-foto-laura-islas-merca2-0-ipm6e282ce8491542a99cf074872165cf6f.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-30T08:30:30.672909+00:00",
+   "topics": []
+  },
+  {
+   "title": "Hacienda vuelve a sufrir una brecha de seguridad. Esta vez también han tenido acceso a domicilios y fechas de nacimiento",
+   "link": "https://www.xataka.com/seguridad/hacienda-vuelve-a-sufrir-brecha-seguridad-esta-vez-tambien-han-tenido-acceso-a-domicilios-fechas-nacimiento",
+   "date": "2026-12-30T07:58:18+00:00",
+   "summary": "Con el fin de año tan movido que estamos teniendo, la Administración está más intranquila que nunca. Porque, si hace poco la Agencia Tributaria confirmaba un ciberataque, ahora ha comunicado otro todavía peor. Los atacantes lograron acceder a datos más sensibles. Entre ellos, la…",
+   "image": "https://i.blogs.es/1acf2e/agencia-tributaria-oficina/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-30T08:30:30.672909+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "7 tendencias de marketing para 2027: qué anticipan Google y directivos de Amazon, PepsiCo, Nestlé y L’Oréal sobre el futuro de las marcas",
+   "link": "https://www.merca20.com/7-tendencias-de-marketing-para-2027-que-anticipan-google-y-directivos-de-amazon-pepsico-nestle-y-loreal-sobre-el-futuro-de-las-marcas/?utm_source=rss&utm_medium=rss&utm_campaign=7-tendencias-de-marketing-para-2027-que-anticipan-google-y-directivos-de-amazon-pepsico-nestle-y-loreal-sobre-el-futuro-de-las-marcas",
+   "date": "2026-12-30T07:55:23+00:00",
+   "summary": "Conoce las 7 tendencias de marketing que marcarán 2027, según Google, SAMY y Brandwatch: inteligencia artificial, GEO, comunidades y creatividad humana.",
+   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipm305ff2841bf04d159bcc8a2805b6069e.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-30T08:30:30.672909+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Harry Potter y su sensacional hechizo sobre HBO, que pulveriza todos los récords gracias al mago",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/medios/harry-potter-sensacional-hechizo-hbo-pulveriza-records-gracias-mago",
+   "date": "2026-12-30T07:47:33+00:00",
+   "summary": "El primer episodio de Harry Potter atrajo a 46,8 millones de espectadores en todo el mundo en los tres primeros días posteriores a su llegada a HBO y HBO Max.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/harry-potter-hbo-max.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-30T08:30:30.672909+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Starbucks apostó por el marketing cultural en 2026: Peanuts, Unicorn y productos de edición especial fortalecieron su negocio",
+   "link": "https://www.merca20.com/starbucks-aposto-por-el-marketing-cultural-en-2026-peanuts-unicorn-y-productos-de-edicion-especial-fortalecieron-su-negocio/?utm_source=rss&utm_medium=rss&utm_campaign=starbucks-aposto-por-el-marketing-cultural-en-2026-peanuts-unicorn-y-productos-de-edicion-especial-fortalecieron-su-negocio",
+   "date": "2026-12-30T07:33:58+00:00",
+   "summary": "Starbucks también busca atraer a clientes nuevos y recuperar a quienes han dejado de visitar sus establecimientos mediante campañas de marketing con mayor alcance",
+   "image": "https://files.merca20.com/uploads/2026/06/starbucks-foto-laura-islas-.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-30T08:30:30.672909+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Mientras Sam’s Club impulsa las ventas comparables de Walmart en México, en China abre 12 clubes en un año y acelera su crecimiento",
+   "link": "https://www.merca20.com/mientras-sams-club-impulsa-las-ventas-comparables-de-walmart-en-mexico-en-china-abre-12-clubes-en-un-ano-y-acelera-su-crecimiento/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-sams-club-impulsa-las-ventas-comparables-de-walmart-en-mexico-en-china-abre-12-clubes-en-un-ano-y-acelera-su-crecimiento",
+   "date": "2026-12-30T07:00:05+00:00",
+   "summary": "Walmart destacó que Sam's Club fue el principal motor del crecimiento de las ventas comparables en México durante el tercer trimestre de 2026",
+   "image": "https://files.merca20.com/uploads/2026/11/sams-cortesia-4.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-30T08:30:30.672909+00:00",
+   "topics": []
+  },
+  {
+   "title": "La crisis de los influencers: ricos de cara a la galería y arruinados de puertas para adentro",
+   "link": "https://www.marketingdirecto.com/digital-general/social-media-marketing/crisis-influencers-ricos-cara-galeria-arruinados-puertas-adentro",
+   "date": "2026-12-30T07:00:00+00:00",
+   "summary": "Los influencers que tienen a su vera entre 100.000 y 500.000 seguidores en las redes sociales son los más afectados por la crisis.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/crisis-influencers.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-30T08:30:30.672909+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "\"Hacer eso sería un caos\": el Gobierno cambió las normas y ya prohíbe circular por el centro del carril en un atasco",
+   "link": "https://www.xataka.com/movilidad/hacer-eso-seria-caos-gobierno-cambio-normas-prohibe-circular-centro-carril-atasco",
+   "date": "2026-12-30T06:54:53+00:00",
+   "summary": "Es habitual en países como Alemania y debería serlo desde el pasado 1 de octubre. Desde entonces es cuando se vienen aplicando los últimos cambios en el Reglamento General de Circulación. Con ellos ha llegado, entre otros cambios, la prohibición de circular por el centro del…",
+   "image": "https://i.blogs.es/8c6912/autopista-m-30/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-30T08:30:30.672909+00:00",
+   "topics": []
+  },
+  {
+   "title": "La inteligencia artificial deja de ser experimento en el retail: 91% de las empresas ya la utiliza o evalúa",
+   "link": "https://www.merca20.com/la-inteligencia-artificial-deja-de-ser-experimento-en-el-retail-91-de-las-empresas-ya-la-utiliza-o-evalua/?utm_source=rss&utm_medium=rss&utm_campaign=la-inteligencia-artificial-deja-de-ser-experimento-en-el-retail-91-de-las-empresas-ya-la-utiliza-o-evalua",
+   "date": "2026-12-30T06:36:01+00:00",
+   "summary": "Un reporte de NVIDIA, basado en una encuesta realizada a ejecutivos, gerentes y profesionales del retail y bienes de consumo, apunta a un cambio estructural: la inteligencia artificial ya no se está probando únicamente como una promesa tecnológica; empieza a formar parte de la…",
+   "image": "https://files.merca20.com/uploads/2026/07/inteligencia-artificial-retail-logistica.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-30T08:30:30.672909+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Del cine a las cartas coleccionables: Hasbro convierte franquicias como The Hobbit, Marvel y Star Trek en nuevas oportunidades de negocio",
+   "link": "https://www.merca20.com/del-cine-a-las-cartas-coleccionables-hasbro-convierte-franquicias-como-the-hobbit-marvel-y-star-trek-en-nuevas-oportunidades-de-negocio/?utm_source=rss&utm_medium=rss&utm_campaign=del-cine-a-las-cartas-coleccionables-hasbro-convierte-franquicias-como-the-hobbit-marvel-y-star-trek-en-nuevas-oportunidades-de-negocio",
+   "date": "2026-12-30T06:29:00+00:00",
+   "summary": "Hasbro tiene programados seis grandes lanzamientos de Magic durante 2027 y anticipa que la franquicia continuará creciendo después de los resultados récord de 2026",
+   "image": "https://files.merca20.com/uploads/2026/09/cortesia-hasbro.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-30T08:30:30.672909+00:00",
+   "topics": []
+  },
+  {
+   "title": "OpenAI and Google’s AI visibility tools cloud GEO cottage industry’s future",
+   "link": "https://digiday.com/media-buying/openai-and-googles-ai-visibility-tools-cloud-geo-cottage-industrys-future/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-30T05:01:00+00:00",
+   "summary": "Companies like Profound enjoyed rapid growth as marketers sought answers to zero-click performance. Can they remain necessary?",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2025/11/zero-click-trap-digiday.gif",
+   "source": "Digiday",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-30T08:30:30.672909+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "In 2027, the creator economy will redraw lines around AI",
+   "link": "https://digiday.com/media/in-2027-the-creator-economy-will-redraw-lines-around-ai/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-30T05:01:00+00:00",
+   "summary": "The creator economy is poised to reassess its relationship to generative AI in 2027, moving away from creation and more towards operation.",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/11/ai-talking-digiday.webp",
+   "source": "Digiday",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-30T08:30:30.672909+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes",
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Mientras Costco agota su Rosca de Reyes de 599 pesos, Sam’s Club ofrece dos más baratas, una con Lechera y queso Philadelphia en venta en línea",
+   "link": "https://www.merca20.com/mientras-costco-agota-su-rosca-de-reyes-de-599-pesos-sams-club-ofrece-dos-mas-baratas-una-con-lechera-y-queso-philadelphia-en-venta-en-linea/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-costco-agota-su-rosca-de-reyes-de-599-pesos-sams-club-ofrece-dos-mas-baratas-una-con-lechera-y-queso-philadelphia-en-venta-en-linea",
+   "date": "2026-12-30T03:14:20+00:00",
+   "summary": "Costco agota en línea su Rosca de Reyes 2027 de 599 pesos, mientras Sam’s Club vende dos variedades desde 416 pesos, una rellena de La Lechera y queso crema.",
+   "image": "https://files.merca20.com/uploads/2026/11/rosca-de-reyes-costco-sams-chatgpt.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-30T08:30:30.672909+00:00",
+   "topics": []
+  },
+  {
+   "title": "Pensión Bienestar Enero 2027, qué adultos mayores deben recibir 6 mil 400 pesos extras más primer pago con aumento",
+   "link": "https://www.merca20.com/pension-bienestar-enero-2027-que-adultos-mayores-deben-recibir-6-mil-400-pesos-extras-mas-primer-pago-con-aumento/?utm_source=rss&utm_medium=rss&utm_campaign=pension-bienestar-enero-2027-que-adultos-mayores-deben-recibir-6-mil-400-pesos-extras-mas-primer-pago-con-aumento",
+   "date": "2026-12-30T02:41:02+00:00",
+   "summary": "Conoce qué adultos mayores podrían recibir 6 mil 400 pesos adicionales a su primer pago de la Pensión Bienestar en enero de 2027.",
+   "image": "https://files.merca20.com/uploads/2026/12/foto-laura-islas-dinero-1-ipm0c9b118252bf4db4a908fe49995dbdff.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-30T08:30:30.672909+00:00",
+   "topics": []
+  },
+  {
+   "title": "Jarvis",
+   "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
+   "date": "2026-12-30T01:28:11+00:00",
+   "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai, openai, 3d-printing, ai, llms",
+   "image": "",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-30T08:30:30.672909+00:00",
+   "og_tried": true,
+   "topics": []
+  },
   {
    "title": "Quoting Amos Wenger",
    "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
@@ -107,8 +322,8 @@
    "category": "ia",
    "lang": "en",
    "type": "newsletter",
-   "first_seen": "2026-12-30T01:28:50.853022+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-30T01:28:50.853022+00:00",
    "topics": []
   },
   {
@@ -121,8 +336,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-30T01:28:50.853022+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-30T01:28:50.853022+00:00",
    "topics": []
   },
   {
@@ -135,8 +350,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-30T01:28:50.853022+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-30T01:28:50.853022+00:00",
    "topics": []
   },
   {
@@ -162,8 +377,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-30T01:28:50.853022+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-30T01:28:50.853022+00:00",
    "topics": [
     "seo"
    ]
@@ -204,8 +419,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-30T01:28:50.853022+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-30T01:28:50.853022+00:00",
    "topics": []
   },
   {
@@ -8444,7 +8659,7 @@
    "title": "Meta adds more data to help connect ads to conversions",
    "link": "https://www.socialmediatoday.com/news/meta-adds-more-data-to-help-connect-ads-to-conversions/886665/",
    "date": "2026-12-22T22:05:57+00:00",
-   "summary": "A new option is designed to match ad response events to individual customers across an extended timeframe.",
+   "summary": "A new feature is designed to match ad response events to individual customers across an extended time frame.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -8474,10 +8689,10 @@
    ]
   },
   {
-   "title": "Meta introduces whitepaper series exploring AI for marketers",
+   "title": "Meta introduces white paper series exploring AI for marketers",
    "link": "https://www.socialmediatoday.com/news/meta-introduces-whitepaper-series-exploring-ai-for-marketers/886654/",
    "date": "2026-12-22T21:22:25+00:00",
-   "summary": "The first publication takes a measured approach to effectively using artificial technology in combination with human expertise.",
+   "summary": "The first paper in the “From Output to Outcome” series looks at Meta’s approach to artificial intelligence development as it relates to marketing science.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -12733,221 +12948,6 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Stagwell Sells Brands Ads Only Bots Will Read",
-   "link": "https://www.adweek.com/media/stagwell-agent-ads-brands-advertise-ai-mobian/",
-   "date": "2026-12-21T08:00:00+00:00",
-   "summary": "A Mobian partnership lets advertisers put brand facts in front of AI agents, giving publishers a way to make money from bot traffic.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2025/11/stagwell-q3-2025.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "NVIDIA revela dónde está el verdadero negocio de la IA para los bancos",
-   "link": "https://www.merca20.com/nvidia-revela-donde-esta-el-verdadero-negocio-de-la-ia-para-los-bancos/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-revela-donde-esta-el-verdadero-negocio-de-la-ia-para-los-bancos",
-   "date": "2026-12-21T07:40:40+00:00",
-   "summary": "La inteligencia artificial ya no representa solo una herramienta para automatizar tareas dentro del sector financiero",
-   "image": "https://files.merca20.com/uploads/2025/10/nvidia.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-21T07:49:02.748109+00:00",
-   "topics": []
-  },
-  {
-   "title": "Buscar vivienda en España: los usuarios usan la IA antes de comprar",
-   "link": "https://marketing4ecommerce.net/buscar-vivienda-en-espana-los-usuarios-usan-la-ia-antes-de-comprar/",
-   "date": "2026-12-21T07:39:10+00:00",
-   "summary": "La IA está revolucionando la forma en que los clientes descubren, evalúan y eligen a quien confiar su inmueble o su compra[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/buscar-vivienda-con-ia.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "La IA acaba de resolver el tercer problema del milenio en tres meses. Y los expertos ya temen por la seguridad de nuestros mensajes",
-   "link": "https://www.xataka.com/investigacion/ia-acaba-resolver-tercer-problema-milenio-tres-meses-expertos-temen-seguridad-nuestros-mensajes",
-   "date": "2026-12-21T07:19:32+00:00",
-   "summary": "A lo largo de estos últimos meses, la inteligencia artificial ha provocado un auténtico terremoto en el mundo de las matemáticas al resolver problemas que durante muchos años no han tenido una respuesta clara por la comunidad matemática. Esto le valió el reconocimiento de ser el…",
-   "image": "https://i.blogs.es/492882/mates/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-21T07:49:02.748109+00:00",
-   "topics": []
-  },
-  {
-   "title": "Starship vuelve a intentarlo hoy: SpaceX prepara un nuevo lanzamiento tras abortar el despegue por una fuga de combustible",
-   "link": "https://www.xataka.com/espacio/starship-vuelve-a-intentarlo-hoy-spacex-prepara-nuevo-lanzamiento-abortar-despegue-fuga-combustible",
-   "date": "2026-12-21T07:13:56+00:00",
-   "summary": "SpaceX no lo ha logrado, pero volverá a intentarlo hoy mismo. Ayer, 20 de diciembre, a las 14:57, hora local de Texas (21:57, hora peninsular española), la compañía de Elon Musk comenzó con el repostaje de su nave Starship. Era el primer paso para poner en marcha el esperado…",
-   "image": "https://i.blogs.es/bae719/starship-vuelo-16/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-21T07:49:02.748109+00:00",
-   "topics": []
-  },
-  {
-   "title": "Hablamos con Vale La Pierna, una agencia y productora que normaliza la discapacidad a través del trabajo con marcas",
-   "link": "https://www.reasonwhy.es/actualidad/entrevista-ageencia-vale-la-pierna-normalizacion-discapacidad-marketing",
-   "date": "2026-12-21T07:05:00+00:00",
-   "summary": "Hablamos con la agencia y productora Vale La Pierna, centrada en la normalización de la discapacidad a través del trabajo con marcas.",
-   "image": "https://www.reasonwhy.es/media/library/entrevista-vale-la-pierna.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-21T07:49:02.748109+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Crecimiento publicitario en 2027: ¿puede mantenerse el ritmo de los dos últimos años?",
-   "link": "https://www.merca20.com/crecimiento-publicitario-en-2027-puede-mantenerse-el-ritmo-de-los-dos-ultimos-anos/?utm_source=rss&utm_medium=rss&utm_campaign=crecimiento-publicitario-en-2027-puede-mantenerse-el-ritmo-de-los-dos-ultimos-anos",
-   "date": "2026-12-21T07:00:34+00:00",
-   "summary": "Para entender qué puede ocurrir en 2027, conviene mirar las proyecciones de la industria y los cambios estructurales que están redefiniendo el negocio.",
-   "image": "https://files.merca20.com/uploads/2026/12/tendencias-marketing-2027-ipm0330ef22a1ad44f99f1c962b3e8f15ac.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-21T07:49:02.748109+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "The Marketing Year Book: los expertos hacen balance de 2026 y lanzan sus propósitos",
-   "link": "https://www.marketingdirecto.com/guias-especiales/marketing-year-book-2026",
-   "date": "2026-12-21T07:00:00+00:00",
-   "summary": "Conocemos las lecciones que deja el año y los objetivos de voces de Kolsquare, Comm Media Group, Mainkore, Making Science, McCann, LLYC, Bluecell, Mediaplus Equmedia y Omnicom PR.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/marketing-yearbook-2027-anuario-portada.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-21T07:49:02.748109+00:00",
-   "og_tried": true,
-   "topics": []
-  },
-  {
-   "title": "El segmento que tu dashboard ignora: el pensionado",
-   "link": "https://www.merca20.com/el-segmento-que-tu-dashboard-ignora-el-pensionado/?utm_source=rss&utm_medium=rss&utm_campaign=el-segmento-que-tu-dashboard-ignora-el-pensionado",
-   "date": "2026-12-21T06:50:07+00:00",
-   "summary": "El pensionado no es un segmento de responsabilidad social. Es un segmento de negocio de 2.3 billones de pesos anuales.",
-   "image": "https://files.merca20.com/uploads/2026/12/foto-paco-santamaria-ipmeb9a153b45034c059f57fb06a33e99de.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-21T07:49:02.748109+00:00",
-   "topics": []
-  },
-  {
-   "title": "Avengers: Doomsday y el superpoder del marketing",
-   "link": "https://www.merca20.com/avengers-doomsday-y-el-superpoder-del-marketing/?utm_source=rss&utm_medium=rss&utm_campaign=avengers-doomsday-y-el-superpoder-del-marketing",
-   "date": "2026-12-21T06:40:54+00:00",
-   "summary": "Marvel no necesita reinventar su negocio cada vez que estrena una película. Lo que realmente necesita es encontrar nuevas maneras de mantener vigente la relación emocional con sus consumidores",
-   "image": "https://files.merca20.com/uploads/2026/12/columnista-diego-luna-ipmd05f4ca685a0426f986c6343cbd50471.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-21T07:49:02.748109+00:00",
-   "topics": []
-  },
-  {
-   "title": "¿Qué estamos enseñando a nuestros hijos sobre el consumo?",
-   "link": "https://www.merca20.com/que-estamos-ensenando-a-nuestros-hijos-sobre-el-consumo/?utm_source=rss&utm_medium=rss&utm_campaign=que-estamos-ensenando-a-nuestros-hijos-sobre-el-consumo",
-   "date": "2026-12-21T06:30:20+00:00",
-   "summary": "Desde la perspectiva de la mercadotecnia, la confianza que los creadores de contenido generan entre sus seguidores constituye un recurso de gran valor comercial",
-   "image": "https://files.merca20.com/uploads/2026/12/columnista-magdalena-macias-ipm1222e9fcd1b94ae091ea5b5d108efd1f.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-21T07:49:02.748109+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Meditar para transformar: el bienestar emocional como una responsabilidad colectiva",
-   "link": "https://www.merca20.com/meditar-para-transformar-el-bienestar-emocional-como-una-responsabilidad-colectiva/?utm_source=rss&utm_medium=rss&utm_campaign=meditar-para-transformar-el-bienestar-emocional-como-una-responsabilidad-colectiva",
-   "date": "2026-12-21T06:05:47+00:00",
-   "summary": "En diciembre de 2024, la Asamblea General de las Naciones Unidas proclamó el 21 de diciembre como Día Mundial de la Meditación, con el propósito de generar conciencia sobre sus beneficios para la salud y el bienestar. Este reconocimiento internacional abre una oportunidad para…",
-   "image": "https://files.merca20.com/uploads/2017/04/logo_merca20_2x1_low.png",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-21T07:49:02.748109+00:00",
-   "og_tried": true,
-   "topics": []
-  },
-  {
-   "title": "GPT-Ada helps physicists make progress on decades-old problems",
-   "link": "https://openai.com/index/gpt-ada-physics",
-   "date": "2026-12-21T06:00:00+00:00",
-   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": []
-  },
-  {
-   "title": "Citi Taps Ex-JPMorgan Chase Exec Kristin Faucher to Push Its Cards Deeper Into Culture",
-   "link": "https://www.adweek.com/brand-marketing/citi-taps-ex-jpmorgan-chase-exec-kristin-faucher-to-push-its-cards-deeper-into-culture/",
-   "date": "2026-12-21T06:00:00+00:00",
-   "summary": "The former Chase Sapphire marketer will oversee a 100-plus-person team spanning advertising, events, social and an in-house agency.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/citi.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Read All of ADWEEK’s Coverage on The Trade Desk This Year",
-   "link": "https://www.adweek.com/programmatic/read-all-of-adweeks-coverage-on-the-trade-desk-this-year/",
-   "date": "2026-12-21T06:00:00+00:00",
-   "summary": "From holding companies walking back on OpenPath, an executive exodus to layoffs and a bet on AI agents, here's how the largest independent DSP's year unfolded.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/jeff-green-iab-alm-2025.webp?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
    "first_seen": "2026-12-21T17:43:44.174670+00:00",
    "topics": [
     "publicidad"
