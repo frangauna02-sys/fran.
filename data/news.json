@@ -1,14 +1,16 @@
 {
- "updated": "2026-12-30T16:53:18.118967+00:00",
- "sources_ok": 32,
+ "updated": "2026-12-30T22:42:34.100901+00:00",
+ "sources_ok": 31,
  "sources_total": 32,
- "sources_failed": [],
+ "sources_failed": [
+  "Marketing4eCommerce"
+ ],
  "count": 900,
  "trends": [
   {
    "term": "google",
-   "count": 31,
-   "growth": 1.4
+   "count": 34,
+   "growth": 1.5
   },
   {
    "term": "inteligencia artificial",
@@ -26,6 +28,16 @@
    "growth": 2.1
   },
   {
+   "term": "dos",
+   "count": 8,
+   "growth": 2.0
+  },
+  {
+   "term": "saber",
+   "count": 5,
+   "growth": 3.2
+  },
+  {
    "term": "pedir",
    "count": 4,
    "growth": 5.0
@@ -36,9 +48,24 @@
    "growth": 5.0
   },
   {
+   "term": "tres",
+   "count": 7,
+   "growth": 2.2
+  },
+  {
+   "term": "ads",
+   "count": 11,
+   "growth": 1.3
+  },
+  {
    "term": "redes sociales",
    "count": 4,
    "growth": 2.7
+  },
+  {
+   "term": "primer",
+   "count": 7,
+   "growth": 2.0
   },
   {
    "term": "plan",
@@ -56,11 +83,6 @@
    "growth": 3.5
   },
   {
-   "term": "dos",
-   "count": 7,
-   "growth": 1.8
-  },
-  {
    "term": "anthropic",
    "count": 7,
    "growth": 1.8
@@ -74,29 +96,222 @@
    "term": "encontrar",
    "count": 3,
    "growth": 4.0
-  },
-  {
-   "term": "compite",
-   "count": 3,
-   "growth": 4.0
-  },
-  {
-   "term": "cifra",
-   "count": 3,
-   "growth": 4.0
-  },
-  {
-   "term": "cartas",
-   "count": 3,
-   "growth": 4.0
-  },
-  {
-   "term": "tres",
-   "count": 6,
-   "growth": 2.0
   }
  ],
  "items": [
+  {
+   "title": "Google Ads To Pause Restricted Ads Accounts Without Certification",
+   "link": "https://www.seroundtable.com/google-ads-pause-without-cert-42879.html",
+   "date": "2026-12-30T22:27:00+00:00",
+   "summary": "Google is updating its account-pausing policy to include accounts serving ads for restricted content without the required certification. These Google Ads accounts will remain paused until Google receives the required certification.",
+   "image": "https://images.seroundtable.com/google-ads-pause-announcement-4nA15sMj.png",
+   "source": "Search Engine Roundtable",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-30T22:42:34.100901+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo",
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Google New Year's Eve 2026 Doodle Is Live",
+   "link": "https://www.seroundtable.com/google-new-years-eve-2026-doodle-42878.html",
+   "date": "2026-12-30T22:15:00+00:00",
+   "summary": "The Google New Year's Eve 2026 Doodle is now live in regions where it is already December 31st. So if you access Google.com in Australia, you will see it early. You can also check it out on the Google Doodle's page over here.",
+   "image": "https://images.seroundtable.com/new-years-eve-2026-67536518371110262-2xa-nZJXNFaD.gif",
+   "source": "Search Engine Roundtable",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-30T22:42:34.100901+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "I Built A Virtual World to Learn A Language",
+   "link": "https://www.youtube.com/shorts/5Tkm88jI2ZY",
+   "date": "2026-12-30T22:03:54+00:00",
+   "summary": "I built a virtual restaurant in Mexico to practice speaking Spanish, and the entire experience is powered by @OpenAI new voice model, GPT-Live 1.2. It can now see you or your screen, better understand you in noisy environments, and even give you extra time to think before…",
+   "image": "https://www.youtube.com/v/5Tkm88jI2ZY?version=3",
+   "source": "Matt Wolfe (YouTube)",
+   "category": "ia",
+   "lang": "en",
+   "type": "video",
+   "first_seen": "2026-12-30T22:42:34.100901+00:00",
+   "topics": []
+  },
+  {
+   "title": "Aviso CNBV, bancos en México cerrarán durante 3 días consecutivos por Año Nuevo 2027 y esto debes saber si necesitas retirar dinero",
+   "link": "https://www.merca20.com/aviso-cnbv-bancos-en-mexico-cerraran-durante-3-dias-consecutivos-por-ano-nuevo-2027-y-esto-debes-saber-si-necesitas-retirar-dinero/?utm_source=rss&utm_medium=rss&utm_campaign=aviso-cnbv-bancos-en-mexico-cerraran-durante-3-dias-consecutivos-por-ano-nuevo-2027-y-esto-debes-saber-si-necesitas-retirar-dinero",
+   "date": "2026-12-30T21:55:31+00:00",
+   "summary": "Conoce si los bancos abren el 31 de diciembre de 2026 y el 1 de enero de 2027, cuándo reanudan actividades y cómo retirar o transferir dinero.",
+   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipm3b28eeb770544ea0a2ac029984c589d8.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-30T22:42:34.100901+00:00",
+   "topics": []
+  },
+  {
+   "title": "Google Explains Two Factors That Can Help Boost SEO via @sejournal, @martinibuster",
+   "link": "https://www.searchenginejournal.com/google-explains-two-factors-that-can-help-boost-seo/603222/",
+   "date": "2026-12-30T21:09:25+00:00",
+   "summary": "Google's response to an SEO question offers insights into what it takes to compete for competitive keyword phrases.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-seo-675.jpg",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-30T22:42:34.100901+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo"
+   ]
+  },
+  {
+   "title": "A partir del 1 de enero de 2027 podrás recibir atención médica gratuita en hospitales del IMSS e ISSSTE sin estar afiliado, estos son los servicios incluidos",
+   "link": "https://www.merca20.com/a-partir-del-1-de-enero-de-2027-podras-recibir-atencion-medica-gratuita-en-hospitales-del-imss-e-issste-sin-estar-afiliado-estos-son-los-servicios-incluidos/?utm_source=rss&utm_medium=rss&utm_campaign=a-partir-del-1-de-enero-de-2027-podras-recibir-atencion-medica-gratuita-en-hospitales-del-imss-e-issste-sin-estar-afiliado-estos-son-los-servicios-incluidos",
+   "date": "2026-12-30T20:53:22+00:00",
+   "summary": "Desde el 1 de enero de 2027, el IMSS, ISSSTE e IMSS-Bienestar ofrecerán atención médica de urgencias sin importar tu afiliación. Conoce cómo funcionará.",
+   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipm4ab20e5f0310427c9024c814e8f23f7e.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-30T22:42:34.100901+00:00",
+   "topics": []
+  },
+  {
+   "title": "Tras cierre de restaurantes de KFC y Taco Bell que dejó empleados afectados, tribunal autoriza la venta de activos que podría facilitar su regreso a Puerto Rico",
+   "link": "https://www.merca20.com/tras-cierre-de-restaurantes-de-kfc-y-taco-bell-que-dejo-empleados-afectados-tribunal-autoriza-la-venta-de-activos-que-podria-facilitar-su-regreso-a-puerto-rico/?utm_source=rss&utm_medium=rss&utm_campaign=tras-cierre-de-restaurantes-de-kfc-y-taco-bell-que-dejo-empleados-afectados-tribunal-autoriza-la-venta-de-activos-que-podria-facilitar-su-regreso-a-puerto-rico",
+   "date": "2026-12-30T20:34:34+00:00",
+   "summary": "Encanto Restaurants inició el 5 de noviembre pasado un procedimiento de bancarrota bajo el Capítulo 11 de la legislación estadounidense",
+   "image": "https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipm4ed59d3358114b819f55f24e44393a91.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-30T22:42:34.100901+00:00",
+   "topics": []
+  },
+  {
+   "title": "Corea del Sur está viviendo algo que no se veía desde hacía siete décadas: un año sin una sola adopción extranjera",
+   "link": "https://www.xataka.com/magnet/corea-sur-esta-viviendo-algo-que-no-se-veia-siete-decadas-ano-sola-adopcion-extranjera",
+   "date": "2026-12-30T19:00:47+00:00",
+   "summary": "2026 será un año histórico para la demografía surcoreana, pero por un motivo que poco tiene que ver con tasas de fertilidad, envejecimiento ni ningún otro de los indicadores que suelen usarse para analizar el crecimiento de una población. No. La clave son las adopciones. Más…",
+   "image": "https://i.blogs.es/d3ca9d/corea/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-30T22:42:34.100901+00:00",
+   "topics": []
+  },
+  {
+   "title": "Calendario de Pensiones IMSS 2027: cuándo cae el primer depósito del año y si se adelantarán los pagos",
+   "link": "https://www.merca20.com/calendario-de-pensiones-imss-2027-cuando-cae-el-primer-deposito-del-ano-y-si-se-adelantaran-los-pagos/?utm_source=rss&utm_medium=rss&utm_campaign=calendario-de-pensiones-imss-2027-cuando-cae-el-primer-deposito-del-ano-y-si-se-adelantaran-los-pagos",
+   "date": "2026-12-30T18:50:34+00:00",
+   "summary": "El documento establece las fechas en las que las personas pensionadas recibirán sus depósitos durante los 12 meses del año, con movimientos que van desde enero hasta diciembre",
+   "image": "https://files.merca20.com/uploads/2026/01/imss-modalidad-40_2026-3.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-30T22:42:34.100901+00:00",
+   "topics": []
+  },
+  {
+   "title": "Brazil tragedy, Neymar’s teammate Diógenes Vinícius dies in boating accident with family members; cause of death, career and net worth",
+   "link": "https://www.merca20.com/brazil-tragedy-neymars-teammate-diogenes-vinicius-dies-in-boating-accident-with-family-members-cause-of-death-career-and-net-worth/?utm_source=rss&utm_medium=rss&utm_campaign=brazil-tragedy-neymars-teammate-diogenes-vinicius-dies-in-boating-accident-with-family-members-cause-of-death-career-and-net-worth",
+   "date": "2026-12-30T18:39:50+00:00",
+   "summary": "Diógenes Vinícius, the 25-year-old Santos goalkeeper and Neymar’s teammate, died in a boating accident in Búzios, Brazil. Here’s what we know about his career, salary and the circumstances surrounding his death.",
+   "image": "https://files.merca20.com/uploads/2025/12/LUTO-MUERTE-_2026.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-30T22:42:34.100901+00:00",
+   "topics": []
+  },
+  {
+   "title": "Google Ads Expands Account Pauses For Missing Certification via @sejournal, @brookeosmundson",
+   "link": "https://www.searchenginejournal.com/google-ads-expands-account-pausing-certification/603175/",
+   "date": "2026-12-30T18:36:23+00:00",
+   "summary": "Google Ads is expanding its account pausing policy in January 2027. Learn which advertisers are affected and how to avoid an account pause.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/shutterstock_2425586877_1600x840-1-202.png",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-30T22:42:34.100901+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo",
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Los metros y tranvías de cinco ciudades españolas van a consumir casi 950 GWh de electricidad en tres años. Ya sabemos quién se encargará de suministrarla",
+   "link": "https://www.xataka.com/energia/metros-tranvias-cinco-ciudades-espanolas-van-a-consumir-casi-950-gwh-electricidad-tres-anos-sabemos-quien-se-encargara-suministrarla",
+   "date": "2026-12-30T18:30:54+00:00",
+   "summary": "Para ir al trabajo, llegar a la universidad o ir a ver a nuestros amigos… Cada día, millones de personas cogemos el metro o el tranvía de nuestra ciudad para movernos por ella, sin pensar en la energía que mueve nuestro vagón. Ahora, un contrato entre varios operadores de…",
+   "image": "https://i.blogs.es/9d5fb2/pere-jurado-uz_ddc9uuf8-unsplash/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-30T22:42:34.100901+00:00",
+   "topics": []
+  },
+  {
+   "title": "Catch Google Ads Automation Drift Before It Wastes Your Budget",
+   "link": "https://www.searchenginejournal.com/catch-google-ads-automation-drift-before-it-wastes-your-budget/598638/",
+   "date": "2026-12-30T18:00:04+00:00",
+   "summary": "Catch automation drift before you raise your Google Ads budget by checking whether reported returns line up with what customers actually buy.",
+   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/waste-budget.webp",
+   "source": "Search Engine Journal",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-30T22:42:34.100901+00:00",
+   "og_tried": true,
+   "topics": [
+    "seo",
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Un pueblo de menos de 300 habitantes puede ingresar dos millones de euros gracias a un parque solar, pero hay letra pequeña",
+   "link": "https://www.xataka.com/energia/pueblo-300-habitantes-puede-ingresar-dos-millones-euros-gracias-a-parque-solar-hay-letra-pequena",
+   "date": "2026-12-30T17:30:49+00:00",
+   "summary": "Las energías renovables no solo generan electricidad, sino que también pueden convertirse en una importante fuente de ingresos para los municipios donde se encuentran. Es lo que trata de demostrar Renovem-nos a través del simulador de ingresos municipales. Una herramienta útil…",
+   "image": "https://i.blogs.es/fc8bd5/anastasia-saldatava-r3_nkvxd9-o-unsplash/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-30T22:42:34.100901+00:00",
+   "topics": []
+  },
+  {
+   "title": "El vino vive una crisis existencial y eso ha llevado a las bodegas a probar soluciones antes inimaginables: latas y ‘sin’",
+   "link": "https://www.xataka.com/magnet/consumo-vino-espana-se-ha-desplomado-a-niveles-pandemia-eso-obliga-a-bodegas-reinventarse-morir",
+   "date": "2026-12-30T17:00:00+00:00",
+   "summary": "Quizás lo hayas notado en Nochebuena o quizás lo notes mañana, durante la cena de Nochevieja. En las mesas de España hay cada vez menos botellas de vino. A medida que la sociedad cambia su relación con el alcohol, una tendencia especialmente pronunciada entre los jóvenes, las…",
+   "image": "https://i.blogs.es/f7de96/daniela-muntyan-p-fjfuj6jwy-unsplash/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-30T22:42:34.100901+00:00",
+   "topics": []
+  },
   {
    "title": "Congreso Nacional de Mercadotecnia 2027: compra 2×1 y comienza el año invirtiendo en tu crecimiento profesional",
    "link": "https://www.merca20.com/congreso-nacional-de-mercadotecnia-2027-compra-2x1-y-comienza-el-ano-invirtiendo-en-tu-crecimiento-profesional/?utm_source=rss&utm_medium=rss&utm_campaign=congreso-nacional-de-mercadotecnia-2027-compra-2x1-y-comienza-el-ano-invirtiendo-en-tu-crecimiento-profesional",
@@ -109,6 +324,22 @@
    "type": "article",
    "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "topics": []
+  },
+  {
+   "title": "El CEO de la matriz de Gucci compara a sus clientes con «vacas» que pueden «ordeñarse» a placer",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/ceo-matriz-gucci-compara-clientes-vacas-pueden-ordenarse-placer",
+   "date": "2026-12-30T16:20:18+00:00",
+   "summary": "En un vídeo difundido en las redes sociales se escucha de Leo de Meo asegurar que los clientes VIP de Kering son \"locos capaces de gastar 20.000, 30.000, 50.000 y 100.000 euros al año\".",
+   "image": "",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-30T22:42:34.100901+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
   },
   {
    "title": "Si asaltas la nevera de madrugada y te saltas el desayuno, la ciencia tiene malas noticias para tu hígado",
@@ -133,8 +364,8 @@
    "category": "ia",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "topics": []
   },
   {
@@ -186,8 +417,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "topics": [
     "seo"
    ]
@@ -202,8 +433,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "topics": [
     "seo"
    ]
@@ -233,8 +464,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "topics": []
   },
   {
@@ -288,8 +519,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "topics": [
     "seo"
    ]
@@ -317,8 +548,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "topics": [
     "seo",
     "publicidad"
@@ -334,8 +565,8 @@
    "category": "ia",
    "lang": "en",
    "type": "newsletter",
-   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "topics": []
   },
   {
@@ -348,8 +579,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "topics": [
     "seo",
     "publicidad"
@@ -365,8 +596,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "topics": [
     "redes",
     "seo"
@@ -382,8 +613,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "topics": [
     "publicidad"
    ]
@@ -411,8 +642,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "topics": [
     "seo"
    ]
@@ -442,8 +673,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "topics": [
     "seo",
     "publicidad"
@@ -459,8 +690,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "topics": [
     "seo"
    ]
@@ -479,6 +710,23 @@
    "topics": [
     "seo",
     "publicidad"
+   ]
+  },
+  {
+   "title": "Retail Media Meets Merchandising: How Albertsons Media Collective and Razorfish Are Driving Sales",
+   "link": "https://www.adweek.com/brand-marketing/retail-media-meets-merchandising-how-albertsons-media-collective-and-razorfish-are-driving-sales/",
+   "date": "2026-12-30T12:04:52+00:00",
+   "summary": "Trade dollars are now media dollars and more insights.",
+   "image": "https://static-www.adweek.com/wp-content/uploads/2025/10/adspeak-article-image-1.webp?w=600&h=315&crop=1",
+   "source": "Adweek",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-30T22:42:34.100901+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad",
+    "ecommerce"
    ]
   },
   {
@@ -684,14 +932,14 @@
    "title": "«Se puede construir un modelo de influencia sólido y creíble con presupuestos limitados», C. Calderón (Olistic)",
    "link": "https://www.marketingdirecto.com/marketing-general/entrevistas/entrevista-cartu-calderon-de-aguinaga-olistic",
    "date": "2026-12-30T10:48:24+00:00",
-   "summary": "Cartu Calderón explica cómo Olistic creó una comunidad de influencers y refuerza el respaldo científico de sus productos en el sector de belleza.",
+   "summary": "Cartu Calderón de Aguinaga explica cómo Olistic creó una comunidad de influencers y refuerza el respaldo científico de sus productos en el sector de belleza.",
    "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Cartu-Calderon-de-Aguinaga.-Olistic-.webp",
    "source": "MarketingDirecto",
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "topics": [
     "redes"
    ]
@@ -739,7 +987,7 @@
    "title": "La justicia lo confirma: las pausas para fumar o tomar café hay que descontarlas de la jornada laboral",
    "link": "https://www.xataka.com/magnet/pregunta-trabajadores-que-fuman-horario-laboral-deben-devolver-ese-tiempo-ley-clara-tienes-que-recuperarlo",
    "date": "2026-12-30T10:05:00+00:00",
-   "summary": "En España fumamos cada vez menos. Los últimos cálculos oficiales muestran que su consumo diario ha descendido al 15,4% de la población mayor de 15 años, casi la mitad que a comienzos de los años 90 y el valor más bajo desde que se estudia el fenómeno. Con todo, en las fábricas,…",
+   "summary": "En España fumamos cada vez menos. Los últimos cálculos oficiales muestran que el consumo diario de tabaco ha descendido al 15,4% de la población mayor de 15 años, casi la mitad que a comienzos de los años 90 y el valor más bajo desde que se estudia el fenómeno. Con todo, en las…",
    "image": "https://i.blogs.es/88e8c1/michael-starkie-eh0fm9snfhi-unsplash/1024_2000.jpeg",
    "source": "Xataka",
    "category": "tech",
@@ -758,8 +1006,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "topics": []
   },
   {
@@ -811,8 +1059,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "topics": [
     "publicidad"
    ]
@@ -887,8 +1135,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "topics": [
     "publicidad"
    ]
@@ -919,8 +1167,8 @@
    "category": "marketing",
    "lang": "es",
    "type": "article",
-   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "topics": [
     "publicidad"
    ]
@@ -1077,8 +1325,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "topics": [
     "publicidad"
    ]
@@ -1093,8 +1341,8 @@
    "category": "marketing",
    "lang": "en",
    "type": "article",
-   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "og_tried": true,
+   "first_seen": "2026-12-30T16:53:18.118967+00:00",
    "topics": [
     "redes",
     "publicidad"
@@ -12693,250 +12941,6 @@
    "topics": [
     "publicidad"
    ]
-  },
-  {
-   "title": "Los mexicanos gastarán más en la cena que en los regalos de Navidad: Canaco estima 6 mil 385 pesos para alimentos y 4 mil 263 pesos para obsequios en CDMX",
-   "link": "https://www.merca20.com/los-mexicanos-gastaran-mas-en-la-cena-que-en-los-regalos-de-navidad-canaco-estima-6-mil-385-pesos-para-alimentos-y-4-mil-263-pesos-para-obsequios-en-cdmx/?utm_source=rss&utm_medium=rss&utm_campaign=los-mexicanos-gastaran-mas-en-la-cena-que-en-los-regalos-de-navidad-canaco-estima-6-mil-385-pesos-para-alimentos-y-4-mil-263-pesos-para-obsequios-en-cdmx",
-   "date": "2026-12-21T16:21:56+00:00",
-   "summary": "La preparación de la cena de Navidad representará uno de los principales gastos para los hogares capitalinos durante diciembre.",
-   "image": "https://files.merca20.com/uploads/2026/12/cena-de-navidad-ipm78f1952cb90d43de94a9a696e7e6a778.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": []
-  },
-  {
-   "title": "Así Soriana apuesta por los tratamientos GLP-1 y amplía su oferta de salud",
-   "link": "https://www.merca20.com/asi-soriana-apuesta-por-los-tratamientos-glp-1-y-amplia-su-oferta-de-salud/?utm_source=rss&utm_medium=rss&utm_campaign=asi-soriana-apuesta-por-los-tratamientos-glp-1-y-amplia-su-oferta-de-salud",
-   "date": "2026-12-21T16:16:09+00:00",
-   "summary": "La compañía también dispone de una infraestructura que conecta la experiencia de compra con servicios sanitarios.",
-   "image": "https://files.merca20.com/uploads/2026/12/bajar-de-peso-ipmd9bd59c5dd73429c8477fd09291583fc.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": []
-  },
-  {
-   "title": "Movistar Plus avanza lo que llegará en 2027: ya hay más de 80 estrenos confirmados",
-   "link": "https://www.xataka.com/telecomunicaciones/movistar-plus-avanza-que-llegara-2027-hay-80-estrenos-confirmados",
-   "date": "2026-12-21T16:01:12+00:00",
-   "summary": "Con el año 2026 dando sus últimos coletazos, Movistar Plus no ha querido desaprovechar la ocasión de anunciar algunas producciones Originales, series, películas, programas y documentales que llegarán en los próximos meses. En total, ya hay 81 estrenos confirmados para 2027,…",
-   "image": "https://i.blogs.es/02eecc/movistar-plus-estrenos-2027/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": []
-  },
-  {
-   "title": "70 of our most helpful tips and prompts of 2026",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-   "date": "2026-12-21T16:00:00+00:00",
-   "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp",
-   "source": "Google AI",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Why CVS started to embrace its much-memed receipt",
-   "link": "https://www.marketingbrew.com/stories/cvs-embracing-receipt-memes?utm_source=&utm_medium=syndication&utm_campaign=feed",
-   "date": "2026-12-21T15:57:18+00:00",
-   "summary": "A holiday spot, in which Santa’s list is a store receipt, marks a more recent shift for the pharmacy chain to embrace its role in culture, CVS CMO Erin Condon told us.",
-   "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=78;0;78;0/https://storage.morningbrew.com/image/2026-12-21/image-73a6230141d99879939fde1d96fab495bc1a2cbd-1500x1000-png/UntitledDesign1.png",
-   "source": "Marketing Brew",
-   "category": "marketing",
-   "lang": "en",
-   "type": "newsletter",
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Urbaser Christmas Lab: la magia de la Navidad impulsa la sostenibilidad en Madrid",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/urbaser-christmas-lab-magia-navidad-impulsa-sostenibilidad-madrid",
-   "date": "2026-12-21T15:49:02+00:00",
-   "summary": "",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Diseno-sin-titulo.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": []
-  },
-  {
-   "title": "Cirque du Soleil y Fever presentan una experiencia inspirada en KURIOS en Madrid",
-   "link": "https://www.marketingdirecto.com/marketing-general/eventos-y-formacion/cirque-du-soleil-fever-experiencia-kurios",
-   "date": "2026-12-21T15:46:52+00:00",
-   "summary": "La propuesta combina entretenimiento, cultura y ocio en un recorrido inspirado en el universo de KURIOS, Gabinete de Curiosidades, y podrá visitarse hasta el 10 de enero de 2027 en el Skywalk del Bernabéu.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/cirque-soleil-fever.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": []
-  },
-  {
-   "title": "Google Search Santa Tracker Live For Christmas",
-   "link": "https://www.seroundtable.com/google-santa-tracker-christmas-42812.html",
-   "date": "2026-12-21T15:42:00+00:00",
-   "summary": "Google has finally rolled out the Santa Tracker feature in Google Search for a search on Christmas. They do this every year now, and it seems to have replaced the AI Mode unique porcelain keepsake feature for Christmas.",
-   "image": "https://images.seroundtable.com/google-santa-tracker-search-OEh3UwfL.gif",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "UNO x Anime Happy Meal: How Long Will It Be Available at McDonald’s?",
-   "link": "https://www.merca20.com/uno-x-anime-happy-meal-how-long-will-it-be-available-at-mcdonalds/?utm_source=rss&utm_medium=rss&utm_campaign=uno-x-anime-happy-meal-how-long-will-it-be-available-at-mcdonalds",
-   "date": "2026-12-21T15:40:52+00:00",
-   "summary": "The UNO x Anime Happy Meal features collectible cards inspired by four popular Japanese franchises and will be available for a limited time",
-   "image": "https://files.merca20.com/uploads/2026/06/MCDONALDS__2026-24.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": []
-  },
-  {
-   "title": "Burger King se adelanta a la Lotería de Navidad y entrega un premio de 50.000 euros",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/burger-king-se-adelanta-loteria-navidad-entrega-premio-50-000-euros",
-   "date": "2026-12-21T15:39:59+00:00",
-   "summary": "Una alicantina de 41 años se ha convertido en la primera gran ganadora de la campaña “Roscón del King”.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/oscon-del-king-ganadora-2026.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Francia cobrará 1,07 euros por pasajero en el aeropuerto de París-Charles de Gaulle para pagar su nuevo tren exprés",
-   "link": "https://www.xataka.com/movilidad/francia-cobrara-1-07-euros-pasajero-aeropuerto-paris-charles-gaulle-para-pagar-su-nuevo-tren-expres",
-   "date": "2026-12-21T15:31:13+00:00",
-   "summary": "Volar desde o hacia el aeropuerto París-Charles de Gaulle costará un poco más a partir del 1 de abril de 2027. Francia cobrará 1,07 euros por cada pasajero que embarque o desembarque allí para costear el CDG Express, el tren directo que unirá el aeropuerto con el centro de…",
-   "image": "https://i.blogs.es/431a8b/large_cdg_terminal2_e_hall_k_plan_351d0f4634/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": []
-  },
-  {
-   "title": "OpenAI lanza ChatGPT para Marketing: cómo activar el plugin y conectarlo con tus herramientas",
-   "link": "https://marketing4ecommerce.net/openai-lanza-chatgpt-para-marketing-como-activar-el-plugin-y-conectarlo-con-tus-herramientas/",
-   "date": "2026-12-21T15:20:05+00:00",
-   "summary": "El nuevo plugin ChatGPT para Marketing conecta Canva, Ahrefs o CapCut a la IA y reutiliza las guías de marca de tu equipo en cada campaña.[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/chatgpt-for-marketing-1-1024x614.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
-   "topics": [
-    "publicidad",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Así es Brechas.es: la web que recopila las brechas de seguridad registradas por empresas en España",
-   "link": "https://marketing4ecommerce.net/asi-es-brechas-es-web/",
-   "date": "2026-12-21T15:12:17+00:00",
-   "summary": "La plataforma, que ya ha registrado 477 brechas en 424 compañías, ofrece información sobre los datos expuestos y recomendaciones de actuación[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/asi-es-brechas.es_-1024x614.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Netflix’s World Cup deal could shrink viewership, ad revenue: Forrester",
-   "link": "https://www.marketingdive.com/news/netflixs-world-cup-deal-could-shrink-viewership-ad-revenue-forrester/886402/",
-   "date": "2026-12-21T15:04:00+00:00",
-   "summary": "Placing the tournament behind a paywall limits advertisers’ reach and likely won’t deliver a meaningful gain in paid subscribers, the research firm predicts.",
-   "image": "https://imgproxy.divecdn.com/JxDcWYxSIH_IkhEt5bFKNbyv1IlJzaiXzT76cM0H_LE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9ORVRGTElYX1YyLTAxXzE2eDlfMS5qcGc=.webp",
-   "source": "Marketing Dive",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Refrendo Edomex 2027: Esta es la fecha límite para obtener el subsidio de tenencia",
-   "link": "https://www.merca20.com/refrendo-edomex-2027-esta-es-la-fecha-limite-para-obtener-el-subsidio-de-tenencia/?utm_source=rss&utm_medium=rss&utm_campaign=refrendo-edomex-2027-esta-es-la-fecha-limite-para-obtener-el-subsidio-de-tenencia",
-   "date": "2026-12-21T15:01:28+00:00",
-   "summary": "El gobierno del Estado de México contempla beneficios fiscales para el pago de la tenencia vehicular durante 2027",
-   "image": "https://files.merca20.com/uploads/2026/12/tenencia-edomex-2027-ipm2843ac57a9bc4fa9b81c6398e511b767.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": []
-  },
-  {
-   "title": "6 Conversion Setup Checks To Run Before Turning On Smart Bidding via @sejournal, @timothyjjensen",
-   "link": "https://www.searchenginejournal.com/smart-bidding-needs-clean-conversion-data-6-checks-before-you-switch/597982/",
-   "date": "2026-12-21T15:00:35+00:00",
-   "summary": "Walk through the conversion setup areas you should check to ensure proper performance of smart bidding in Google Ads",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/smart-bidding.webp",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": [
-    "seo",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-   "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-   "date": "2026-12-21T15:00:00+00:00",
-   "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "source": "The Verge IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": []
   }
  ]
 }
