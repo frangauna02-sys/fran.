@@ -1,39 +1,42 @@
 {
- "updated": "2026-12-31T03:30:24.586337+00:00",
- "sources_ok": 31,
+ "updated": "2026-12-31T12:00:28.540251+00:00",
+ "sources_ok": 32,
  "sources_total": 32,
- "sources_failed": [
-  "Dot CSV (YouTube)"
- ],
+ "sources_failed": [],
  "count": 900,
  "trends": [
   {
    "term": "google",
-   "count": 34,
+   "count": 33,
    "growth": 1.5
   },
   {
-   "term": "inteligencia artificial",
-   "count": 4,
-   "growth": 5.0
-  },
-  {
    "term": "después",
+   "count": 6,
+   "growth": 7.0
+  },
+  {
+   "term": "uvas",
    "count": 5,
-   "growth": 6.0
+   "growth": 4.2
   },
   {
-   "term": "china",
-   "count": 9,
-   "growth": 2.1
+   "term": "tiktok",
+   "count": 5,
+   "growth": 4.2
   },
   {
-   "term": "dos",
-   "count": 8,
-   "growth": 2.0
+   "term": "españa",
+   "count": 10,
+   "growth": 1.9
   },
   {
    "term": "saber",
+   "count": 5,
+   "growth": 3.2
+  },
+  {
+   "term": "recibir",
    "count": 5,
    "growth": 3.2
   },
@@ -43,14 +46,9 @@
    "growth": 5.0
   },
   {
-   "term": "ecommerce",
+   "term": "campanadas",
    "count": 4,
    "growth": 5.0
-  },
-  {
-   "term": "tres",
-   "count": 7,
-   "growth": 2.2
   },
   {
    "term": "ads",
@@ -58,22 +56,7 @@
    "growth": 1.3
   },
   {
-   "term": "redes sociales",
-   "count": 4,
-   "growth": 2.7
-  },
-  {
    "term": "primer",
-   "count": 7,
-   "growth": 2.0
-  },
-  {
-   "term": "plan",
-   "count": 4,
-   "growth": 3.5
-  },
-  {
-   "term": "news",
    "count": 7,
    "growth": 2.0
   },
@@ -83,22 +66,547 @@
    "growth": 3.5
   },
   {
-   "term": "ataque",
-   "count": 4,
-   "growth": 3.5
-  },
-  {
-   "term": "anthropic",
-   "count": 7,
-   "growth": 1.8
+   "term": "china",
+   "count": 8,
+   "growth": 1.7
   },
   {
    "term": "tenido",
    "count": 3,
    "growth": 4.0
+  },
+  {
+   "term": "respuestas",
+   "count": 3,
+   "growth": 4.0
+  },
+  {
+   "term": "encontrar",
+   "count": 3,
+   "growth": 4.0
+  },
+  {
+   "term": "compite",
+   "count": 3,
+   "growth": 4.0
+  },
+  {
+   "term": "cifra",
+   "count": 3,
+   "growth": 4.0
   }
  ],
  "items": [
+  {
+   "title": "Mientras los mexicanos realizan rituales con maletas, lentejas y ropa interior de colores en Año Nuevo, en Japón algunas familias comen fideos largos durante el 31 de diciembre como símbolo de longevidad",
+   "link": "https://www.merca20.com/mientras-los-mexicanos-realizan-rituales-con-maletas-lentejas-y-ropa-interior-de-colores-en-japon-algunas-familias-comen-fideos-largos-durante-el-31-de-diciembre-como-simbolo-de-longevidad/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-realizan-rituales-con-maletas-lentejas-y-ropa-interior-de-colores-en-japon-algunas-familias-comen-fideos-largos-durante-el-31-de-diciembre-como-simbolo-de-longevidad",
+   "date": "2026-12-31T11:41:04+00:00",
+   "summary": "En México, maletas, lentejas y calzones de colores simbolizan buena suerte; en Japón, los fideos toshikoshi soba representan longevidad en Año Nuevo",
+   "image": "https://files.merca20.com/uploads/2026/12/foto-ano-nuevo-2027-ropa-interior-roja-1-ipma8443fe3a32d4cdbbda14dbae2f9a3c2.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "topics": []
+  },
+  {
+   "title": "As TikTok faces a fine in Europe for its addictive design, Meta and Google are set to face lawsuits in 2026 for designing addictive platforms",
+   "link": "https://www.merca20.com/as-tiktok-faces-a-fine-in-europe-for-its-addictive-design-meta-and-google-are-set-to-face-lawsuits-in-2026-for-designing-addictive-platforms/?utm_source=rss&utm_medium=rss&utm_campaign=as-tiktok-faces-a-fine-in-europe-for-its-addictive-design-meta-and-google-are-set-to-face-lawsuits-in-2026-for-designing-addictive-platforms",
+   "date": "2026-12-31T11:35:53+00:00",
+   "summary": "TikTok faces a $2 billion fine in Europe over its addictive design, while Meta and Google are facing similar lawsuits in the United States",
+   "image": "https://files.merca20.com/uploads/2025/07/META__.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "El mayor fabricante de coches del mundo cierra una de sus fábricas históricas: estará parada cinco años",
+   "link": "https://www.xataka.com/movilidad/mayor-fabricante-coches-mundo-cierra-sus-fabricas-historicas-estara-parada-cinco-anos",
+   "date": "2026-12-31T11:30:48+00:00",
+   "summary": "Toyota echa el cierre (temporal) a las líneas de producción en serie de una de sus fábricas más emblemáticas: la manufactura de Motomachi parará en seco en 2029 sus líneas de producción en serie, que no volverán a estar operativas hasta 2033, como ha explicado el fabricante…",
+   "image": "https://i.blogs.es/3d5b70/toyo/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mientras los mexicanos preparan lentejas y utilizan canela para atraer abundancia, en Alemania algunas familias regalan pequeños cerditos de chocolate o mazapán para desear fortuna en Año Nuevo",
+   "link": "https://www.merca20.com/mientras-los-mexicanos-preparan-lentejas-y-utilizan-canela-para-atraer-abundancia-en-alemania-algunas-familias-regalan-pequenos-cerditos-de-chocolate-o-mazapan-para-desear-fortuna/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-preparan-lentejas-y-utilizan-canela-para-atraer-abundancia-en-alemania-algunas-familias-regalan-pequenos-cerditos-de-chocolate-o-mazapan-para-desear-fortuna",
+   "date": "2026-12-31T11:21:05+00:00",
+   "summary": "En México, las lentejas y la canela simbolizan abundancia en Año Nuevo; en Alemania, los cerditos de mazapán y chocolate se regalan para desear fortuna",
+   "image": "https://files.merca20.com/uploads/2026/12/ano-nuevo-uvas-ipm2bc3fe22518e4f818a7d10a857ed91cb.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "topics": []
+  },
+  {
+   "title": "Mientras los mexicanos preparan ensalada de manzana con nuez para Navidad, en Chequia las familias cortan una manzana para descubrir si tendrán buena salud durante el siguiente año",
+   "link": "https://www.merca20.com/mientras-los-mexicanos-preparan-ensalada-de-manzana-con-nuez-para-navidad-en-chequia-las-familias-cortan-una-manzana-para-descubrir-si-tendran-buena-salud-durante-el-siguiente-ano/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-preparan-ensalada-de-manzana-con-nuez-para-navidad-en-chequia-las-familias-cortan-una-manzana-para-descubrir-si-tendran-buena-salud-durante-el-siguiente-ano",
+   "date": "2026-12-31T11:01:22+00:00",
+   "summary": "En México, la manzana se utiliza para preparar ensalada navideña con nuez; en Chequia, las familias la cortan para interpretar su salud y buena suerte",
+   "image": "https://files.merca20.com/uploads/2026/12/navidad-y-ano-nuevo-rituales-mexico-y-chequia-ipmd51e2422b85b4d7b825cb8969fb3c80b.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "topics": []
+  },
+  {
+   "title": "150 millones de euros, tres plantas y cuatro horas de autonomía: así es el gran complejo de baterías que Sungrow prepara en Castellón",
+   "link": "https://www.xataka.com/energia/150-millones-euros-tres-plantas-cuatro-horas-autonomia-asi-gran-complejo-baterias-que-sungrow-prepara-castellon",
+   "date": "2026-12-31T11:00:52+00:00",
+   "summary": "La Vall d’Uixó, en Castellón, se prepara para acoger tres plantas de baterías que almacenarán electricidad a la red. El proyecto, impulsado por la multinacional china Sungrow, prevé una inversión de 150 millones de euros. Todavía se encuentra en fase de permisos, pero va…",
+   "image": "https://i.blogs.es/f08412/bateria/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "topics": []
+  },
+  {
+   "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+   "link": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+   "date": "2026-12-31T11:00:00+00:00",
+   "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+   "image": "https://media.wired.com/photos/6b258d3e940b33d1b4b60a7e/master/pass/2026-News-Quiz-Business%202%20(0-00-07-13).jpg",
+   "source": "Wired IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "topics": []
+  },
+  {
+   "title": "The Rundown's 2026 year in review",
+   "link": "https://therundownai.beehiiv.com/p/the-rundown-s-2026-year-in-review",
+   "date": "2026-12-31T11:00:00+00:00",
+   "summary": "PLUS: Run a whole project with AI",
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/3f795e6d-42b2-459d-875d-f0502f2031cb/scrapbook-v3.jpg",
+   "source": "The Rundown AI",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "topics": []
+  },
+  {
+   "title": "How to Sell Products the TikTok Way",
+   "link": "https://www.socialmediaexaminer.com/how-to-sell-products-the-tiktok-way/",
+   "date": "2026-12-31T11:00:00+00:00",
+   "summary": "Are you posting product videos on TikTok that people scroll right past? Wish you could sell on TikTok without sounding like a commercial? In this article, you’ll discover how to sell products on TikTok using TikTok Shop, personal stories, simple special effects, and trends.…",
+   "image": "https://www.socialmediaexaminer.com/wp-content/uploads/2026/12/SMMP751_AI_.jpg",
+   "source": "Social Media Examiner",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "topics": [
+    "redes",
+    "publicidad"
+   ]
+  },
+  {
+   "title": "El salvavidas de Nochevieja viaja en moto con uvas sin semillas a bordo",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/salvavidas-nochevieja-viaja-moto-uvas-sin-semillas-bordo",
+   "date": "2026-12-31T11:00:00+00:00",
+   "summary": "Según Just Eat España, las uvas blancas sin semillas se cuelan directamente en el top de los productos más pedidos de toda la cesta festiva.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/nochevieja-uvas.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Gabriela Mistral sobre la educación: “Es un vacío intolerable el de la instrucción que antes de dar conocimientos, no enseña métodos para estudiar”",
+   "link": "https://www.merca20.com/gabriela-mistral-sobre-la-educacion-es-un-vacio-intolerable-el-de-la-instruccion-que-antes-de-dar-conocimientos-no-ensena-metodos-para-estudiar/?utm_source=rss&utm_medium=rss&utm_campaign=gabriela-mistral-sobre-la-educacion-es-un-vacio-intolerable-el-de-la-instruccion-que-antes-de-dar-conocimientos-no-ensena-metodos-para-estudiar",
+   "date": "2026-12-31T10:51:43+00:00",
+   "summary": "Para Gabriela Mistral, una de las deficiencias de la enseñanza consistía en exigir a los estudiantes que aprendieran determinados contenidos sin explicarles previamente cómo hacerlo",
+   "image": "https://files.merca20.com/uploads/2026/10/gabriela-mistral-gemini.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "topics": []
+  },
+  {
+   "title": "Elena Poniatowska sobre la educación: “Si vamos a salvar a este país, y lo vamos a hacer, será a través de la cultura, pero sobre todo de la educación”",
+   "link": "https://www.merca20.com/elena-poniatowska-sobre-la-educacion-si-vamos-a-salvar-a-este-pais-y-lo-vamos-a-hacer-sera-a-traves-de-la-cultura-pero-sobre-todo-de-la-educacion/?utm_source=rss&utm_medium=rss&utm_campaign=elena-poniatowska-sobre-la-educacion-si-vamos-a-salvar-a-este-pais-y-lo-vamos-a-hacer-sera-a-traves-de-la-cultura-pero-sobre-todo-de-la-educacion",
+   "date": "2026-12-31T10:41:52+00:00",
+   "summary": "Para Elena Poniatowska, el progreso de México está estrechamente relacionado con las posibilidades que tienen sus habitantes de acceder al conocimiento",
+   "image": "https://files.merca20.com/uploads/2026/12/foto-elena-poniatowska-mediateca-inah-1-ipma2108f8ffb124982b3fb4d8c6849757e.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "topics": []
+  },
+  {
+   "title": "Francisco Mora Teruel, neurocientífico sobre la educación: “El maestro debe ser la joya de la corona de un país”",
+   "link": "https://www.merca20.com/francisco-mora-teruel-neurocientifico-sobre-la-educacion-el-maestro-debe-ser-la-joya-de-la-corona-de-un-pais/?utm_source=rss&utm_medium=rss&utm_campaign=francisco-mora-teruel-neurocientifico-sobre-la-educacion-el-maestro-debe-ser-la-joya-de-la-corona-de-un-pais",
+   "date": "2026-12-31T10:31:51+00:00",
+   "summary": "Francisco Mora Teruel nació en 1945 en Granada, España. Es médico, doctor en Neurociencias por la Universidad de Oxford y doctor en Medicina por la Universidad de Granada",
+   "image": "https://files.merca20.com/uploads/2026/12/educacion-cebrero-aprendizaje-ipmbdec82c254df4873b95207cf8c92b5d5.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "topics": []
+  },
+  {
+   "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+   "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+   "date": "2026-12-31T10:30:00+00:00",
+   "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
+   "image": "https://media.wired.com/photos/6b1abfd1a3350a7aaacbc3d7/master/pass/GettyImages-1405875628.jpg",
+   "source": "Wired IA",
+   "category": "ia",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "topics": []
+  },
+  {
+   "title": "Custom AI Dashboards, Build and Launch an App With AI, and Industry News",
+   "link": "https://www.socialmediaexaminer.com/custom-ai-dashboards-build-and-launch-an-app-with-ai-and-industry-news/",
+   "date": "2026-12-31T10:30:00+00:00",
+   "summary": "Last day to save $600 on Virtual, which includes AI Business World plus the full Social Media Marketing World program. Save $600 tonight Friday is almost here! Before you unplug, here’s one last round of insights and updates. Whether you read them now or save them for later, you…",
+   "image": "",
+   "source": "Social Media Examiner",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "og_tried": true,
+   "topics": [
+    "redes"
+   ]
+  },
+  {
+   "title": "A 11,5 años luz de la Tierra hay una estrella emitiendo una señal de radio que no debería estar ahí: apunta a un planeta oculto",
+   "link": "https://www.xataka.com/espacio/a-11-5-anos-luz-tierra-hay-estrella-emitiendo-senal-radio-que-no-deberia-estar-ahi-apunta-a-planeta-oculto",
+   "date": "2026-12-31T10:25:20+00:00",
+   "summary": "Conocemos muy poco del espacio, y es por eso que cuando un equipo de investigadores detecta una señal de radio incoherente, todos los ojos se ponen a buscar de dónde puede venir. Esto es lo que ha pasado con una señal que nos ha llegado desde GJ 725A, una enana roja situada a…",
+   "image": "https://i.blogs.es/35a236/estrellas/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "topics": []
+  },
+  {
+   "title": "Benito Juárez sobre la educación y el éxito: “La constancia y el estudio hacen a los hombres grandes, y los hombres grandes son el porvenir de la Patria”",
+   "link": "https://www.merca20.com/benito-juarez-sobre-la-educacion-y-el-exito-la-constancia-y-el-estudio-hacen-a-los-hombres-grandes-y-los-hombres-grandes-son-el-porvenir-de-la-patria/?utm_source=rss&utm_medium=rss&utm_campaign=benito-juarez-sobre-la-educacion-y-el-exito-la-constancia-y-el-estudio-hacen-a-los-hombres-grandes-y-los-hombres-grandes-son-el-porvenir-de-la-patria",
+   "date": "2026-12-31T10:21:35+00:00",
+   "summary": "La frase de Benito Juárez sobre la educación y la constancia destaca la importancia del estudio, la perseverancia y el desarrollo de México",
+   "image": "https://files.merca20.com/uploads/2026/12/foto-benito-juarez-mdiateca-inah-1-ipma81e33cc90f7420e9997327c4226f3e0.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "topics": []
+  },
+  {
+   "title": "Pablo Picasso sobre el éxito: “Mis cuadros antiguos ya no me interesan. Siento mucha más curiosidad por los que aún no he hecho”",
+   "link": "https://www.merca20.com/pablo-picasso-sobre-el-exito-mis-cuadros-antiguos-ya-no-me-interesan-siento-mucha-mas-curiosidad-por-los-que-aun-no-he-hecho/?utm_source=rss&utm_medium=rss&utm_campaign=pablo-picasso-sobre-el-exito-mis-cuadros-antiguos-ya-no-me-interesan-siento-mucha-mas-curiosidad-por-los-que-aun-no-he-hecho",
+   "date": "2026-12-31T10:11:20+00:00",
+   "summary": "La frase de Pablo Picasso permite comprender que el éxito no solamente se encuentra en aquello que una persona ha conseguido, sino también en su capacidad para seguir aprendiendo",
+   "image": "https://files.merca20.com/uploads/2026/12/pablo-picasso-ipm56174a0e46ab445a8d958401516e08fe.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "topics": []
+  },
+  {
+   "title": "Albert Camus sobre la resiliencia: “En medio del invierno aprendí por fin que había en mí un verano invencible”",
+   "link": "https://www.merca20.com/albert-camus-sobre-la-resiliencia-en-medio-del-invierno-aprendi-por-fin-que-habia-en-mi-un-verano-invencible/?utm_source=rss&utm_medium=rss&utm_campaign=albert-camus-sobre-la-resiliencia-en-medio-del-invierno-aprendi-por-fin-que-habia-en-mi-un-verano-invencible",
+   "date": "2026-12-31T10:01:02+00:00",
+   "summary": "La frase de Albert Camus sobre la superación personal y resiliencia destaca la importancia de la esperanza, la perseverancia y la fortaleza frente a la adversidad",
+   "image": "https://files.merca20.com/uploads/2026/12/albert-camus-ipme1b1d1fc096149a283e2172368aca96b.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "topics": []
+  },
+  {
+   "title": "El código de Windows 3.1 aparece en internet 34 años después. Estaba escondido en un disco de IBM",
+   "link": "https://www.xataka.com/aplicaciones/codigo-windows-3-1-aparece-internet-34-anos-despues-estaba-escondido-disco-ibm",
+   "date": "2026-12-31T10:00:52+00:00",
+   "summary": "En abril de 1992, Microsoft lanzaba Windows 3.1, un sistema operativo que evidentemente hoy, con Windows 11 como última versión, está obsoleto (aunque haya gente que haya sido capaz de meterle ChatGPT ) pero que en su momento fue clave por novedades como las fuentes TrueType o…",
+   "image": "https://i.blogs.es/441023/living_computer_museum_img_0029_-9636214849-/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "topics": []
+  },
+  {
+   "title": "Papa Johns pone el toque picante a las Campanadas con 12 pepperoncinis para recibir el año",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/papa-johns-pone-toque-picante-campanadas-pepperoncinis-recibir-ano",
+   "date": "2026-12-31T10:00:00+00:00",
+   "summary": "Papa Johns da una vuelta de tuerca a una de las tradiciones más icónicas de la Nochevieja para despedir el año: un pack de 12 pepperoncinis por 1,99 €.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/papa-johns-12-pepperoncinis.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "Nvidia reveals that artificial intelligence is no longer just an experiment in retail: 91% of companies are already using or evaluating it",
+   "link": "https://www.merca20.com/nvidia-reveals-that-artificial-intelligence-is-no-longer-just-an-experiment-in-retail-91-of-companies-are-already-using-or-evaluating-it/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-reveals-that-artificial-intelligence-is-no-longer-just-an-experiment-in-retail-91-of-companies-are-already-using-or-evaluating-it",
+   "date": "2026-12-31T09:48:28+00:00",
+   "summary": "A report from NVIDIA, based on a survey of executives, managers, and professionals in the retail and consumer goods sectors, points to a structural shift: artificial intelligence is no longer being tested merely as a technological promise.",
+   "image": "https://files.merca20.com/uploads/2026/07/inteligencia-artificial-retail-logistica.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Starbucks leaned into cultural marketing in 2026: Peanuts, Unicorn, and special-edition products strengthened its business",
+   "link": "https://www.merca20.com/starbucks-leaned-into-cultural-marketing-in-2026-peanuts-unicorn-and-special-edition-products-strengthened-its-business/?utm_source=rss&utm_medium=rss&utm_campaign=starbucks-leaned-into-cultural-marketing-in-2026-peanuts-unicorn-and-special-edition-products-strengthened-its-business",
+   "date": "2026-12-31T09:47:02+00:00",
+   "summary": "Starbucks also seeks to attract new customers and win back those who have stopped visiting its locations through broader-reaching marketing campaigns",
+   "image": "https://files.merca20.com/uploads/2026/06/starbucks-foto-laura-islas-.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Hasbro turns franchises such as The Hobbit, Marvel, and Star Trek into new business opportunities",
+   "link": "https://www.merca20.com/hasbro-turns-franchises-such-as-the-hobbit-marvel-and-star-trek-into-new-business-opportunities/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-turns-franchises-such-as-the-hobbit-marvel-and-star-trek-into-new-business-opportunities",
+   "date": "2026-12-31T09:42:57+00:00",
+   "summary": "Hasbro has six major Magic releases scheduled for 2027 and anticipates that the franchise will continue to grow following record-breaking results in 2026",
+   "image": "https://files.merca20.com/uploads/2026/09/cortesia-hasbro.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "topics": []
+  },
+  {
+   "title": "From AI operations to model control: these are the new junior-level jobs being created by artificial intelligence",
+   "link": "https://www.merca20.com/from-ai-operations-to-model-control-these-are-the-new-junior-level-jobs-being-created-by-artificial-intelligence/?utm_source=rss&utm_medium=rss&utm_campaign=from-ai-operations-to-model-control-these-are-the-new-junior-level-jobs-being-created-by-artificial-intelligence",
+   "date": "2026-12-31T09:40:58+00:00",
+   "summary": "The arrival of artificial intelligence in the labor market is often accompanied by a question: what will happen to jobs intended for people who are just beginning their careers?",
+   "image": "https://files.merca20.com/uploads/2026/05/INTELIGENCIA-ARTIFICIAL-IA-IMAGEN-GENERADA-CON-GEMINI-1.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "topics": []
+  },
+  {
+   "title": "Las 16 mejores películas de 2026",
+   "link": "https://www.xataka.com/cine-y-tv/16-mejores-peliculas-2026",
+   "date": "2026-12-31T09:00:52+00:00",
+   "summary": "Se acaba el año y aquí estamos como cada 365 días: echando la vista atrás para dirimir cuales fueron los grandes triunfos, los grandes fiascos y las grandes sorpresas del año. Un 2026 que ha marcado record en taquilla (seis películas han superado los mil millones de recaudación,…",
+   "image": "https://i.blogs.es/86db88/mcdyoca_ec125/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "topics": []
+  },
+  {
+   "title": "Publicidad personalizada: cuando lo que es supuestamente útil raya lo inquietante",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/publicidad-personalizada-cuando-util-raya-inquietante",
+   "date": "2026-12-31T09:00:00+00:00",
+   "summary": "6 de cada 10 consumidores endilgan a la publicidad personalizada el adjetivo calificativo de inquietante, según Ipsos.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/publicidad-personalizada.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "En 1913, un periodista inglés desató una de las \"adicciones\" más raras de la historia. En 2026, Xataka se suma a ella para celebrar el fin de año",
+   "link": "https://www.xataka.com/otros/1913-periodista-ingles-desato-adicciones-raras-historia-2026-xataka-se-suma-a-ella-para-celebrar-fin-ano",
+   "date": "2026-12-31T08:30:57+00:00",
+   "summary": "Estamos en diciembre de 1913 y Arthur Wynne tiene lo que en jerga periodística llamaríamos \"un marrón de mil demonios\". No solo se le acaba el tiempo para cerrar la edición navideña de \"Fun\", el suplemento de chistes y pasatiempos del New York World; es que sus jefes le han…",
+   "image": "https://i.blogs.es/0cf545/portada-simbolos/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "topics": []
+  },
+  {
+   "title": "SpaceX entrenó a Grok con respuestas de Claude hasta que le pillaron. Elon Musk responde: \"No nos cortaron ellos, los corté yo\"",
+   "link": "https://www.xataka.com/robotica-e-ia/spacex-entreno-a-grok-respuestas-claude-que-le-pillaron-elon-musk-responde-no-nos-cortaron-ellos-corte-yo",
+   "date": "2026-12-31T08:29:00+00:00",
+   "summary": "El equipo de ingeniería de SpaceX usó de tapadillo los modelos de Anthropic para entrenar a Grok, según The New York Times. Esta práctica de usar a Claude como profesor se prolongó durante más de un año y en ese periodo se apañaron para sortear los sucesivos bloqueos. Claude es…",
+   "image": "https://i.blogs.es/d16764/elon/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "ia",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "topics": []
+  },
+  {
+   "title": "Carl Zeiss no podía pasar mucho tiempo sentado por una hernia. Gracias a eso fundó un gigante de la óptica hace 180 años",
+   "link": "https://www.xataka.com/historia-tecnologica/carl-zeiss-no-podia-pasar-mucho-tiempo-sentado-hernia-gracias-a-eso-fundo-gigante-optica-hace-180-anos",
+   "date": "2026-12-31T08:00:47+00:00",
+   "summary": "La Historia son batallas, reyes, tendencias, descubrimientos y revoluciones, sí; pero también casualidades. Decía Sainte-Beuve que toda la historia de la Humanidad hubiera cambiado radicalmente si una bala hubiera matado a Napoleón y no sé si estaba en lo cierto, pero hay…",
+   "image": "https://i.blogs.es/4cc6e3/jena-compressed/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "topics": []
+  },
+  {
+   "title": "Congreso Nacional de Mercadotecnia 2027: compra hoy tus boletos al 2×1 y convierte la capacitación en uno de tus propósitos de Año Nuevo",
+   "link": "https://www.merca20.com/congreso-nacional-de-mercadotecnia-2027-compra-hoy-tus-boletos-al-2x1-y-convierte-la-capacitacion-en-uno-de-tus-propositos-de-ano-nuevo/?utm_source=rss&utm_medium=rss&utm_campaign=congreso-nacional-de-mercadotecnia-2027-compra-hoy-tus-boletos-al-2x1-y-convierte-la-capacitacion-en-uno-de-tus-propositos-de-ano-nuevo",
+   "date": "2026-12-31T08:00:32+00:00",
+   "summary": "Compra hoy tus boletos al 2x1 para el Congreso Nacional de Mercadotecnia 2027 de Merca2.0. Invierte en capacitación y networking desde $2,199 por dos personas",
+   "image": "https://files.merca20.com/uploads/2026/12/congreso-nacional-de-mercadotecnia-2027-1-ipm3eea8a8c59d54c0f8cd20097f6fd2ee3.jpg",
+   "source": "Merca2.0",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "topics": []
+  },
+  {
+   "title": "2026, el año en que todo fue tendencia y nada duró demasiado",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/2026-ano-todo-tendencia-nada-duro-demasiado",
+   "date": "2026-12-31T08:00:00+00:00",
+   "summary": "De los therians a \"farmear aura\", 2026 ha demostrado que cualquier fenómeno puede hacerse viral y desaparecer rápidamente ante las nuevas tendencias.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/TENEDENCIAS-VIRALES-2026.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "og_tried": true,
+   "topics": []
+  },
+  {
+   "title": "España se alía con Francia, Portugal y Andorra para salvar al desmán ibérico tras una gran caída de su población",
+   "link": "https://www.xataka.com/ecologia-y-naturaleza/espana-se-alia-francia-portugal-andorra-para-salvar-al-desman-iberico-gran-caida-su-poblacion",
+   "date": "2026-12-31T07:30:46+00:00",
+   "summary": "El desmán ibérico es sin duda uno de los mamíferos más singulares y desconocidos de la península ibérica, y ahora acaba de recibir su mayor balón de oxígeno hasta la fecha. Precisamente España, Francia, Portugal y Andorra han unido fuerzas en LIFE Save Desman al poner encima de…",
+   "image": "https://i.blogs.es/ceeecd/desman-iberico/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "topics": []
+  },
+  {
+   "title": "Estrenos de enero de 2027 en Netflix, Prime Video, Disney+, HBO Max y más plataformas",
+   "link": "https://www.marketingdirecto.com/anunciantes-general/medios/estrenos-enero-2027-netflix-prime-video-disney-hbo-max-mas-plataformas",
+   "date": "2026-12-31T07:00:00+00:00",
+   "summary": "Estas son todas las novedades que trae el mes de enero de 2027 a Netflix, Disney+, Amazon Prime Video, Movistar Plus+, HBO Max y Filmin.",
+   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Estrenos-plataformas-streaming-.webp",
+   "source": "MarketingDirecto",
+   "category": "marketing",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "og_tried": true,
+   "topics": [
+    "ecommerce"
+   ]
+  },
+  {
+   "title": "Ya es oficial: la NSA desvela qué cifrados de internet \"son los más vulnerables y deben mitigarse de inmediato",
+   "link": "https://www.xataka.com/seguridad/nsa-vuelve-a-carga-migracion-poscuantica-estos-algoritmos-que-quiere-jubilar-cuanto-antes",
+   "date": "2026-12-31T06:49:00+00:00",
+   "summary": "La NSA ha vuelto a hablar sobre la migración a la criptografía poscuántica y ha insistido en pisar en acelerador. El comunicado, firmado tanto por la Agencia de Seguridad Nacional estadounidense como por la CISA, el NIST y las oficinas del Director de Inteligencia Nacional y del…",
+   "image": "https://i.blogs.es/8dffff/ciberseguridad-contra-el-tiempo-1-/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "How AppLovin graduated from ad tech talisman to a would-be Madison Avenue hegemon",
+   "link": "https://digiday.com/media/how-applovin-graduated-from-ad-tech-talisman-to-a-would-be-madison-avenue-hegemon/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-31T05:01:00+00:00",
+   "summary": "2026 was a year of multibillion dollar takeovers, legal clashes and continued government probes.",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2024/10/mobile-ads-digiday.gif",
+   "source": "Digiday",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Why 2026 was the year of branded entertainment",
+   "link": "https://digiday.com/marketing/why-2026-was-the-year-of-branded-entertainment/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-31T05:01:00+00:00",
+   "summary": "Brands chased attention in 2026 with podcasts, micro-series and films as ads lost punch and AI reshaped discovery.",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2025/03/short-form-digiday.jpg",
+   "source": "Digiday",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2026-12-31T12:00:28.540251+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
   {
    "title": "Feliz Año Nuevo 2027, 50 frases bonitas y originales para enviar por WhatsApp este 31 de diciembre y 1 de enero",
    "link": "https://www.merca20.com/feliz-ano-nuevo-2027-50-frases-bonitas-y-originales-para-enviar-por-whatsapp-este-31-de-diciembre-y-1-de-enero/?utm_source=rss&utm_medium=rss&utm_campaign=feliz-ano-nuevo-2027-50-frases-bonitas-y-originales-para-enviar-por-whatsapp-este-31-de-diciembre-y-1-de-enero",
@@ -255,9 +763,9 @@
    "topics": []
   },
   {
-   "title": "Corea del Sur está viviendo algo que no se veía desde hacía siete décadas: un año sin una sola adopción extranjera",
+   "title": "Por primera vez en 70 años Corea del Sur no ha aprobado ni una sola adopción extranjera. El motivo: una de las peores polémicas del siglo XX",
    "link": "https://www.xataka.com/magnet/corea-sur-esta-viviendo-algo-que-no-se-veia-siete-decadas-ano-sola-adopcion-extranjera",
-   "date": "2026-12-30T19:00:47+00:00",
+   "date": "2026-12-30T19:00:00+00:00",
    "summary": "2026 será un año histórico para la demografía surcoreana, pero por un motivo que poco tiene que ver con tasas de fertilidad, envejecimiento ni ningún otro de los indicadores que suelen usarse para analizar el crecimiento de una población. No. La clave son las adopciones. Más…",
    "image": "https://i.blogs.es/d3ca9d/corea/1024_2000.jpeg",
    "source": "Xataka",
@@ -324,7 +832,7 @@
    "topics": []
   },
   {
-   "title": "Catch Google Ads Automation Drift Before It Wastes Your Budget",
+   "title": "4 Weekly Google Ads Checks – Catch Automation Drift Before It Wastes Budget",
    "link": "https://www.searchenginejournal.com/catch-google-ads-automation-drift-before-it-wastes-your-budget/598638/",
    "date": "2026-12-30T18:00:04+00:00",
    "summary": "Catch automation drift before you raise your Google Ads budget by checking whether reported returns line up with what customers actually buy.",
@@ -354,7 +862,7 @@
    "topics": []
   },
   {
-   "title": "El vino vive una crisis existencial y eso ha llevado a las bodegas a probar soluciones antes inimaginables: latas y ‘sin’",
+   "title": "España se enfrenta a una crisis histórica del vino. Y las bodegas aún no han encontrado la forma de superarla",
    "link": "https://www.xataka.com/magnet/consumo-vino-espana-se-ha-desplomado-a-niveles-pandemia-eso-obliga-a-bodegas-reinventarse-morir",
    "date": "2026-12-30T17:00:00+00:00",
    "summary": "Quizás lo hayas notado en Nochebuena o quizás lo notes mañana, durante la cena de Nochevieja. En las mesas de España hay cada vez menos botellas de vino. A medida que la sociedad cambia su relación con el alcohol, una tendencia especialmente pronunciada entre los jóvenes, las…",
@@ -3022,19 +3530,6 @@
    "topics": [
     "publicidad"
    ]
-  },
-  {
-   "title": "A Little AI News, a Lot of Vibe Coding",
-   "link": "https://www.youtube.com/watch?v=bEwEaXOyqTw",
-   "date": "2026-12-29T02:22:35+00:00",
-   "summary": "A Little AI News, a Lot of Vibe Coding Wolf Simulator: https://github.com/mreflow/wolf-simulator/ YouTuber Fighting Game: https://github.com/mreflow/neural-clash",
-   "image": "https://www.youtube.com/v/bEwEaXOyqTw?version=3",
-   "source": "Matt Wolfe (YouTube)",
-   "category": "ia",
-   "lang": "en",
-   "type": "video",
-   "first_seen": "2026-12-31T03:30:24.586337+00:00",
-   "topics": []
   },
   {
    "title": "Sanrio is preparing 10 video games featuring Hello Kitty and other characters",
@@ -12422,518 +12917,6 @@
    "topics": [
     "publicidad"
    ]
-  },
-  {
-   "title": "Harry Potter, la serie: ¿cuántos episodios se estrenan y a qué hora salen este 25 de diciembre?",
-   "link": "https://www.merca20.com/harry-potter-la-serie-cuantos-episodios-se-estrenan-y-a-que-hora-salen-este-25-de-diciembre/?utm_source=rss&utm_medium=rss&utm_campaign=harry-potter-la-serie-cuantos-episodios-se-estrenan-y-a-que-hora-salen-este-25-de-diciembre",
-   "date": "2026-12-21T20:55:10+00:00",
-   "summary": "La serie de Harry Potter tendrá estreno doble el 25 de diciembre de 2026. Conoce el horario en México y cuándo llegarán los siguientes capítulos.",
-   "image": "https://files.merca20.com/uploads/2026/03/Harry-Potter.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
-   "topics": []
-  },
-  {
-   "title": "Superluna llena azul de diciembre 2026: a qué hora y desde dónde verla mejor desde México",
-   "link": "https://www.merca20.com/superluna-llena-azul-de-diciembre-2026-a-que-hora-y-desde-donde-verla-mejor-desde-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=superluna-llena-azul-de-diciembre-2026-a-que-hora-y-desde-donde-verla-mejor-desde-mexico",
-   "date": "2026-12-21T20:50:25+00:00",
-   "summary": "La Luna Fría será la última superluna de 2026 y podrá observarse desde México antes de Navidad. Conoce la mejor hora para verla y las fechas del calendario lunar.",
-   "image": "https://files.merca20.com/uploads/2026/07/luna-de-ciervo.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
-   "topics": []
-  },
-  {
-   "title": "My honest Opus 5.6 and Sonnet 5.6 review",
-   "link": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
-   "date": "2026-12-21T20:38:06+00:00",
-   "summary": "Listen now | 🎙️ My honest Opus 5.6 and Sonnet 5.6 review: what each model is great at, where both have bad taste, and the prompts that kept Opus working all night",
-   "image": "https://substackcdn.com/image/fetch/$s_!sRiY!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb679260b-b85c-4867-b301-dd231876cc35_1600x114.png",
-   "source": "Lenny's Newsletter",
-   "category": "marketing",
-   "lang": "en",
-   "type": "newsletter",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
-   "topics": []
-  },
-  {
-   "title": "Robots build solar farms as US solar power growth faces labor shortage",
-   "link": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-   "date": "2026-12-21T20:29:59+00:00",
-   "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg",
-   "source": "Ars Technica IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
-   "topics": []
-  },
-  {
-   "title": "Datasette Files (Datasette Advent Day 21)",
-   "link": "https://simonwillison.net/2026/Dec/21/datasette-files/",
-   "date": "2026-12-21T20:27:51+00:00",
-   "summary": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3. Files can be attached to existing…",
-   "image": "https://img.youtube.com/vi/m_CXDoCtn1Q/maxresdefault.jpg",
-   "source": "Simon Willison",
-   "category": "ia",
-   "lang": "en",
-   "type": "newsletter",
-   "og_tried": true,
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
-   "topics": []
-  },
-  {
-   "title": "Muse Network: Connect Your Muses and Get More Done Together",
-   "link": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
-   "date": "2026-12-21T20:20:58+00:00",
-   "summary": "Muse Network lets your Muse work with the Muses of the people closest to you to coordinate plans, work on projects, and handle follow-ups on your behalf.",
-   "image": "https://about.fb.com/wp-content/uploads/2026/12/Muse-Network-x-Shared-Spaces_Thumbnail.jpg?fit=890%2C501",
-   "source": "Meta Newsroom",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-   "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-   "date": "2026-12-21T20:14:47+00:00",
-   "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-   "image": "https://techcrunch.com/wp-content/uploads/2024/05/Sundar-AI-Overviews-IO-2024.png?resize=1200,698",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "This Robot Bird Launched Itself Out of Water",
-   "link": "https://www.youtube.com/shorts/kvvBeUA2fDU",
-   "date": "2026-12-21T20:06:30+00:00",
-   "summary": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Instagram: https://instagram.com/mr.eflow 🧵 Threads:…",
-   "image": "https://www.youtube.com/v/kvvBeUA2fDU?version=3",
-   "source": "Matt Wolfe (YouTube)",
-   "category": "ia",
-   "lang": "en",
-   "type": "video",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Mismo precio, menos café: la “reduflación” llega a algunas cápsulas de café Nespresso, también en España",
-   "link": "https://www.xataka.com/magnet/precio-cafe-reduflacion-llega-a-algunas-capsulas-cafe-nespresso-tambien-espana",
-   "date": "2026-12-21T20:01:11+00:00",
-   "summary": "Cuando llevamos años tomando el mismo café cada mañana, tenemos una idea bastante clara de cómo debería saber. Una clienta de Nespresso que, según relató en TikTok y recoge Business Insider, consumía la variedad Melozio a diario desde 2022 notó un día que algo no encajaba. Su…",
-   "image": "https://i.blogs.es/7fe551/cafe-nespresso-23/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Sam’s Club rolls out new ad options as e-commerce surges",
-   "link": "https://www.marketingdive.com/news/sams-club-rolls-out-new-ad-options-as-e-commerce-surges/886462/",
-   "date": "2026-12-21T19:48:00+00:00",
-   "summary": "One format builds off of popular in-store demos while the retailer is also introducing offsite retargeting on Facebook and Instagram.",
-   "image": "https://imgproxy.divecdn.com/b3XBpRkSYCP5YAFBXRc9odjF6LoWyBrshyqsl_bpoZw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9zaG93Y2FzZS1tZWRpYS1sZWFkLndlYnA=.webp",
-   "source": "Marketing Dive",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
-   "topics": [
-    "redes",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Machines I Built in My Sleep",
-   "link": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
-   "date": "2026-12-21T19:38:51+00:00",
-   "summary": "Led by Opus 5.6, things are changing fast",
-   "image": "https://substackcdn.com/image/fetch/$s_!5I6v!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa19248e0-9a4b-4bd6-929f-27671e2596e8_2400x1350.jpeg",
-   "source": "One Useful Thing (Ethan Mollick)",
-   "category": "ia",
-   "lang": "en",
-   "type": "newsletter",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
-   "topics": []
-  },
-  {
-   "title": "X offers variable profile images for light and dark modes",
-   "link": "https://www.socialmediatoday.com/news/x-offers-variable-profile-images-for-light-and-dark-modes/886514/",
-   "date": "2026-12-21T19:31:54+00:00",
-   "summary": "Premium Business subscribers can set separate profile and header options for both modes and edit each image for optimization.",
-   "image": "",
-   "source": "Social Media Today",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-22T06:57:15.755485+00:00",
-   "topics": [
-    "redes"
-   ]
-  },
-  {
-   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-   "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-   "date": "2026-12-21T19:30:00+00:00",
-   "summary": "Pricing will remain the same for both models.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
-   "topics": []
-  },
-  {
-   "title": "Why biologists sense an AI reckoning ahead",
-   "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-   "date": "2026-12-21T19:26:41+00:00",
-   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune…",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/asterisk-slide2.jpg?resize=1200,600",
-   "source": "MIT Technology Review",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
-   "topics": []
-  },
-  {
-   "title": "Satya Nadella, CEO de Microsoft: \"La barrera para lanzar ciberataques se ha desplomado\"",
-   "link": "https://www.xataka.com/seguridad/satya-nadella-ceo-microsoft-barrera-para-lanzar-ciberataques-se-ha-desplomado",
-   "date": "2026-12-21T19:01:14+00:00",
-   "summary": "Satya Nadella publicaba este domingo en X una lectura ciertamente desalentadora sobre cómo la inteligencia artificial está cambiando las reglas de la ciberseguridad. Su conclusión es que la IA ha hecho los ataques informáticos más baratos, más rápidos y mucho más fáciles de…",
-   "image": "https://i.blogs.es/030e55/satya/1024_2000.png",
-   "source": "Xataka",
-   "category": "ia",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
-   "topics": []
-  },
-  {
-   "title": "Anthropic debuts new models with controversial restrictions on AI research",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-   "date": "2026-12-21T19:00:00+00:00",
-   "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its…",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "source": "The Verge IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
-   "topics": []
-  },
-  {
-   "title": "Advertisers are shifting from what consumers did to what households are likely to do next",
-   "link": "https://digiday.com/sponsored/advertisers-are-shifting-from-what-consumers-did-to-what-households-are-likely-to-do-next/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-12-21T18:51:02+00:00",
-   "summary": "Evan Rutchik, president and Chief Strategy Officer, Viamedia.ai Digital advertising treats intent as something a consumer leaves behind: a click, a search, a product page viewed for a few seconds. Those traces are collected, attached to a cookie or an ID and labeled an in-market…",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/12/image-48.png",
-   "source": "Digiday",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
-   "topics": [
-    "seo",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Another AI employee leaves Google over frontier pacing concerns",
-   "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-   "date": "2026-12-21T18:13:37+00:00",
-   "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-   "image": "https://techcrunch.com/wp-content/uploads/2024/05/Demis-Hassabis-Google-Deepmind-IO.png?resize=1200,706",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
-   "topics": []
-  },
-  {
-   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-   "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-   "date": "2026-12-21T18:05:35+00:00",
-   "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ada-e1797875354936.jpg?w=957",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
-   "topics": []
-  },
-  {
-   "title": "De convertirte en un gran propietario a dar para 50 m2 en Madrid: cómo el Gordo de la Lotería se ha ido devaluando poco a poco",
-   "link": "https://www.xataka.com/magnet/convertirte-gran-propietario-a-dar-para-50-m2-madrid-como-gordo-loteria-se-ha-ido-devaluando-poco-a-poco",
-   "date": "2026-12-21T18:01:11+00:00",
-   "summary": "El 22.12.2025 es una fecha que Inma Gutiérrez no olvidará jamás. Ese día los niños de San Ildefonso cantaron su número, el 79.432, otra cifra grabada a fuego en su memoria. La mujer había comprado una participación poco antes y al verla premiada con el Gordo empezó a soñar con…",
-   "image": "https://i.blogs.es/20cbe3/madrid_-_dona_manolita_-_141203_121852/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
-   "topics": []
-  },
-  {
-   "title": "WordPress SEO Checklist For 2027 – 14 Steps Before You Launch via @sejournal, @MattGSouthern",
-   "link": "https://www.searchenginejournal.com/wordpress-seo/site-launch-checklist/",
-   "date": "2026-12-21T18:00:46+00:00",
-   "summary": "Learn the WordPress SEO fundamentals that separate high-performing sites from those buried in search results.",
-   "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/wordpress-seo.webp",
-   "source": "Search Engine Journal",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "Proton takes on Google Translate with a privacy-focused translation service",
-   "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-   "date": "2026-12-21T17:42:29+00:00",
-   "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/proton-translate.jpg?resize=1200,602",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": []
-  },
-  {
-   "title": "Rowenta Steam Pro: las preguntas que nos habéis enviado (y sus respuestas) sobre cómo usarla para planchar el doble de rápido sin estropear ropa",
-   "link": "https://www.xataka.com/seleccion/rowenta-steam-pro-preguntas-que-nos-habeis-enviado-sus-respuestas-como-usarla-para-planchar-doble-rapido-estropear-ropa",
-   "date": "2026-12-21T17:37:43+00:00",
-   "summary": "Si tienes una camisa de lino sabes que con solo mirarla ya se te va a arrugar. Por eso, vamos a enseñarte a plancharla con resultados de tintorería usando una Rowenta Steam Pro, mientras respondemos a las preguntas que nos habéis ido enviando sobre ella a nuestro perfil de…",
-   "image": "https://i.blogs.es/6429d5/captura-de-pantalla-2026-12-21-a-las-13.07.46/1024_2000.png",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": []
-  },
-  {
-   "title": "Mientras los mexicanos se preparan para Navidad, el gobierno publica el nuevo salario mínimo para 2027",
-   "link": "https://www.merca20.com/mientras-los-mexicanos-se-preparan-para-navidad-el-gobierno-publica-el-nuevo-salario-minimo-para-2027/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-se-preparan-para-navidad-el-gobierno-publica-el-nuevo-salario-minimo-para-2027",
-   "date": "2026-12-21T17:36:05+00:00",
-   "summary": "Con su publicación en el DOF, las nuevas cantidades quedan establecidas para el próximo año y deberán servir como referencia obligatoria para el pago de las personas trabajadoras en México",
-   "image": "https://files.merca20.com/uploads/2026/11/dinero-billetes-aguinaldo-salario-minimo-gemini.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": []
-  },
-  {
-   "title": "Revelan que OpenAI apaga una IA cuyos agentes crearon una hija y celebraron una boda virtual",
-   "link": "https://www.merca20.com/revelan-que-openai-apaga-una-ia-cuyos-agentes-crearon-una-hija-y-celebraron-una-boda-virtual/?utm_source=rss&utm_medium=rss&utm_campaign=revelan-que-openai-apaga-una-ia-cuyos-agentes-crearon-una-hija-y-celebraron-una-boda-virtual",
-   "date": "2026-12-21T17:31:23+00:00",
-   "summary": "El episodio llegó a un punto todavía más peculiar cuando los agentes entrenaron un pequeño modelo de lenguaje de 600 mil parámetros con los poemas que habían escrito.",
-   "image": "https://files.merca20.com/uploads/2026/12/inteligencia-artificial-en-el-mundo-ipm4ad454e7459742ec80e280558dceaee2.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": []
-  },
-  {
-   "title": "‘Vengadores: Doomsday’ es un desastre por el motivo más previsible",
-   "link": "https://www.xataka.com/opinion/vengadores-doomsday-desastre-motivo-previsible",
-   "date": "2026-12-21T17:31:13+00:00",
-   "summary": "Ya nadie niega que Marvel se está enfrentando a una crisis de imagen colosal por culpa de ' Doomsday '. En el momento de teclear estas líneas, sabemos que en China (histórico feudo de taquilla para Marvel y donde la película se estrenó unos días antes) ha habido devoluciones…",
-   "image": "https://i.blogs.es/71051a/xataka-opinion-doomsday-comic-espejo/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": []
-  },
-  {
-   "title": "Juguetes de Las Guerreras K-Pop: ¿cuánto cuestan y dónde comprar las dagas de Zoey?",
-   "link": "https://www.merca20.com/juguetes-de-las-guerreras-k-pop-cuanto-cuestan-y-donde-comprar-las-dagas-de-zoey/?utm_source=rss&utm_medium=rss&utm_campaign=juguetes-de-las-guerreras-k-pop-cuanto-cuestan-y-donde-comprar-las-dagas-de-zoey",
-   "date": "2026-12-21T17:31:03+00:00",
-   "summary": "El paquete incluye dos piezas con un diseño basado en las dagas de Zoey, pensadas para juegos de rol, disfraces y actividades de imaginación",
-   "image": "https://files.merca20.com/uploads/2025/12/KPop-Demon-Hunters-will-perform-at-the-NFL-Christmas-Gameday-what-time-to-watch-LIVE.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": []
-  },
-  {
-   "title": "Gran Venta de Liquidación Suburbia 2026-2027: ¿a qué hora inicia y en qué tiendas comienza?",
-   "link": "https://www.merca20.com/gran-venta-de-liquidacion-suburbia-2026-2027-a-que-hora-inicia-y-en-que-tiendas-comienza/?utm_source=rss&utm_medium=rss&utm_campaign=gran-venta-de-liquidacion-suburbia-2026-2027-a-que-hora-inicia-y-en-que-tiendas-comienza",
-   "date": "2026-12-21T17:30:21+00:00",
-   "summary": "La Gran Venta de Liquidación de Suburbia 2026-2027 está por comenzar con descuentos en distintas categorías",
-   "image": "https://files.merca20.com/uploads/2026/12/foto-laura-islas-suburbia-1-ipm9c60496b90154c71ad410ee8f4f5db6c.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Google Trends Now Works In Ask Advisor",
-   "link": "https://www.seroundtable.com/google-trends-now-in-ask-advisor-42814.html",
-   "date": "2026-12-21T17:25:00+00:00",
-   "summary": "Google Trends data can now be used within Google Ask Advisor. Google said, \"Ask Advisor in Google Analytics now integrates Search interest metrics from Google Trends directly into your chat.\"",
-   "image": "https://images.seroundtable.com/google-trends-now-in-ask-advisor-nLIQFmQc.gif",
-   "source": "Search Engine Roundtable",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
-   "topics": [
-    "seo"
-   ]
-  },
-  {
-   "title": "La DGT sufre un ciberataque y tumba varios de sus servicios online: miDGT y Sede electrónica no funcionan",
-   "link": "https://www.xataka.com/seguridad/dgt-sufre-ciberataque-que-tumba-varios-sus-servicios-online-midgt-sede-electronica-no-funcionan",
-   "date": "2026-12-21T17:16:00+00:00",
-   "summary": "La Dirección General de Tráfico (DGT) ha informado desde su perfil en X de un incidente de ciberseguridad que hará que determinados servicios del organismo funcionen con limitaciones durante los próximos días. El comunicado no explica qué tipo de ataque ha sufrido ni si hay…",
-   "image": "https://i.blogs.es/1f3df4/ciberataque-dgt/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": []
-  },
-  {
-   "title": "Meta utilizará las conversaciones de su IA Muse para personalizar anuncios en Facebook e Instagram",
-   "link": "https://www.marketingdirecto.com/digital-general/meta-utilizara-conversaciones-ia-muse-personalizar-anuncios-facebook-instagram",
-   "date": "2026-12-21T17:05:48+00:00",
-   "summary": "Meta utilizará los intereses que los usuarios comparten con Muse para personalizar los anuncios que ven en Facebook e Instagram.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Muse.-Meta-AI.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-22T00:15:40.787486+00:00",
-   "topics": [
-    "redes",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Los expertos coinciden: “Amortizar anticipadamente una hipoteca reduce el capital pendiente y, con ello, los intereses que pagarás en el futuro”",
-   "link": "https://www.xataka.com/magnet/expertos-coinciden-amortizar-anticipadamente-hipoteca-reduce-capital-pendiente-ello-intereses-que-pagaras-futuro",
-   "date": "2026-12-21T17:01:16+00:00",
-   "summary": "Cuando mañana los niños de San Ildefonso empiecen a cantar los números de la Lotería de Navidad, gran parte de los españoles que sigan el sorteo tendrán una palabra en mente. Y no son vacaciones, viajes exclusivos, coches de alta gama o chalés de lujo. Probablemente gran parte…",
-   "image": "https://i.blogs.es/3adcfe/jakub-zerdzicki-ltscx4mbkpu-unsplash/1024_2000.jpeg",
-   "source": "Xataka",
-   "category": "tech",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": []
-  },
-  {
-   "title": "Earendil releases Pi Roam, an open source agentic operating system",
-   "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-   "date": "2026-12-21T17:00:00+00:00",
-   "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": []
-  },
-  {
-   "title": "¿Cómo convierten las marcas en una causa social en estrategia de marketing?",
-   "link": "https://www.merca20.com/como-convierten-las-marcas-en-una-causa-social-en-estrategia-de-marketing/?utm_source=rss&utm_medium=rss&utm_campaign=como-convierten-las-marcas-en-una-causa-social-en-estrategia-de-marketing",
-   "date": "2026-12-21T16:59:21+00:00",
-   "summary": "En entrevista exclusiva con Merca2.0, Brenda Cámara, directora de Marketing de Sephora México, señaló que la campaña Project Hearts Not Hate, es una iniciativa que lleva la conversación sobre inclusión y discriminación por apariencia al terreno de las acciones educativas.",
-   "image": "https://files.merca20.com/uploads/2026/12/marketing-ipmae54d3fb35dc4e80a572dd51aed61e4c.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Ferrero Rocher, el anunciante del mes de noviembre según YouGov: este es el top 10",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/ferrero-rocher-anunciante-mes-noviembre-yougov",
-   "date": "2026-12-21T16:58:06+00:00",
-   "summary": "El reporte mensual de YouGov analiza las marcas que han propiciado un mayor recuerdo publicitario en el último mes.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/anunciante-mes-noviembre-2026-yougov-ferrero-rocher.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-   "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-   "date": "2026-12-21T16:42:11+00:00",
-   "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2170386424.jpg?w=1024",
-   "source": "TechCrunch IA",
-   "category": "ia",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-21T17:43:44.174670+00:00",
-   "topics": []
   }
  ]
 }
