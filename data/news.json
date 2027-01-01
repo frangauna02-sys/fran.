@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T01:32:15.304199+00:00",
+ "updated": "2027-01-01T09:30:38.991851+00:00",
  "sources_ok": 31,
  "sources_total": 32,
  "sources_failed": [
-  "Marketing4eCommerce"
+  "Merca2.0"
  ],
- "count": 900,
+ "count": 879,
  "trends": [
   {
    "term": "google",
@@ -18,9 +18,9 @@
    "growth": 4.9
   },
   {
-   "term": "españa",
-   "count": 11,
-   "growth": 2.0
+   "term": "ads",
+   "count": 13,
+   "growth": 1.6
   },
   {
    "term": "uvas",
@@ -28,14 +28,9 @@
    "growth": 4.2
   },
   {
-   "term": "tiktok",
-   "count": 5,
-   "growth": 4.2
-  },
-  {
-   "term": "ads",
-   "count": 12,
-   "growth": 1.4
+   "term": "españa",
+   "count": 10,
+   "growth": 1.8
   },
   {
    "term": "campanadas",
@@ -46,6 +41,11 @@
    "term": "primer",
    "count": 7,
    "growth": 2.2
+  },
+  {
+   "term": "trends",
+   "count": 4,
+   "growth": 3.5
   },
   {
    "term": "tenido",
@@ -68,37 +68,96 @@
    "growth": 2.2
   },
   {
-   "term": "trends",
+   "term": "tiktok",
    "count": 4,
    "growth": 2.7
   },
   {
-   "term": "campaña",
-   "count": 5,
-   "growth": 1.9
+   "term": "hemos",
+   "count": 3,
+   "growth": 2.8
   },
   {
-   "term": "tres",
+   "term": "cierre",
+   "count": 3,
+   "growth": 2.8
+  },
+  {
+   "term": "dos",
    "count": 6,
-   "growth": 1.6
+   "growth": 1.3
   },
   {
    "term": "marketing",
-   "count": 10,
+   "count": 9,
    "growth": 0.9
   },
   {
-   "term": "saber",
-   "count": 4,
-   "growth": 2.2
-  },
-  {
-   "term": "gemini",
-   "count": 5,
-   "growth": 1.7
+   "term": "china",
+   "count": 6,
+   "growth": 1.2
   }
  ],
  "items": [
+  {
+   "title": "Google decide qué apps ves en Android Auto: este proyecto open source permite instalar y usar cualquiera",
+   "link": "https://www.xataka.com/aplicaciones/google-decide-que-apps-ves-android-auto-este-proyecto-open-source-permite-instalar-usar",
+   "date": "2027-01-01T09:00:47+00:00",
+   "summary": "Aunque Google ha ido amplianco poco a poco el tipo de apps permitidas en el coche, como el vídeo o los juegos, el catálogo de Android Auto sigue bajo un estricto control. Fuera de las apps aprobadas, la pantalla que usamos para el GPS queda cerrada para la mayoría del software…",
+   "image": "https://i.blogs.es/ecb358/aplicaciones-en-android-auto/1024_2000.jpeg",
+   "source": "Xataka",
+   "category": "tech",
+   "lang": "es",
+   "type": "article",
+   "first_seen": "2027-01-01T09:30:38.991851+00:00",
+   "topics": []
+  },
+  {
+   "title": "From agent ads to human loyalty: Publishers make their 2027 bold calls",
+   "link": "https://digiday.com/media/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-calls/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2027-01-01T05:01:00+00:00",
+   "summary": "C-suite execs at WSJ, USA Today, Time, The Economist, The Guardian and more give their bold calls for 2027.",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/01/split-audiences-digiday.jpg",
+   "source": "Digiday",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2027-01-01T09:30:38.991851+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Why indie agencies are handing over their operation to AI agents",
+   "link": "https://digiday.com/media-buying/why-indie-agencies-are-handing-over-their-operation-to-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2027-01-01T05:01:00+00:00",
+   "summary": "Smaller marketing agencies are throwing caution to the wind, by using AI agents to scale up their client rosters.",
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/01/ai-human-collab-digiday.jpeg",
+   "source": "Digiday",
+   "category": "marketing",
+   "lang": "en",
+   "type": "article",
+   "first_seen": "2027-01-01T09:30:38.991851+00:00",
+   "og_tried": true,
+   "topics": [
+    "publicidad"
+   ]
+  },
+  {
+   "title": "Quoting Ben Collins",
+   "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+   "date": "2027-01-01T01:39:12+00:00",
+   "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It…",
+   "image": "",
+   "source": "Simon Willison",
+   "category": "ia",
+   "lang": "en",
+   "type": "newsletter",
+   "first_seen": "2027-01-01T09:30:38.991851+00:00",
+   "og_tried": true,
+   "topics": []
+  },
   {
    "title": "unkernel",
    "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
@@ -109,8 +168,8 @@
    "category": "ia",
    "lang": "en",
    "type": "newsletter",
-   "first_seen": "2027-01-01T01:32:15.304199+00:00",
    "og_tried": true,
+   "first_seen": "2027-01-01T01:32:15.304199+00:00",
    "topics": [
     "redes"
    ]
@@ -120,13 +179,12 @@
    "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
    "date": "2026-12-31T23:33:36+00:00",
    "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5.…",
-   "image": "",
+   "image": "https://static.simonwillison.net/static/2026/grok-5-pelican.webp",
    "source": "Simon Willison",
    "category": "ia",
    "lang": "en",
    "type": "newsletter",
    "first_seen": "2027-01-01T01:32:15.304199+00:00",
-   "og_tried": true,
    "topics": []
   },
   {
@@ -10845,7 +10903,7 @@
    "title": "Meta adds more data to help connect ads to conversions",
    "link": "https://www.socialmediatoday.com/news/meta-adds-more-data-to-help-connect-ads-to-conversions/886665/",
    "date": "2026-12-22T22:05:57+00:00",
-   "summary": "A new option is designed to match ad response events to individual customers across an extended timeframe.",
+   "summary": "A new feature is designed to match ad response events to individual customers across an extended time frame.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -10875,10 +10933,10 @@
    ]
   },
   {
-   "title": "Meta introduces whitepaper series exploring AI for marketers",
+   "title": "Meta introduces white paper series exploring AI for marketers",
    "link": "https://www.socialmediatoday.com/news/meta-introduces-whitepaper-series-exploring-ai-for-marketers/886654/",
    "date": "2026-12-22T21:22:25+00:00",
-   "summary": "The first publication takes a measured approach to effectively using artificial technology in combination with human expertise.",
+   "summary": "The first paper in the “From Output to Outcome” series looks at Meta’s approach to artificial intelligence development as it relates to marketing science.",
    "image": "",
    "source": "Social Media Today",
    "category": "marketing",
@@ -12549,378 +12607,6 @@
    "lang": "es",
    "type": "article",
    "first_seen": "2026-12-22T14:53:56.791382+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Moeve da la bienvenida a 2027 con «Roscón», su nueva campaña navideña de la mano de Publicis",
-   "link": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/moeve-bienvenida-2027-roscon-nueva-campana-navidena-mano-publicis",
-   "date": "2026-12-22T09:07:38+00:00",
-   "summary": "La compañía energética apuesta por una pieza de animación que utiliza las tradicionales figuras del roscón de Reyes para mostrar sus diferentes áreas de actividad.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/MOEVE_NAVIDAD_Imagen-preroll_1280x720px_2026-1.jpg",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-22T14:53:56.791382+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "El mercado del casino online en España: licencias y controles",
-   "link": "https://www.marketingdirecto.com/digital-general/digital/mercado-casino-online-espana-licencias-controles",
-   "date": "2026-12-22T09:06:37+00:00",
-   "summary": "",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Diseno-sin-titulo-1.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-22T14:53:56.791382+00:00",
-   "topics": []
-  },
-  {
-   "title": "Fallece Julián González García, quien fue director de Marketing de ElPozo durante más de 30 años",
-   "link": "https://www.marketingdirecto.com/marketing-general/gente/fallece-julian-gonzalez-garcia-director-marketing-elpozo-durante-mas-30-anos",
-   "date": "2026-12-22T09:01:24+00:00",
-   "summary": "ElPozo despide a Julián González García, histórico director de Marketing, cuya trayectoria de 32 años marcó la evolución de la compañía.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Julian-Gonzalez-Garcia-ElPozo.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-22T14:53:56.791382+00:00",
-   "topics": []
-  },
-  {
-   "title": "¿Qué pueden aprender las marcas de Taylor Swift?: Nicolás Pimentel revela las claves en su libro",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/metodo-taylor-swift-nicolas-pimentel-revela-claves",
-   "date": "2026-12-22T09:00:25+00:00",
-   "summary": "Pimentel publica ‘El método Taylor Swift’, un libro que invita a cuestionar las fórmulas tradicionales de marketing e innovación a través de fenómenos que han conseguido cambiar las reglas del juego.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/El-metodo-Taylor-Swift-Nicolas-Pimentel.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-22T14:53:56.791382+00:00",
-   "topics": []
-  },
-  {
-   "title": "WPP nombra a Nick Priday como nuevo director financiero",
-   "link": "https://www.marketingdirecto.com/marketing-general/gente/wpp-nombra-nick-priday-director-financiero",
-   "date": "2026-12-22T08:55:46+00:00",
-   "summary": "El actual CFO de Super Entertainment se incorporará a la compañía durante el primer semestre de 2027, tras una trayectoria de más de 20 años en el sector publicitario.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/NICK-PRIDAY-WPP-1.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-22T14:53:56.791382+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Moeve da vida a las figuras del roscón en su anuncio de Navidad para celebrar a quienes hacen posible la magia",
-   "link": "https://www.reasonwhy.es/actualidad/figuras-roscon-magia-moeve-anuncio-navidad-2026",
-   "date": "2026-12-22T08:21:00+00:00",
-   "summary": "La pieza celebra a todas las personas que hacen posible la magia y destaca la capilaridad de la red y la diversidad de la oferta energética de la compañía.",
-   "image": "https://www.reasonwhy.es/media/library/moeve-anuncio-navidad-2026.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-22T14:53:56.791382+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Top 10: los vídeos más vistos de la historia de YouTube",
-   "link": "https://marketing4ecommerce.net/videos-mas-vistos-de-la-historia-de-youtube/",
-   "date": "2026-12-22T08:05:15+00:00",
-   "summary": "Los vídeos de contenido infantil y los hits musicales arrasan en YouTube: conoce y revive los 10 vídeos más vistos de la plataforma[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2024/12/top-videos-mas-vistos-de-youtube-1-1024x614.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-22T20:44:30.195841+00:00",
-   "topics": [
-    "redes",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "Google Antigravity llega a Google Workspace: los agentes de IA buscan hacerse un hueco en la jornada laboral",
-   "link": "https://marketing4ecommerce.net/google-antigravity-workspace-agentes-ia/",
-   "date": "2026-12-22T08:00:56+00:00",
-   "summary": "Llega Google Antigravity con la que los equipos podrán desarrollar proyectos con agentes de programación, administrar permisos y controlar el consumo de IA desde sus cuentas corporativas.[…]",
-   "image": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/google-antigravity-workspace-agentes-ia-1024x614.jpg",
-   "source": "Marketing4eCommerce",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-23T01:09:27.545120+00:00",
-   "topics": [
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "The Atlantic Is Selling Advertisers AI Visibility, Even As It Blocks AI Crawlers",
-   "link": "https://www.adweek.com/media/atlantic-advertisers-ai-visibility-pro-rata/",
-   "date": "2026-12-22T08:00:00+00:00",
-   "summary": "Through a partnership with ProRata, the publisher is optimizing its branded content to surface in answer engines.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/ProRata.ai-and-Red-A-Partnership.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-22T14:53:56.791382+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "«Hemos integrado nuestro compromiso social en la experiencia de conducir», Cécilia Taïeb (SEAT & CUPRA)",
-   "link": "https://www.marketingdirecto.com/marketing-general/entrevistas/hemos-integrado-nuestro-compromiso-social-experiencia-conducir-cupra-cecilia-taieb-seat-cupra",
-   "date": "2026-12-22T08:00:00+00:00",
-   "summary": "El proyecto \"Charge for Good\" destina el 5% de la energía de cada recarga del CUPRA Raval a ayudas para las familias en situación de pobreza energética.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/CECILIA-TAIEB-SEAT-CUPRA.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-22T14:53:56.791382+00:00",
-   "topics": []
-  },
-  {
-   "title": "Las grandes empresas españolas apenas alcanzan un 6,5% de visibilidad en la IA",
-   "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/grandes-empresas-espanolas-alcanzan-65-visibilidad-ia",
-   "date": "2026-12-22T07:50:00+00:00",
-   "summary": "Miguel Lucas, Director Senior Global de Innovación en LLYC, explica por qué las marcas deben adaptar su estrategia digital y prepararse para la era de los agentes.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/05/marcas-visibilidad-ia.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-22T14:53:56.791382+00:00",
-   "topics": []
-  },
-  {
-   "title": "Marketers, Synthetic Data Is Coming for More of Your Research",
-   "link": "https://www.adweek.com/brand-marketing/marketers-synthetic-data-is-coming-for-more-of-your-research/",
-   "date": "2026-12-22T07:43:35+00:00",
-   "summary": "Pew's AI twins may have flunked, but that won't stop synthetic research from claiming a bigger share of insight work.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/SyntheticData.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-22T14:53:56.791382+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "«Construir marca hoy implica formar parte activa de las pasiones de nuestros consumidores», T. de Torres (Coca-Cola)",
-   "link": "https://www.marketingdirecto.com/marketing-general/entrevistas/entrevista-tania-de-torres-responsable-patrocinios-eventos-coca-cola-iberia",
-   "date": "2026-12-22T07:30:00+00:00",
-   "summary": "Tania de Torres explica cómo Coca-Cola mantiene vivo su legado de la Navidad a través de nuevas experiencias para conectar con sus consumidores.",
-   "image": "https://www.marketingdirecto.com/wp-content/uploads/2026/12/Tania-de-Torres.-Coca-Cola.webp",
-   "source": "MarketingDirecto",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-22T14:53:56.791382+00:00",
-   "og_tried": true,
-   "topics": []
-  },
-  {
-   "title": "Así ha cambiado la cesta de la compra navideña entre 2022 y 2025: más frecuencia y marca de distribuidor y el turrón como rey",
-   "link": "https://www.reasonwhy.es/actualidad/consumo-cesta-compra-navidad-evolucion",
-   "date": "2026-12-22T07:09:00+00:00",
-   "summary": "El turrón, los polvorones y el roscón siguen siendo protagonistas, pero el panettone gana terreno en una cesta más cara.",
-   "image": "https://www.reasonwhy.es/media/library/cesta-navidad-consumo.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-22T14:53:56.791382+00:00",
-   "topics": []
-  },
-  {
-   "title": "Hablar Salva visibiliza el papel que durante la Navidad interpretan quienes no están bien",
-   "link": "https://www.reasonwhy.es/actualidad/hablar-salva-suicidio-funcion-papel-interpretar-campana-navidad",
-   "date": "2026-12-22T06:59:00+00:00",
-   "summary": "La organización visibiliza el papel que interpretan quienes no están bien y recuerda el valor de acompañar desde la empatía.",
-   "image": "https://www.reasonwhy.es/media/library/hablar-salva-suicidio-navidad.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-22T14:53:56.791382+00:00",
-   "topics": []
-  },
-  {
-   "title": "Fetch’s Microdrama Success Has It Rethinking Big-Ticket Ads",
-   "link": "https://www.adweek.com/creativity/fetchs-microdrama-success-has-it-rethinking-big-ticket-ads/",
-   "date": "2026-12-22T06:56:30+00:00",
-   "summary": "Fetch's holiday microdrama generated more than twice the impressions of its last Super Bowl campaign at one-eighth of the cost.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/FetchMicrodrama.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-22T14:53:56.791382+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Vuelve el CD: los consumidores redefinen su relación con la música en la era del streaming",
-   "link": "https://www.reasonwhy.es/actualidad/regreso-cd-redefinicion-relacion-musica-era-streaming",
-   "date": "2026-12-22T06:50:00+00:00",
-   "summary": "Los discos compactos han experimentado incrementos de ventas durante este año empujados por una escucha más consciente, el deseo de propiedad o el coleccionismo.",
-   "image": "https://www.reasonwhy.es/media/library/regreso-cd.jpg",
-   "source": "Reason Why",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-22T06:57:15.755485+00:00",
-   "topics": []
-  },
-  {
-   "title": "El año de la reinvención: Reflexiones personales",
-   "link": "https://www.merca20.com/el-ano-de-la-reinvencion-reflexiones-personales/?utm_source=rss&utm_medium=rss&utm_campaign=el-ano-de-la-reinvencion-reflexiones-personales",
-   "date": "2026-12-22T06:30:57+00:00",
-   "summary": "En el camino he aprendido muchas cosas que comparto con la perspectiva de quien ha pasado por muchos cambios en nuestra industria y participado en ella desde distintas perspectivas",
-   "image": "https://files.merca20.com/uploads/2026/09/imageplaceholdermerca20-2.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-22T06:57:15.755485+00:00",
-   "topics": []
-  },
-  {
-   "title": "La exclusión de los jóvenes es causa del rezago laboral en los estados de México",
-   "link": "https://www.merca20.com/la-exclusion-de-los-jovenes-es-causa-del-rezago-laboral-en-los-estados-de-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=la-exclusion-de-los-jovenes-es-causa-del-rezago-laboral-en-los-estados-de-mexico",
-   "date": "2026-12-22T06:20:23+00:00",
-   "summary": "Chiapas y la Ciudad de México se encuentran también en los extremos opuestos en nivel de ocupación general (sin enfocarse sólo en los jóvenes)",
-   "image": "https://files.merca20.com/uploads/2018/01/carlos_bonilla.jpg",
-   "source": "Merca2.0",
-   "category": "marketing",
-   "lang": "es",
-   "type": "article",
-   "first_seen": "2026-12-22T06:57:15.755485+00:00",
-   "topics": []
-  },
-  {
-   "title": "The 8 Creator Deals That Defined 2026",
-   "link": "https://www.adweek.com/media/creator-deals-defined-2026/",
-   "date": "2026-12-22T06:00:00+00:00",
-   "summary": "More than a dozen executives name the acquisitions and partnerships that reshaped creator marketing in 2026.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/TBPN-Silicon-Valley-Collage.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-22T14:53:56.791382+00:00",
-   "topics": [
-    "redes",
-    "publicidad"
-   ]
-  },
-  {
-   "title": "31 Big CMO Moves From 2026: Amex, OpenAI, McDonald’s, Unilever, and More",
-   "link": "https://www.adweek.com/brand-marketing/31-big-cmo-moves-from-2026-amex-openai-mcdonalds-unilever-and-more/",
-   "date": "2026-12-22T06:00:00+00:00",
-   "summary": "ADWEEK looks back on the top marketer moves that defined the year.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/biggest-cmo-moves-of-2026.png?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-22T14:53:56.791382+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "The 6 Retail Media Trends That Shaped 2026",
-   "link": "https://www.adweek.com/commerce/the-6-retail-media-trends-that-shaped-2026/",
-   "date": "2026-12-22T06:00:00+00:00",
-   "summary": "From AI to streaming, retail media redefined itself this year.",
-   "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/Retail-Media.jpg?w=600&h=315&crop=1",
-   "source": "Adweek",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-22T14:53:56.791382+00:00",
-   "topics": [
-    "publicidad",
-    "ecommerce"
-   ]
-  },
-  {
-   "title": "WTF is Global Privacy Control, and why did Apple just build it into Safari",
-   "link": "https://digiday.com/marketing/wtf-is-global-privacy-control-and-why-did-apple-just-build-it-into-safari/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-12-22T05:01:00+00:00",
-   "summary": "Apple didn’t invent Global Privacy Control, but putting it in Safari changes who has to care.",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2024/08/dark-horse1-apple-digiday.jpg",
-   "source": "Digiday",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-22T06:57:15.755485+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "Ad Tech Briefing: As AppLovin prepares to buy Criteo, will it want to sell off some of its assets?",
-   "link": "https://digiday.com/media-buying/ad-tech-briefing-as-applovin-prepares-to-buy-criteo-will-it-want-to-sell-off-some-of-its-assets/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-12-22T05:01:00+00:00",
-   "summary": "AppLovin’s $1.5 billion offer for Criteo raises questions about the future of its IPONWEB assets, previously linked to a Comcast-owned FreeWheel.",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2027/01/revenue-diversification.jpg?w=230&h=130&crop=1",
-   "source": "Digiday",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "first_seen": "2026-12-22T06:57:15.755485+00:00",
-   "topics": [
-    "publicidad"
-   ]
-  },
-  {
-   "title": "How Von Dutch’s new owners took the brand from $25 million to $350 million in 2 years",
-   "link": "https://digiday.com/marketing/how-von-dutchs-new-owners-took-the-brand-from-25-million-to-350-million-in-2-years/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-12-22T05:01:00+00:00",
-   "summary": "Von Dutch has been on a mission to shed its association with Y2K and turn it into a modern lifestyle brand.",
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2024/03/money-pull-digiday.png",
-   "source": "Digiday",
-   "category": "marketing",
-   "lang": "en",
-   "type": "article",
-   "og_tried": true,
-   "first_seen": "2026-12-22T06:57:15.755485+00:00",
    "topics": [
     "publicidad"
    ]
