@@ -3,6 +3,42 @@
   "intro": "Los titulares más recientes de IA y marketing.",
   "stories": [
    {
+    "title": "Cómo puedes maximizar tu protección ante ataques de IA: las passkeys como solución",
+    "summary": "El phishing no nos suena ya a un correo con faltas de ortografía y una traducción de dudosa calidad: la IA permite redactar mensajes con contexto creíble, clonar páginas de inicio de sesión y lanzar campañas a gran escala. Y aunque la recomendación siempre fue tener una…",
+    "why": "",
+    "link": "https://www.xataka.com/seguridad/como-puedes-maximizar-tu-proteccion-ataques-ia-passkeys-como-solucion",
+    "source": "Xataka",
+    "category": "ia",
+    "original_title": "Cómo puedes maximizar tu protección ante ataques de IA: las passkeys como solución"
+   },
+   {
+    "title": "Anthropic lleva más de dos años enviando el título de tus chats con Claude y hasta la ubicación del móvil a una empresa antifraude",
+    "summary": "Puede que Sift no te suene de nada, pero es uno de los actores principales de esta historia que ha dejado en muy mal lugar a uno de los laboratorios de IA más punteros del mundo, y también uno de los que más se jacta de proteger la seguridad: Anthropic. Sift es el proveedor…",
+    "why": "",
+    "link": "https://www.xataka.com/robotica-e-ia/durante-dos-anos-anthropic-envio-titulos-chats-claude-a-empresa-deteccion-fraude",
+    "source": "Xataka",
+    "category": "ia",
+    "original_title": "Anthropic lleva más de dos años enviando el título de tus chats con Claude y hasta la ubicación del móvil a una empresa antifraude"
+   },
+   {
+    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the…",
+    "why": "",
+    "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "source": "The Verge IA",
+    "category": "ia",
+    "original_title": "Plaud says a hacker may have accessed your private recordings and conversations"
+   },
+   {
+    "title": "How to regain control of your feed if you’re sticking with social media",
+    "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+    "why": "",
+    "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+    "source": "TechCrunch IA",
+    "category": "ia",
+    "original_title": "How to regain control of your feed if you’re sticking with social media"
+   },
+   {
     "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
     "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported…",
     "why": "",
@@ -12,95 +48,160 @@
     "original_title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party"
    },
    {
-    "title": "Los niños que lloraron la muerte de su Tamagotchi ya tienen sueldo. Y la industria del juguete lo está aprovechando",
-    "summary": "Parece que la IA puede ser nuestro psicólogo, darnos la receta perfecta para Nochebuena o generar casi cualquier tipo de imagen que le pidamos. Puede facilitarnos muchas tareas, pero parece que hay algo que todavía no ha podido sustituir, la nostalgia de cuidar una mascota…",
+    "title": "La «zona silenciosa» o por qué las marcas se anuncian donde nadie las escucha",
+    "summary": "Muchas marcas se anuncian en la denominada \"zona silenciosa\", en canales que atraen poca atención y que disfrutan además de una vida útil muy corta.",
     "why": "",
-    "link": "https://www.xataka.com/magnet/ninos-que-lloraron-muerte-su-tamagotchi-tienen-sueldo-industria-juguete-esta-aprovechando",
-    "source": "Xataka",
-    "category": "ia",
-    "original_title": "Los niños que lloraron la muerte de su Tamagotchi ya tienen sueldo. Y la industria del juguete lo está aprovechando"
+    "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/zona-silenciosa-marcas-anuncian-donde-nadie-escucha",
+    "source": "MarketingDirecto",
+    "category": "marketing",
+    "original_title": "La «zona silenciosa» o por qué las marcas se anuncian donde nadie las escucha"
    },
    {
-    "title": "Meet the new tech laws of 2027",
-    "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for…",
+    "title": "Mientras Pensión Bienestar aumenta pago en enero 2027, INAPAM ofrece descuentos y hasta trabajo para enfrentar la cuesta de enero",
+    "summary": "Mientras aumenta la Pensión Bienestar en 2027, conoce cómo acceder a descuentos y oportunidades de empleo del INAPAM para enfrentar la cuesta de enero.",
     "why": "",
-    "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
-    "source": "The Verge IA",
-    "category": "ia",
-    "original_title": "Meet the new tech laws of 2027"
-   },
-   {
-    "title": "Physical AI’s big year came with warning signs of a possible slowdown",
-    "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
-    "why": "",
-    "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
-    "source": "Ars Technica IA",
-    "category": "ia",
-    "original_title": "Physical AI’s big year came with warning signs of a possible slowdown"
-   },
-   {
-    "title": "AI is coming up with math that even experts find strange",
-    "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-    "why": "",
-    "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-    "source": "TechCrunch IA",
-    "category": "ia",
-    "original_title": "AI is coming up with math that even experts find strange"
-   },
-   {
-    "title": "Pensión Bienestar 2027, adultos mayores recibirán un aumento en su pago de enero y algunos podrían cobrar 6 mil 400 pesos adicionales",
-    "summary": "Conoce qué adultos mayores recibirán un aumento en la Pensión Bienestar 2027 y quiénes podrían cobrar 6 mil 400 pesos extra en su primer pago.",
-    "why": "",
-    "link": "https://www.merca20.com/pension-bienestar-2027-adultos-mayores-recibiran-un-aumento-en-su-pago-de-enero-y-algunos-podrian-cobrar-6-mil-400-pesos-adicionales/?utm_source=rss&utm_medium=rss&utm_campaign=pension-bienestar-2027-adultos-mayores-recibiran-un-aumento-en-su-pago-de-enero-y-algunos-podrian-cobrar-6-mil-400-pesos-adicionales",
+    "link": "https://www.merca20.com/mientras-pension-bienestar-aumenta-pago-en-enero-2027-inapam-ofrece-descuentos-y-hasta-trabajo-para-enfrentar-la-cuesta-de-enero/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-pension-bienestar-aumenta-pago-en-enero-2027-inapam-ofrece-descuentos-y-hasta-trabajo-para-enfrentar-la-cuesta-de-enero",
     "source": "Merca2.0",
     "category": "marketing",
-    "original_title": "Pensión Bienestar 2027, adultos mayores recibirán un aumento en su pago de enero y algunos podrían cobrar 6 mil 400 pesos adicionales"
+    "original_title": "Mientras Pensión Bienestar aumenta pago en enero 2027, INAPAM ofrece descuentos y hasta trabajo para enfrentar la cuesta de enero"
    },
    {
-    "title": "Best Of The Best: El operativo de Vualá que llevó a marcas a cambiar su nombre al español",
-    "summary": "La marca anticipa que en 2027 las tendencias apuntan a sabores innovadores, formatos disruptivos, colaboraciones culturales y contenido digital pensado para generar conversación, oportunidades que las marcas deberán aprovechar para conectar con nuevas generaciones, impulsar…",
+    "title": "¿Cuánto cuesta la Rosca de Reyes en La Esperanza? Precios para 2027",
+    "summary": "Consulta los precios de la Rosca de Reyes de La Esperanza para 2027: desde 190 pesos por la tradicional hasta 520 pesos por la Rosca Conejitos",
     "why": "",
-    "link": "https://www.merca20.com/best-of-the-best-el-operativo-de-vuala-que-llevo-a-marcas-a-cambiar-su-nombre-al-espanol/?utm_source=rss&utm_medium=rss&utm_campaign=best-of-the-best-el-operativo-de-vuala-que-llevo-a-marcas-a-cambiar-su-nombre-al-espanol",
+    "link": "https://www.merca20.com/cuanto-cuesta-la-rosca-de-reyes-en-la-esperanza-precios-para-2027/?utm_source=rss&utm_medium=rss&utm_campaign=cuanto-cuesta-la-rosca-de-reyes-en-la-esperanza-precios-para-2027",
     "source": "Merca2.0",
     "category": "marketing",
-    "original_title": "Best Of The Best: El operativo de Vualá que llevó a marcas a cambiar su nombre al español"
+    "original_title": "¿Cuánto cuesta la Rosca de Reyes en La Esperanza? Precios para 2027"
    },
    {
-    "title": "Best Of The Best: Cómo FUD se metió al Mundial sin ser patrocinador oficial",
-    "summary": "La marca de Sigma Alimentos anticipa para 2027 una mayor búsqueda de alimentos que integren practicidad, nutrición y sabor, con consumidores más atentos a ingredientes y beneficios, y un papel creciente de la proteína, los productos funcionales, los formatos prácticos y las…",
+    "title": "Tenencia Edomex 2027: esto costará el refrendo del 1 de enero al 31 de marzo | FOTO",
+    "summary": "Los automovilistas del Estado de México ya pueden consultar cuánto deberán pagar por la tenencia y el refrendo vehicular de 2027",
     "why": "",
-    "link": "https://www.merca20.com/best-of-the-best-como-fud-se-metio-al-mundial-sin-ser-patrocinador-oficial/?utm_source=rss&utm_medium=rss&utm_campaign=best-of-the-best-como-fud-se-metio-al-mundial-sin-ser-patrocinador-oficial",
+    "link": "https://www.merca20.com/tenencia-edomex-2027-esto-costara-el-refrendo-del-1-de-enero-al-31-de-marzo-foto/?utm_source=rss&utm_medium=rss&utm_campaign=tenencia-edomex-2027-esto-costara-el-refrendo-del-1-de-enero-al-31-de-marzo-foto",
     "source": "Merca2.0",
     "category": "marketing",
-    "original_title": "Best Of The Best: Cómo FUD se metió al Mundial sin ser patrocinador oficial"
+    "original_title": "Tenencia Edomex 2027: esto costará el refrendo del 1 de enero al 31 de marzo | FOTO"
    },
    {
-    "title": "Best Of The Best: El mensaje de AT&T México que apareció en miles de celulares durante el Mundial",
-    "summary": "La compañía anticipa que en 2027 la industria estará marcada por la simplificación inteligente, con consumidores que buscarán marcas que entiendan lo que necesitan y les faciliten obtenerlo, y con una tecnología cuyo valor dependerá de su capacidad para eliminar fricciones y…",
+    "title": "Contingencia ambiental hoy 1 de enero de 2027: ¿qué autos no circularán este sábado 2 en CDMX y Edomex?",
+    "summary": "La Comisión Ambiental de la Megalópolis (CAMe) activó la Fase I de contingencia ambiental atmosférica este viernes 1 de enero de 2027",
     "why": "",
-    "link": "https://www.merca20.com/best-of-the-best-el-mensaje-de-att-mexico-que-aparecio-en-miles-de-celulares-durante-el-mundial/?utm_source=rss&utm_medium=rss&utm_campaign=best-of-the-best-el-mensaje-de-att-mexico-que-aparecio-en-miles-de-celulares-durante-el-mundial",
+    "link": "https://www.merca20.com/contingencia-ambiental-hoy-1-de-enero-de-2027-que-autos-no-circularan-este-sabado-2-en-cdmx-y-edomex/?utm_source=rss&utm_medium=rss&utm_campaign=contingencia-ambiental-hoy-1-de-enero-de-2027-que-autos-no-circularan-este-sabado-2-en-cdmx-y-edomex",
     "source": "Merca2.0",
     "category": "marketing",
-    "original_title": "Best Of The Best: El mensaje de AT&T México que apareció en miles de celulares durante el Mundial"
-   },
-   {
-    "title": "Best Of The Best: La apuesta de Tecate por convertir la frescura en una experiencia que se siente",
-    "summary": "La marca prevé que en 2027 la innovación siga como motor de crecimiento de la industria cervecera, ante consumidores más exigentes, curiosos y dispuestos a probar experiencias que vayan más allá de lo tradicional, lo que llevará a las marcas a anticiparse a tendencias y nuevas…",
-    "why": "",
-    "link": "https://www.merca20.com/best-of-the-best-la-apuesta-de-tecate-por-convertir-la-frescura-en-una-experiencia-que-se-siente/?utm_source=rss&utm_medium=rss&utm_campaign=best-of-the-best-la-apuesta-de-tecate-por-convertir-la-frescura-en-una-experiencia-que-se-siente",
-    "source": "Merca2.0",
-    "category": "marketing",
-    "original_title": "Best Of The Best: La apuesta de Tecate por convertir la frescura en una experiencia que se siente"
+    "original_title": "Contingencia ambiental hoy 1 de enero de 2027: ¿qué autos no circularán este sábado 2 en CDMX y Edomex?"
    }
   ],
   "trend_note": "",
   "action_idea": "",
   "ai": false,
-  "date": "2027-01-01",
-  "label": "viernes 1 de enero",
-  "created": "2027-01-01T17:59:52.378812+00:00"
+  "date": "2027-01-02",
+  "label": "sábado 2 de enero",
+  "created": "2027-01-02T11:13:45.387846+00:00"
  },
  "archive": [
+  {
+   "intro": "Los titulares más recientes de IA y marketing.",
+   "stories": [
+    {
+     "title": "Cómo puedes maximizar tu protección ante ataques de IA: las passkeys como solución",
+     "summary": "El phishing no nos suena ya a un correo con faltas de ortografía y una traducción de dudosa calidad: la IA permite redactar mensajes con contexto creíble, clonar páginas de inicio de sesión y lanzar campañas a gran escala. Y aunque la recomendación siempre fue tener una…",
+     "why": "",
+     "link": "https://www.xataka.com/seguridad/como-puedes-maximizar-tu-proteccion-ataques-ia-passkeys-como-solucion",
+     "source": "Xataka",
+     "category": "ia",
+     "original_title": "Cómo puedes maximizar tu protección ante ataques de IA: las passkeys como solución"
+    },
+    {
+     "title": "Anthropic lleva más de dos años enviando el título de tus chats con Claude y hasta la ubicación del móvil a una empresa antifraude",
+     "summary": "Puede que Sift no te suene de nada, pero es uno de los actores principales de esta historia que ha dejado en muy mal lugar a uno de los laboratorios de IA más punteros del mundo, y también uno de los que más se jacta de proteger la seguridad: Anthropic. Sift es el proveedor…",
+     "why": "",
+     "link": "https://www.xataka.com/robotica-e-ia/durante-dos-anos-anthropic-envio-titulos-chats-claude-a-empresa-deteccion-fraude",
+     "source": "Xataka",
+     "category": "ia",
+     "original_title": "Anthropic lleva más de dos años enviando el título de tus chats con Claude y hasta la ubicación del móvil a una empresa antifraude"
+    },
+    {
+     "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+     "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the…",
+     "why": "",
+     "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+     "source": "The Verge IA",
+     "category": "ia",
+     "original_title": "Plaud says a hacker may have accessed your private recordings and conversations"
+    },
+    {
+     "title": "How to regain control of your feed if you’re sticking with social media",
+     "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+     "why": "",
+     "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+     "source": "TechCrunch IA",
+     "category": "ia",
+     "original_title": "How to regain control of your feed if you’re sticking with social media"
+    },
+    {
+     "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+     "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported…",
+     "why": "",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+     "source": "The Verge IA",
+     "category": "ia",
+     "original_title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party"
+    },
+    {
+     "title": "La «zona silenciosa» o por qué las marcas se anuncian donde nadie las escucha",
+     "summary": "Muchas marcas se anuncian en la denominada \"zona silenciosa\", en canales que atraen poca atención y que disfrutan además de una vida útil muy corta.",
+     "why": "",
+     "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/zona-silenciosa-marcas-anuncian-donde-nadie-escucha",
+     "source": "MarketingDirecto",
+     "category": "marketing",
+     "original_title": "La «zona silenciosa» o por qué las marcas se anuncian donde nadie las escucha"
+    },
+    {
+     "title": "Mientras Pensión Bienestar aumenta pago en enero 2027, INAPAM ofrece descuentos y hasta trabajo para enfrentar la cuesta de enero",
+     "summary": "Mientras aumenta la Pensión Bienestar en 2027, conoce cómo acceder a descuentos y oportunidades de empleo del INAPAM para enfrentar la cuesta de enero.",
+     "why": "",
+     "link": "https://www.merca20.com/mientras-pension-bienestar-aumenta-pago-en-enero-2027-inapam-ofrece-descuentos-y-hasta-trabajo-para-enfrentar-la-cuesta-de-enero/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-pension-bienestar-aumenta-pago-en-enero-2027-inapam-ofrece-descuentos-y-hasta-trabajo-para-enfrentar-la-cuesta-de-enero",
+     "source": "Merca2.0",
+     "category": "marketing",
+     "original_title": "Mientras Pensión Bienestar aumenta pago en enero 2027, INAPAM ofrece descuentos y hasta trabajo para enfrentar la cuesta de enero"
+    },
+    {
+     "title": "¿Cuánto cuesta la Rosca de Reyes en La Esperanza? Precios para 2027",
+     "summary": "Consulta los precios de la Rosca de Reyes de La Esperanza para 2027: desde 190 pesos por la tradicional hasta 520 pesos por la Rosca Conejitos",
+     "why": "",
+     "link": "https://www.merca20.com/cuanto-cuesta-la-rosca-de-reyes-en-la-esperanza-precios-para-2027/?utm_source=rss&utm_medium=rss&utm_campaign=cuanto-cuesta-la-rosca-de-reyes-en-la-esperanza-precios-para-2027",
+     "source": "Merca2.0",
+     "category": "marketing",
+     "original_title": "¿Cuánto cuesta la Rosca de Reyes en La Esperanza? Precios para 2027"
+    },
+    {
+     "title": "Tenencia Edomex 2027: esto costará el refrendo del 1 de enero al 31 de marzo | FOTO",
+     "summary": "Los automovilistas del Estado de México ya pueden consultar cuánto deberán pagar por la tenencia y el refrendo vehicular de 2027",
+     "why": "",
+     "link": "https://www.merca20.com/tenencia-edomex-2027-esto-costara-el-refrendo-del-1-de-enero-al-31-de-marzo-foto/?utm_source=rss&utm_medium=rss&utm_campaign=tenencia-edomex-2027-esto-costara-el-refrendo-del-1-de-enero-al-31-de-marzo-foto",
+     "source": "Merca2.0",
+     "category": "marketing",
+     "original_title": "Tenencia Edomex 2027: esto costará el refrendo del 1 de enero al 31 de marzo | FOTO"
+    },
+    {
+     "title": "Contingencia ambiental hoy 1 de enero de 2027: ¿qué autos no circularán este sábado 2 en CDMX y Edomex?",
+     "summary": "La Comisión Ambiental de la Megalópolis (CAMe) activó la Fase I de contingencia ambiental atmosférica este viernes 1 de enero de 2027",
+     "why": "",
+     "link": "https://www.merca20.com/contingencia-ambiental-hoy-1-de-enero-de-2027-que-autos-no-circularan-este-sabado-2-en-cdmx-y-edomex/?utm_source=rss&utm_medium=rss&utm_campaign=contingencia-ambiental-hoy-1-de-enero-de-2027-que-autos-no-circularan-este-sabado-2-en-cdmx-y-edomex",
+     "source": "Merca2.0",
+     "category": "marketing",
+     "original_title": "Contingencia ambiental hoy 1 de enero de 2027: ¿qué autos no circularán este sábado 2 en CDMX y Edomex?"
+    }
+   ],
+   "trend_note": "",
+   "action_idea": "",
+   "ai": false,
+   "date": "2027-01-02",
+   "label": "sábado 2 de enero",
+   "created": "2027-01-02T11:13:45.387846+00:00"
+  },
   {
    "intro": "Los titulares más recientes de IA y marketing.",
    "stories": [
@@ -1404,107 +1505,6 @@
    "date": "2026-12-20",
    "label": "domingo 20 de diciembre",
    "created": "2026-12-20T14:11:51.025518+00:00"
-  },
-  {
-   "intro": "Los titulares más recientes de IA y marketing.",
-   "stories": [
-    {
-     "title": "La IA de Anthropic han descubierto la utilidad de algo que Jack Dorsey creía innecesario: los cargos intermedios y la burocracia",
-     "summary": "Jack Dorsey, cofundador de Twitter y hoy al frente de Block, anunció en febrero que reducía su plantilla de más de 10.000 personas a menos de 6.000 empleados. Según su ensayo, como la IA puede repartir de forma más eficiente la información entre los distintos equipos, \"no hay…",
-     "why": "",
-     "link": "https://www.xataka.com/robotica-e-ia/ia-anthropic-han-descubierto-utilidad-algo-que-jack-dorsey-creia-innecesario-cargos-intermedios-burocracia",
-     "source": "Xataka",
-     "category": "ia",
-     "original_title": "La IA de Anthropic han descubierto la utilidad de algo que Jack Dorsey creía innecesario: los cargos intermedios y la burocracia"
-    },
-    {
-     "title": "Neel Nanda, el científico de Google que investigaba la caja negra de Gemini, dimite y advierte de un \"Chernóbil de la IA\"",
-     "summary": "Neel Nanda, que durante tres años dirigió el equipo de interpretabilidad de Google DeepMind, abandona el barco. Ha anunciado su dimisión en un hilo de Twitter con una frase lapidaria: \"No creo que el campo vaya por buen camino para resolver a tiempo los problemas de seguridad o…",
-     "why": "",
-     "link": "https://www.xataka.com/robotica-e-ia/neel-nanda-cientifico-google-que-investigaba-caja-negra-gemini-dimite-advierte-chernobil-ia",
-     "source": "Xataka",
-     "category": "ia",
-     "original_title": "Neel Nanda, el científico de Google que investigaba la caja negra de Gemini, dimite y advierte de un \"Chernóbil de la IA\""
-    },
-    {
-     "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-     "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-     "why": "",
-     "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-     "source": "TechCrunch IA",
-     "category": "ia",
-     "original_title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse"
-    },
-    {
-     "title": "ChatGPT’s Skydive voice control is now on Windows",
-     "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least…",
-     "why": "",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-     "source": "The Verge IA",
-     "category": "ia",
-     "original_title": "ChatGPT’s Skydive voice control is now on Windows"
-    },
-    {
-     "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-     "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these…",
-     "why": "",
-     "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-     "source": "The Verge IA",
-     "category": "ia",
-     "original_title": "FTC and DOJ say that reverse acquihires need to go through antitrust review"
-    },
-    {
-     "title": "Sprinter revela esta Navidad que dar con el regalo ideal es más fácil de lo que parece",
-     "summary": "El retailer deportivo recurre al humor y la ironía para conectar con un insight habitual durante las fiestas navideñas.",
-     "why": "",
-     "link": "https://www.marketingdirecto.com/campanas-navidenas/sprinter-regalo-ideal-facil-deporte",
-     "source": "MarketingDirecto",
-     "category": "marketing",
-     "original_title": "Sprinter revela esta Navidad que dar con el regalo ideal es más fácil de lo que parece"
-    },
-    {
-     "title": "Del scroll a la experiencia real: las tendencias que marcarán las campañas de marketing en 2027",
-     "summary": "La escucha activa de las comunidades digitales, la participación de los creadores desde las primeras fases creativas y la conexión entre redes sociales y experiencias presenciales marcarán la evolución.",
-     "why": "",
-     "link": "https://www.marketingdirecto.com/anunciantes-general/publicaciones/scroll-experiencia-real-tendencias-marcaran-campanas-marketing-2027",
-     "source": "MarketingDirecto",
-     "category": "marketing",
-     "original_title": "Del scroll a la experiencia real: las tendencias que marcarán las campañas de marketing en 2027"
-    },
-    {
-     "title": "Mientras en México te sale bola negra o blanca y te pueden pagar por el servicio militar, en Dinamarca incluyen la comida y mujeres participan",
-     "summary": "Mientras en México te sale bola negra o blanca, en Dinamarca hombres y mujeres participan en un sorteo para el servicio militar. Conoce cuánto reciben.",
-     "why": "",
-     "link": "https://www.merca20.com/mientras-en-mexico-te-sale-bola-negra-o-blanca-y-te-pueden-pagar-por-el-servicio-militar-en-dinamarca-incluyen-la-comida-y-mujeres-participan/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-en-mexico-te-sale-bola-negra-o-blanca-y-te-pueden-pagar-por-el-servicio-militar-en-dinamarca-incluyen-la-comida-y-mujeres-participan",
-     "source": "Merca2.0",
-     "category": "marketing",
-     "original_title": "Mientras en México te sale bola negra o blanca y te pueden pagar por el servicio militar, en Dinamarca incluyen la comida y mujeres participan"
-    },
-    {
-     "title": "Renovar credencial INAPAM en diciembre 2026, en qué casos necesitas hacerlo y cómo realizar el trámite gratis",
-     "summary": "Conoce cuándo necesitas renovar tu credencial INAPAM en diciembre de 2026, qué documentos debes presentar y cómo realizar el trámite gratis.",
-     "why": "",
-     "link": "https://www.merca20.com/renovar-credencial-inapam-en-diciembre-2026-en-que-casos-necesitas-hacerlo-y-como-realizar-el-tramite-gratis/?utm_source=rss&utm_medium=rss&utm_campaign=renovar-credencial-inapam-en-diciembre-2026-en-que-casos-necesitas-hacerlo-y-como-realizar-el-tramite-gratis",
-     "source": "Merca2.0",
-     "category": "marketing",
-     "original_title": "Renovar credencial INAPAM en diciembre 2026, en qué casos necesitas hacerlo y cómo realizar el trámite gratis"
-    },
-    {
-     "title": "El calendario comercial define el ritmo de la inversión en México",
-     "summary": "Los descuentos mantienen su capacidad de atraer compradores, pero el precio ya no es el único factor que interviene en la decisión.",
-     "why": "",
-     "link": "https://www.merca20.com/el-calendario-comercial-define-el-ritmo-de-la-inversion-en-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=el-calendario-comercial-define-el-ritmo-de-la-inversion-en-mexico",
-     "source": "Merca2.0",
-     "category": "marketing",
-     "original_title": "El calendario comercial define el ritmo de la inversión en México"
-    }
-   ],
-   "trend_note": "",
-   "action_idea": "",
-   "ai": false,
-   "date": "2026-12-19",
-   "label": "sábado 19 de diciembre",
-   "created": "2026-12-19T10:32:21.197487+00:00"
   }
  ]
 }
